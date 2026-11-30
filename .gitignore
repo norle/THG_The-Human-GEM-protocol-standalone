@@ -81,3 +81,5 @@ tests/fixtures/legacy_characterization/mass_balance/files/
 /files/model_variables.pkl
 /models/base/
 site/
+/.vscode/settings.json
+/publication/ws4/matched-refresh/memote-*/snapshot.html
