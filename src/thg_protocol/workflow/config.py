@@ -174,6 +174,8 @@ WORKFLOW_SECTION_KEYS = {
         "max_additions",
         "allowed_connections",
         "candidate_types",
+        "rhea_transport_file",
+        "transport_mode",
         "candidate_universe",
         "universal_model",
         "objective",
@@ -769,6 +771,8 @@ def _parse_workflow(
                     )
                 transport = {"greedy", "deadends", "sink-milp"}
                 sink_keys = {
+                    "transport_mode",
+                    "rhea_transport_file",
                     "tradeoff_lambda",
                     "min_component_size",
                     "coverage_workers",
@@ -779,6 +783,14 @@ def _parse_workflow(
                         f"gapfill {method} does not accept: "
                         + ", ".join(sorted(sink_keys & set(value)))
                     )
+                if method == "sink-milp":
+                    mode = value.get("transport_mode", "ptr-only")
+                    if mode not in ("ptr-only", "hybrid", "rhea-only"):
+                        raise ConfigError("invalid gapfill.transport_mode")
+                    if mode != "ptr-only" and not value.get("rhea_transport_file"):
+                        raise ConfigError(
+                            "gapfill.rhea_transport_file is required for Rhea transport"
+                        )
                 if method in transport:
                     required = (
                         ("allowed_connections",)
@@ -895,7 +907,12 @@ def _parse_workflow(
                             "gapfill milp does not accept: "
                             + ", ".join(sorted(incompatible & set(value)))
                         )
-                for file_key in ("candidate_universe", "task_suite", "task_mapping"):
+                for file_key in (
+                    "rhea_transport_file",
+                    "candidate_universe",
+                    "task_suite",
+                    "task_mapping",
+                ):
                     if file_key in value:
                         value[file_key] = str(
                             _input_path(

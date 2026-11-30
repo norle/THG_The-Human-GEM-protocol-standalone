@@ -387,9 +387,16 @@ class GapfillStage:
                     "coverage_workers",
                 }
             }
+            if section.get("rhea_transport_file"):
+                data["rhea_sha256"] = _hash(section["rhea_transport_file"])
             data["candidate_universe_sha256"] = _hash(section.get("candidate_universe"))
             data["universal_model_sha256"] = _hash(section.get("universal_model"))
         elif self.id == "generate-gapfill-candidates":
+            if section.get("transport_mode", "ptr-only") != "ptr-only":
+                data["transport_mode"] = section["transport_mode"]
+                data["rhea_sha256"] = _hash(section.get("rhea_transport_file"))
+            if "excluded_metabolites" in section:
+                data["excluded_metabolites"] = section["excluded_metabolites"]
             data["allowed_connections"] = section.get("allowed_connections")
             data["candidate_types"] = section.get("candidate_types")
         elif self.id == "compute-gapfill-coverage":
@@ -530,6 +537,8 @@ class GapfillStage:
                 parameters["allowed_connections"],
                 parameters["candidate_types"],
                 components,
+                transport_mode=parameters["transport_mode"],
+                rhea_transport_file=parameters.get("rhea_transport_file"),
                 excluded_metabolites=parameters["excluded_metabolites"],
             )
             return StageResult(
@@ -697,7 +706,11 @@ class GapfillStage:
             )
             external_checksums = {
                 key: sha256_file(str(section[key]))
-                for key in ("candidate_universe", "universal_model")
+                for key in (
+                    "candidate_universe",
+                    "universal_model",
+                    "rhea_transport_file",
+                )
                 if isinstance(section.get(key), str)
                 and Path(str(section[key])).is_file()
             }
@@ -1019,7 +1032,11 @@ class GapfillStage:
             if not isinstance(external_checksums, Mapping):
                 blocking.append("external input checksums are missing")
             else:
-                for key in ("candidate_universe", "universal_model"):
+                for key in (
+                    "candidate_universe",
+                    "universal_model",
+                    "rhea_transport_file",
+                ):
                     if isinstance(section.get(key), str) and not isinstance(
                         external_checksums.get(key), str
                     ):

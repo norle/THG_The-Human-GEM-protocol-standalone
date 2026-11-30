@@ -7,7 +7,8 @@ The legacy three-phase pipeline, as pure functions over COBRApy models:
 2. connectors: a minimum spanning tree over components, one PTR per edge;
 3. coverage and selection: per component, which blocked reactions each PTR
    unblocks with temporary dead-end sinks, then one MILP picks the PTRs. The
-   MILP is solved exactly and ties are broken by candidate type, then ID.
+   MILP preserves the primary optimum, prefers supported placements when configured,
+   then breaks ties by candidate type and ID.
 
 A connector that cannot carry flux in the final model, which has no temporary
 sinks, is dropped from the result. Coverage tests can run in a process pool.
@@ -118,13 +119,21 @@ class PtrCandidate:
     present: bool = False
     direction: int = 0
 
+    evidence: dict | None = None
+    equation: dict | None = None
+    reversible: bool = False
+
     @property
     def main_only(self) -> bool:
         return self.components == (1, 1)
 
     def to_dict(self) -> dict[str, Any]:
         return {
-            **asdict(self),
+            **{
+                k: v
+                for k, v in asdict(self).items()
+                if self.evidence or k not in {"evidence", "equation", "reversible"}
+            },
             "compartments": list(self.compartments),
             "components": list(self.components),
         }
@@ -143,6 +152,15 @@ class PtrCandidate:
         annotation: dict[str, Any] = {"type": self.type, "base": self.base}
         if phase is not None:
             annotation["phase"] = phase
+        if self.evidence:
+            return GapfillCandidate(
+                self.reaction_id,
+                self.equation,
+                -1000 if self.reversible else 0,
+                1000,
+                source="rhea-transport",
+                annotation={**annotation, **self.evidence, "source": "rhea-transport"},
+            )
         return directed_transport(
             self.met1,
             self.met2,
@@ -159,6 +177,8 @@ def generate_ptr_candidates(
     candidate_types: list[str],
     components: Components,
     *,
+    transport_mode: str = "ptr-only",
+    rhea_transport_file: str | None = None,
     excluded_metabolites: Collection[str] = (),
 ) -> list[PtrCandidate]:
     """Pairs that join two components, or two main-component dead ends.
@@ -219,7 +239,14 @@ def generate_ptr_candidates(
                 if search.covers(candidate.as_gapfill_candidate()):
                     candidate = replace(candidate, present=True)
                 result.append(candidate)
-    return sorted(result, key=lambda candidate: candidate.reaction_id)
+    from .rhea import merge_transport_evidence
+
+    return merge_transport_evidence(
+        model,
+        sorted(result, key=lambda candidate: candidate.reaction_id),
+        rhea_transport_file,
+        transport_mode,
+    )
 
 
 def select_connectors(candidates: list[PtrCandidate]) -> list[PtrCandidate]:
@@ -244,8 +271,14 @@ def select_connectors(candidates: list[PtrCandidate]) -> list[PtrCandidate]:
     return selected
 
 
-def _connector_key(candidate: PtrCandidate) -> tuple[int, str, str, str]:
-    return (_RANK[candidate.type], candidate.base, candidate.met1, candidate.met2)
+def _connector_key(candidate: PtrCandidate) -> tuple[bool, int, str, str, str]:
+    return (
+        not candidate.evidence,
+        _RANK[candidate.type],
+        candidate.base,
+        candidate.met1,
+        candidate.met2,
+    )
 
 
 _Variables = dict[str, tuple[Any, Any]]
@@ -702,7 +735,14 @@ def compute_coverage(
     testable: dict[int, list[PtrCandidate]] = {}
     for candidate in candidates:
         if not candidate.present and candidate.reaction_id not in model.reactions:
-            for number in set(candidate.components):
+            affected = set(candidate.components)
+            if candidate.equation:
+                affected.update(
+                    components.of[mid]
+                    for mid in candidate.equation
+                    if mid in components.of
+                )
+            for number in affected:
                 testable.setdefault(number, []).append(candidate)
     todo = [number for number in numbers if number not in done]
     computed: dict[int, ComponentCoverage] = {}
@@ -805,6 +845,7 @@ def select_unblockers(
     budget: int,
     interface: Any,
     costs: Mapping[str, float] | None = None,
+    supported: Collection[str] = (),
     ranks: Mapping[str, int] | None = None,
 ) -> Selection:
     """Maximize covered targets minus ``tradeoff_lambda * cost`` per selected PTR.
@@ -817,8 +858,9 @@ def select_unblockers(
     Status is ``partial`` when the budget binds with coverable targets left.
 
     Equally good selections are common (two transports that unblock the same
-    reactions), and which one a solver returns is arbitrary. A second solve
-    therefore keeps the coverage and cost of the optimum and minimizes the
+    reactions). Hold primary coverage and cost fixed. If the pool mixes
+    supported and putative candidates, first minimize and fix the number
+    of putative additions. The final solve minimizes the
     summed preference position of the selected candidates, ordered by
     ``ranks`` (lower first, default 0) and then by ID.
     """
@@ -900,6 +942,18 @@ def select_unblockers(
             ),
         ]
     )
+    fallback = [y[name] for name in candidates if name not in supported]
+    if fallback and len(fallback) < len(candidates):
+        count = add(fallback)
+        problem.objective = interface.Objective(count, direction="min")
+        status = problem.optimize()
+        if status != "optimal":
+            return Selection(
+                [], [], "failed", f"Rhea preference ended with {status}", solver
+            )
+        minimum = round(problem.objective.value)
+        solver["minimum_putative"] = minimum
+        problem.add(interface.Constraint(count, ub=minimum, name="keep_putative_count"))
     order = sorted(candidates, key=lambda name: ((ranks or {}).get(name, 0), name))
     problem.objective = interface.Objective(
         add([position * y[name] for position, name in enumerate(order, 1)]),
@@ -1004,6 +1058,8 @@ def run_sink_milp(
             parameters["allowed_connections"],
             parameters["candidate_types"],
             components,
+            transport_mode=parameters["transport_mode"],
+            rhea_transport_file=parameters.get("rhea_transport_file"),
             excluded_metabolites=parameters["excluded_metabolites"],
         )
     if connectors is None:
@@ -1038,6 +1094,7 @@ def run_sink_milp(
         tradeoff_lambda=parameters["tradeoff_lambda"],
         budget=budget,
         interface=result_model.solver.interface,
+        supported={c.reaction_id for c in candidates if c.evidence},
         costs=candidate_costs(candidates, parameters["connection_costs"]),
         ranks={
             candidate.reaction_id: _RANK[candidate.type] for candidate in candidates

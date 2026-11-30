@@ -650,3 +650,45 @@ def test_plan_stage_records_solver_errors_in_a_failed_plan(tmp_path, monkeypatch
     header = _failed_plan_header(tmp_path / "run")
     assert header["status"] == "failed"
     assert "time_limit" in header["failure"]
+
+
+def test_hybrid_workflow_reads_relative_catalogue_and_exports_evidence(tmp_path):
+    import hashlib
+
+    source = tmp_path / "model.json"
+    _three_components(source)
+    payload = json.loads(source.read_text())
+    for met in payload["metabolites"]:
+        if met["id"] in {"Ke", "Km"}:
+            met.update(annotation={"chebi": "CHEBI:1"}, formula="C", charge=0)
+    source.write_text(json.dumps(payload))
+    config = _sink_milp_config(tmp_path, source)
+    catalogue = tmp_path / "human.json"
+    catalogue.write_text(
+        json.dumps(
+            {
+                "schema_version": 1,
+                "taxon": 9606,
+                "records": [
+                    {
+                        "rhea": "RHEA:123",
+                        "uniprot": "P12345",
+                        "reference": "PMID:123",
+                        "reversible": False,
+                        "terms": [["CHEBI:1", "e", -1], ["CHEBI:1", "m", 1]],
+                    }
+                ],
+            }
+        )
+    )
+    _with_gapfill(config, transport_mode="hybrid", rhea_transport_file=catalogue.name)
+    start(config)
+    run = tmp_path / "run"
+    assert get_status(run)["overall_status"] == "completed"
+    header, *proposals = _plan(run)
+    assert (
+        header["external_input_checksums"]["rhea_transport_file"]
+        == hashlib.sha256(catalogue.read_bytes()).hexdigest()
+    )
+    (supported,) = [p for p in proposals if p.get("transport_evidence")]
+    assert supported["transport_evidence"]["rhea"] == ["RHEA:123"]

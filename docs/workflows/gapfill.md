@@ -20,7 +20,7 @@ candidate exists while dead ends remain.
 
 ## Sink-MILP putative transports
 
-`sink-milp` is the reference default (`configs/reference.json`). It ports the
+`sink-milp` is the reference default (`configs/reference.json`). The reference config enables [hybrid Rhea and PTR selection](gapfill-sink-milp.md#human-transport-evidence). It uses the
 legacy three-phase putative-transport (PTR) pipeline. Each phase is its own
 resumable stage, enabled only for this method and recorded `skipped` otherwise:
 
@@ -34,8 +34,8 @@ resumable stage, enabled only for this method and recorded `skipped` otherwise:
    existing transport already covers are kept and marked `already-present`.
    Outputs: `ptr-candidates.jsonl` and `ptr-components.json`.
 2. `select-gapfill-connectors` joins all components with a minimum spanning
-   tree, one reversible PTR per edge. Each component pair is represented by its
-   best candidate (A before B before C, then by base). Output: `ptr-connectors.jsonl`.
+   tree, one candidate per edge. Each component pair is represented by its
+   best candidate (Rhea support first in hybrid mode, then A before B before C and base ID). Output: `ptr-connectors.jsonl`.
 3. `compute-gapfill-coverage` works on the model with the connectors added.
    For each original component of at least `min_component_size` nodes (default
    4), including the main component, its targets are the reactions that are
@@ -58,7 +58,7 @@ fingerprints. See [sink-MILP gap-filling](gapfill-sink-milp.md#solver).
 `generate-gapfill-plan` then solves one MILP on the model's solver: maximize
 covered targets − `tradeoff_lambda` × selected PTRs (default 0.01; the config
 requires 0 < λ < 1), within `max_additions` minus the connectors. The MILP is
-solved exactly, and ties between equal selections are broken by candidate type
+solved exactly, and hybrid mode minimizes unsupported additions at the primary optimum. Remaining ties are broken by candidate type
 (A, B, C) and then by reaction ID, so the same inputs give the same plan. The
 plan proposes the connectors (`phase: 2`) that carry flux in the final model
 and the selected PTRs (`phase: 3`), with IDs `GAPFILL_PTR_<met1>_<met2>`. The status is

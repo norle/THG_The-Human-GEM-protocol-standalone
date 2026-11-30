@@ -47,3 +47,9 @@ inputs/  → source material
 configs/ → instructions describing a run
 runs/    → generated execution state
 ```
+
+The reference workflow reads human transport evidence from
+[rhea-transports.json](rhea-transports.json). Its `gapfill.transport_mode` is
+`hybrid`. Use `ptr-only` to reproduce the legacy candidate universe or
+`rhea-only` to measure the contribution from the supplied catalogue. Catalogue
+paths are relative to the workflow config. [Transport selection](../docs/workflows/gapfill-sink-milp.md#human-transport-evidence)

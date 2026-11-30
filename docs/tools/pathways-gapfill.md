@@ -63,3 +63,7 @@ Canonical APIs: [`implement_pathway_files`][thg_protocol.pathway.workflow.implem
 [`implement_pathway`][thg_protocol.pathway.workflow.implement_pathway],
 [`gapfill_model`][thg_protocol.gapfill.core.gapfill_model], and
 [`GapfillResult`][thg_protocol.gapfill.core.GapfillResult].
+
+For sink-MILP transport evidence, pass `transport_mode` and
+`rhea_transport_file` in the parameters JSON. The standalone command resolves
+the catalogue path relative to that file. See [human transport evidence](../workflows/gapfill-sink-milp.md#human-transport-evidence).

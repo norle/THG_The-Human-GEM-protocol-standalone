@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "matched_equations": 25,
+    "shared_model_rhea_id": 22,
+    "without_model_rhea_id": 1,
+    "different_model_rhea_id": 2
+  },
+  "disagreements": [
+    {
+      "reaction": "MAR04882",
+      "model": [
+        "RHEA:27318",
+        "RHEA:27320"
+      ],
+      "catalog": [
+        "RHEA:69404"
+      ]
+    },
+    {
+      "reaction": "MAR08676",
+      "model": [
+        "RHEA:35067"
+      ],
+      "catalog": [
+        "RHEA:34959"
+      ]
+    }
+  ]
+}

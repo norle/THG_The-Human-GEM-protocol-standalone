@@ -820,3 +820,117 @@ def test_gurobi_parameters_are_forwarded_to_workers():
         assert _gurobi_parameters("gurobi")["FeasibilityTol"] == 1e-8
     finally:
         gurobipy.setParam("FeasibilityTol", old)
+
+
+def test_rhea_preference_retains_necessary_ptrs():
+    coverage = [
+        ComponentCoverage(
+            1, ["a", "b"], [], {"plain": ["a"], "rhea": ["a"], "needed": ["b"]}
+        )
+    ]
+    selection = select_unblockers(
+        coverage,
+        tradeoff_lambda=0.01,
+        budget=2,
+        interface=INTERFACE,
+        supported={"rhea"},
+        ranks={"plain": 0, "rhea": 2},
+    )
+    assert selection.selected == ["needed", "rhea"]
+    assert selection.solver["minimum_putative"] == 1
+
+
+def test_hybrid_equations_connectors_and_plan(tmp_path):
+    import json
+
+    model = two_islands()
+    for mid, cid in {
+        "Xc": "CHEBI:1",
+        "Xe": "CHEBI:1",
+        "Yc": "CHEBI:2",
+        "We": "CHEBI:2",
+    }.items():
+        model.metabolites.get_by_id(mid).annotation["chebi"] = cid
+        model.metabolites.get_by_id(mid).formula = "C"
+        model.metabolites.get_by_id(mid).charge = 0
+    path = tmp_path / "rhea.json"
+    record = {
+        "rhea": "RHEA:123",
+        "uniprot": "P12345",
+        "reference": "PMID:123",
+        "reversible": False,
+        "terms": [
+            ["CHEBI:1", "c", -1],
+            ["CHEBI:1", "e", 1],
+            ["CHEBI:2", "e", -2],
+            ["CHEBI:2", "c", 2],
+        ],
+    }
+    path.write_text(
+        json.dumps({"schema_version": 1, "taxon": 9606, "records": [record]})
+    )
+
+    def candidates(mode):
+        return generate_ptr_candidates(
+            model,
+            [("c", "e")],
+            ["A", "B", "C"],
+            network_components(model),
+            transport_mode=mode,
+            rhea_transport_file=str(path),
+        )
+
+    hybrid = candidates("hybrid")
+    (backed,) = candidates("rhea-only")
+    assert len(hybrid) == 2
+    assert select_connectors(hybrid) == [backed]
+    assert PtrCandidate.from_dict(json.loads(json.dumps(backed.to_dict()))) == backed
+    reaction = backed.as_gapfill_candidate()
+    assert reaction.metabolites == {"Xc": -1, "Xe": 1, "We": -2, "Yc": 2}
+    assert reaction.lower_bound == 0
+    assert reaction.annotation["rhea"] == ["RHEA:123"]
+    _add_ptr(model, backed)
+    assert not [c for c in candidates("rhea-only") if not c.present]
+
+
+def test_hybrid_plan_replay_preserves_evidence_and_fallback(tmp_path):
+    import json
+
+    model = three_components()
+    for mid in ("Ke", "Km"):
+        met = model.metabolites.get_by_id(mid)
+        met.annotation["chebi"] = "CHEBI:1"
+        met.formula, met.charge = "C", 0
+    path = tmp_path / "rhea.json"
+    path.write_text(
+        json.dumps(
+            {
+                "schema_version": 1,
+                "taxon": 9606,
+                "records": [
+                    {
+                        "rhea": "RHEA:123",
+                        "uniprot": "P12345",
+                        "reference": "PMID:123",
+                        "reversible": False,
+                        "terms": [["CHEBI:1", "e", -1], ["CHEBI:1", "m", 1]],
+                    }
+                ],
+            }
+        )
+    )
+    plan = generate_gapfill_plan(
+        model,
+        method="sink-milp",
+        parameters={
+            **SINK_MILP,
+            "rhea_transport_file": str(path),
+            "transport_mode": "hybrid",
+        },
+    )
+    applied, _ = apply_gapfill_plan(model, plan)
+    assert plan["header"]["status"] == "solved"
+    assert applied.reactions.get_by_id("GAPFILL_PTR_Ke_Km").annotation["rhea"] == [
+        "RHEA:123"
+    ]
+    assert "GAPFILL_PTR_Yc_Ym" in applied.reactions

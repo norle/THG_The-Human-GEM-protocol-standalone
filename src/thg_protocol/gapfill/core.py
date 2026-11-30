@@ -303,6 +303,7 @@ _DEFAULTS = {
         "excluded_metabolites": list(DEFAULT_EXCLUDED_METABOLITES),
         "energy_cycle_gate": True,
         "connection_costs": {},
+        "transport_mode": "ptr-only",
     },
 }
 
@@ -494,6 +495,8 @@ def _resolved_parameters(
             else {"tradeoff_lambda", "min_component_size", "connection_costs"}
         )
     ) & set(values)
+    if method != "sink-milp":
+        foreign |= {"transport_mode", "rhea_transport_file"} & values.keys()
     if foreign:
         raise ValueError(
             f"parameters not supported by {method}: {', '.join(sorted(foreign))}"
@@ -987,6 +990,10 @@ def generate_gapfill_plan(
             else None,
         }
         if method == "sink-milp" and isinstance(annotation, dict):
+            if annotation.get("source") == "rhea-transport":
+                proposal["transport_evidence"] = {
+                    key: annotation[key] for key in ("rhea", "uniprot", "reference")
+                }
             proposal["phase"] = annotation.get("phase")
         if method != "milp":
             proposal["transport"] = {
@@ -1120,6 +1127,11 @@ def apply_gapfill_plan(
             float(bounds["upper"]),
             source=str(proposal.get("source", "gapfill-plan")),
             annotation={
+                **{
+                    k: v
+                    for k, v in proposal.get("transport_evidence", {}).items()
+                    if k in {"rhea", "uniprot", "reference"}
+                },
                 "gapfill_proposal_id": str(proposal["proposal_id"]),
                 "gapfill_method": str(proposal.get("method", "unknown")),
                 "gapfill_source_checksum": source_model_checksum,

@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "taxon": 9606,
+  "rhea_release": 141,
+  "uniprot_input_sha256": "ac2a0d2d39807be778109d33ac950224b569cf538e66575845e16f29b2bf3f4e",
+  "aliases": {
+    "CHEBI:15603": "CHEBI:57427",
+    "CHEBI:15960": "CHEBI:57589",
+    "CHEBI:16134": "CHEBI:28938",
+    "CHEBI:16283": "CHEBI:35491",
+    "CHEBI:16828": "CHEBI:57912",
+    "CHEBI:17295": "CHEBI:58095",
+    "CHEBI:17895": "CHEBI:58315",
+    "CHEBI:18050": "CHEBI:58359",
+    "CHEBI:18258": "CHEBI:533015",
+    "CHEBI:18332": "CHEBI:58448",
+    "CHEBI:29240": "CHEBI:28938",
+    "CHEBI:29337": "CHEBI:28938",
+    "CHEBI:29340": "CHEBI:28938",
+    "CHEBI:32486": "CHEBI:58095",
+    "CHEBI:32487": "CHEBI:58095",
+    "CHEBI:32619": "CHEBI:57427",
+    "CHEBI:32620": "CHEBI:57427",
+    "CHEBI:32665": "CHEBI:58359",
+    "CHEBI:32666": "CHEBI:58359",
+    "CHEBI:32702": "CHEBI:57912",
+    "CHEBI:32704": "CHEBI:57912",
+    "CHEBI:32760": "CHEBI:58315",
+    "CHEBI:32761": "CHEBI:58315",
+    "CHEBI:32762": "CHEBI:58315",
+    "CHEBI:39547": "CHEBI:16347",
+    "CHEBI:43451": "CHEBI:16382",
+    "CHEBI:46821": "CHEBI:17775",
+    "CHEBI:46826": "CHEBI:17775",
+    "CHEBI:60302": "CHEBI:58448",
+    "CHEBI:60308": "CHEBI:533015",
+    "CHEBI:63163": "CHEBI:35491",
+    "CHEBI:75947": "CHEBI:143093"
+  },
+  "records": [
+    {
+      "rhea": "RHEA:27950",
+      "uniprot": "Q8TF71",
+      "reference": "PMID:11827462",
+      "membrane": "Cell membrane",
+      "equation": "L-phenylalanine(in) = L-phenylalanine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:58095",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:58095",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:28747",
+      "uniprot": "Q9H310",
+      "reference": "PMID:15284342",
+      "membrane": "Cell membrane",
+      "equation": "NH4(+)(in) = NH4(+)(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:28938",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:28938",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:28747",
+      "uniprot": "Q9UBD6",
+      "reference": "PMID:11062476",
+      "membrane": "Cell membrane",
+      "equation": "NH4(+)(in) = NH4(+)(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:28938",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:28938",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:34959",
+      "uniprot": "Q8IZD6",
+      "reference": "PMID:33124720",
+      "membrane": "Cell membrane",
+      "equation": "(R)-carnitine(in) = (R)-carnitine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:16347",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:16347",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:60368",
+      "uniprot": "Q14542",
+      "reference": "PMID:40367900",
+      "membrane": "Cell membrane",
+      "equation": "urate(out) = urate(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:17775",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:17775",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:66172",
+      "uniprot": "O60931",
+      "reference": "PMID:18337546",
+      "membrane": "Lysosome membrane",
+      "equation": "L-cystine(out) + H(+)(out) = L-cystine(in) + H(+)(in)",
+      "reversible": false,
+      "terms": [
+        [
+          "CHEBI:35491",
+          "l",
+          -1
+        ],
+        [
+          "CHEBI:35491",
+          "c",
+          1
+        ],
+        [
+          "CHEBI:15378",
+          "l",
+          -1
+        ],
+        [
+          "CHEBI:15378",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:66320",
+      "uniprot": "Q6NSJ5",
+      "reference": "PMID:33171122",
+      "membrane": "Cell membrane",
+      "equation": "2',3'-cGAMP(out) = 2',3'-cGAMP(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:143093",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:143093",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:66320",
+      "uniprot": "Q6NSJ5",
+      "reference": "PMID:33171122",
+      "membrane": "Lysosome membrane",
+      "equation": "2',3'-cGAMP(out) = 2',3'-cGAMP(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:143093",
+          "l",
+          -1
+        ],
+        [
+          "CHEBI:143093",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:66320",
+      "uniprot": "Q6NSJ5",
+      "reference": "PMID:33171122",
+      "membrane": "Endoplasmic reticulum membrane",
+      "equation": "2',3'-cGAMP(out) = 2',3'-cGAMP(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:143093",
+          "r",
+          -1
+        ],
+        [
+          "CHEBI:143093",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:66320",
+      "uniprot": "Q8IWT6",
+      "reference": "PMID:33171122",
+      "membrane": "Cell membrane",
+      "equation": "2',3'-cGAMP(out) = 2',3'-cGAMP(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:143093",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:143093",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:66320",
+      "uniprot": "Q8IWT6",
+      "reference": "PMID:33171122",
+      "membrane": "Lysosome membrane",
+      "equation": "2',3'-cGAMP(out) = 2',3'-cGAMP(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:143093",
+          "l",
+          -1
+        ],
+        [
+          "CHEBI:143093",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:66320",
+      "uniprot": "Q8TDW0",
+      "reference": "PMID:33171122",
+      "membrane": "Cell membrane",
+      "equation": "2',3'-cGAMP(out) = 2',3'-cGAMP(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:143093",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:143093",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:66324",
+      "uniprot": "O43511",
+      "reference": "PMID:10192399",
+      "membrane": "Cell membrane",
+      "equation": "iodide(out) = iodide(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:16382",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:16382",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:68572",
+      "uniprot": "Q8NBW4",
+      "reference": "PMID:29053970",
+      "membrane": "Lysosome membrane",
+      "equation": "L-tyrosine(in) = L-tyrosine(out)",
+      "reversible": false,
+      "terms": [
+        [
+          "CHEBI:58315",
+          "l",
+          -1
+        ],
+        [
+          "CHEBI:58315",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:68572",
+      "uniprot": "Q8TF71",
+      "reference": "PMID:11827462",
+      "membrane": "Cell membrane",
+      "equation": "L-tyrosine(in) = L-tyrosine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:58315",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:58315",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:69404",
+      "uniprot": "Q14542",
+      "reference": "PMID:21795683",
+      "membrane": "Cell membrane",
+      "equation": "uracil(in) = uracil(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:17568",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:17568",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:70947",
+      "uniprot": "Q8TF71",
+      "reference": "PMID:11827462",
+      "membrane": "Cell membrane",
+      "equation": "L-tryptophan(in) = L-tryptophan(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:57912",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:57912",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:71515",
+      "uniprot": "Q14542",
+      "reference": "PMID:16214850",
+      "membrane": "Cell membrane",
+      "equation": "hypoxanthine(out) = hypoxanthine(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:17368",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:17368",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:71519",
+      "uniprot": "Q14542",
+      "reference": "PMID:10722669",
+      "membrane": "Cell membrane",
+      "equation": "uridine(out) = uridine(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:16704",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:16704",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:71523",
+      "uniprot": "Q14542",
+      "reference": "PMID:21795683",
+      "membrane": "Cell membrane",
+      "equation": "adenine(out) = adenine(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:16708",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:16708",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:71527",
+      "uniprot": "Q14542",
+      "reference": "PMID:21795683",
+      "membrane": "Cell membrane",
+      "equation": "thymine(out) = thymine(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:17821",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:17821",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:71531",
+      "uniprot": "Q14542",
+      "reference": "PMID:21795683",
+      "membrane": "Cell membrane",
+      "equation": "guanine(out) = guanine(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:16235",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:16235",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:71811",
+      "uniprot": "Q8TF71",
+      "reference": "PMID:18337592",
+      "membrane": "Cell membrane",
+      "equation": "3,3',5-triiodo-L-thyronine(out) = 3,3',5-triiodo-L-thyronine(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:533015",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:533015",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:71819",
+      "uniprot": "Q8TF71",
+      "reference": "PMID:18337592",
+      "membrane": "Cell membrane",
+      "equation": "L-thyroxine(out) = L-thyroxine(in)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:58448",
+          "e",
+          -1
+        ],
+        [
+          "CHEBI:58448",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:73011",
+      "uniprot": "Q8NBW4",
+      "reference": "PMID:29053970",
+      "membrane": "Lysosome membrane",
+      "equation": "L-leucine(in) = L-leucine(out)",
+      "reversible": false,
+      "terms": [
+        [
+          "CHEBI:57427",
+          "l",
+          -1
+        ],
+        [
+          "CHEBI:57427",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:73419",
+      "uniprot": "Q8NBW4",
+      "reference": "PMID:25561175",
+      "membrane": "Lysosome membrane",
+      "equation": "L-glutamine(out) = L-glutamine(in)",
+      "reversible": false,
+      "terms": [
+        [
+          "CHEBI:58359",
+          "l",
+          -1
+        ],
+        [
+          "CHEBI:58359",
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:74319",
+      "uniprot": "Q8IZD6",
+      "reference": "PMID:33124720",
+      "membrane": "Cell membrane",
+      "equation": "O-acetyl-(R)-carnitine(in) = O-acetyl-(R)-carnitine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:57589",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:57589",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:75343",
+      "uniprot": "Q14542",
+      "reference": "PMID:10722669",
+      "membrane": "Cell membrane",
+      "equation": "adenosine(in) = adenosine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:16335",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:16335",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:75343",
+      "uniprot": "Q7RTT9",
+      "reference": "PMID:16873718",
+      "membrane": "Cell membrane",
+      "equation": "adenosine(in) = adenosine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:16335",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:16335",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:75363",
+      "uniprot": "Q14542",
+      "reference": "PMID:12527552",
+      "membrane": "Cell membrane",
+      "equation": "thymidine(in) = thymidine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:17748",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:17748",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:75367",
+      "uniprot": "Q14542",
+      "reference": "PMID:10722669",
+      "membrane": "Cell membrane",
+      "equation": "cytidine(in) = cytidine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:17562",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:17562",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:75371",
+      "uniprot": "Q14542",
+      "reference": "PMID:16214850",
+      "membrane": "Cell membrane",
+      "equation": "guanosine(in) = guanosine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:16750",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:16750",
+          "e",
+          1
+        ]
+      ]
+    },
+    {
+      "rhea": "RHEA:75375",
+      "uniprot": "Q14542",
+      "reference": "PMID:10722669",
+      "membrane": "Cell membrane",
+      "equation": "inosine(in) = inosine(out)",
+      "reversible": true,
+      "terms": [
+        [
+          "CHEBI:17596",
+          "c",
+          -1
+        ],
+        [
+          "CHEBI:17596",
+          "e",
+          1
+        ]
+      ]
+    }
+  ]
+}

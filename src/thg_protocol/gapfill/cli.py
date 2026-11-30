@@ -41,6 +41,10 @@ def _parameters(args: argparse.Namespace) -> dict[str, Any]:
         values = json.loads(args.parameters.read_text())
         if not isinstance(values, dict):
             raise ValueError("parameters file must contain a JSON object")
+        if "rhea_transport_file" in values:
+            values["rhea_transport_file"] = str(
+                (args.parameters.parent / values["rhea_transport_file"]).resolve()
+            )
         if "method" in values:
             raise ValueError("parameters file must not contain method; use --method")
     if args.max_additions is not None:

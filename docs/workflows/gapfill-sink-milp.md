@@ -289,3 +289,36 @@ tests and the selection MILP are fine. A faster HiGHS path would call
   choosing connectors by flux, is part of the deferred method discussion.
 - A prefilter that skips candidates unable to carry flux alone was not
   implemented; its gain after the overhead cut is expected to be small.
+
+## Human transport evidence
+
+The reference configuration selects `transport_mode` = `hybrid` and points
+`rhea_transport_file` at a versioned JSON catalogue. Older configurations
+default to `ptr-only`. The third mode, `rhea-only`, restricts the candidate
+pool to supported placements. All three use the same allowed compartment
+pairs, source-metabolite matching, cargo exclusions, dead-end typing and
+network-component rules. Rhea evidence is considered for those eligible pairs.
+
+A catalogue declares schema version 1 and human taxon 9606. Each record carries
+a Rhea accession, reviewed human UniProt accession, literature reference,
+reversibility and stoichiometry. The first two terms move the cargo from one
+named model compartment to the other. Subsequent terms specify every additional
+participant, compartment and signed coefficient. The workflow resolves ChEBI
+IDs through the catalogue's optional pH 7.3 mapping and checks elemental and
+charge balance in the actual model. Missing or ambiguous coupling partners
+prevent that placement. The full equation receives its own flux test. A match
+with the same equation and bounds shares the PTR candidate. An irreversible
+mechanism can compete alongside a reversible putative alternative. Opposite
+directions to a type-A requirement are ineligible.
+
+Connector selection gives supported placements first priority among eligible
+edges. The MILP optimizes the existing coverage and cost objective, fixes the
+achieved coverage count and cost, then minimizes the number of unsupported
+additions before applying the type and ID tie-break. Final verification uses
+the combined model without temporary sinks. The plan records evidence
+accessions and the workflow records the catalogue checksum. Protein accessions
+are candidate gene evidence. Assigning a Boolean gene rule requires separate
+curation of isoforms and complex membership.
+
+The [catalogue, validation and Build B comparison](../../publication/ws1/rhea/README.md)
+describe the human proteins, membrane placements and limitations of this release.
