@@ -1,0 +1,31 @@
+{
+  "id": "21",
+  "version": "1",
+  "group": "core",
+  "kind": "feasibility",
+  "identity": null,
+  "solver": null,
+  "expected_outcome": "failure",
+  "actual_outcome": "failure",
+  "solver_status": "infeasible",
+  "objective_value": null,
+  "diagnostics": {
+    "solver_interface": "optlang.gurobi_interface",
+    "solver_threads": 2,
+    "solver_tolerances": {
+      "feasibility": 1e-07,
+      "integrality": 1e-07,
+      "optimality": 1e-07
+    },
+    "residual_reliability_threshold": 1e-07,
+    "max_bound_violation": null,
+    "max_constraint_violation": null,
+    "numerical_reliability": "unavailable"
+  },
+  "status": "passed",
+  "passed": true,
+  "diagnostic_native_parameters": {
+    "NumericFocus": 3,
+    "Method": 1
+  }
+}
