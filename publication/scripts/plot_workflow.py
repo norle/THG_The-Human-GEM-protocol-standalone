@@ -49,7 +49,6 @@ def main():
 
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    from matplotlib.patches import FancyBboxPatch
 
     rows = workflow_rows()
     data = ROOT / "publication/ws1/figure1_workflow.csv"
@@ -57,79 +56,53 @@ def main():
         writer = csv.DictWriter(stream, fieldnames=rows[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
-    fig, ax = plt.subplots(figsize=(13, 4.7))
-    ax.set(xlim=(-0.15, 5.15), ylim=(-0.9, 2.6))
+    fig, ax = plt.subplots(figsize=(9, 3.65), layout="constrained")
+    ax.set(xlim=(-0.05, 3.1), ylim=(0, 2.9))
     ax.axis("off")
-    ink, accent = "#243746", "#176B7A"
-    for index, label in enumerate(GROUP_ENDS.values()):
-        count = sum(row["group"] == label.replace("\n", " ") for row in rows)
-        box = FancyBboxPatch(
-            (index, 1.45),
-            0.83,
-            0.72,
-            boxstyle="round,pad=0.035",
-            facecolor="#EDF3F5",
-            edgecolor=accent,
-            linewidth=1.2,
-        )
-        ax.add_patch(box)
-        ax.text(
-            index + 0.415, 1.93, label, ha="center", va="center", fontsize=10, color=ink
-        )
-        ax.text(
-            index + 0.415,
-            1.57,
-            f"{count} registered stages",
-            ha="center",
-            fontsize=8,
-            color=ink,
-        )
-        if index < 4:
-            ax.annotate(
-                "",
-                xy=(index + 0.96, 1.8),
-                xytext=(index + 0.88, 1.8),
-                arrowprops={"arrowstyle": "->", "color": accent},
-            )
-    for x, text in (
-        (0.415, "Beta1 validation\nand release gate"),
-        (1.415, "Beta2 evidence and\nadded-chemistry gate"),
-        (3.415, "Gapfill validation\nand release gate"),
-    ):
-        ax.plot([x, x], [1.4, 1.1], color=accent, linewidth=1)
-        ax.text(x, 0.96, text, ha="center", va="center", fontsize=9, color=ink)
-    ax.text(
-        2.4,
-        0.2,
-        "Publication evaluation: VerifyModel first → matched quality, "
-        "coverage and functional tasks",
-        ha="center",
-        fontsize=10,
-        color=ink,
+    # Each column follows the same biological decision in the two workflows.
+    headers = (
+        "Curate the reference (β1)",
+        "Place reactions (β2)",
+        "Complete the model",
     )
-    ax.annotate(
-        "",
-        xy=(4.7, 0.38),
-        xytext=(4.7, 1.38),
-        arrowprops={"arrowstyle": "->", "color": accent},
+    routes = (
+        (
+            "2023 protocol",
+            "#46586A",
+            1.8,
+            (
+                "Curate and balance\nthe Human1 reference",
+                "Infer isoenzyme locations\nand copy reactions",
+                "Merge with the separate\nHuman Database model",
+            ),
+        ),
+        (
+            "Human-GEM 2.1.1 update · Builds B and C",
+            "#176B69",
+            0.64,
+            (
+                "Curate the patched input\nand check reaction identity",
+                "Use frozen gene and location\nevidence to propose copies",
+                "Add putative transports,\nvalidate and export",
+            ),
+        ),
     )
+    for x, header in enumerate(headers):
+        ax.text(x, 2.72, header, weight="bold", fontsize=12)
+    for label, color, y, descriptions in routes:
+        ax.text(0, y + 0.43, label, color=color, weight="bold", fontsize=11)
+        ax.plot([0, 3], [y + 0.32] * 2, color=color, linewidth=1)
+        for x, description in enumerate(descriptions):
+            ax.text(x, y, description, va="center", fontsize=10.5)
+            if x < 2:
+                ax.text(x + 0.91, y, "→", ha="center", va="center", color=color)
     ax.text(
-        2.4,
-        -0.35,
-        "Across stages: pinned inputs/config • attempt history • change ledgers • "
-        "artifact checksums • service evidence",
-        ha="center",
+        0,
+        0.03,
+        "B and C bypassed the optional Human Database merge. "
+        "The task comparison uses the patched input and final B export.",
         fontsize=9,
-        color=ink,
     )
-    ax.set_title(
-        "THG protocol: construction, scientific gates and provenance",
-        fontsize=14,
-        loc="left",
-        color=ink,
-        pad=12,
-    )
-    fig.tight_layout()
     out = ROOT / "publication/figures"
     out.mkdir(parents=True, exist_ok=True)
     for suffix in ("svg", "pdf", "png"):

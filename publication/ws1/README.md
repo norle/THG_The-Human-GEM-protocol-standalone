@@ -92,8 +92,8 @@ the licensed native-thread check separately verifies effective Gurobi settings.
 `publication/figures/figure1_workflow.{svg,pdf,png}` and
 `figure1_workflow.csv`. The table is derived from registered stages and records
 explicit dependencies plus beta2's implicit reference to the beta1 export.
-This is a protocol diagram; stage counts include optional/disabled stages and
-do not claim that a build completed. The PNG was visually checked.
+The diagram compares the 2023 route with the stages used in B/C. The CSV also
+lists optional stages that the benchmark bypassed. [Historical workflow mapping](../ws3/README.md)
 
 ## Shutdown and fingerprint migration
 

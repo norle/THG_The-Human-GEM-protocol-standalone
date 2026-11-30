@@ -13,11 +13,13 @@ Read first: `docs/about/legacy-comparison.md`,
 
 ## Progress (build checkpoint 2026-11-20)
 
-**Current checkpoint (2026-11-23).** See the
+**Current checklist (2026-11-26).** The three-way Rhea transport comparison and the corresponding manuscript evidence audit are complete. Paired standalone MEMOTE is complete (patched 0.6490, rebuilt B 0.6488). [Remaining work](../../publication/remaining-work.md)
+
+**Build checkpoint (2026-11-23).** See the
 [progress handoff](../../publication/HANDOFF-2026-11-23.md) for completed
 analyses, measured results, evidence links and remaining work. The bullet
 draft, Figures 1–4, Table 1 and matched curated validation are saved. Paired
-standalone MEMOTE scores remain open.
+standalone MEMOTE scores were added on 2026-11-26.
 
 This section replaces the 2026-11-09 status. The shutdown handoff
 [`publication/HANDOFF-2026-11-09.md`](../../publication/HANDOFF-2026-11-09.md)
@@ -71,14 +73,14 @@ Practical notes for the next agent:
 
 | WS | Current state |
 |---|---|
-| WS0 | Matched patched-baseline tasks and curated validation complete. Unpatched task 21 is numerically unresolved. Standalone baseline MEMOTE had started at the checkpoint. |
+| WS0 | Matched patched-baseline tasks and curated validation complete. Unpatched task 21 is numerically unresolved. Standalone baseline MEMOTE has since completed. |
 | WS1 | Build and replay complete. B resumed and C rebuilt from frozen inputs. Final exports and plans match. Selection ablation and serial coverage comparison are saved. |
 | WS2 | Archived safeguards, compartment ablation, HPA comparison and fix inventory saved. Current-rule ablation reproduces B's plan. |
 | WS3 | S2 model identity, workflow mapping, historical structural counts and S4 task-table checks saved. Full historical attribution is deferred. |
-| WS4 | Matched curated validation, format diagnosis and coverage saved. Candidate energy-cycle check is unevaluable. Paired standalone MEMOTE remains pending. |
+| WS4 | Matched curated validation, format diagnosis and coverage saved. Candidate energy-cycle check is unevaluable. Paired standalone MEMOTE is complete. |
 | WS5 | Task outcomes match for all 335 entries, including two invalid Full mappings on both models. |
 | WS6 | Dropped by user decision. |
-| WS7 | Bullet draft, Figures 1–4, Table 1 and an evidence audit are saved. Add paired MEMOTE results if available. Public release remains deferred. |
+| WS7 | Bullet draft, Figures 1–4, Table 1 and an evidence audit are saved. Paired MEMOTE results are included. Public release remains deferred. |
 
 **Historical coverage timing.** The coverage speedup was benchmarked on
 run A's model: 536 s with eight workers against about 2.5 h serial, with
@@ -167,13 +169,14 @@ comparison for Table 1 using the pinned THG-2023 artifact and rebuilt B.
 11. **MEMOTE and `final-standard` validation** on the patched baseline and the
     rebuilt B, sequentially; check `free -m` first. The structural and
     construction-bound flux-capability analyses for rebuilt B are saved.
-    The matched final-standard table is saved. Paired standalone MEMOTE scores
-    remain open.
+    The matched final-standard table and paired standalone MEMOTE scores are
+    saved.
 12. **HPA comparison.** Final-model and ablation results are saved with their
     separate denominators and outcome definitions.
-13. **Figures 2–4, Table 1, Results, Discussion, evidence audit.** Draft figures,
-    the structural and task table and the requested bullet-point manuscript
-    are saved. Incorporate matched quality results and finish the audit.
+13. **Figures 2–4, Table 1, Results, Discussion, evidence audit.** The figures,
+    structural and task table, and bullet-point manuscript are saved. The
+    manuscript and audit include matched quality, the Rhea comparison and
+    standalone MEMOTE.
 
 ## Gapfill selection (approved 2026-11-18)
 

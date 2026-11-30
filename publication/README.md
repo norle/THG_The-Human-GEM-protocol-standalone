@@ -1,8 +1,10 @@
 # Publication evidence and internal draft
 
+- [Remaining publication work, November 26](remaining-work.md)
 - [November 23 progress and handoff](HANDOFF-2026-11-23.md)
+- [Human transport evidence and Build B comparison](ws1/rhea/README.md)
 - [Publication plan](../docs/plans/publication-plan.md)
-- [Bullet-point manuscript draft](manuscript/draft.md)
+- [Bullet-point manuscript draft](manuscript/draft.md) and [claim audit](manuscript/evidence-audit.md)
 - [Table 1 source](manuscript/table1.csv) and [figure sources](figures/README.md)
 - [Pinned models](models.json) and [benchmark settings](benchmark_settings.json)
 

@@ -33,38 +33,33 @@ def save(fig, name):
 
 def compartments():
     data = load(ROOT / "ws2/compartment-resolution/summary.json")["variants"]
-    labels = ("Both earlier rules", "Keep multi-location genes", "Current GO mapping")
-    names = (
-        "Cell membrane",
-        "Cytosol",
-        "Cilium",
-        "Cytoskeleton",
-        "Golgi",
-        "Inner mitochondria",
-        "Lysosome",
-        "Mitochondria",
-        "Nucleus",
-        "ER",
-        "Vesicle",
-        "Peroxisome",
+    labels = (
+        "Earlier standalone rules",
+        "Keep multi-location genes",
+        "Also update GO mapping",
     )
-    keys = ("a", "c", "ci", "ck", "g", "i", "l", "m", "n", "r", "v", "x")
-    fig, ax = plt.subplots(figsize=(8.3, 5.6), layout="constrained")
-    for n, (row, label, color) in enumerate(zip(data, labels, COLORS, strict=True)):
-        ax.barh(
-            [i + (n - 1) * 0.23 for i in range(len(keys))],
-            [row["copies_by_compartment"].get(key, 0) for key in keys],
-            height=0.2,
-            color=color,
-            label=(
-                f"{label} ({row['copies']:,} copies, {row['genes_localised']:,} genes)"
-            ),
-        )
-    ax.set_yticks(range(len(names)), names)
-    ax.invert_yaxis()
-    ax.set_xlabel("Proposed reaction copies")
-    ax.legend(loc="upper left", bbox_to_anchor=(0, -0.12), frameon=False, fontsize=9)
-    ax.spines[["top", "right"]].set_visible(False)
+    assert [row["variant"] for row in data] == [
+        "both-older-rules",
+        "retain-multi-location-genes",
+        "current",
+    ]
+    fig, axes = plt.subplots(
+        1, 2, sharey=True, figsize=(8.4, 2.6), layout="constrained"
+    )
+    for ax, key, title in zip(
+        axes,
+        ("genes_localised", "copies"),
+        ("A   Genes assigned a location", "B   Reaction copies proposed"),
+        strict=True,
+    ):
+        bars = ax.barh(labels, [row[key] for row in data], color=COLORS[1], height=0.5)
+        ax.bar_label(bars, fmt="{:,.0f}", padding=4)
+        ax.set_title(title, loc="left", fontsize=11, weight="bold")
+        ax.set_xlim(0, 3000)
+        ax.set_xticks([0, 1000, 2000, 3000], ["0", "1,000", "2,000", "3,000"])
+        ax.spines[["top", "right", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    axes[0].invert_yaxis()
     save(fig, "figure2_compartment_ablation")
 
 
@@ -98,21 +93,47 @@ def tasks():
         )
         for path in paths
     ]
-    fig, (left, right) = plt.subplots(1, 2, figsize=(8.3, 3.6), layout="constrained")
-    bars = left.bar(["β1", "β2", "Final"], passed, color=COLORS[1], width=0.54)
-    left.bar_label(bars, fmt="%d / 21", padding=3)
-    left.set_ylim(0, 25)
-    left.set_ylabel("VerifyModel tasks passed")
-    right.scatter(residuals, [0, 1], s=60, color=COLORS[2], zorder=3)
-    right.axvline(1e-7, color="0.35", linestyle="--", label="Reliability threshold")
-    right.set_yticks([0, 1], ["Archived β1", "Unpatched 2.1.1"])
-    right.set_xscale("log")
-    right.set_xlim(6e-8, 1e-6)
-    right.set_ylim(-0.5, 1.5)
-    right.set_xlabel("Task 21 maximum bound violation")
-    right.legend(frameon=False, loc="upper right", fontsize=8)
+    threshold = load(ROOT / "benchmark_settings.json")["tasks"][
+        "residual_reliability_threshold"
+    ]
+    fig, (left, right) = plt.subplots(1, 2, figsize=(8.4, 2.7), layout="constrained")
+    left.set_title(
+        "A   Closed-medium checks in Build B", loc="left", fontsize=11, weight="bold"
+    )
+    bars = left.barh(
+        ["β1 curation", "β2 expansion", "Final export"],
+        passed,
+        color=COLORS[1],
+        height=0.5,
+    )
+    left.bar_label(bars, fmt="%d / 21", padding=4)
+    left.set(
+        xlim=(0, 27),
+        xticks=[0, 7, 14, 21],
+        xlabel="Tasks with the expected infeasible result",
+    )
+    right.set_title(
+        "B   Task 21 in two earlier checks", loc="left", fontsize=11, weight="bold"
+    )
+    bars = right.barh(
+        ["Archived β1", "Unpatched 2.1.1"],
+        [v / threshold for v in residuals],
+        color="#996027",
+        height=0.45,
+    )
+    right.bar_label(bars, fmt="%.2f×", padding=4)
+    right.axvline(1, color="#222222", linestyle="--", label="Acceptance limit (1×)")
+    right.set(
+        xlim=(0, 7),
+        xticks=[0, 1, 2, 3, 4, 5, 6],
+        xlabel="Bound violation / acceptance limit",
+    )
+    right.legend(loc="lower right", frameon=False, fontsize=8)
+    right.set_ylim(-0.5, 1.7)
     for ax in (left, right):
-        ax.spines[["top", "right"]].set_visible(False)
+        ax.invert_yaxis()
+        ax.spines[["top", "right", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
     save(fig, "figure3_expansion_safeguards")
 
 
@@ -235,27 +256,30 @@ def flux_coverage():
     (ROOT / "ws4/coverage-rebuilt-b/flux_coverage.json").write_text(
         json.dumps(summary, indent=2, ensure_ascii=False) + "\n"
     )
-    fig, (ax, quality) = plt.subplots(1, 2, figsize=(11.5, 3.35), layout="constrained")
-    labels = list(counts)
-    capable = [counts[label]["flux_capable"] for label in labels]
-    blocked = [counts[label]["blocked"] for label in labels]
-    totals = [yes + no for yes, no in zip(capable, blocked, strict=True)]
-    fractions = [100 * yes / total for yes, total in zip(capable, totals, strict=True)]
-    ax.barh(labels, fractions, color=COLORS[1], label="Flux-capable")
-    ax.barh(
-        labels,
-        [100 - f for f in fractions],
-        left=fractions,
-        color="#b5bac0",
-        label="Blocked",
+    fig, (ax, quality) = plt.subplots(1, 2, figsize=(9, 3.3), layout="constrained")
+    ax.set_title(
+        "A   Flux-capable additions in Build B", loc="left", fontsize=11, weight="bold"
     )
-    for index, (yes, total) in enumerate(zip(capable, totals, strict=True)):
-        ax.text(103, index, f"{yes:,} / {total:,}", va="center", fontsize=10)
-    ax.invert_yaxis()
-    ax.set_xlim(0, 120)
-    ax.set_xticks(range(0, 101, 20))
-    ax.set_xlabel("Share of each group (%)")
-    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1), frameon=False, ncols=2)
+    for index, (label, group) in enumerate(counts.items()):
+        yes = group["flux_capable"]
+        total = yes + group["blocked"]
+        percent = 100 * yes / total
+        ax.plot([0, percent], [index, index], lw=2, color=COLORS[1])
+        ax.scatter(percent, index, color=COLORS[1])
+        ax.text(
+            0,
+            index - 0.24,
+            f"{label}    {yes:,} / {total:,} ({percent:.1f}%)",
+            fontsize=9,
+        )
+    ax.set(
+        xlim=(-2, 103),
+        ylim=(2.4, -0.65),
+        yticks=[],
+        xticks=[0, 25, 50, 75, 100],
+        xlabel="Flux-capable share of each class (%)",
+    )
+    quality.set_title("B   Whole-model counts", loc="left", fontsize=11, weight="bold")
     metrics = {
         row["metric"]: row
         for row in read_csv(ROOT / "ws4/matched-refresh/quality_table.csv")
@@ -279,7 +303,8 @@ def flux_coverage():
     quality.invert_yaxis()
     quality.set_xlim(0, 4350)
     quality.set_xlabel("Count in matched validation")
-    quality.legend(loc="lower center", bbox_to_anchor=(0.5, 1), frameon=False, ncols=2)
+    quality.legend(loc="lower right", frameon=False, fontsize=8)
+    quality.set_ylim(2.0, -0.55)
     for axis in (ax, quality):
         axis.spines[["top", "right"]].set_visible(False)
     save(fig, "figure4_flux_coverage")
