@@ -137,19 +137,31 @@ def _objective_signature(model: Any) -> list[dict[str, Any]]:
     objective = getattr(model, "objective", None)
     if objective is None:
         return []
-    result: list[dict[str, Any]] = []
+    variables = []
     for reaction in getattr(model, "reactions", ()):
         try:
-            coefficients = objective.get_linear_coefficients(
-                [reaction.forward_variable, reaction.reverse_variable]
+            variables.append(
+                (reaction.id, reaction.forward_variable, reaction.reverse_variable)
             )
-            forward = float(coefficients.get(reaction.forward_variable, 0.0))
-            reverse = float(coefficients.get(reaction.reverse_variable, 0.0))
-        except (AttributeError, TypeError):
+        except AttributeError:
             continue
+    try:
+        coefficients = objective.get_linear_coefficients(
+            [
+                variable
+                for _, forward, reverse in variables
+                for variable in (forward, reverse)
+            ]
+        )
+    except (AttributeError, TypeError):
+        return []
+    result: list[dict[str, Any]] = []
+    for reaction_id, forward_variable, reverse_variable in variables:
+        forward = float(coefficients.get(forward_variable, 0.0))
+        reverse = float(coefficients.get(reverse_variable, 0.0))
         coefficient = forward if forward != 0.0 else -reverse
         if coefficient != 0.0:
-            result.append({"reaction": str(reaction.id), "coefficient": coefficient})
+            result.append({"reaction": str(reaction_id), "coefficient": coefficient})
     return sorted(result, key=lambda item: item["reaction"])
 
 
