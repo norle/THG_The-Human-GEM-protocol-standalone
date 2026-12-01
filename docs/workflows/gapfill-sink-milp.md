@@ -163,15 +163,18 @@ limit that, for `sink-milp`, `greedy` and `deadends` alike:
 - Type A transports are irreversible and run from the product-only to the
   substrate-only dead end. The coverage test and the final model use the same
   definition of every transport.
-- `energy_cycle_gate` (default `true`) runs MEMOTE's energy-generating-cycle
-  test on the filled model and removes any added transport that takes part in
-  a cycle, repeating until none does. A removed transport is reported as
-  `rejected-energy-cycle`, the status becomes `partial` and the stop reason
-  `energy-cycle-gate`. The gate needs `memote` and MetaNetX cross-references
-  on the energy metabolites; otherwise it reports `skipped` and changes
-  nothing (`solver.energy_cycle_gate` holds the details). It sees only the
-  least-flux cycle per energy metabolite, so a model that already has such a
-  cycle should be repaired first.
+- `energy_cycle_gate` (default `true`) compares closed-boundary energy
+  dissipation on the source and selected model. It removes added transports
+  that participate in an increased dissipation witness and rechecks the
+  retained model. The report records the reaction IDs, carrier pools, and
+  witness fluxes. Established source cycles remain available for curator
+  review. The assay requires `memote` and sufficient chemical cross-references.
+  Missing partners and non-optimal solves appear in the report.
+- `require_energy_cycle_gate` makes an unevaluable gate or a cycle in the
+  retained model release-blocking. It also verifies the serialized JSON and
+  SBML. A plan reduced solely by energy-cycle rejection can pass release
+  after the retained model passes validation. A binding addition budget still
+  blocks release.
 
 The result is a **plan**, not a changed model: connectors (`phase: 2`) and the
 selected PTRs (`phase: 3`), with IDs `GAPFILL_PTR_<met1>_<met2>`. Status is:

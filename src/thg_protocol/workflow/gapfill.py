@@ -314,6 +314,7 @@ def _parameters(section: Mapping[str, object]) -> dict[str, Any]:
             "run_loop_detection",
             "remove_infeasible_loops",
             "coverage_workers",
+            "require_energy_cycle_gate",
             "solver",
         }
     }
@@ -342,11 +343,13 @@ class GapfillStage:
         if stage_id == "characterize-gapfill-baseline":
             self.implementation_version = 4
         elif stage_id == "validate-gapfill":
-            self.implementation_version = 6
-        elif stage_id == "gate-gapfill":
-            self.implementation_version = 3
-        elif stage_id == "generate-gapfill-plan":
             self.implementation_version = 7
+        elif stage_id == "gate-gapfill":
+            self.implementation_version = 4
+        elif stage_id == "generate-gapfill-plan":
+            self.implementation_version = 8
+        elif stage_id == "export-gapfilled-reference":
+            self.implementation_version = 4
         elif stage_id in _PTR_STAGES:
             self.implementation_version = 3
 
@@ -414,6 +417,9 @@ class GapfillStage:
         }:
             data["validation_profile"] = section.get("validation_profile")
             data["run_loop_detection"] = section.get("run_loop_detection", True)
+            data["require_energy_cycle_gate"] = section.get(
+                "require_energy_cycle_gate", False
+            )
             data["remove_infeasible_loops"] = section.get(
                 "remove_infeasible_loops", False
             )
@@ -811,6 +817,8 @@ class GapfillStage:
             result_path = _dependency_path(context, "apply-gapfill", "model")
             source = _load_cobra_model(source_path)
             result = _load_cobra_model(result_path)
+            from thg_protocol.validation import energy_cycles
+
             profile = str(section["validation_profile"])
             validation = validate_model(
                 result,
@@ -880,6 +888,17 @@ class GapfillStage:
                     ).read_text()
                 ),
             }
+            if section.get("require_energy_cycle_gate", False):
+                payload["energy_cycle_check"] = next(
+                    (
+                        check["details"]
+                        for check in validation["checks"]
+                        if check["id"] == "energy-generating-cycles"
+                    ),
+                    None,
+                )
+                if payload["energy_cycle_check"] is None:
+                    payload["energy_cycle_check"] = energy_cycles(result)
             warnings = [
                 str(item.get("id"))
                 for item in validation.get("checks", [])
@@ -948,11 +967,25 @@ class GapfillStage:
             blocking: list[str] = []
             warnings: list[str] = []
             status = str(report.get("status", "error"))
+            energy_gate = report.get("solver", {}).get("energy_cycle_gate", {})
+            energy_check = validation.get("energy_cycle_check", {})
             if status == "partial":
-                blocking.append("gapfill algorithm returned a partial result")
-                warnings.append("partial result preserved as candidate")
+                if report.get("stop_reason") == "energy-cycle-gate":
+                    warnings.append(
+                        "energy-cycle additions rejected from retained plan"
+                    )
+                else:
+                    blocking.append("gapfill algorithm returned a partial result")
+                    warnings.append("partial result preserved as candidate")
             elif status != "solved":
                 blocking.append("gapfill algorithm did not complete")
+            if section.get("require_energy_cycle_gate", False):
+                if energy_gate.get("status") != "checked":
+                    blocking.append("required energy-cycle gate was unevaluable")
+                if energy_check.get("passed") is not True:
+                    blocking.append(
+                        "retained model did not pass the required energy assay"
+                    )
             before_metrics = report.get("before_metrics")
             if (
                 context.config.workflow == "reference"
@@ -1055,6 +1088,7 @@ class GapfillStage:
                 "status": gate_status,
                 "blocking_findings": blocking,
                 "warnings": warnings,
+                "energy_cycle_gate_status": energy_gate.get("status", "not-run"),
                 "source_model_checksum": plan["header"].get("source_model_checksum"),
                 "method": section.get("method"),
                 "software": _software(),
@@ -1127,6 +1161,14 @@ class GapfillStage:
                 ("model", json_model),
                 ("sbml", xml_model),
             ]
+            if context.config.workflow != "reference" and section.get(
+                "require_energy_cycle_gate", False
+            ):
+                from thg_protocol.validation import verify_exported_energy
+
+                energy_path = work_dir / "reference-energy-validation.json"
+                verify_exported_energy(json_model, xml_model, energy_path)
+                outputs.append(("energy-validation", energy_path))
             for role, (source, name) in copies.items():
                 destination = work_dir / name
                 shutil.copy2(source, destination)

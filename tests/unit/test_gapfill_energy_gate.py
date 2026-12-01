@@ -1,5 +1,7 @@
 """Gap-filled transports that close an energy-generating cycle are rejected."""
 
+import json
+
 import cobra
 import pytest
 
@@ -64,6 +66,8 @@ def test_gate_rejects_an_added_reaction_that_closes_an_energy_cycle():
     assert report["status"] == "checked"
     assert report["rejected"] == {PTR_ID: ["atp_c"]}
     assert PTR_ID not in model.reactions
+    assert report["final"]["cycles"] == {}
+    assert report["final"]["assays"][0]["maximum"] == 0
 
 
 def test_gate_passes_a_model_without_energy_cycles():
@@ -93,10 +97,14 @@ def test_gate_is_skipped_when_energy_metabolites_cannot_be_identified():
     assert "R1" in model.reactions
 
 
-def test_gate_with_nothing_added_does_nothing():
-    assert apply_energy_cycle_gate(egc_model(with_transport=False), [])["status"] == (
-        "skipped"
-    )
+def test_gate_records_an_inherited_cycle_without_removing_reactions():
+    model = egc_model(with_transport=True)
+    report = apply_energy_cycle_gate(model, [])
+    assert report["status"] == "checked"
+    assert report["baseline"]["cycles"] == report["final"]["cycles"]
+    assert PTR_ID in report["final"]["cycles"]["atp_c"]
+    assert report["rejected"] == {}
+    assert PTR_ID in model.reactions
 
 
 def test_sink_milp_drops_a_connector_that_creates_an_energy_cycle():
@@ -164,3 +172,43 @@ def test_greedy_gapfill_is_gated_too():
         parameters={**parameters, "energy_cycle_gate": False},
     )
     assert ungated.selected == ["GAPFILL_x_c_x_e"]
+
+
+def test_registered_gapfill_verifies_retained_model_after_rejection(tmp_path):
+    from thg_protocol.workflow.runner import get_status, start
+
+    source = tmp_path / "source.json"
+    cobra.io.save_json_model(egc_model(with_transport=False), str(source))
+    config = tmp_path / "config.json"
+    run = tmp_path / "run"
+    config.write_text(
+        json.dumps(
+            {
+                "workflow": "gapfill",
+                "run": {"name": "egc", "output_dir": str(run)},
+                "gapfill": {
+                    "input_model": str(source),
+                    "external_input": True,
+                    "method": "greedy",
+                    "max_additions": 10,
+                    "allowed_connections": [["c", "e"]],
+                    "candidate_types": ["A"],
+                    "validation_profile": "structural-fast",
+                    "require_energy_cycle_gate": True,
+                },
+            }
+        )
+    )
+    start(config)
+    steps = get_status(run)["steps"]
+    report_path = next(
+        row["path"]
+        for row in steps["generate-gapfill-plan"]["outputs"]
+        if row["role"] == "report"
+    )
+    report = json.loads((run / report_path).read_text())
+    gate = report["solver"]["energy_cycle_gate"]
+    assert gate["rejected"] == {"GAPFILL_x_c_x_e": ["atp_c"]}
+    assert gate["final"]["cycles"] == {}
+    assert steps["export-gapfilled-reference"]["status"] == "completed"
+

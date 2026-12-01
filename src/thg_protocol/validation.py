@@ -7,6 +7,7 @@ owned by its caller and solver checks copy it before changing bounds.
 from __future__ import annotations
 
 import itertools
+import json
 import re
 from collections import Counter
 from collections.abc import Callable, Iterable, Mapping
@@ -696,17 +697,26 @@ def energy_cycles(model: Any) -> dict[str, object]:
             "reason": "requires the optional 'memote' dependency",
             "passed": None,
         }
-    from .analysis.leakage import energy_generating_cycles
+    from .analysis.leakage import energy_assay_complete, energy_generating_cycles
 
     result = energy_generating_cycles(model)
-    if not result["tested"]:
-        return {
-            **result,
-            "status": "not-evaluated",
-            "reason": "no energy metabolite was found in the cytosol",
-            "passed": None,
-        }
-    return {**result, "passed": not result["cycles"]}
+    complete = energy_assay_complete(result)
+    return {
+        **result,
+        "status": "evaluated" if complete else "not-evaluated",
+        "passed": False if result["cycles"] else True if complete else None,
+    }
+
+
+def verify_exported_energy(json_path: Path, sbml_path: Path, report: Path) -> None:
+    """Re-assay serialized models and retain diagnostics if verification fails."""
+    checks = {
+        path.suffix[1:]: energy_cycles(load_model(path))
+        for path in (json_path, sbml_path)
+    }
+    report.write_text(json.dumps(checks, indent=2, sort_keys=True) + "\n")
+    if any(result["passed"] is not True for result in checks.values()):
+        raise ValueError("exported model did not pass the required energy assay")
 
 
 def minimal_inconsistent_sets(

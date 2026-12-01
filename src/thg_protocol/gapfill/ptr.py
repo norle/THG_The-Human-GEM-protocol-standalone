@@ -1114,6 +1114,7 @@ def run_sink_milp(
         gate = apply_energy_cycle_gate(
             result_model,
             [candidate.reaction_id for candidate in [*connectors, *chosen]],
+            source=model,
         )
     rejected = set(gate.get("rejected", {}))
     connectors = [item for item in connectors if item.reaction_id not in rejected]
@@ -1163,9 +1164,9 @@ def run_sink_milp(
         parameters=parameters,
         before_metrics=before,
         after_metrics=_metrics(result_model),
-        stop_reason="energy-cycle-gate"
-        if rejected
-        else "max-additions"
+        stop_reason="max-additions"
         if selection.status == "partial"
+        else "energy-cycle-gate"
+        if rejected
         else "milp-optimal",
     )

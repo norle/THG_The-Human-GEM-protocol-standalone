@@ -117,6 +117,45 @@ def test_metabolite_leaks_are_empty_for_a_conserved_network():
 
 
 @pytest.mark.solver
+@pytest.mark.memote
+def test_metabolite_leaks_solve_under_strict_tolerances_and_restore_them(monkeypatch):
+    """Feasibility slack at the default 1e-7 can be amplified into a 1e-3 leak."""
+    pytest.importorskip("memote")
+    model = leaky_model()
+    tolerances = model.solver.configuration.tolerances
+    before = (tolerances.feasibility, tolerances.optimality)
+    seen = []
+    solve = type(model).slim_optimize
+
+    def recording(self, *args, **kwargs):
+        seen.append((tolerances.feasibility, tolerances.optimality))
+        return solve(self, *args, **kwargs)
+
+    monkeypatch.setattr(type(model), "slim_optimize", recording)
+    assert metabolite_leaks(model) == {"produced": ["c_c"], "consumed": ["d_c"]}
+    assert seen
+    assert all(max(pair) <= 1e-8 for pair in seen)
+    assert (tolerances.feasibility, tolerances.optimality) == before
+
+
+@pytest.mark.solver
+@pytest.mark.memote
+def test_metabolite_leaks_restore_tolerances_after_a_solver_error(monkeypatch):
+    pytest.importorskip("memote")
+    model = leaky_model()
+    tolerances = model.solver.configuration.tolerances
+    before = (tolerances.feasibility, tolerances.optimality)
+
+    def failing(self, *args, **kwargs):
+        raise RuntimeError("solver failed")
+
+    monkeypatch.setattr(type(model), "slim_optimize", failing)
+    with pytest.raises(RuntimeError):
+        metabolite_leaks(model)
+    assert (tolerances.feasibility, tolerances.optimality) == before
+
+
+@pytest.mark.solver
 def test_metabolite_leaks_leave_the_model_unchanged():
     model = leaky_model()
     bounds = {reaction.id: reaction.bounds for reaction in model.reactions}
@@ -188,3 +227,50 @@ def test_release_energy_cycle_gate_uses_evaluated_result(cycle):
     assert check["passed"] is (not cycle)
     assert check["release_blocking"] is True
     assert report["passed"] is (not cycle)
+
+
+def test_expanded_energy_pools_are_assayed_independently():
+    pytest.importorskip("memote")
+    model = energy_model(cycle=False)
+    copied = {}
+    for key in ("atp", "adp"):
+        native = model.metabolites.get_by_id(key + "_c")
+        source = cobra.Metabolite(key + "_m", compartment="m")
+        copy = cobra.Metabolite(
+            key + "_copy_c",
+            compartment="c",
+        )
+        copy.annotation = {**native.annotation, "thg_source_metabolite": source.id}
+        model.add_metabolites([source, copy])
+        copied[native] = copy
+    synthesis = cobra.Reaction("copy_synthase", lower_bound=0, upper_bound=1)
+    hydrolysis = model.reactions.hydrolysis.metabolites
+    synthesis.add_metabolites(
+        {
+            copied.get(metabolite, metabolite): -coefficient
+            for metabolite, coefficient in hydrolysis.items()
+        }
+    )
+    model.add_reactions([synthesis])
+    report = energy_generating_cycles(model, ["MNXM3"])
+    assert report["tested"] == ["atp_c", "atp_copy_c"]
+    assert report["cycles"] == {"atp_copy_c": ["copy_synthase"]}
+    assert [row["maximum"] for row in report["assays"]] == [0, 1]
+
+
+def test_nonoptimal_energy_solve_is_unevaluable(monkeypatch):
+    pytest.importorskip("memote")
+    from thg_protocol.validation import energy_cycles
+
+    model = energy_model(cycle=False)
+
+    def infeasible(*args, **kwargs):
+        model.solver._status = "infeasible"
+        return float("nan")
+
+    monkeypatch.setattr(model, "slim_optimize", infeasible)
+    report = energy_cycles(model)
+    assert report["passed"] is None
+    assert report["tested"] == []
+    assert report["assays"][0]["status"] == "infeasible"
+    assert report["assays"][0]["maximum"] is None

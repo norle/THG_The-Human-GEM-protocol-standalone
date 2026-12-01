@@ -78,17 +78,25 @@ class ReferenceReportStage:
 
     def __init__(self, stage_id: str, dependencies: tuple[str, ...]) -> None:
         self.id, self.dependencies = stage_id, dependencies
+        if stage_id == "export-reference":
+            self.implementation_version = 2
         self.output_role, self.kind = "artifact", "analysis"
 
     def enabled(self, config: Any) -> bool:
         return True
 
     def fingerprint_data(self, context: StageContext) -> Mapping[str, object]:
-        return {
+        data = {
             "stage": self.id,
             "version": self.implementation_version,
             "dependencies": list(self.dependencies),
         }
+        gapfill = context.config.sections.get("gapfill", {})
+        if self.id == "export-reference" and gapfill.get("require_energy_cycle_gate"):
+            from thg_protocol.gapfill.solvers import resolve_solver
+
+            data["energy_solver"] = resolve_solver(gapfill.get("solver"))
+        return data
 
     def run(self, context: StageContext, work_dir: Path) -> StageResult:
         if self.id == "summarize-reference":
@@ -222,6 +230,16 @@ class ReferenceReportStage:
         )
         save_json(model, model_path)
         save_sbml(model, sbml_path)
+        outputs = [("model", model_path), ("sbml", sbml_path)]
+        if context.config.sections.get("gapfill", {}).get("require_energy_cycle_gate"):
+            from thg_protocol.gapfill.solvers import default_solver, resolve_solver
+            from thg_protocol.validation import verify_exported_energy
+
+            energy_path = work_dir / "reference-energy-validation.json"
+            solver = context.config.sections["gapfill"].get("solver")
+            with default_solver(resolve_solver(solver)):
+                verify_exported_energy(model_path, sbml_path, energy_path)
+            outputs.append(("energy-validation", energy_path))
         checksums = {
             stage: [item.get("sha256") for item in entry.get("outputs", [])]
             for stage, entry in context.manifest.get("steps", {}).items()
@@ -230,7 +248,6 @@ class ReferenceReportStage:
         checksums[self.id] = [sha256_file(model_path), sha256_file(sbml_path)]
         report = dependency_path(context, "summarize-reference", "report")
         markdown = dependency_path(context, "summarize-reference", "report-markdown")
-        outputs = [("model", model_path), ("sbml", sbml_path)]
         for role, source, name in (
             ("report", report, "reference-report.json"),
             ("report-markdown", markdown, "reference-report.md"),

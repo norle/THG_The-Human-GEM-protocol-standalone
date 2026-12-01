@@ -725,6 +725,7 @@ def _run_transport(
             gate = apply_energy_cycle_gate(
                 result_model, [candidate.id for candidate in selected]
             )
+    at_limit = len(selected) == parameters["max_additions"]
     rejected = set(gate.get("rejected", {}))
     for identifier in rejected:
         coverage[identifier] = "rejected-energy-cycle"
@@ -737,15 +738,14 @@ def _run_transport(
         removed_dead_ends, merged = search.improvement(candidate)
         remaining_improvement |= removed_dead_ends > 0 or merged > 0
         targetable |= bool(set(candidate.metabolites) & dead_ends)
-    at_limit = len(selected) == parameters["max_additions"]
-    if at_limit:
-        stop_reason = "max-additions"
-    status = (
-        "partial"
-        if rejected
-        or (at_limit and (remaining_improvement if method == "greedy" else targetable))
-        else "solved"
+    budget_limited = at_limit and (
+        remaining_improvement if method == "greedy" else targetable
     )
+    if budget_limited:
+        stop_reason = "max-additions"
+    elif rejected:
+        stop_reason = "energy-cycle-gate"
+    status = "partial" if rejected or budget_limited else "solved"
     return GapfillResult(
         result_model,
         [candidate.id for candidate in selected],
@@ -756,7 +756,7 @@ def _run_transport(
         parameters=parameters,
         before_metrics=before,
         after_metrics=after,
-        stop_reason="energy-cycle-gate" if rejected else stop_reason,
+        stop_reason=stop_reason,
     )
 
 

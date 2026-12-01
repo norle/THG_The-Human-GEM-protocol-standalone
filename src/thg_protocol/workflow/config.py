@@ -187,6 +187,7 @@ WORKFLOW_SECTION_KEYS = {
         "solver",
         "excluded_metabolites",
         "energy_cycle_gate",
+        "require_energy_cycle_gate",
         "connection_costs",
         "validation_profile",
         "task_suite",
@@ -247,6 +248,13 @@ def _check_transport_settings(value: dict[str, Any]) -> None:
         )
     if not isinstance(value.get("energy_cycle_gate", True), bool):
         raise ConfigError("'gapfill.energy_cycle_gate' must be true or false")
+    required = value.get("require_energy_cycle_gate", False)
+    if not isinstance(required, bool) or (
+        required and not value.get("energy_cycle_gate", True)
+    ):
+        raise ConfigError(
+            "'gapfill.require_energy_cycle_gate' requires an enabled energy gate"
+        )
     costs = value.get("connection_costs", {})
     if not isinstance(costs, dict):
         raise ConfigError("'gapfill.connection_costs' must be an object")
@@ -901,6 +909,7 @@ def _parse_workflow(
                         "candidate_types",
                         "excluded_metabolites",
                         "energy_cycle_gate",
+                        "require_energy_cycle_gate",
                     }
                     if incompatible & set(value):
                         raise ConfigError(
