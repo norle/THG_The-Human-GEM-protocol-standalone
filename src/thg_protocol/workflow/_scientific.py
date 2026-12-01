@@ -6,8 +6,9 @@ import csv
 import json
 import shutil
 from collections import defaultdict
-from collections.abc import Mapping
+from collections.abc import Iterable, Mapping
 from dataclasses import asdict
+from itertools import groupby
 from math import isfinite
 from pathlib import Path
 from statistics import mean, median
@@ -27,15 +28,21 @@ from thg_protocol.runtime.stage import (
 )
 
 
-def _jsonl(path: Path, rows: list[Mapping[str, object]]) -> Path:
-    path.write_text(
-        "".join(json.dumps(dict(row), sort_keys=True) + "\n" for row in rows)
-    )
+def _jsonl(path: Path, rows: Iterable[Mapping[str, object]]) -> Path:
+    with path.open("w", encoding="utf-8") as stream:
+        stream.writelines(json.dumps(dict(row), sort_keys=True) + "\n" for row in rows)
     return path
 
 
 def _read_jsonl(path: Path) -> list[dict[str, object]]:
-    return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    return list(_iter_jsonl(path))
+
+
+def _iter_jsonl(path: Path) -> Iterable[dict[str, object]]:
+    with path.open(encoding="utf-8") as stream:
+        for line in stream:
+            if line.strip():
+                yield json.loads(line)
 
 
 def _software() -> str:
@@ -56,6 +63,17 @@ def _task_results(model: Any, section: Mapping[str, object]) -> dict[str, object
 
     suite = load_task_input(task_suite, model, mapping=section.get("task_mapping"))
     return run_task_suite(model, suite)
+
+
+def _fingerprint_section(section: object) -> dict[str, object]:
+    """The configuration that decides results: worker counts do not."""
+    if not isinstance(section, Mapping):
+        return {}
+    result = dict(section)
+    gimme = result.get("gimme")
+    if isinstance(gimme, Mapping):
+        result["gimme"] = {k: v for k, v in gimme.items() if k != "workers"}
+    return result
 
 
 def _gimme_objective_results(
@@ -149,9 +167,9 @@ class CellSpecificStage:
     def __init__(self, stage_id: str, dependencies: tuple[str, ...] = ()) -> None:
         self.id, self.dependencies = stage_id, dependencies
         if stage_id in {"validate-cell-specific", "export-cell-specific"}:
+            self.implementation_version = 8
+        elif stage_id in {"compute-reaction-expression", "run-gimme"}:
             self.implementation_version = 6
-        elif stage_id == "compute-reaction-expression":
-            self.implementation_version = 5
         self.kind = (
             "mutation"
             if self.id in {"apply-reduction", "configure-context-exchanges"}
@@ -167,7 +185,7 @@ class CellSpecificStage:
         result: dict[str, object] = {
             "stage": self.id,
             "version": self.implementation_version,
-            "configuration": dict(section) if isinstance(section, Mapping) else {},
+            "configuration": _fingerprint_section(section),
             "dependencies": {
                 dependency: [
                     item.get("sha256")
@@ -335,7 +353,7 @@ class CellSpecificStage:
             _dependency_path(context, "load-source-model", "model")
         )
         if self.id == "map-expression-to-model":
-            rows = _read_jsonl(
+            rows = _iter_jsonl(
                 _dependency_path(context, "normalize-gene-identifiers", "evidence")
             )
             if section.get("reduction_strategy") == "gimme":
@@ -420,11 +438,11 @@ class CellSpecificStage:
                     context, "map-expression-to-model", "activity"
                 ).read_text()
             )
-            rows = [
+            rows = (
                 {"sample_id": sample_id, **asdict(item)}
-                for sample_id, activity in payload["samples"].items()
+                for sample_id, activity in sorted(payload["samples"].items())
                 for item in reaction_expression_for_model(model, activity)
-            ]
+            )
             output = _jsonl(work_dir / "reaction-expression.jsonl", rows)
             return StageResult(
                 (("evidence", output),),
@@ -438,7 +456,7 @@ class CellSpecificStage:
             from thg_protocol.cell_specific import (
                 GimmeObjectiveRequirement,
                 ReactionExpressionEvidence,
-                run_gimme,
+                run_gimme_samples,
             )
 
             gimme = section["gimme"]
@@ -453,44 +471,48 @@ class CellSpecificStage:
                 )
                 for item in gimme["objectives"]
             )
-            grouped: defaultdict[str, list[ReactionExpressionEvidence]] = defaultdict(
-                list
-            )
-            for row in _read_jsonl(
+            rows = _iter_jsonl(
                 _dependency_path(context, "compute-reaction-expression", "evidence")
-            ):
-                grouped[str(row["sample_id"])].append(
-                    ReactionExpressionEvidence(
-                        str(row["reaction_id"]),
-                        row.get("score"),
-                        str(row["status"]),
-                        tuple(row.get("genes_used", [])),
-                        tuple(row.get("missing_genes", [])),
-                        row.get("exact"),
+            )
+            statuses = []
+
+            def sample_evidence():
+                for sample_id, evidence_rows in groupby(
+                    rows, key=lambda row: str(row["sample_id"])
+                ):
+                    yield (
+                        sample_id,
+                        [
+                            ReactionExpressionEvidence(
+                                str(row["reaction_id"]),
+                                row.get("score"),
+                                str(row["status"]),
+                                tuple(row.get("genes_used", [])),
+                                tuple(row.get("missing_genes", [])),
+                                row.get("exact"),
+                            )
+                            for row in evidence_rows
+                        ],
                     )
-                )
-            results = [
-                asdict(
-                    run_gimme(
-                        model,
-                        evidence,
-                        sample_id=sample_id,
-                        expression_threshold=float(gimme["expression_threshold"]),
-                        objectives=objectives,
-                        flux_activity_tolerance=float(
-                            gimme.get("flux_activity_tolerance", 1e-7)
-                        ),
-                    )
-                )
-                for sample_id, evidence in sorted(grouped.items())
-            ]
-            output = _jsonl(work_dir / "gimme-results.jsonl", results)
+
+            def gimme_results():
+                for result in run_gimme_samples(
+                    model,
+                    sample_evidence(),
+                    workers=int(gimme.get("workers", 1)),
+                    expression_threshold=float(gimme["expression_threshold"]),
+                    objectives=objectives,
+                    flux_activity_tolerance=float(
+                        gimme.get("flux_activity_tolerance", 1e-7)
+                    ),
+                ):
+                    statuses.append(result.status)
+                    yield asdict(result)
+
+            output = _jsonl(work_dir / "gimme-results.jsonl", gimme_results())
             return StageResult(
                 (("results", output),),
-                {
-                    "samples": len(results),
-                    "passed": sum(row["status"] == "passed" for row in results),
-                },
+                {"samples": len(statuses), "passed": statuses.count("passed")},
             )
 
         if self.id == "aggregate-gimme-activity":
@@ -506,8 +528,16 @@ class CellSpecificStage:
             from thg_protocol.cell_specific import GimmeResult, consensus_from_gimme
 
             results = [
-                GimmeResult(**row)
-                for row in _read_jsonl(
+                GimmeResult(
+                    **{
+                        **row,
+                        "reaction_fluxes": {},
+                        "expression_supported": {},
+                        "flux_active": {},
+                        "penalties": {},
+                    }
+                )
+                for row in _iter_jsonl(
                     _dependency_path(context, "run-gimme", "results")
                 )
             ]
@@ -829,7 +859,7 @@ class CellSpecificStage:
                 gimme_status = _read_jsonl(
                     _dependency_path(context, "aggregate-gimme-activity", "statuses")
                 )
-                for item in _read_jsonl(
+                for item in _iter_jsonl(
                     _dependency_path(context, "run-gimme", "results")
                 ):
                     for objective_id, value in item.get(
@@ -978,7 +1008,7 @@ class CellSpecificStage:
             gimme_solver_names = sorted(
                 {
                     str(row.get("solver_name", "unknown"))
-                    for row in _read_jsonl(
+                    for row in _iter_jsonl(
                         _dependency_path(context, "run-gimme", "results")
                     )
                 }

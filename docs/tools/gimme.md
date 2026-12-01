@@ -30,6 +30,10 @@ activity.
 }
 ```
 
+`gimme.workers` (default 1) solves that many samples at once in spawned
+processes, each with its own copy of the model. Results and their order match a
+serial run, and the setting does not change stage fingerprints.
+
 Expression units and threshold selection are scientific protocol choices; they
 are intentionally not hidden defaults.
 

@@ -250,6 +250,7 @@ from .gimme import (  # noqa: E402
     GimmeResult,
     expression_penalties,
     run_gimme,
+    run_gimme_samples,
 )
 from .gpr import (  # noqa: E402
     ReactionExpressionEvidence,
@@ -278,6 +279,7 @@ __all__ = [
     "GimmeResult",
     "expression_penalties",
     "run_gimme",
+    "run_gimme_samples",
     "ReactionExpressionEvidence",
     "reaction_expression_evidence",
     "reaction_expression_for_model",

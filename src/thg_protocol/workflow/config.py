@@ -547,6 +547,7 @@ def _parse_workflow(
                             _input_path(
                                 _required_string(value, key, "cell_specific"),
                                 input_base,
+                                f"cell_specific.{key}",
                             )
                         )
                 if "gene_mapping" in value and not isinstance(
@@ -595,6 +596,15 @@ def _parse_workflow(
                         raise ConfigError(
                             "cell_specific.gimme.flux_activity_tolerance "
                             "must be positive"
+                        )
+                    workers = gimme.get("workers", 1)
+                    if (
+                        isinstance(workers, bool)
+                        or not isinstance(workers, int)
+                        or workers < 1
+                    ):
+                        raise ConfigError(
+                            "'cell_specific.gimme.workers' must be a positive integer"
                         )
                     fraction = gimme.get("minimum_successful_sample_fraction", 1.0)
                     if (

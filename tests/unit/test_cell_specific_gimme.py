@@ -12,6 +12,7 @@ from thg_protocol.cell_specific import (
     reaction_expression_evidence,
     reaction_expression_for_model,
     run_gimme,
+    run_gimme_samples,
 )
 
 
@@ -242,3 +243,22 @@ def test_second_stage_does_not_trade_away_expression_consistency():
     )
     assert result.inconsistency_score == pytest.approx(0)
     assert result.reaction_fluxes["low"] == pytest.approx(0)
+
+
+def test_parallel_gimme_samples_match_serial_in_input_order():
+    model = _alternatives()
+    objectives = (GimmeObjectiveRequirement("flux", {"out": 1.0}, 0.5),)
+    samples = [
+        (
+            f"s{index}",
+            reaction_expression_for_model(
+                model, {"H": 10 * (index % 2), "L": 10 * ((index + 1) % 2)}
+            ),
+        )
+        for index in range(6)
+    ]
+    options = {"expression_threshold": 1, "objectives": objectives}
+    serial = list(run_gimme_samples(model, iter(samples), workers=1, **options))
+    parallel = list(run_gimme_samples(model, iter(samples), workers=2, **options))
+    assert [r.sample_id for r in parallel] == [f"s{i}" for i in range(6)]
+    assert parallel == serial
