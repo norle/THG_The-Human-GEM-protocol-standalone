@@ -1,0 +1,51 @@
+{
+  "legacy_copies_by_compartment": {
+    "c": {
+      "copies": 1194,
+      "flux_capable": 827
+    },
+    "e": {
+      "copies": 945,
+      "flux_capable": 416
+    },
+    "g": {
+      "copies": 379,
+      "flux_capable": 35
+    },
+    "l": {
+      "copies": 96,
+      "flux_capable": 21
+    },
+    "m": {
+      "copies": 569,
+      "flux_capable": 238
+    },
+    "n": {
+      "copies": 930,
+      "flux_capable": 149
+    },
+    "r": {
+      "copies": 591,
+      "flux_capable": 170
+    },
+    "x": {
+      "copies": 363,
+      "flux_capable": 173
+    }
+  },
+  "rejected_extracellular_region_records": 683,
+  "support_in_current_evidence": {
+    "c": {
+      "current evidence places the gene in the cytosol": 326,
+      "current evidence places the gene only elsewhere": 824,
+      "gene not in the current reference": 1,
+      "no resolved location in the current evidence": 43
+    },
+    "e": {
+      "current evidence places the gene only elsewhere": 635,
+      "gene not in the current reference": 15,
+      "no resolved location in the current evidence": 82,
+      "secreted evidence, rejected as broader than the modeled space": 213
+    }
+  }
+}
