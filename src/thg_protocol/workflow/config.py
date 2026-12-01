@@ -79,6 +79,8 @@ WORKFLOW_SECTION_KEYS = {
     },
     "beta2": {
         "n_jobs",
+        "reuse_pools",
+        "energy_cycle_gate",
         "upstream",
         "input_model",
         "decisions_file",
@@ -941,6 +943,9 @@ def _parse_workflow(
                             )
                         )
             if section == "beta2":
+                for flag in ("reuse_pools", "energy_cycle_gate"):
+                    if not isinstance(value.get(flag, True), bool):
+                        raise ConfigError(f"'beta2.{flag}' must be true or false")
                 evidence_mode = value.get("evidence_mode", "provided")
                 if evidence_mode not in {"provided", "snapshot", "live"}:
                     raise ConfigError(

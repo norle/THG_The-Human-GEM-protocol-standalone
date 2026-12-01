@@ -1944,6 +1944,7 @@ class Beta2Stage:
                 subunit_stoichiometry=section.get("subunit_stoichiometry")
                 if isinstance(section.get("subunit_stoichiometry"), Mapping)
                 else None,
+                reuse_pools=bool(section.get("reuse_pools", True)),
             )
             output = work_dir / "beta2-expansion-plan.jsonl"
             output.write_text(
@@ -2050,8 +2051,14 @@ class Beta2Stage:
                 mode=str(decisions["mode"]),
                 decisions=decisions.get("proposal_decisions", {}),
             )
+            from thg_protocol.curation.beta2 import energy_gate_expansion
             from thg_protocol.io.models import save_json
 
+            if section.get("energy_cycle_gate", True):
+                gate = energy_gate_expansion(model, ledger)
+            else:
+                gate = {"status": "disabled", "rejected": {}}
+            gate_path = _dump(work_dir / "beta2-energy-gate.json", gate)
             output = work_dir / "expanded-model.json"
             save_json(model, output)
             ledger_path = work_dir / "beta2-change-ledger.jsonl"
@@ -2061,8 +2068,12 @@ class Beta2Stage:
                 encoding="utf-8",
             )
             return StageResult(
-                (("model", output), ("ledger", ledger_path)),
-                {"applied": sum(item.get("status") == "applied" for item in ledger)},
+                (("model", output), ("ledger", ledger_path), ("energy-gate", gate_path)),
+                {
+                    "applied": sum(item.get("status") == "applied" for item in ledger),
+                    "energy_gate": gate.get("status"),
+                    "rejected_by_energy_gate": len(gate.get("rejected", {})),
+                },
             )
         if self.id == "consolidate-expanded-model":
             source = _dependency_path(context, "apply-expansion", "model")

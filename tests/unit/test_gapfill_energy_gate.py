@@ -212,3 +212,25 @@ def test_registered_gapfill_verifies_retained_model_after_rejection(tmp_path):
     assert gate["final"]["cycles"] == {}
     assert steps["export-gapfilled-reference"]["status"] == "completed"
 
+
+def test_expansion_gate_rejects_a_copy_that_closes_an_energy_cycle():
+    from thg_protocol.curation.beta2 import energy_gate_expansion
+
+    model = egc_model(with_transport=True)
+    # Treat the closing reaction as a β2 copy and leave the rest as inherited.
+    ledger = [{"proposal_id": "p1", "status": "applied", "object_id": PTR_ID}]
+    report = energy_gate_expansion(model, ledger)
+    assert report["status"] == "checked"
+    assert PTR_ID not in model.reactions
+    assert ledger[0]["status"] == "rejected-energy-cycle"
+    assert ledger[0]["energy_metabolites"] == ["atp_c"]
+
+
+def test_expansion_gate_keeps_harmless_copies():
+    from thg_protocol.curation.beta2 import energy_gate_expansion
+
+    model = egc_model(with_transport=False)
+    ledger = [{"proposal_id": "p1", "status": "applied", "object_id": "R_t1"}]
+    report = energy_gate_expansion(model, ledger)
+    assert report["rejected"] == {}
+    assert ledger[0]["status"] == "applied" and "R_t1" in model.reactions

@@ -331,6 +331,50 @@ def reaction_policy(reaction: Any) -> dict[str, object]:
     return {"reaction_class": kind, "eligible": eligible, "reason": reason}
 
 
+def native_pool(
+    source: Any, compartment: str, metabolites: Mapping[str, Any]
+) -> str | None:
+    """Return the existing metabolite that is ``source`` in ``compartment``.
+
+    Human-GEM IDs keep the curated ``MAM`` stem and add a compartment suffix.
+    A match needs the same stem, name, formula, charge and standard InChI, and
+    agreeing ChEBI, KEGG and MetaNetX identifiers when both sides have them.
+    Anything weaker keeps the metabolite separate rather than guess.
+    """
+    suffix = str(getattr(source, "compartment", "") or "")
+    stem = str(source.id).removesuffix(suffix) if suffix else str(source.id)
+    if not (stem.startswith("MAM") and stem[3:].isdigit() and stem != source.id):
+        return None
+    target = metabolites.get(stem + compartment)
+    if target is None or target.compartment != compartment:
+        return None
+    if not source.formula or source.charge is None or not source.name:
+        return None
+    if (source.name, source.formula, source.charge) != (
+        target.name,
+        target.formula,
+        target.charge,
+    ):
+        return None
+    structure = (source.annotation or {}).get("inchi")
+    if not isinstance(structure, str) or not structure.startswith("InChI=1S/"):
+        return None
+    if structure != (target.annotation or {}).get("inchi"):
+        return None
+    for namespace in ("chebi", "kegg.compound", "metanetx.chemical"):
+        left = (source.annotation or {}).get(namespace)
+        right = (target.annotation or {}).get(namespace)
+        if left and right and left != right:
+            return None
+    return str(target.id)
+
+
+def _signature(
+    stoichiometry: Mapping[str, float], bounds: Any
+) -> tuple[object, ...]:
+    return tuple(sorted(stoichiometry.items())), tuple(float(v) for v in bounds)
+
+
 def generate_expansion_plan(
     model: Any,
     location_rules: Mapping[str, Mapping[str, str]],
@@ -338,8 +382,15 @@ def generate_expansion_plan(
     registry: DeterministicIdRegistry | None = None,
     compartments: Mapping[str, str] | None = None,
     subunit_stoichiometry: Mapping[str, object] | None = None,
+    reuse_pools: bool = True,
 ) -> list[dict[str, object]]:
-    """Generate stable proposals without modifying ``model``."""
+    """Generate stable proposals without modifying ``model``.
+
+    With ``reuse_pools`` a copy uses the model's existing metabolite for each
+    participant that already has a chemically identical pool in the target
+    compartment, so the copy connects to the network there. Only participants
+    without such a pool receive new generated metabolites.
+    """
     registry = registry or DeterministicIdRegistry()
     compartment_registry = normalize_compartment_registry(compartments)
     names = {name: key for key, name in compartment_registry.items()}
@@ -394,6 +445,20 @@ def generate_expansion_plan(
             return False
         charge = charge_balance(reaction)
         return "missing" not in charge and abs(float(charge["charge"])) < 1e-9
+
+    native_index = {str(item.id): item for item in model.metabolites}
+    signatures: dict[tuple[object, ...], str] = {}
+    for existing in ordered_reactions:
+        signatures.setdefault(
+            _signature(
+                {
+                    str(item.id): float(coefficient)
+                    for item, coefficient in existing.metabolites.items()
+                },
+                existing.bounds,
+            ),
+            str(existing.id),
+        )
 
     for reaction in ordered_reactions:
         policy = reaction_policy(reaction)
@@ -483,8 +548,19 @@ def generate_expansion_plan(
                 compartment=target,
                 prefix="THG",
             )
+            reused: dict[str, str] = {}
+            if reuse_pools:
+                reused = {
+                    str(metabolite.id): native
+                    for metabolite in reaction.metabolites
+                    if (native := native_pool(metabolite, target, native_index))
+                }
+                if len(set(reused.values())) != len(reused):
+                    # Two participants cannot share one species in a copy.
+                    reused = {}
             metabolite_ids = {
-                str(metabolite.id): registry.generate(
+                str(metabolite.id): reused.get(str(metabolite.id))
+                or registry.generate(
                     object_type="metabolite",
                     source_id=str(metabolite.id),
                     compartment=target,
@@ -499,6 +575,20 @@ def generate_expansion_plan(
                 )
                 if identifier != str(reaction.id)
             ]
+            bounds = [float(reaction.lower_bound), float(reaction.upper_bound)]
+            mapped = _signature(
+                {
+                    metabolite_ids[str(item.id)]: float(coefficient)
+                    for item, coefficient in reaction.metabolites.items()
+                },
+                bounds,
+            )
+            if mapped in signatures:
+                # Reuse can make the copy identical to an existing reaction or
+                # to an earlier copy; it must not be added twice.
+                equivalent = sorted({*equivalent, signatures[mapped]})
+            elif not equivalent:
+                signatures[mapped] = str(new_id)
             subunits = (
                 dict(subunit_stoichiometry.get(str(reaction.id), {}))
                 if isinstance(subunit_stoichiometry, Mapping)
@@ -522,10 +612,8 @@ def generate_expansion_plan(
                     "gpr": gpr,
                     "s_gpr": subunits,
                     "metabolite_ids": metabolite_ids,
-                    "bounds": [
-                        float(reaction.lower_bound),
-                        float(reaction.upper_bound),
-                    ],
+                    "reused_pools": reused,
+                    "bounds": bounds,
                     "reaction_class": reaction_class,
                     "source_reaction": str(reaction.id),
                     "evidence_id": f"loc:{reaction.id}:{location}",
@@ -663,6 +751,40 @@ def _feasibility(model: Any, *, run_solver_checks: bool) -> dict[str, object]:
     }
 
 
+def energy_gate_expansion(model: Any, ledger: list[dict[str, Any]]) -> dict[str, Any]:
+    """Remove copies that create an energy-generating cycle, in place.
+
+    Copies share metabolite pools with the network, so a copy can close a
+    cycle that charges ATP, NADH or another MEMOTE energy couple from nothing.
+    The assay compares the expanded model with the same model without its
+    copies and removes every copy that takes part in a new or larger witness,
+    repeating until none does. Rejected copies keep their ledger entry with
+    status ``rejected-energy-cycle``.
+    """
+    from thg_protocol.gapfill.gate import apply_energy_cycle_gate
+
+    applied = {
+        str(item["object_id"]): item
+        for item in ledger
+        if item.get("status") == "applied" and item.get("object_id")
+    }
+    report = apply_energy_cycle_gate(model, sorted(applied))
+    for identifier, energies in report["rejected"].items():
+        applied[identifier].update(
+            status="rejected-energy-cycle", energy_metabolites=list(energies)
+        )
+    orphans = [
+        item
+        for item in model.metabolites
+        if not item.reactions
+        and (item.annotation or {}).get("thg_source_metabolite")
+    ]
+    if orphans:
+        model.remove_metabolites(orphans)
+    report["removed_orphan_metabolites"] = sorted(str(item.id) for item in orphans)
+    return report
+
+
 def validate_beta2(
     model: Any,
     plans: list[Mapping[str, object]],
@@ -709,7 +831,10 @@ def validate_beta2(
         if not str(reaction.annotation.get("thg_proposal_id", "")):
             missing_proposal.append(reaction_id)
         for metabolite in reaction.metabolites:
-            if not str(
+            reused = set(
+                dict(plan_by_new.get(reaction_id, {}).get("reused_pools", {})).values()
+            )
+            if str(metabolite.id) not in reused and not str(
                 getattr(metabolite, "annotation", {}).get("thg_source_metabolite", "")
             ):
                 missing_metabolite_source.append(str(metabolite.id))
@@ -917,6 +1042,8 @@ __all__ = [
     "reaction_policy",
     "generate_expansion_plan",
     "apply_expansion_plan",
+    "energy_gate_expansion",
+    "native_pool",
     "validate_beta2",
     "beta2_release_gate",
     "release_beta2",

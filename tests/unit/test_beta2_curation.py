@@ -200,3 +200,94 @@ def test_expansion_skips_unbalanced_parent_reactions():
     assert [(p["action"], p["reason"]) for p in plans] == [
         ("retain", "unbalanced-parent")
     ]
+
+
+def _pool_model(*, native_inchi="InChI=1S/C6H12O6/c7-1-2-3(8)4(9)5(10)6(11)12-2/h2-11H,1H2"):
+    """Human-GEM style IDs: the compartment suffix leaves the MAM stem intact."""
+    model = Model("pools")
+
+    def met(stem, compartment, inchi=native_inchi):
+        item = Metabolite(
+            f"MAM{stem}{compartment}",
+            name=f"metabolite {stem}",
+            formula="C6H12O6",
+            charge=0,
+            compartment=compartment,
+        )
+        item.annotation = {"inchi": inchi}
+        return item
+
+    a_c, b_c = met("00001", "c"), met("00002", "c")
+    a_m = met("00001", "m")  # native mitochondrial pool of the first metabolite only
+    reaction = Reaction("R1")
+    reaction.gene_reaction_rule = "G1"
+    reaction.add_metabolites({a_c: -1, b_c: 1})
+    anchor = Reaction("ANCHOR")  # keeps the native mitochondrial pool in the model
+    anchor.add_metabolites({a_m: -1})
+    model.add_reactions([reaction, anchor])
+    return model
+
+
+def test_expansion_reuses_a_matching_native_pool_and_creates_the_rest():
+    model = _pool_model()
+    (plan,) = [p for p in _plans(model) if p["action"] == "create"]
+    assert plan["metabolite_ids"]["MAM00001c"] == "MAM00001m"
+    assert plan["metabolite_ids"]["MAM00002c"].startswith("THG_")
+    assert plan["reused_pools"] == {"MAM00001c": "MAM00001m"}
+    expanded, _ = apply_expansion_plan(model, [plan])
+    copy = expanded.reactions.get_by_id(plan["new_reaction_id"])
+    assert expanded.metabolites.MAM00001m in copy.metabolites
+    # The copy now shares the native pool with the existing reaction.
+    assert {r.id for r in expanded.metabolites.MAM00001m.reactions} >= {
+        "ANCHOR",
+        copy.id,
+    }
+
+
+def test_expansion_does_not_reuse_a_pool_with_a_different_structure():
+    model = _pool_model()
+    model.metabolites.MAM00001m.annotation["inchi"] = "InChI=1S/C6H12O6/other"
+    (plan,) = [p for p in _plans(model) if p["action"] == "create"]
+    assert plan["metabolite_ids"]["MAM00001c"].startswith("THG_")
+    assert plan["reused_pools"] == {}
+
+
+def test_expansion_can_still_isolate_pools_when_reuse_is_off():
+    model = _pool_model()
+    (plan,) = [
+        p
+        for p in generate_expansion_plan(
+            model,
+            {"R1": {"Mitochondria": "G1"}},
+            compartments={"c": "Cytosol", "m": "Mitochondria"},
+            reuse_pools=False,
+        )
+        if p["reaction_id"] == "R1"
+    ]
+    assert plan["metabolite_ids"]["MAM00001c"].startswith("THG_")
+
+
+def test_reused_pools_expose_a_copy_that_repeats_an_existing_reaction():
+    model = _pool_model()
+    # Native mitochondrial MAM00002 as well, plus the reaction the copy would repeat.
+    b_m = Metabolite(
+        "MAM00002m", name="metabolite 00002", formula="C6H12O6", charge=0, compartment="m"
+    )
+    b_m.annotation = {"inchi": model.metabolites.MAM00001c.annotation["inchi"]}
+    twin = Reaction("TWIN")
+    twin.add_metabolites({model.metabolites.MAM00001m: -1, b_m: 1})
+    model.add_reactions([twin])
+    (plan,) = _plans(model)
+    assert plan["action"] == "retain"
+    assert plan["equivalent_existing"] == ["TWIN"]
+
+
+def test_validation_accepts_native_pools_without_generated_provenance():
+    from thg_protocol.curation.beta2 import validate_beta2
+
+    model = _pool_model()
+    (plan,) = [p for p in _plans(model) if p["action"] == "create"]
+    expanded, ledger = apply_expansion_plan(model, [plan])
+    report = validate_beta2(expanded, [plan], ledger)
+    assert report["missing_metabolite_provenance"] == []
+    assert report["valid"]
