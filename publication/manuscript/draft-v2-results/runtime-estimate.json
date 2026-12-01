@@ -1,0 +1,75 @@
+{
+  "paired_batches": [
+    {
+      "batch": 0,
+      "requested": 10,
+      "participant_sets_matched": 10,
+      "ec_sets_matched": 2,
+      "html_seconds": 29.61157150999952,
+      "rest_seconds": 1.4534835000004023,
+      "html_warm_seconds": 0.0026174659997195704,
+      "rest_warm_seconds": 0.00023737799983791774
+    },
+    {
+      "batch": 1,
+      "requested": 10,
+      "participant_sets_matched": 10,
+      "ec_sets_matched": 2,
+      "html_seconds": 29.498914372999934,
+      "rest_seconds": 1.4377408350001133,
+      "html_warm_seconds": 0.0024769130004642648,
+      "rest_warm_seconds": 0.00021349800044845324
+    }
+  ],
+  "legacy_successful_primary": {
+    "population": {
+      "compound": 959,
+      "glycan": 82
+    },
+    "training_by_stratum_seconds": {
+      "compound": [
+        2.811558139999761,
+        1.6391294390004987,
+        1.6652288879995467,
+        1.6582055870003387,
+        1.6102071220002472,
+        1.6794360160001816,
+        1.6785222409998823,
+        1.656320987000072
+      ],
+      "glycan": [
+        1.630337117999261,
+        1.6206680900004358
+      ]
+    },
+    "seconds_by_stratum": {
+      "compound": 1726.0331843475633,
+      "glycan": 133.29121352798757
+    },
+    "total_seconds": 1859.3243978755509,
+    "bootstrap_95_percent_seconds": [
+      1709.522397820871,
+      2141.4239747261286
+    ],
+    "held_out_count": 10,
+    "held_out_predicted_seconds": 17.649613628000225,
+    "held_out_measured_seconds": 16.827949666999302
+  },
+  "modern_reaction_batch": {
+    "batches": 105,
+    "total_seconds": 151.78927758752707,
+    "observed_batch_range_scaled_seconds": [
+      150.9627876750119,
+      152.61576750004224
+    ]
+  },
+  "standalone_archived_stage_sums_seconds": {
+    "beta1": 2583.594485,
+    "beta2": 817.4301780000001,
+    "gapfill": 4726.906328,
+    "reference-report-and-export": 2482.103005
+  },
+  "standalone_archived_total_seconds": 10610.033996,
+  "legacy_comparable_stage_total": null,
+  "legacy_full_build_total": null
+}

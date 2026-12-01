@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "beta1-semantic-diff": "beta1-semantic-diff.json",
+    "beta2-semantic-diff": "beta2-semantic-diff.json",
+    "export-beta1-ledger": "artifacts/export-beta1/attempt-0001/beta1-change-ledger.jsonl",
+    "export-beta2-ledger": "artifacts/export-beta2/attempt-0001/beta2-change-ledger.jsonl",
+    "export-gapfilled-reference-gapfill-change-ledger": "artifacts/export-gapfilled-reference/attempt-0003/gapfill-change-ledger.jsonl",
+    "export-gapfilled-reference-model-diff": "artifacts/export-gapfilled-reference/attempt-0003/model-diff.json",
+    "gapfill-semantic-diff": "gapfill-semantic-diff.json",
+    "input-to-reference-semantic-diff": "input-to-reference-semantic-diff.json"
+  },
+  "construction_status": "complete",
+  "input": {
+    "counts": {
+      "genes": 2870,
+      "metabolites": 8374,
+      "reactions": 12748
+    },
+    "model_id": "HumanGEM",
+    "sha256": "04cb9de9e9ea3236c2ba06487847348ec2b7d5576d2e1c33e2f1ef9c58ab3f38"
+  },
+  "overall": {
+    "changes": {
+      "genes": {
+        "added": 0,
+        "changed": 0,
+        "removed": 0
+      },
+      "metabolites": {
+        "added": 4553,
+        "changed": 6371,
+        "removed": 0
+      },
+      "reactions": {
+        "added": 2317,
+        "changed": 2,
+        "removed": 0
+      }
+    },
+    "counts_after": {
+      "genes": 2870,
+      "metabolites": 12927,
+      "reactions": 15065
+    },
+    "counts_before": {
+      "genes": 2870,
+      "metabolites": 8374,
+      "reactions": 12748
+    }
+  },
+  "run": "draft-v2-reference-replay",
+  "schema_version": 1,
+  "stages": [
+    {
+      "changes": {
+        "genes": {
+          "added": 0,
+          "changed": 0,
+          "removed": 0
+        },
+        "metabolites": {
+          "added": 0,
+          "changed": 6371,
+          "removed": 0
+        },
+        "reactions": {
+          "added": 0,
+          "changed": 2,
+          "removed": 0
+        }
+      },
+      "counts_after": {
+        "genes": 2870,
+        "metabolites": 8374,
+        "reactions": 12748
+      },
+      "counts_before": {
+        "genes": 2870,
+        "metabolites": 8374,
+        "reactions": 12748
+      },
+      "enabled": true,
+      "id": "beta1",
+      "input_sha256": "04cb9de9e9ea3236c2ba06487847348ec2b7d5576d2e1c33e2f1ef9c58ab3f38",
+      "metrics": {
+        "candidate": true,
+        "model_id": "HumanGEM"
+      },
+      "output_sha256": "50f9e3aeb332b8187ee0707c06d4651acfe29f51180e083a8a8ccac968b02cb6"
+    },
+    {
+      "changes": {
+        "genes": {
+          "added": 0,
+          "changed": 0,
+          "removed": 0
+        },
+        "metabolites": {
+          "added": 4553,
+          "changed": 0,
+          "removed": 0
+        },
+        "reactions": {
+          "added": 2140,
+          "changed": 0,
+          "removed": 0
+        }
+      },
+      "counts_after": {
+        "genes": 2870,
+        "metabolites": 12927,
+        "reactions": 14888
+      },
+      "counts_before": {
+        "genes": 2870,
+        "metabolites": 8374,
+        "reactions": 12748
+      },
+      "enabled": true,
+      "id": "beta2",
+      "input_sha256": "50f9e3aeb332b8187ee0707c06d4651acfe29f51180e083a8a8ccac968b02cb6",
+      "metrics": {
+        "release_candidate": false
+      },
+      "output_sha256": "a27a48faf9fdfebf9146038379ed18f2f87f12d5b79f443730994ea275f7dc00"
+    },
+    {
+      "changes": {
+        "genes": {
+          "added": 0,
+          "changed": 0,
+          "removed": 0
+        },
+        "metabolites": {
+          "added": 0,
+          "changed": 0,
+          "removed": 0
+        },
+        "reactions": {
+          "added": 177,
+          "changed": 0,
+          "removed": 0
+        }
+      },
+      "counts_after": {
+        "genes": 2870,
+        "metabolites": 12927,
+        "reactions": 15065
+      },
+      "counts_before": {
+        "genes": 2870,
+        "metabolites": 12927,
+        "reactions": 14888
+      },
+      "enabled": true,
+      "id": "gapfill",
+      "input_sha256": "a27a48faf9fdfebf9146038379ed18f2f87f12d5b79f443730994ea275f7dc00",
+      "metrics": {
+        "added_reactions": 177,
+        "clean_diff": true
+      },
+      "output_sha256": "56f8ac86cba03b9bea6acf36002a69200727bf054996f0795631eed96596ba13"
+    }
+  ],
+  "validation_status": "not-run",
+  "workflow": "reference"
+}

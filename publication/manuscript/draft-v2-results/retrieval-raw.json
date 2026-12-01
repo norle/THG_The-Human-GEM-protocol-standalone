@@ -1,0 +1,1621 @@
+{
+  "frame_sha256": "5be14bc2183cbaf062ec5b84fa1868b9f28c05e03152e1d65f1bcdc863aa81ff",
+  "legacy_parser_sha256": "ea7a5e6ae8fb4508dd3525abfdaafa90dacbdf8fd5d439189b525c63d6bc7f24",
+  "population": {
+    "compound": 959,
+    "glycan": 82
+  },
+  "selected": {
+    "compound": [
+      "R08220",
+      "R00965",
+      "R04566",
+      "R00331",
+      "R02241",
+      "R11060",
+      "R02350",
+      "R02056",
+      "R00575",
+      "R07488",
+      "R05795",
+      "R08967",
+      "R07602",
+      "R05145",
+      "R10928",
+      "R04951"
+    ],
+    "glycan": [
+      "R05988",
+      "R06227",
+      "R05910",
+      "R06033"
+    ]
+  },
+  "time_budget_seconds": 240,
+  "request_budget": 90,
+  "requests": [
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R08220",
+      "status": 200,
+      "bytes": 8710,
+      "response_seconds": 3.2665084519999255,
+      "elapsed_seconds": 3.26651443999981
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R08220']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.1735031309999613,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.173627362999923
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R00965",
+      "status": 200,
+      "bytes": 9216,
+      "response_seconds": 1.6865832299999965,
+      "elapsed_seconds": 1.6865897640000185
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R00965']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.2129955450000125,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.213143812
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R04566",
+      "status": 200,
+      "bytes": 13529,
+      "response_seconds": 1.6425348980001218,
+      "elapsed_seconds": 1.6425438619999113
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R04566']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.104466083999796,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.104563409999628
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R00331",
+      "status": 200,
+      "bytes": 10072,
+      "response_seconds": 1.7416236120002395,
+      "elapsed_seconds": 1.7416279859999122
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R00331']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.2037279759997546,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.203929588999927
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R02241",
+      "status": 200,
+      "bytes": 11693,
+      "response_seconds": 1.7285060750000412,
+      "elapsed_seconds": 1.7285119309999573
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R02241']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.2128956309998102,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.21310133399993
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R11060",
+      "status": 200,
+      "bytes": 9079,
+      "response_seconds": 1.63557975599997,
+      "elapsed_seconds": 1.6355855830001929
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R11060']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.1705817659999411,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.170742981999865
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R02350",
+      "status": 200,
+      "bytes": 9356,
+      "response_seconds": 1.597207170999809,
+      "elapsed_seconds": 1.5972124009999789
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R02350']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.1672224010003447,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.167491202000292
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R02056",
+      "status": 200,
+      "bytes": 9979,
+      "response_seconds": 1.643966268999975,
+      "elapsed_seconds": 1.643973726999775
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R02056']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.2003457579999122,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.20050166100009
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R05988",
+      "status": 200,
+      "bytes": 8853,
+      "response_seconds": 1.696797159000198,
+      "elapsed_seconds": 1.696804720000273
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R05988']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.1465819540003395,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.14679433900028
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R06227",
+      "status": 200,
+      "bytes": 9128,
+      "response_seconds": 1.6489269339999737,
+      "elapsed_seconds": 1.6489389789999223
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R06227']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.166052894999666,
+      "failure": "HTTPError",
+      "backoff_seconds": 20.0,
+      "elapsed_seconds": 21.166206412000065
+    },
+    {
+      "batch": 0,
+      "path": "rest",
+      "cache": "cold",
+      "url": "https://rest.kegg.jp/get/rn:R08220+rn:R00965+rn:R04566+rn:R00331+rn:R02241+rn:R11060+rn:R02350+rn:R02056+rn:R05988+rn:R06227",
+      "status": 200,
+      "bytes": 13983,
+      "response_seconds": 1.8011169930000506,
+      "elapsed_seconds": 1.8011245329998928
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R08220",
+      "elapsed_seconds": 4.443000307219336e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R08220']",
+      "failure": "KeyError",
+      "elapsed_seconds": 1.3139999737177277e-05
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R00965",
+      "elapsed_seconds": 3.4839999898395035e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R00965']",
+      "failure": "KeyError",
+      "elapsed_seconds": 1.2172999959148001e-05
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R04566",
+      "elapsed_seconds": 2.04800016945228e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R04566']",
+      "failure": "KeyError",
+      "elapsed_seconds": 8.694999905856093e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R00331",
+      "elapsed_seconds": 2.1769997147202957e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R00331']",
+      "failure": "KeyError",
+      "elapsed_seconds": 1.1592000191740226e-05
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R02241",
+      "elapsed_seconds": 1.958000211743638e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R02241']",
+      "failure": "KeyError",
+      "elapsed_seconds": 7.810999704815913e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R11060",
+      "elapsed_seconds": 2.0429997675819322e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R11060']",
+      "failure": "KeyError",
+      "elapsed_seconds": 1.1148000339744613e-05
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R02350",
+      "elapsed_seconds": 2.1220002963673323e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R02350']",
+      "failure": "KeyError",
+      "elapsed_seconds": 8.48199988467968e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R02056",
+      "elapsed_seconds": 1.9379999685043003e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R02056']",
+      "failure": "KeyError",
+      "elapsed_seconds": 7.254000138345873e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R05988",
+      "elapsed_seconds": 1.6010003491828684e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R05988']",
+      "failure": "KeyError",
+      "elapsed_seconds": 8.88600015969132e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R06227",
+      "elapsed_seconds": 1.7639999896346126e-06
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R06227']",
+      "failure": "KeyError",
+      "elapsed_seconds": 1.0480000128154643e-05
+    },
+    {
+      "batch": 0,
+      "path": "rest",
+      "cache": "warm",
+      "url": "https://rest.kegg.jp/get/rn:R08220+rn:R00965+rn:R04566+rn:R00331+rn:R02241+rn:R11060+rn:R02350+rn:R02056+rn:R05988+rn:R06227",
+      "elapsed_seconds": 3.880999884131597e-06
+    },
+    {
+      "batch": 1,
+      "path": "rest",
+      "cache": "cold",
+      "url": "https://rest.kegg.jp/get/rn:R00575+rn:R07488+rn:R05795+rn:R08967+rn:R07602+rn:R05145+rn:R10928+rn:R04951+rn:R06227+rn:R05910",
+      "status": 200,
+      "bytes": 13033,
+      "response_seconds": 1.5526400329999888,
+      "elapsed_seconds": 1.5526472720002857
+    },
+    {
+      "batch": 1,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.kegg.jp/dbget-bin/www_bget?rn:R00575",
+      "status": 200,
+      "bytes": 11703,
+      "response_seconds": 1.9596571830002176,
+      "elapsed_seconds": 1.9596678370003247
+    },
+    {
+      "batch": 1,
+      "path": "html",
+      "cache": "cold",
+      "url": "https://www.genome.jp/dbget-bin/get_linkdb?-t+alldb+rn:['R00575']",
+      "status": 400,
+      "bytes": 226,
+      "response_seconds": 1.2226889010003106,
+      "failure": "HTTPError",
+      "backoff_seconds": 3.381685214999834,
+      "elapsed_seconds": 4.604626317000111
+    }
+  ],
+  "runs": [
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "cold",
+      "requested": [
+        "R08220",
+        "R00965",
+        "R04566",
+        "R00331",
+        "R02241",
+        "R11060",
+        "R02350",
+        "R02056",
+        "R05988",
+        "R06227"
+      ],
+      "records": {
+        "R08220": {
+          "substrates": [
+            "C00001",
+            "C12650"
+          ],
+          "products": [
+            "C00011",
+            "C16635",
+            "C16834"
+          ],
+          "ec": [
+            "3.1.1.1",
+            "3.1.1.56",
+            "3.1.1.84"
+          ]
+        },
+        "R00965": {
+          "substrates": [
+            "C01103"
+          ],
+          "products": [
+            "C00011",
+            "C00105"
+          ],
+          "ec": [
+            "2.4.2.10",
+            "4.1.1.23"
+          ]
+        },
+        "R04566": {
+          "substrates": [
+            "C00006",
+            "C04688"
+          ],
+          "products": [
+            "C00005",
+            "C00080",
+            "C05759"
+          ],
+          "ec": [
+            "1.1.1.100",
+            "2.3.1.85",
+            "2.3.1.86"
+          ]
+        },
+        "R00331": {
+          "substrates": [
+            "C00002",
+            "C00454"
+          ],
+          "products": [
+            "C00008",
+            "C00201"
+          ],
+          "ec": [
+            "2.7.4.3",
+            "2.7.4.6"
+          ]
+        },
+        "R02241": {
+          "substrates": [
+            "C00010",
+            "C00416"
+          ],
+          "products": [
+            "C00040",
+            "C00681"
+          ],
+          "ec": [
+            "2.3.1.23",
+            "2.3.1.51",
+            "3.1.1.13",
+            "3.1.1.3",
+            "3.1.1.4"
+          ]
+        },
+        "R11060": {
+          "substrates": [
+            "C00007",
+            "C00080",
+            "C00999",
+            "C16164"
+          ],
+          "products": [
+            "C00001",
+            "C00996",
+            "C16165"
+          ],
+          "ec": [
+            "1.14.19.44"
+          ]
+        },
+        "R02350": {
+          "substrates": [
+            "C00053",
+            "C00468"
+          ],
+          "products": [
+            "C00054",
+            "C02538"
+          ],
+          "ec": [
+            "2.8.2.4"
+          ]
+        },
+        "R02056": {
+          "substrates": [
+            "C00019",
+            "C00350"
+          ],
+          "products": [
+            "C00021",
+            "C01241"
+          ],
+          "ec": [
+            "2.1.1.17",
+            "2.1.1.71"
+          ]
+        },
+        "R05988": {
+          "substrates": [
+            "G00015",
+            "G10615"
+          ],
+          "products": [
+            "G00016",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.68"
+          ]
+        },
+        "R06227": {
+          "substrates": [
+            "G00081",
+            "G10615"
+          ],
+          "products": [
+            "G00082",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.152",
+            "2.4.1.65"
+          ]
+        }
+      },
+      "units": [
+        {
+          "id": "R08220",
+          "elapsed_seconds": 24.44244715600007,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R00965",
+          "elapsed_seconds": 22.90096834299993,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R04566",
+          "elapsed_seconds": 22.748593792000065,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R00331",
+          "elapsed_seconds": 22.94748683700027,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R02241",
+          "elapsed_seconds": 22.943318354999974,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R11060",
+          "elapsed_seconds": 22.80798716199979,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R02350",
+          "elapsed_seconds": 22.766163330999916,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R02056",
+          "elapsed_seconds": 22.846425608000118,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R05988",
+          "elapsed_seconds": 22.84670308700015,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R06227",
+          "elapsed_seconds": 22.818042156000047,
+          "requests": 2,
+          "complete": true
+        }
+      ],
+      "elapsed_seconds": 230.06816220200017,
+      "parse_seconds": 0.01975670500041815,
+      "budget_reached": false
+    },
+    {
+      "batch": 0,
+      "path": "rest",
+      "cache": "cold",
+      "requested": [
+        "R08220",
+        "R00965",
+        "R04566",
+        "R00331",
+        "R02241",
+        "R11060",
+        "R02350",
+        "R02056",
+        "R05988",
+        "R06227"
+      ],
+      "records": {
+        "R08220": {
+          "substrates": [
+            "C00001",
+            "C12650"
+          ],
+          "products": [
+            "C00011",
+            "C16635",
+            "C16834"
+          ],
+          "ec": [
+            "3.1.1.1"
+          ]
+        },
+        "R00965": {
+          "substrates": [
+            "C01103"
+          ],
+          "products": [
+            "C00011",
+            "C00105"
+          ],
+          "ec": [
+            "4.1.1.23"
+          ]
+        },
+        "R04566": {
+          "substrates": [
+            "C00006",
+            "C04688"
+          ],
+          "products": [
+            "C00005",
+            "C00080",
+            "C05759"
+          ],
+          "ec": [
+            "1.1.1.-",
+            "1.1.1.100",
+            "2.3.1.85",
+            "2.3.1.86"
+          ]
+        },
+        "R00331": {
+          "substrates": [
+            "C00002",
+            "C00454"
+          ],
+          "products": [
+            "C00008",
+            "C00201"
+          ],
+          "ec": [
+            "2.7.4.6"
+          ]
+        },
+        "R02241": {
+          "substrates": [
+            "C00010",
+            "C00416"
+          ],
+          "products": [
+            "C00040",
+            "C00681"
+          ],
+          "ec": [
+            "2.3.1.51"
+          ]
+        },
+        "R11060": {
+          "substrates": [
+            "C00007",
+            "C00080",
+            "C00999",
+            "C16164"
+          ],
+          "products": [
+            "C00001",
+            "C00996",
+            "C16165"
+          ],
+          "ec": [
+            "1.14.19.44"
+          ]
+        },
+        "R02350": {
+          "substrates": [
+            "C00053",
+            "C00468"
+          ],
+          "products": [
+            "C00054",
+            "C02538"
+          ],
+          "ec": [
+            "2.8.2.15",
+            "2.8.2.4"
+          ]
+        },
+        "R02056": {
+          "substrates": [
+            "C00019",
+            "C00350"
+          ],
+          "products": [
+            "C00021",
+            "C01241"
+          ],
+          "ec": [
+            "2.1.1.17"
+          ]
+        },
+        "R05988": {
+          "substrates": [
+            "G00015",
+            "G10615"
+          ],
+          "products": [
+            "G00016",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.68"
+          ]
+        },
+        "R06227": {
+          "substrates": [
+            "G00081",
+            "G10615"
+          ],
+          "products": [
+            "G00082",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.-",
+            "2.4.1.152",
+            "2.4.1.65"
+          ]
+        }
+      },
+      "units": [],
+      "elapsed_seconds": 1.8031203509999614,
+      "parse_seconds": 0.001995818000068539,
+      "budget_reached": false
+    },
+    {
+      "batch": 0,
+      "path": "html",
+      "cache": "warm",
+      "requested": [
+        "R08220",
+        "R00965",
+        "R04566",
+        "R00331",
+        "R02241",
+        "R11060",
+        "R02350",
+        "R02056",
+        "R05988",
+        "R06227"
+      ],
+      "records": {
+        "R08220": {
+          "substrates": [
+            "C00001",
+            "C12650"
+          ],
+          "products": [
+            "C00011",
+            "C16635",
+            "C16834"
+          ],
+          "ec": [
+            "3.1.1.1",
+            "3.1.1.56",
+            "3.1.1.84"
+          ]
+        },
+        "R00965": {
+          "substrates": [
+            "C01103"
+          ],
+          "products": [
+            "C00011",
+            "C00105"
+          ],
+          "ec": [
+            "2.4.2.10",
+            "4.1.1.23"
+          ]
+        },
+        "R04566": {
+          "substrates": [
+            "C00006",
+            "C04688"
+          ],
+          "products": [
+            "C00005",
+            "C00080",
+            "C05759"
+          ],
+          "ec": [
+            "1.1.1.100",
+            "2.3.1.85",
+            "2.3.1.86"
+          ]
+        },
+        "R00331": {
+          "substrates": [
+            "C00002",
+            "C00454"
+          ],
+          "products": [
+            "C00008",
+            "C00201"
+          ],
+          "ec": [
+            "2.7.4.3",
+            "2.7.4.6"
+          ]
+        },
+        "R02241": {
+          "substrates": [
+            "C00010",
+            "C00416"
+          ],
+          "products": [
+            "C00040",
+            "C00681"
+          ],
+          "ec": [
+            "2.3.1.23",
+            "2.3.1.51",
+            "3.1.1.13",
+            "3.1.1.3",
+            "3.1.1.4"
+          ]
+        },
+        "R11060": {
+          "substrates": [
+            "C00007",
+            "C00080",
+            "C00999",
+            "C16164"
+          ],
+          "products": [
+            "C00001",
+            "C00996",
+            "C16165"
+          ],
+          "ec": [
+            "1.14.19.44"
+          ]
+        },
+        "R02350": {
+          "substrates": [
+            "C00053",
+            "C00468"
+          ],
+          "products": [
+            "C00054",
+            "C02538"
+          ],
+          "ec": [
+            "2.8.2.4"
+          ]
+        },
+        "R02056": {
+          "substrates": [
+            "C00019",
+            "C00350"
+          ],
+          "products": [
+            "C00021",
+            "C01241"
+          ],
+          "ec": [
+            "2.1.1.17",
+            "2.1.1.71"
+          ]
+        },
+        "R05988": {
+          "substrates": [
+            "G00015",
+            "G10615"
+          ],
+          "products": [
+            "G00016",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.68"
+          ]
+        },
+        "R06227": {
+          "substrates": [
+            "G00081",
+            "G10615"
+          ],
+          "products": [
+            "G00082",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.152",
+            "2.4.1.65"
+          ]
+        }
+      },
+      "units": [
+        {
+          "id": "R08220",
+          "elapsed_seconds": 0.0007742239999970479,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R00965",
+          "elapsed_seconds": 0.0005630640002891596,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R04566",
+          "elapsed_seconds": 0.0008014259997253248,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R00331",
+          "elapsed_seconds": 0.0008208559997910925,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R02241",
+          "elapsed_seconds": 0.0006307160001597367,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R11060",
+          "elapsed_seconds": 0.0007254550000652671,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R02350",
+          "elapsed_seconds": 0.0005741690001741517,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R02056",
+          "elapsed_seconds": 0.0005546399997911067,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R05988",
+          "elapsed_seconds": 0.0005378099999688857,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R06227",
+          "elapsed_seconds": 0.0005696779999198043,
+          "requests": 2,
+          "complete": true
+        }
+      ],
+      "elapsed_seconds": 0.006572059000063746,
+      "parse_seconds": 0.006448819999150146,
+      "budget_reached": false
+    },
+    {
+      "batch": 0,
+      "path": "rest",
+      "cache": "warm",
+      "requested": [
+        "R08220",
+        "R00965",
+        "R04566",
+        "R00331",
+        "R02241",
+        "R11060",
+        "R02350",
+        "R02056",
+        "R05988",
+        "R06227"
+      ],
+      "records": {
+        "R08220": {
+          "substrates": [
+            "C00001",
+            "C12650"
+          ],
+          "products": [
+            "C00011",
+            "C16635",
+            "C16834"
+          ],
+          "ec": [
+            "3.1.1.1"
+          ]
+        },
+        "R00965": {
+          "substrates": [
+            "C01103"
+          ],
+          "products": [
+            "C00011",
+            "C00105"
+          ],
+          "ec": [
+            "4.1.1.23"
+          ]
+        },
+        "R04566": {
+          "substrates": [
+            "C00006",
+            "C04688"
+          ],
+          "products": [
+            "C00005",
+            "C00080",
+            "C05759"
+          ],
+          "ec": [
+            "1.1.1.-",
+            "1.1.1.100",
+            "2.3.1.85",
+            "2.3.1.86"
+          ]
+        },
+        "R00331": {
+          "substrates": [
+            "C00002",
+            "C00454"
+          ],
+          "products": [
+            "C00008",
+            "C00201"
+          ],
+          "ec": [
+            "2.7.4.6"
+          ]
+        },
+        "R02241": {
+          "substrates": [
+            "C00010",
+            "C00416"
+          ],
+          "products": [
+            "C00040",
+            "C00681"
+          ],
+          "ec": [
+            "2.3.1.51"
+          ]
+        },
+        "R11060": {
+          "substrates": [
+            "C00007",
+            "C00080",
+            "C00999",
+            "C16164"
+          ],
+          "products": [
+            "C00001",
+            "C00996",
+            "C16165"
+          ],
+          "ec": [
+            "1.14.19.44"
+          ]
+        },
+        "R02350": {
+          "substrates": [
+            "C00053",
+            "C00468"
+          ],
+          "products": [
+            "C00054",
+            "C02538"
+          ],
+          "ec": [
+            "2.8.2.15",
+            "2.8.2.4"
+          ]
+        },
+        "R02056": {
+          "substrates": [
+            "C00019",
+            "C00350"
+          ],
+          "products": [
+            "C00021",
+            "C01241"
+          ],
+          "ec": [
+            "2.1.1.17"
+          ]
+        },
+        "R05988": {
+          "substrates": [
+            "G00015",
+            "G10615"
+          ],
+          "products": [
+            "G00016",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.68"
+          ]
+        },
+        "R06227": {
+          "substrates": [
+            "G00081",
+            "G10615"
+          ],
+          "products": [
+            "G00082",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.-",
+            "2.4.1.152",
+            "2.4.1.65"
+          ]
+        }
+      },
+      "units": [],
+      "elapsed_seconds": 0.0007400730000881595,
+      "parse_seconds": 0.0007361920002040279,
+      "budget_reached": false
+    },
+    {
+      "batch": 1,
+      "path": "rest",
+      "cache": "cold",
+      "requested": [
+        "R00575",
+        "R07488",
+        "R05795",
+        "R08967",
+        "R07602",
+        "R05145",
+        "R10928",
+        "R04951",
+        "R06227",
+        "R05910"
+      ],
+      "records": {
+        "R00575": {
+          "substrates": [
+            "C00001",
+            "C00002",
+            "C00064",
+            "C00288"
+          ],
+          "products": [
+            "C00008",
+            "C00009",
+            "C00025",
+            "C00169"
+          ],
+          "ec": [
+            "6.3.5.5"
+          ]
+        },
+        "R07488": {
+          "substrates": [
+            "C00005",
+            "C00080",
+            "C08821"
+          ],
+          "products": [
+            "C00006",
+            "C01753"
+          ],
+          "ec": [
+            "1.3.1.-"
+          ]
+        },
+        "R05795": {
+          "substrates": [
+            "C00002",
+            "C01277"
+          ],
+          "products": [
+            "C00008",
+            "C11554"
+          ],
+          "ec": [
+            "2.7.1.154"
+          ]
+        },
+        "R08967": {
+          "substrates": [
+            "C00002",
+            "C01132"
+          ],
+          "products": [
+            "C00008",
+            "C18060"
+          ],
+          "ec": [
+            "2.7.1.157",
+            "2.7.1.162"
+          ]
+        },
+        "R07602": {
+          "substrates": [
+            "C15972",
+            "C15974"
+          ],
+          "products": [
+            "C00068",
+            "C15975"
+          ],
+          "ec": [
+            "1.2.4.4"
+          ]
+        },
+        "R05145": {
+          "substrates": [
+            "C05921",
+            "C06249"
+          ],
+          "products": [
+            "C00020",
+            "C06250"
+          ],
+          "ec": [
+            "6.3.4.10",
+            "6.3.4.11",
+            "6.3.4.15",
+            "6.3.4.9"
+          ]
+        },
+        "R10928": {
+          "substrates": [
+            "C00001",
+            "C11556"
+          ],
+          "products": [
+            "C00009",
+            "C11557"
+          ],
+          "ec": [
+            "3.1.3.95"
+          ]
+        },
+        "R04951": {
+          "substrates": [
+            "C00001",
+            "C05729"
+          ],
+          "products": [
+            "C00037",
+            "C05726"
+          ],
+          "ec": [
+            "3.4.11.1",
+            "3.4.11.2",
+            "3.4.11.23",
+            "3.4.13.-"
+          ]
+        },
+        "R06227": {
+          "substrates": [
+            "G00081",
+            "G10615"
+          ],
+          "products": [
+            "G00082",
+            "G10620"
+          ],
+          "ec": [
+            "2.4.1.-",
+            "2.4.1.152",
+            "2.4.1.65"
+          ]
+        },
+        "R05910": {
+          "substrates": [
+            "G00023",
+            "G10610"
+          ],
+          "products": [
+            "G00031",
+            "G10619"
+          ],
+          "ec": [
+            "2.4.1.102",
+            "2.4.1.148"
+          ]
+        }
+      },
+      "units": [],
+      "elapsed_seconds": 1.553990087999864,
+      "parse_seconds": 0.0013428159995783062,
+      "budget_reached": false
+    },
+    {
+      "batch": 1,
+      "path": "html",
+      "cache": "cold",
+      "requested": [
+        "R00575",
+        "R07488",
+        "R05795",
+        "R08967",
+        "R07602",
+        "R05145",
+        "R10928",
+        "R04951",
+        "R06227",
+        "R05910"
+      ],
+      "records": {
+        "R00575": {
+          "substrates": [
+            "C00001",
+            "C00002",
+            "C00064",
+            "C00288"
+          ],
+          "products": [
+            "C00008",
+            "C00009",
+            "C00025",
+            "C00169"
+          ],
+          "ec": [
+            "2.1.3.2",
+            "3.5.2.3",
+            "6.3.5.5"
+          ]
+        }
+      },
+      "units": [
+        {
+          "id": "R00575",
+          "elapsed_seconds": 6.568185684000127,
+          "requests": 2,
+          "complete": true
+        },
+        {
+          "id": "R07488",
+          "elapsed_seconds": 9.252999916498084e-06,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R05795",
+          "elapsed_seconds": 1.3769999895885121e-06,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R08967",
+          "elapsed_seconds": 8.339998203155119e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R07602",
+          "elapsed_seconds": 7.369999366346747e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R05145",
+          "elapsed_seconds": 9.73000169324223e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R10928",
+          "elapsed_seconds": 1.199000053020427e-06,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R04951",
+          "elapsed_seconds": 7.569997251266614e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R06227",
+          "elapsed_seconds": 6.580003173439763e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R05910",
+          "elapsed_seconds": 6.939999366295524e-07,
+          "requests": 0,
+          "complete": false
+        }
+      ],
+      "elapsed_seconds": 6.568215881000015,
+      "parse_seconds": 0.003921726999578823,
+      "budget_reached": true
+    },
+    {
+      "batch": 1,
+      "path": "rest",
+      "cache": "warm",
+      "requested": [
+        "R00575",
+        "R07488",
+        "R05795",
+        "R08967",
+        "R07602",
+        "R05145",
+        "R10928",
+        "R04951",
+        "R06227",
+        "R05910"
+      ],
+      "records": {},
+      "units": [],
+      "elapsed_seconds": 0.0001683659997979703,
+      "parse_seconds": 0.0001683659997979703,
+      "budget_reached": true
+    },
+    {
+      "batch": 1,
+      "path": "html",
+      "cache": "warm",
+      "requested": [
+        "R00575",
+        "R07488",
+        "R05795",
+        "R08967",
+        "R07602",
+        "R05145",
+        "R10928",
+        "R04951",
+        "R06227",
+        "R05910"
+      ],
+      "records": {},
+      "units": [
+        {
+          "id": "R00575",
+          "elapsed_seconds": 2.2430003809859045e-06,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R07488",
+          "elapsed_seconds": 1.1349998203513678e-06,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R05795",
+          "elapsed_seconds": 9.089999366551638e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R08967",
+          "elapsed_seconds": 6.469999789260328e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R07602",
+          "elapsed_seconds": 6.499999471998308e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R05145",
+          "elapsed_seconds": 7.049998203001451e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R10928",
+          "elapsed_seconds": 6.370000846800394e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R04951",
+          "elapsed_seconds": 6.549998943228275e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R06227",
+          "elapsed_seconds": 6.72000169288367e-07,
+          "requests": 0,
+          "complete": false
+        },
+        {
+          "id": "R05910",
+          "elapsed_seconds": 6.680002115899697e-07,
+          "requests": 0,
+          "complete": false
+        }
+      ],
+      "elapsed_seconds": 1.5083000107551925e-05,
+      "parse_seconds": 1.5083000107551925e-05,
+      "budget_reached": true
+    }
+  ]
+}

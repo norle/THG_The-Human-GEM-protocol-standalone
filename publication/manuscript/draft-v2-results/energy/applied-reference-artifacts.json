@@ -1,0 +1,41 @@
+{
+  "run": "runs/draft-v2-reference-replay",
+  "stage": "apply-gapfill",
+  "attempt": 4,
+  "artifacts": [
+    {
+      "path": "artifacts/apply-gapfill/attempt-0004/gapfilled-candidate.json",
+      "role": "model",
+      "sha256": "56f8ac86cba03b9bea6acf36002a69200727bf054996f0795631eed96596ba13",
+      "size": 18189164
+    },
+    {
+      "path": "artifacts/apply-gapfill/attempt-0004/gapfill-change-ledger.jsonl",
+      "role": "ledger",
+      "sha256": "2ae1ed146e776edcdc41f3b6b12d42acf721700f0ccd5aa088bd9398e700852d",
+      "size": 74568
+    },
+    {
+      "path": "artifacts/apply-gapfill/attempt-0004/model-diff.json",
+      "role": "diff",
+      "sha256": "1ed688906cb25e78fab27ee38220a438f704f4b4f530a7eb1c6b66c697cbb2fb",
+      "size": 13870
+    },
+    {
+      "path": "artifacts/apply-gapfill/attempt-0004/model-signature.json",
+      "role": "signature",
+      "sha256": "d4fb31256518c44f02d1edb4f5ac0d2e3db92668e17f744e93c42256bc1a2f4d",
+      "size": 25935932
+    },
+    {
+      "path": "artifacts/apply-gapfill/attempt-0004/loop-removal.json",
+      "role": "loop-removal",
+      "sha256": "5ba862dbe72321c870934728344a6828a1ddf89e9e360ff5d8d5fce6bd4f9257",
+      "size": 51
+    }
+  ],
+  "summary": {
+    "added_reactions": 177,
+    "clean_diff": true
+  }
+}

@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="402.519685pt" viewBox="0 0 510.23622 402.519685" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 402.519685 
+L 510.23622 402.519685 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 8.503937 136.062992 
+L 286.299213 136.062992 
+L 286.299213 56.692913 
+L 8.503937 56.692913 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #e5f3ef"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 8.503937 153.070866 
+L 286.299213 153.070866 
+L 286.299213 136.062992 
+L 8.503937 136.062992 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #cfd9dc"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 8.503937 226.771654 
+L 286.299213 226.771654 
+L 286.299213 153.070866 
+L 8.503937 153.070866 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #faf1df"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 63.779528 164.409449 
+L 89.291339 164.409449 
+Q 94.96063 164.409449 94.96063 158.740157 
+L 94.96063 130.393701 
+Q 94.96063 124.724409 89.291339 124.724409 
+L 63.779528 124.724409 
+Q 58.110236 124.724409 58.110236 130.393701 
+L 58.110236 158.740157 
+Q 58.110236 164.409449 63.779528 164.409449 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #ffffff; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #546873; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 199.84252 164.409449 
+L 225.354331 164.409449 
+Q 231.023622 164.409449 231.023622 158.740157 
+L 231.023622 130.393701 
+Q 231.023622 124.724409 225.354331 124.724409 
+L 199.84252 124.724409 
+Q 194.173228 124.724409 194.173228 130.393701 
+L 194.173228 158.740157 
+Q 194.173228 164.409449 199.84252 164.409449 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #006e64; stroke: #006e64; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 11.905512 374.173228 
+L 282.897638 374.173228 
+Q 286.299213 374.173228 286.299213 370.771654 
+L 286.299213 275.527559 
+Q 286.299213 272.125984 282.897638 272.125984 
+L 11.905512 272.125984 
+Q 8.503937 272.125984 8.503937 275.527559 
+L 8.503937 370.771654 
+Q 8.503937 374.173228 11.905512 374.173228 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #f5faf9; stroke: #c3cfd1; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 345.826772 47.055118 
+L 495.496063 47.055118 
+L 495.496063 37.984252 
+L 345.826772 37.984252 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #6b8b97"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 345.826772 100.062992 
+L 377.574803 100.062992 
+L 377.574803 90.992126 
+L 345.826772 90.992126 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #6b8b97"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 345.826772 153.070866 
+L 363.968504 153.070866 
+L 363.968504 144 
+L 345.826772 144 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #006e64"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 345.826772 215.149606 
+L 363.968504 215.149606 
+L 363.968504 206.07874 
+L 345.826772 206.07874 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #ffffff; stroke-dasharray: 1.6,1.2; stroke-dashoffset: 0; stroke: #885019; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 306.141732 330.519685 
+L 475.766929 330.519685 
+L 475.766929 321.448819 
+L 306.141732 321.448819 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #006e64"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 475.766929 330.519685 
+L 483.477165 330.519685 
+L 483.477165 321.448819 
+L 475.766929 321.448819 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #b9c6ca"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 483.477165 330.519685 
+L 498.897638 330.519685 
+L 498.897638 321.448819 
+L 483.477165 321.448819 
+z
+" clip-path="url(#paf5f8f3804)" style="fill: #885019"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="8.503937" y="20.447718" transform="rotate(-0 8.503937 20.447718)">A</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="21.259843" y="19.335218" transform="rotate(-0 21.259843 19.335218)">What crosses the lysosomal membrane?</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #546873" x="76.535433" y="40.318967" transform="rotate(-0 76.535433 40.318967)">Single-solute PTR</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #546873" x="76.535433" y="51.257859" transform="rotate(-0 76.535433 51.257859)">illustrative</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #006e64" x="212.598425" y="40.336467" transform="rotate(-0 212.598425 40.336467)">Cystinosin · RHEA:66172</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #546873" x="212.598425" y="50.566062" transform="rotate(-0 212.598425 50.566062)">catalogue record</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #546873" x="14.173228" y="67.136304" transform="rotate(-0 14.173228 67.136304)">Lysosomal lumen</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #546873" x="14.173228" y="147.068882" transform="rotate(-0 14.173228 147.068882)">membrane</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #546873" x="14.173228" y="220.20717" transform="rotate(-0 14.173228 220.20717)">Cytosol</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 76.535433 73.700787 
+Q 76.535433 144.566929 76.535433 214.203233 
+" style="fill: none; stroke: #546873; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 77.935433 211.403233 
+L 76.535433 214.203233 
+L 75.135433 211.403233 
+z
+" style="fill: #546873; stroke: #546873; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="82.204724" y="81.309532" transform="rotate(-0 82.204724 81.309532)">L-cystine</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="82.204724" y="208.868587" transform="rotate(-0 82.204724 208.868587)">L-cystine</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 206.362205 73.700787 
+Q 206.362205 144.566929 206.362205 214.203233 
+" style="fill: none; stroke: #182d3a; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 207.762205 211.403233 
+L 206.362205 214.203233 
+L 204.962205 211.403233 
+z
+" style="fill: #182d3a; stroke: #182d3a; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #182d3a" x="200.692913" y="81.309532" transform="rotate(-0 200.692913 81.309532)">L-cystine</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #182d3a" x="200.692913" y="208.868587" transform="rotate(-0 200.692913 208.868587)">L-cystine</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 218.834646 73.700787 
+Q 218.834646 144.566929 218.834646 214.203233 
+" style="fill: none; stroke: #182d3a; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 220.234646 211.403233 
+L 218.834646 214.203233 
+L 217.434646 211.403233 
+z
+" style="fill: #182d3a; stroke: #182d3a; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="224.503937" y="81.949962" transform="rotate(-0 224.503937 81.949962)">H⁺</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="224.503937" y="209.509017" transform="rotate(-0 224.503937 209.509017)">H⁺</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #182d3a" x="76.535433" y="245.718981" transform="rotate(-0 76.535433 245.718981)">cystine[l] → cystine[c]</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(186.1328 247.341092)">cystine[l] + H⁺[l]</text>
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(179.25741 255.435452)">→ cystine[c] + H⁺[c]</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #006e64" x="17.007874" y="288.350463" transform="rotate(-0 17.007874 288.350463)">A catalogue placement requires</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #006e64" x="17.007874" y="307.993941" transform="rotate(-0 17.007874 307.993941)">✓</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="29.76378" y="306.663863" transform="rotate(-0 29.76378 306.663863)">both participants, including the proton</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #006e64" x="17.007874" y="322.734098" transform="rotate(-0 17.007874 322.734098)">✓</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="29.76378" y="321.40402" transform="rotate(-0 29.76378 321.40402)">a permitted membrane pair</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #006e64" x="17.007874" y="337.474256" transform="rotate(-0 17.007874 337.474256)">✓</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="29.76378" y="336.144178" transform="rotate(-0 29.76378 336.144178)">the lumen-to-cytosol direction</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(17.007874 358.032788)">At any nonzero flux, the two equations balance</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(17.007874 365.587524)">protons differently on both sides of the membrane.</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="306.141732" y="20.447718" transform="rotate(-0 306.141732 20.447718)">B</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="318.897638" y="19.31553" transform="rotate(-0 318.897638 19.31553)">From catalogue to final plan</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #6b8b97" x="340.15748" y="46.298357" transform="rotate(-0 340.15748 46.298357)">33</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #546873" x="345.826772" y="58.50307" transform="rotate(-0 345.826772 58.50307)">records in the frozen Rhea catalogue</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 351.496063 65.76378 
+Q 351.496063 74.976378 351.496063 83.182746 
+" style="fill: none; stroke: #546873; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 352.896063 80.382746 
+L 351.496063 83.182746 
+L 350.096063 80.382746 
+z
+" style="fill: #546873; stroke: #546873; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_30">
+    <text style="font-style: italic; font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(358.582677 73.16269)">26 plasma-membrane records fall</text>
+    <text style="font-style: italic; font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(358.582677 80.693843)">outside the configured membrane pairs</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #6b8b97" x="340.15748" y="99.311387" transform="rotate(-0 340.15748 99.311387)">7</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #546873" x="345.826772" y="111.510944" transform="rotate(-0 345.826772 111.510944)">on a configured lysosome or ER membrane pair</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 351.496063 118.771654 
+Q 351.496063 127.984252 351.496063 136.19062 
+" style="fill: none; stroke: #546873; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 352.896063 133.39062 
+L 351.496063 136.19062 
+L 350.096063 133.39062 
+z
+" style="fill: #546873; stroke: #546873; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #006e64" x="340.15748" y="152.319261" transform="rotate(-0 340.15748 152.319261)">4</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(345.826772 165.276883)">directional placements in the hybrid pool,</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(345.826772 172.831619)">beside 11,383 putative candidates</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 351.496063 180.850394 
+Q 351.496063 190.062992 351.496063 198.26936 
+" style="fill: none; stroke: #546873; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 352.896063 195.46936 
+L 351.496063 198.26936 
+L 350.096063 195.46936 
+z
+" style="fill: #546873; stroke: #546873; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_35">
+    <text style="font-style: italic; font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(358.582677 188.249304)">coverage selection, energy audit</text>
+    <text style="font-style: italic; font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(358.582677 196.470613)">and final flux verification</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #885019" x="340.15748" y="214.400579" transform="rotate(-0 340.15748 214.400579)">0</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #885019" x="345.826772" y="226.597558" transform="rotate(-0 345.826772 226.597558)">Rhea-supported transports in the final plan</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(306.141732 240.869593)">PTR-only and hybrid plans retain the same</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(306.141732 248.424329)">177 transfers and rescue the same 48 input</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(306.141732 255.979066)">reactions. The energy audit removed one transfer.</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="306.141732" y="289.7414" transform="rotate(-0 306.141732 289.7414)">C</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #182d3a" x="318.897638" y="288.606869" transform="rotate(-0 318.897638 288.606869)">Checking existing reactions</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(306.141732 302.757198)">25 model reactions match a catalogue equation</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #546873" transform="translate(306.141732 311.003731)">with their Rhea annotations masked</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #006e64" x="306.141732" y="342.659433" transform="rotate(-0 306.141732 342.659433)">22 same Rhea ID</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #885019" x="498.897638" y="342.659433" transform="rotate(-0 498.897638 342.659433)">2 differ</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #546873" x="470.165669" y="342.659433" transform="rotate(-0 470.165669 342.659433)">1 unannotated ·</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(306.141732 361.559231)">MAR08676 is annotated with the S-carnitine</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(306.141732 368.42217)">reaction; its participants match R-carnitine.</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(306.141732 384.236396)">MAR04882's two annotated IDs differ from the</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #182d3a" transform="translate(306.141732 391.099335)">catalogue's uracil transport ID.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paf5f8f3804">
+   <rect x="0" y="0" width="510.23622" height="402.519685"/>
+  </clipPath>
+ </defs>
+</svg>

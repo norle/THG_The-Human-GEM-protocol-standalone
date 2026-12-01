@@ -1,0 +1,3712 @@
+{
+  "json": {
+    "ambiguous": {},
+    "assays": [
+      {
+        "energy_metabolite": "MAM01371c",
+        "equation": {
+          "MAM01285c": 1,
+          "MAM01371c": -1,
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02751c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM2": "MAM02040c",
+          "MNXM3": "MAM01371c",
+          "MNXM7": "MAM01285c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM3",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01371l_c_5539f3f7b899",
+        "equation": {
+          "THG_mam01285l_c_bbe594c4901c": 1,
+          "THG_mam01371l_c_5539f3f7b899": -1,
+          "THG_mam02039l_c_5c051eabd97a": 1,
+          "THG_mam02040l_c_6cc02955dfea": -1,
+          "THG_mam02751l_c_485776d36e80": 1
+        },
+        "maximum": 0.0,
+        "origin": "l",
+        "partners": {
+          "MNXM1": "THG_mam02039l_c_5c051eabd97a",
+          "MNXM2": "THG_mam02040l_c_6cc02955dfea",
+          "MNXM3": "THG_mam01371l_c_5539f3f7b899",
+          "MNXM7": "THG_mam01285l_c_bbe594c4901c",
+          "MNXM9": "THG_mam02751l_c_485776d36e80"
+        },
+        "status": "optimal",
+        "target": "MNXM3",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01371m_c_edeb9d022c24",
+        "equation": {
+          "MAM02751c": 1,
+          "THG_mam01285m_c_b18d142f0f19": 1,
+          "THG_mam01371m_c_edeb9d022c24": -1,
+          "THG_mam02039m_c_556e5a4fdda8": 1,
+          "THG_mam02040m_c_62b218acf673": -1
+        },
+        "maximum": 0.0,
+        "origin": "m",
+        "partners": {
+          "MNXM1": "THG_mam02039m_c_556e5a4fdda8",
+          "MNXM2": "THG_mam02040m_c_62b218acf673",
+          "MNXM3": "THG_mam01371m_c_edeb9d022c24",
+          "MNXM7": "THG_mam01285m_c_b18d142f0f19",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM3",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01371x_c_fb7b70d44d05",
+        "equation": {
+          "MAM02751c": 1,
+          "THG_mam01285x_c_a8e140c7d647": 1,
+          "THG_mam01371x_c_fb7b70d44d05": -1,
+          "THG_mam02039x_c_3eee87b3267a": 1,
+          "THG_mam02040x_c_0b111e9df51c": -1
+        },
+        "maximum": 0.0,
+        "origin": "x",
+        "partners": {
+          "MNXM1": "THG_mam02039x_c_3eee87b3267a",
+          "MNXM2": "THG_mam02040x_c_0b111e9df51c",
+          "MNXM3": "THG_mam01371x_c_fb7b70d44d05",
+          "MNXM7": "THG_mam01285x_c_a8e140c7d647",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM3",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM01623c",
+        "equation": {
+          "MAM01424c": 1,
+          "MAM01623c": -1,
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02751c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM2": "MAM02040c",
+          "MNXM220": "MAM01424c",
+          "MNXM63": "MAM01623c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM63",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM02034c",
+        "equation": {
+          "MAM01948c": 1,
+          "MAM02034c": -1,
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02751c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM2": "MAM02040c",
+          "MNXM30": "MAM01948c",
+          "MNXM51": "MAM02034c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM51",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02034e_c_a948fb899db6",
+        "equation": {
+          "THG_mam01948e_c_e35e5d959271": 1,
+          "THG_mam02034e_c_a948fb899db6": -1,
+          "THG_mam02039e_c_784382e8178a": 1,
+          "THG_mam02040e_c_559df47e3cef": -1,
+          "THG_mam02751e_c_afef37c262b9": 1
+        },
+        "maximum": 0.0,
+        "origin": "e",
+        "partners": {
+          "MNXM1": "THG_mam02039e_c_784382e8178a",
+          "MNXM2": "THG_mam02040e_c_559df47e3cef",
+          "MNXM30": "THG_mam01948e_c_e35e5d959271",
+          "MNXM51": "THG_mam02034e_c_a948fb899db6",
+          "MNXM9": "THG_mam02751e_c_afef37c262b9"
+        },
+        "status": "optimal",
+        "target": "MNXM51",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM03130c",
+        "equation": {
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02751c": 1,
+          "MAM03106c": 1,
+          "MAM03130c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM121": "MAM03130c",
+          "MNXM17": "MAM03106c",
+          "MNXM2": "MAM02040c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM121",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM02193c",
+        "equation": {
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02161c": 1,
+          "MAM02193c": -1,
+          "MAM02751c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM2": "MAM02040c",
+          "MNXM423": "MAM02193c",
+          "MNXM495": "MAM02161c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM423",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM02555c",
+        "equation": {
+          "MAM02039c": 1,
+          "MAM02554c": 1,
+          "MAM02555c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM5": "MAM02554c",
+          "MNXM6": "MAM02555c"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02555m_c_4c705f75582f",
+        "equation": {
+          "THG_mam02039m_c_556e5a4fdda8": 1,
+          "THG_mam02554m_c_98f75519be92": 1,
+          "THG_mam02555m_c_4c705f75582f": -1
+        },
+        "maximum": 0.0,
+        "origin": "m",
+        "partners": {
+          "MNXM1": "THG_mam02039m_c_556e5a4fdda8",
+          "MNXM5": "THG_mam02554m_c_98f75519be92",
+          "MNXM6": "THG_mam02555m_c_4c705f75582f"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02555n_c_0a72e288e9a4",
+        "equation": {
+          "THG_mam02039n_c_d6eef64127c4": 1,
+          "THG_mam02554n_c_363b27e98ce8": 1,
+          "THG_mam02555n_c_0a72e288e9a4": -1
+        },
+        "maximum": 0.0,
+        "origin": "n",
+        "partners": {
+          "MNXM1": "THG_mam02039n_c_d6eef64127c4",
+          "MNXM5": "THG_mam02554n_c_363b27e98ce8",
+          "MNXM6": "THG_mam02555n_c_0a72e288e9a4"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02555r_c_45422571efcc",
+        "equation": {
+          "THG_mam02039r_c_2a12b63a0725": 1,
+          "THG_mam02554r_c_755611d2aaf1": 1,
+          "THG_mam02555r_c_45422571efcc": -1
+        },
+        "maximum": 0.0,
+        "origin": "r",
+        "partners": {
+          "MNXM1": "THG_mam02039r_c_2a12b63a0725",
+          "MNXM5": "THG_mam02554r_c_755611d2aaf1",
+          "MNXM6": "THG_mam02555r_c_45422571efcc"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02555x_c_d4959049f492",
+        "equation": {
+          "THG_mam02039x_c_3eee87b3267a": 1,
+          "THG_mam02554x_c_ebb76d07b8cd": 1,
+          "THG_mam02555x_c_d4959049f492": -1
+        },
+        "maximum": 0.0,
+        "origin": "x",
+        "partners": {
+          "MNXM1": "THG_mam02039x_c_3eee87b3267a",
+          "MNXM5": "THG_mam02554x_c_ebb76d07b8cd",
+          "MNXM6": "THG_mam02555x_c_d4959049f492"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM02553c",
+        "equation": {
+          "MAM02039c": 1,
+          "MAM02552c": 1,
+          "MAM02553c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM10": "MAM02553c",
+          "MNXM8": "MAM02552c"
+        },
+        "status": "optimal",
+        "target": "MNXM10",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02553m_c_a60ec4b96ccb",
+        "equation": {
+          "THG_mam02039m_c_556e5a4fdda8": 1,
+          "THG_mam02552m_c_3f3a9c7bac41": 1,
+          "THG_mam02553m_c_a60ec4b96ccb": -1
+        },
+        "maximum": 0.0,
+        "origin": "m",
+        "partners": {
+          "MNXM1": "THG_mam02039m_c_556e5a4fdda8",
+          "MNXM10": "THG_mam02553m_c_a60ec4b96ccb",
+          "MNXM8": "THG_mam02552m_c_3f3a9c7bac41"
+        },
+        "status": "optimal",
+        "target": "MNXM10",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02553n_c_f4b715c7b16a",
+        "equation": {
+          "THG_mam02039n_c_d6eef64127c4": 1,
+          "THG_mam02552n_c_45a175571fa5": 1,
+          "THG_mam02553n_c_f4b715c7b16a": -1
+        },
+        "maximum": 0.0,
+        "origin": "n",
+        "partners": {
+          "MNXM1": "THG_mam02039n_c_d6eef64127c4",
+          "MNXM10": "THG_mam02553n_c_f4b715c7b16a",
+          "MNXM8": "THG_mam02552n_c_45a175571fa5"
+        },
+        "status": "optimal",
+        "target": "MNXM10",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02553r_c_93a5a3a6a739",
+        "equation": {
+          "THG_mam02039r_c_2a12b63a0725": 1,
+          "THG_mam02552r_c_5a7723e2355e": 1,
+          "THG_mam02553r_c_93a5a3a6a739": -1
+        },
+        "maximum": 0.0,
+        "origin": "r",
+        "partners": {
+          "MNXM1": "THG_mam02039r_c_2a12b63a0725",
+          "MNXM10": "THG_mam02553r_c_93a5a3a6a739",
+          "MNXM8": "THG_mam02552r_c_5a7723e2355e"
+        },
+        "status": "optimal",
+        "target": "MNXM10",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM01803c",
+        "equation": {
+          "MAM01802c": 1,
+          "MAM01803c": -1,
+          "MAM02039c": 2
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM33": "MAM01802c",
+          "MNXM38": "MAM01803c"
+        },
+        "status": "optimal",
+        "target": "MNXM38",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01803x_c_745e7fdd4b9a",
+        "equation": {
+          "THG_mam01802x_c_4e9ed1edb8bd": 1,
+          "THG_mam01803x_c_745e7fdd4b9a": -1,
+          "THG_mam02039x_c_3eee87b3267a": 2
+        },
+        "maximum": 0.0,
+        "origin": "x",
+        "partners": {
+          "MNXM1": "THG_mam02039x_c_3eee87b3267a",
+          "MNXM33": "THG_mam01802x_c_4e9ed1edb8bd",
+          "MNXM38": "THG_mam01803x_c_745e7fdd4b9a"
+        },
+        "status": "optimal",
+        "target": "MNXM38",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM20019c",
+        "equation": {
+          "MAM01828c": 1,
+          "MAM02039c": 2,
+          "MAM20019c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM119": "MAM01828c",
+          "MNXM208": "MAM20019c"
+        },
+        "status": "optimal",
+        "target": "MNXM208",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM01261c",
+        "equation": {
+          "MAM01252c": 1,
+          "MAM01261c": -1,
+          "MAM01597c": 1,
+          "MAM02039c": 1,
+          "MAM02040c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM12": "MAM01597c",
+          "MNXM2": "MAM02040c",
+          "MNXM21": "MAM01261c",
+          "MNXM26": "MAM01252c"
+        },
+        "status": "optimal",
+        "target": "MNXM21",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01261m_c_a6adacb9c4ac",
+        "equation": {
+          "MAM01252c": 1,
+          "THG_mam01261m_c_a6adacb9c4ac": -1,
+          "THG_mam01597m_c_5fc7e5a6da18": 1,
+          "THG_mam02039m_c_556e5a4fdda8": 1,
+          "THG_mam02040m_c_62b218acf673": -1
+        },
+        "maximum": 0.0,
+        "origin": "m",
+        "partners": {
+          "MNXM1": "THG_mam02039m_c_556e5a4fdda8",
+          "MNXM12": "THG_mam01597m_c_5fc7e5a6da18",
+          "MNXM2": "THG_mam02040m_c_62b218acf673",
+          "MNXM21": "THG_mam01261m_c_a6adacb9c4ac",
+          "MNXM26": "MAM01252c"
+        },
+        "status": "optimal",
+        "target": "MNXM21",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01261x_c_9b385f3f57cd",
+        "equation": {
+          "MAM01252c": 1,
+          "THG_mam01261x_c_9b385f3f57cd": -1,
+          "THG_mam01597x_c_7ed8b957c7b8": 1,
+          "THG_mam02039x_c_3eee87b3267a": 1,
+          "THG_mam02040x_c_0b111e9df51c": -1
+        },
+        "maximum": 0.0,
+        "origin": "x",
+        "partners": {
+          "MNXM1": "THG_mam02039x_c_3eee87b3267a",
+          "MNXM12": "THG_mam01597x_c_7ed8b957c7b8",
+          "MNXM2": "THG_mam02040x_c_0b111e9df51c",
+          "MNXM21": "THG_mam01261x_c_9b385f3f57cd",
+          "MNXM26": "MAM01252c"
+        },
+        "status": "optimal",
+        "target": "MNXM21",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM01974c",
+        "equation": {
+          "MAM01306c": 1,
+          "MAM01974c": -1,
+          "MAM02039c": 2,
+          "MAM02040c": -1,
+          "MAM02579c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM15": "MAM02579c",
+          "MNXM2": "MAM02040c",
+          "MNXM20": "MAM01306c",
+          "MNXM89557": "MAM01974c"
+        },
+        "status": "optimal",
+        "target": "MNXM89557",
+        "witness": {}
+      }
+    ],
+    "candidates": {
+      "MNXM1": [
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "MAM02039c",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039m_c_556e5a4fdda8",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039m"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039x_c_3eee87b3267a",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039x"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039r_c_2a12b63a0725",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039r"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039e_c_784382e8178a",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039e"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039n_c_d6eef64127c4",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039n"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039l_c_5c051eabd97a",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039l"
+        }
+      ],
+      "MNXM10": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C21H27N7O14P2",
+          "id": "MAM02553c",
+          "inchi": "InChI=1S/C21H29N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1,3-4,7-8,10-11,13-16,20-21,29-32H,2,5-6H2,(H2,23,33)(H,34,35)(H,36,37)(H2,22,24,25)/p-2/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00004",
+            "MNXM10",
+            "cpd00004",
+            "nadh"
+          ],
+          "name": "NADH",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C21H27N7O14P2",
+          "id": "THG_mam02553m_c_a60ec4b96ccb",
+          "inchi": "InChI=1S/C21H29N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1,3-4,7-8,10-11,13-16,20-21,29-32H,2,5-6H2,(H2,23,33)(H,34,35)(H,36,37)(H2,22,24,25)/p-2/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00004",
+            "MNXM10",
+            "cpd00004",
+            "nadh"
+          ],
+          "name": "NADH",
+          "shortlisted": true,
+          "source": "MAM02553m"
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C21H27N7O14P2",
+          "id": "THG_mam02553r_c_93a5a3a6a739",
+          "inchi": "InChI=1S/C21H29N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1,3-4,7-8,10-11,13-16,20-21,29-32H,2,5-6H2,(H2,23,33)(H,34,35)(H,36,37)(H2,22,24,25)/p-2/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00004",
+            "MNXM10",
+            "cpd00004",
+            "nadh"
+          ],
+          "name": "NADH",
+          "shortlisted": true,
+          "source": "MAM02553r"
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C21H27N7O14P2",
+          "id": "THG_mam02553n_c_f4b715c7b16a",
+          "inchi": "InChI=1S/C21H29N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1,3-4,7-8,10-11,13-16,20-21,29-32H,2,5-6H2,(H2,23,33)(H,34,35)(H,36,37)(H2,22,24,25)/p-2/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00004",
+            "MNXM10",
+            "cpd00004",
+            "nadh"
+          ],
+          "name": "NADH",
+          "shortlisted": true,
+          "source": "MAM02553n"
+        }
+      ],
+      "MNXM119": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C17H19N4O9P",
+          "id": "MAM01828c",
+          "inchi": "InChI=1S/C17H21N4O9P/c1-7-3-9-10(4-8(7)2)21(15-13(18-9)16(25)20-17(26)19-15)5-11(22)14(24)12(23)6-30-31(27,28)29/h3-4,11-12,14,22-24H,5-6H2,1-2H3,(H,20,25,26)(H2,27,28,29)/p-2/t11-,12+,14-/m0/s1",
+          "matched_references": [
+            "C00061",
+            "MNXM119",
+            "cpd00050",
+            "fmn"
+          ],
+          "name": "FMN",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM12": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H32N7O16P3S",
+          "id": "MAM01597c",
+          "inchi": "InChI=1S/C21H36N7O16P3S/c1-21(2,16(31)19(32)24-4-3-12(29)23-5-6-48)8-41-47(38,39)44-46(36,37)40-7-11-15(43-45(33,34)35)14(30)20(42-11)28-10-27-13-17(22)25-9-26-18(13)28/h9-11,14-16,20,30-31,48H,3-8H2,1-2H3,(H,23,29)(H,24,32)(H,36,37)(H,38,39)(H2,22,25,26)(H2,33,34,35)/p-4/t11-,14-,15-,16+,20-/m1/s1",
+          "matched_references": [
+            "C00010",
+            "coa",
+            "cpd00010"
+          ],
+          "name": "CoA",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H32N7O16P3S",
+          "id": "THG_mam01597m_c_5fc7e5a6da18",
+          "inchi": "InChI=1S/C21H36N7O16P3S/c1-21(2,16(31)19(32)24-4-3-12(29)23-5-6-48)8-41-47(38,39)44-46(36,37)40-7-11-15(43-45(33,34)35)14(30)20(42-11)28-10-27-13-17(22)25-9-26-18(13)28/h9-11,14-16,20,30-31,48H,3-8H2,1-2H3,(H,23,29)(H,24,32)(H,36,37)(H,38,39)(H2,22,25,26)(H2,33,34,35)/p-4/t11-,14-,15-,16+,20-/m1/s1",
+          "matched_references": [
+            "C00010",
+            "coa",
+            "cpd00010"
+          ],
+          "name": "CoA",
+          "shortlisted": true,
+          "source": "MAM01597m"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H32N7O16P3S",
+          "id": "THG_mam01597x_c_7ed8b957c7b8",
+          "inchi": "InChI=1S/C21H36N7O16P3S/c1-21(2,16(31)19(32)24-4-3-12(29)23-5-6-48)8-41-47(38,39)44-46(36,37)40-7-11-15(43-45(33,34)35)14(30)20(42-11)28-10-27-13-17(22)25-9-26-18(13)28/h9-11,14-16,20,30-31,48H,3-8H2,1-2H3,(H,23,29)(H,24,32)(H,36,37)(H,38,39)(H2,22,25,26)(H2,33,34,35)/p-4/t11-,14-,15-,16+,20-/m1/s1",
+          "matched_references": [
+            "C00010",
+            "coa",
+            "cpd00010"
+          ],
+          "name": "CoA",
+          "shortlisted": true,
+          "source": "MAM01597x"
+        }
+      ],
+      "MNXM121": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C9H11N2O15P3",
+          "id": "MAM03130c",
+          "inchi": "InChI=1S/C9H15N2O15P3/c12-5-1-2-11(9(15)10-5)8-7(14)6(13)4(24-8)3-23-28(19,20)26-29(21,22)25-27(16,17)18/h1-2,4,6-8,13-14H,3H2,(H,19,20)(H,21,22)(H,10,12,15)(H2,16,17,18)/p-4/t4-,6-,7-,8-/m1/s1",
+          "matched_references": [
+            "C00075",
+            "cpd00062",
+            "utp"
+          ],
+          "name": "UTP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM12233": [],
+      "MNXM12235": [],
+      "MNXM12236": [
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "C46H64O2",
+          "id": "MAM03774c",
+          "inchi": "InChI=1S/C46H64O2/c1-34(2)18-12-19-35(3)20-13-21-36(4)22-14-23-37(5)24-15-25-38(6)26-16-27-39(7)28-17-29-40(8)32-33-42-41(9)45(47)43-30-10-11-31-44(43)46(42)48/h10-11,18,20,22,24,26,28,30-32H,12-17,19,21,23,25,27,29,33H2,1-9H3/b35-20+,36-22+,37-24+,38-26+,39-28+,40-32+",
+          "matched_references": [
+            "MNXM12236",
+            "cpd11606",
+            "mqn7"
+          ],
+          "name": "Menaquinone-7",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM15": [
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H3N",
+          "id": "MAM02578c",
+          "inchi": "InChI=1S/H3N/h1H3",
+          "matched_references": [
+            "C00014",
+            "cpd00013",
+            "nh3"
+          ],
+          "name": "NH3",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H4N",
+          "id": "MAM02579c",
+          "inchi": "InChI=1S/H3N/h1H3/p+1",
+          "matched_references": [
+            "C01342",
+            "cpd00013",
+            "nh4"
+          ],
+          "name": "NH4+",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H3N",
+          "id": "THG_mam02578x_c_d5b42d815a2f",
+          "inchi": "InChI=1S/H3N/h1H3",
+          "matched_references": [
+            "C00014",
+            "cpd00013",
+            "nh3"
+          ],
+          "name": "NH3",
+          "shortlisted": true,
+          "source": "MAM02578x"
+        }
+      ],
+      "MNXM17": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C9H11N2O12P2",
+          "id": "MAM03106c",
+          "inchi": "InChI=1S/C9H14N2O12P2/c12-5-1-2-11(9(15)10-5)8-7(14)6(13)4(22-8)3-21-25(19,20)23-24(16,17)18/h1-2,4,6-8,13-14H,3H2,(H,19,20)(H,10,12,15)(H2,16,17,18)/p-3/t4-,6-,7-,8-/m1/s1",
+          "matched_references": [
+            "C00015",
+            "cpd00014",
+            "udp"
+          ],
+          "name": "UDP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM191": [],
+      "MNXM2": [
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "MAM02040c",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "HO",
+          "id": "MAM02147c",
+          "inchi": "InChI=1S/H2O/h1H2/p-1",
+          "matched_references": [
+            "C01328",
+            "cpd15275",
+            "oh1"
+          ],
+          "name": "hydroxide",
+          "shortlisted": false,
+          "source": null
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040l_c_6cc02955dfea",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040l"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040e_c_559df47e3cef",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040e"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040m_c_62b218acf673",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040m"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040x_c_0b111e9df51c",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040x"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040r_c_5b38c7a1ee9c",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040r"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040n_c_9521f6d37bf1",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040n"
+        }
+      ],
+      "MNXM20": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C5H4O5",
+          "id": "MAM01306c",
+          "inchi": "InChI=1S/C5H6O5/c6-3(5(9)10)1-2-4(7)8/h1-2H2,(H,7,8)(H,9,10)/p-2",
+          "matched_references": [
+            "C00026",
+            "akg",
+            "cpd00024"
+          ],
+          "name": "AKG",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM208": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C17H21N4O9P",
+          "id": "MAM20019c",
+          "inchi": "InChI=1S/C17H23N4O9P/c1-7-3-9-10(4-8(7)2)21(15-13(18-9)16(25)20-17(26)19-15)5-11(22)14(24)12(23)6-30-31(27,28)29/h3-4,11-12,14,18,22-24H,5-6H2,1-2H3,(H2,27,28,29)(H2,19,20,25,26)/p-2/t11-,12+,14-/m0/s1",
+          "matched_references": [
+            "C01847",
+            "cpd01270",
+            "fmnh2"
+          ],
+          "name": "FMNH2",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM21": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C23H34N7O17P3S",
+          "id": "MAM01261c",
+          "inchi": "InChI=1S/C23H38N7O17P3S/c1-12(31)51-7-6-25-14(32)4-5-26-21(35)18(34)23(2,3)9-44-50(41,42)47-49(39,40)43-8-13-17(46-48(36,37)38)16(33)22(45-13)30-11-29-15-19(24)27-10-28-20(15)30/h10-11,13,16-18,22,33-34H,4-9H2,1-3H3,(H,25,32)(H,26,35)(H,39,40)(H,41,42)(H2,24,27,28)(H2,36,37,38)/p-4/t13-,16-,17-,18+,22-/m1/s1",
+          "matched_references": [
+            "C00024",
+            "LMFA07050281",
+            "accoa",
+            "cpd00022"
+          ],
+          "name": "acetyl-CoA",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "C9H12N2O5",
+          "id": "MAM01673c",
+          "inchi": "InChI=1S/C9H12N2O5/c12-4-6-5(13)3-8(16-6)11-2-1-7(14)10-9(11)15/h1-2,5-6,8,12-13H,3-4H2,(H,10,14,15)/t5-,6+,8+/m0/s1",
+          "matched_references": [
+            "13712"
+          ],
+          "name": "deoxyuridine",
+          "shortlisted": false,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C23H34N7O17P3S",
+          "id": "THG_mam01261m_c_a6adacb9c4ac",
+          "inchi": "InChI=1S/C23H38N7O17P3S/c1-12(31)51-7-6-25-14(32)4-5-26-21(35)18(34)23(2,3)9-44-50(41,42)47-49(39,40)43-8-13-17(46-48(36,37)38)16(33)22(45-13)30-11-29-15-19(24)27-10-28-20(15)30/h10-11,13,16-18,22,33-34H,4-9H2,1-3H3,(H,25,32)(H,26,35)(H,39,40)(H,41,42)(H2,24,27,28)(H2,36,37,38)/p-4/t13-,16-,17-,18+,22-/m1/s1",
+          "matched_references": [
+            "C00024",
+            "LMFA07050281",
+            "accoa",
+            "cpd00022"
+          ],
+          "name": "acetyl-CoA",
+          "shortlisted": true,
+          "source": "MAM01261m"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C23H34N7O17P3S",
+          "id": "THG_mam01261x_c_9b385f3f57cd",
+          "inchi": "InChI=1S/C23H38N7O17P3S/c1-12(31)51-7-6-25-14(32)4-5-26-21(35)18(34)23(2,3)9-44-50(41,42)47-49(39,40)43-8-13-17(46-48(36,37)38)16(33)22(45-13)30-11-29-15-19(24)27-10-28-20(15)30/h10-11,13,16-18,22,33-34H,4-9H2,1-3H3,(H,25,32)(H,26,35)(H,39,40)(H,41,42)(H2,24,27,28)(H2,36,37,38)/p-4/t13-,16-,17-,18+,22-/m1/s1",
+          "matched_references": [
+            "C00024",
+            "LMFA07050281",
+            "accoa",
+            "cpd00022"
+          ],
+          "name": "acetyl-CoA",
+          "shortlisted": true,
+          "source": "MAM01261x"
+        }
+      ],
+      "MNXM2178": [],
+      "MNXM220": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C9H12N3O11P2",
+          "id": "MAM01424c",
+          "inchi": "InChI=1S/C9H15N3O11P2/c10-5-1-2-12(9(15)11-5)8-7(14)6(13)4(22-8)3-21-25(19,20)23-24(16,17)18/h1-2,4,6-8,13-14H,3H2,(H,19,20)(H2,10,11,15)(H2,16,17,18)/p-3/t4-,6-,7-,8-/m1/s1",
+          "matched_references": [
+            "C00112",
+            "cdp",
+            "cpd00096"
+          ],
+          "name": "CDP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM223": [],
+      "MNXM232": [],
+      "MNXM26": [
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C2H3O2",
+          "id": "MAM01252c",
+          "inchi": "InChI=1S/C2H4O2/c1-2(3)4/h1H3,(H,3,4)/p-1",
+          "matched_references": [
+            "C00033",
+            "LMFA01010002",
+            "MNXM26",
+            "ac",
+            "cpd00029"
+          ],
+          "name": "acetate",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM3": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O13P3",
+          "id": "MAM01371c",
+          "inchi": "InChI=1S/C10H16N5O13P3/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(26-10)1-25-30(21,22)28-31(23,24)27-29(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H,23,24)(H2,11,12,13)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00002",
+            "MNXM3",
+            "atp",
+            "cpd00002"
+          ],
+          "name": "ATP",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O13P3",
+          "id": "THG_mam01371x_c_fb7b70d44d05",
+          "inchi": "InChI=1S/C10H16N5O13P3/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(26-10)1-25-30(21,22)28-31(23,24)27-29(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H,23,24)(H2,11,12,13)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00002",
+            "MNXM3",
+            "atp",
+            "cpd00002"
+          ],
+          "name": "ATP",
+          "shortlisted": true,
+          "source": "MAM01371x"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O13P3",
+          "id": "THG_mam01371m_c_edeb9d022c24",
+          "inchi": "InChI=1S/C10H16N5O13P3/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(26-10)1-25-30(21,22)28-31(23,24)27-29(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H,23,24)(H2,11,12,13)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00002",
+            "MNXM3",
+            "atp",
+            "cpd00002"
+          ],
+          "name": "ATP",
+          "shortlisted": true,
+          "source": "MAM01371m"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O13P3",
+          "id": "THG_mam01371l_c_5539f3f7b899",
+          "inchi": "InChI=1S/C10H16N5O13P3/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(26-10)1-25-30(21,22)28-31(23,24)27-29(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H,23,24)(H2,11,12,13)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00002",
+            "MNXM3",
+            "atp",
+            "cpd00002"
+          ],
+          "name": "ATP",
+          "shortlisted": true,
+          "source": "MAM01371l"
+        }
+      ],
+      "MNXM30": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O11P2",
+          "id": "MAM01948c",
+          "inchi": "InChI=1S/C10H15N5O11P2/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(25-9)1-24-28(22,23)26-27(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H2,19,20,21)(H3,11,13,14,18)/p-3/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00035",
+            "cpd00031",
+            "gdp"
+          ],
+          "name": "GDP",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O11P2",
+          "id": "THG_mam01948e_c_e35e5d959271",
+          "inchi": "InChI=1S/C10H15N5O11P2/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(25-9)1-24-28(22,23)26-27(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H2,19,20,21)(H3,11,13,14,18)/p-3/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00035",
+            "cpd00031",
+            "gdp"
+          ],
+          "name": "GDP",
+          "shortlisted": true,
+          "source": "MAM01948e"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O11P2",
+          "id": "THG_mam01948m_c_45e11a5d3bc1",
+          "inchi": "InChI=1S/C10H15N5O11P2/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(25-9)1-24-28(22,23)26-27(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H2,19,20,21)(H3,11,13,14,18)/p-3/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00035",
+            "cpd00031",
+            "gdp"
+          ],
+          "name": "GDP",
+          "shortlisted": true,
+          "source": "MAM01948m"
+        }
+      ],
+      "MNXM33": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C27H31N9O15P2",
+          "id": "MAM01802c",
+          "inchi": "InChI=1S/C27H33N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H,34,42,43)/p-2/t14-,15+,16+,19-,20+,21+,26+/m0/s1",
+          "matched_references": [
+            "C00016",
+            "cpd00015",
+            "fad"
+          ],
+          "name": "FAD",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C27H31N9O15P2",
+          "id": "THG_mam01802x_c_4e9ed1edb8bd",
+          "inchi": "InChI=1S/C27H33N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H,34,42,43)/p-2/t14-,15+,16+,19-,20+,21+,26+/m0/s1",
+          "matched_references": [
+            "C00016",
+            "cpd00015",
+            "fad"
+          ],
+          "name": "FAD",
+          "shortlisted": true,
+          "source": "MAM01802x"
+        }
+      ],
+      "MNXM38": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C27H33N9O15P2",
+          "id": "MAM01803c",
+          "inchi": "InChI=1S/C27H35N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,32,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H2,33,34,42,43)/p-2/t14-,15+,16+,19-,20+,21+,26+/m0/s1",
+          "matched_references": [
+            "C01352",
+            "cpd00982",
+            "fadh2"
+          ],
+          "name": "FADH2",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C27H33N9O15P2",
+          "id": "THG_mam01803x_c_745e7fdd4b9a",
+          "inchi": "InChI=1S/C27H35N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,32,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H2,33,34,42,43)/p-2/t14-,15+,16+,19-,20+,21+,26+/m0/s1",
+          "matched_references": [
+            "C01352",
+            "cpd00982",
+            "fadh2"
+          ],
+          "name": "FADH2",
+          "shortlisted": true,
+          "source": "MAM01803x"
+        }
+      ],
+      "MNXM423": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H11N4O14P3",
+          "id": "MAM02193c",
+          "inchi": "InChI=1S/C10H15N4O14P3/c15-6-4(1-25-30(21,22)28-31(23,24)27-29(18,19)20)26-10(7(6)16)14-3-13-5-8(14)11-2-12-9(5)17/h2-4,6-7,10,15-16H,1H2,(H,21,22)(H,23,24)(H,11,12,17)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00081",
+            "cpd00068",
+            "itp"
+          ],
+          "name": "ITP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM495": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H11N4O11P2",
+          "id": "MAM02161c",
+          "inchi": "InChI=1S/C10H14N4O11P2/c15-6-4(1-23-27(21,22)25-26(18,19)20)24-10(7(6)16)14-3-13-5-8(14)11-2-12-9(5)17/h2-4,6-7,10,15-16H,1H2,(H,21,22)(H,11,12,17)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00104",
+            "cpd00090",
+            "idp"
+          ],
+          "name": "IDP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM5": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "MAM02554c",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "THG_mam02554m_c_98f75519be92",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": "MAM02554m"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "THG_mam02554x_c_ebb76d07b8cd",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": "MAM02554x"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "THG_mam02554r_c_755611d2aaf1",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": "MAM02554r"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "THG_mam02554n_c_363b27e98ce8",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": "MAM02554n"
+        }
+      ],
+      "MNXM509": [
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "C51H72O2",
+          "id": "MAM03775c",
+          "inchi": "InChI=1S/C51H72O2/c1-38(2)20-13-21-39(3)22-14-23-40(4)24-15-25-41(5)26-16-27-42(6)28-17-29-43(7)30-18-31-44(8)32-19-33-45(9)36-37-47-46(10)50(52)48-34-11-12-35-49(48)51(47)53/h11-12,20,22,24,26,28,30,32,34-36H,13-19,21,23,25,27,29,31,33,37H2,1-10H3/b39-22+,40-24+,41-26+,42-28+,43-30+,44-32+,45-36+",
+          "matched_references": [
+            "cpd15500",
+            "mqn8"
+          ],
+          "name": "Menaquinone-8",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM51": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O14P3",
+          "id": "MAM02034c",
+          "inchi": "InChI=1S/C10H16N5O14P3/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(27-9)1-26-31(22,23)29-32(24,25)28-30(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H,24,25)(H2,19,20,21)(H3,11,13,14,18)/p-4/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00044",
+            "cpd00038",
+            "gtp"
+          ],
+          "name": "GTP",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O14P3",
+          "id": "THG_mam02034e_c_a948fb899db6",
+          "inchi": "InChI=1S/C10H16N5O14P3/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(27-9)1-26-31(22,23)29-32(24,25)28-30(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H,24,25)(H2,19,20,21)(H3,11,13,14,18)/p-4/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00044",
+            "cpd00038",
+            "gtp"
+          ],
+          "name": "GTP",
+          "shortlisted": true,
+          "source": "MAM02034e"
+        }
+      ],
+      "MNXM558": [],
+      "MNXM6": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "MAM02555c",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "THG_mam02555m_c_4c705f75582f",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": "MAM02555m"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "THG_mam02555x_c_d4959049f492",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": "MAM02555x"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "THG_mam02555r_c_45422571efcc",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": "MAM02555r"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "THG_mam02555n_c_0a72e288e9a4",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": "MAM02555n"
+        }
+      ],
+      "MNXM63": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C9H12N3O14P3",
+          "id": "MAM01623c",
+          "inchi": "InChI=1S/C9H16N3O14P3/c10-5-1-2-12(9(15)11-5)8-7(14)6(13)4(24-8)3-23-28(19,20)26-29(21,22)25-27(16,17)18/h1-2,4,6-8,13-14H,3H2,(H,19,20)(H,21,22)(H2,10,11,15)(H2,16,17,18)/p-4/t4-,6-,7-,8-/m1/s1",
+          "matched_references": [
+            "C00063",
+            "cpd00052",
+            "ctp"
+          ],
+          "name": "CTP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM7": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O10P2",
+          "id": "MAM01285c",
+          "inchi": "InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00008",
+            "adp",
+            "cpd00008"
+          ],
+          "name": "ADP",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O10P2",
+          "id": "THG_mam01285x_c_a8e140c7d647",
+          "inchi": "InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00008",
+            "adp",
+            "cpd00008"
+          ],
+          "name": "ADP",
+          "shortlisted": true,
+          "source": "MAM01285x"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O10P2",
+          "id": "THG_mam01285m_c_b18d142f0f19",
+          "inchi": "InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00008",
+            "adp",
+            "cpd00008"
+          ],
+          "name": "ADP",
+          "shortlisted": true,
+          "source": "MAM01285m"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O10P2",
+          "id": "THG_mam01285l_c_bbe594c4901c",
+          "inchi": "InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00008",
+            "adp",
+            "cpd00008"
+          ],
+          "name": "ADP",
+          "shortlisted": true,
+          "source": "MAM01285l"
+        }
+      ],
+      "MNXM7517": [],
+      "MNXM8": [
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C21H26N7O14P2",
+          "id": "MAM02552c",
+          "inchi": "InChI=1S/C21H27N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1-4,7-8,10-11,13-16,20-21,29-32H,5-6H2,(H5-,22,23,24,25,33,34,35,36,37)/p-1/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00003",
+            "MNXM8",
+            "cpd00003",
+            "nad"
+          ],
+          "name": "NAD+",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C21H26N7O14P2",
+          "id": "THG_mam02552m_c_3f3a9c7bac41",
+          "inchi": "InChI=1S/C21H27N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1-4,7-8,10-11,13-16,20-21,29-32H,5-6H2,(H5-,22,23,24,25,33,34,35,36,37)/p-1/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00003",
+            "MNXM8",
+            "cpd00003",
+            "nad"
+          ],
+          "name": "NAD+",
+          "shortlisted": true,
+          "source": "MAM02552m"
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C21H26N7O14P2",
+          "id": "THG_mam02552r_c_5a7723e2355e",
+          "inchi": "InChI=1S/C21H27N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1-4,7-8,10-11,13-16,20-21,29-32H,5-6H2,(H5-,22,23,24,25,33,34,35,36,37)/p-1/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00003",
+            "MNXM8",
+            "cpd00003",
+            "nad"
+          ],
+          "name": "NAD+",
+          "shortlisted": true,
+          "source": "MAM02552r"
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C21H26N7O14P2",
+          "id": "THG_mam02552n_c_45a175571fa5",
+          "inchi": "InChI=1S/C21H27N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1-4,7-8,10-11,13-16,20-21,29-32H,5-6H2,(H5-,22,23,24,25,33,34,35,36,37)/p-1/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00003",
+            "MNXM8",
+            "cpd00003",
+            "nad"
+          ],
+          "name": "NAD+",
+          "shortlisted": true,
+          "source": "MAM02552n"
+        }
+      ],
+      "MNXM89557": [
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C5H8NO4",
+          "id": "MAM01974c",
+          "inchi": "InChI=1S/C5H9NO4/c6-3(5(9)10)1-2-4(7)8/h3H,1-2,6H2,(H,7,8)(H,9,10)/p-1/t3-/m0/s1",
+          "matched_references": [
+            "C00025",
+            "cpd00023",
+            "glu__L"
+          ],
+          "name": "glutamate",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C5H8NO4",
+          "id": "THG_mam01974l_c_f40dba450275",
+          "inchi": "InChI=1S/C5H9NO4/c6-3(5(9)10)1-2-4(7)8/h3H,1-2,6H2,(H,7,8)(H,9,10)/p-1/t3-/m0/s1",
+          "matched_references": [
+            "C00025",
+            "cpd00023",
+            "glu__L"
+          ],
+          "name": "glutamate",
+          "shortlisted": true,
+          "source": "MAM01974l"
+        }
+      ],
+      "MNXM9": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "HO4P",
+          "id": "MAM02751c",
+          "inchi": "InChI=1S/H3O4P/c1-5(2,3)4/h(H3,1,2,3,4)/p-2",
+          "matched_references": [
+            "C00009",
+            "MNXM9",
+            "cpd00009",
+            "pi"
+          ],
+          "name": "Pi",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "HO4P",
+          "id": "THG_mam02751l_c_485776d36e80",
+          "inchi": "InChI=1S/H3O4P/c1-5(2,3)4/h(H3,1,2,3,4)/p-2",
+          "matched_references": [
+            "C00009",
+            "MNXM9",
+            "cpd00009",
+            "pi"
+          ],
+          "name": "Pi",
+          "shortlisted": true,
+          "source": "MAM02751l"
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "HO4P",
+          "id": "THG_mam02751e_c_afef37c262b9",
+          "inchi": "InChI=1S/H3O4P/c1-5(2,3)4/h(H3,1,2,3,4)/p-2",
+          "matched_references": [
+            "C00009",
+            "MNXM9",
+            "cpd00009",
+            "pi"
+          ],
+          "name": "Pi",
+          "shortlisted": true,
+          "source": "MAM02751e"
+        }
+      ]
+    },
+    "cycles": {},
+    "missing_pools": {
+      "MNXM51": [
+        {
+          "missing_pool_partners": [
+            "MNXM51"
+          ],
+          "origin": "m"
+        }
+      ],
+      "MNXM89557": [
+        {
+          "missing_pool_partners": [
+            "MNXM20"
+          ],
+          "origin": "l"
+        }
+      ]
+    },
+    "not_found": {
+      "MNXM12233": [
+        "MNXM12233"
+      ],
+      "MNXM191": [
+        "MNXM191",
+        "MNXM232"
+      ],
+      "MNXM223": [
+        "MNXM223"
+      ],
+      "MNXM558": [
+        "MNXM558",
+        "MNXM2178"
+      ],
+      "MNXM7517": [
+        "MNXM7517",
+        "MNXM12235"
+      ]
+    },
+    "passed": true,
+    "requested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM121",
+      "MNXM423",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558",
+      "MNXM21",
+      "MNXM89557"
+    ],
+    "solver": "optlang.gurobi_interface",
+    "status": "evaluated",
+    "tested": [
+      "MAM01371c",
+      "THG_mam01371l_c_5539f3f7b899",
+      "THG_mam01371m_c_edeb9d022c24",
+      "THG_mam01371x_c_fb7b70d44d05",
+      "MAM01623c",
+      "MAM02034c",
+      "THG_mam02034e_c_a948fb899db6",
+      "MAM03130c",
+      "MAM02193c",
+      "MAM02555c",
+      "THG_mam02555m_c_4c705f75582f",
+      "THG_mam02555n_c_0a72e288e9a4",
+      "THG_mam02555r_c_45422571efcc",
+      "THG_mam02555x_c_d4959049f492",
+      "MAM02553c",
+      "THG_mam02553m_c_a60ec4b96ccb",
+      "THG_mam02553n_c_f4b715c7b16a",
+      "THG_mam02553r_c_93a5a3a6a739",
+      "MAM01803c",
+      "THG_mam01803x_c_745e7fdd4b9a",
+      "MAM20019c",
+      "MAM01261c",
+      "THG_mam01261m_c_a6adacb9c4ac",
+      "THG_mam01261x_c_9b385f3f57cd",
+      "MAM01974c"
+    ],
+    "tolerance": 1e-07
+  },
+  "xml": {
+    "ambiguous": {},
+    "assays": [
+      {
+        "energy_metabolite": "MAM01371c",
+        "equation": {
+          "MAM01285c": 1,
+          "MAM01371c": -1,
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02751c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM2": "MAM02040c",
+          "MNXM3": "MAM01371c",
+          "MNXM7": "MAM01285c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM3",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01371l_c_5539f3f7b899",
+        "equation": {
+          "THG_mam01285l_c_bbe594c4901c": 1,
+          "THG_mam01371l_c_5539f3f7b899": -1,
+          "THG_mam02039l_c_5c051eabd97a": 1,
+          "THG_mam02040l_c_6cc02955dfea": -1,
+          "THG_mam02751l_c_485776d36e80": 1
+        },
+        "maximum": 0.0,
+        "origin": "l",
+        "partners": {
+          "MNXM1": "THG_mam02039l_c_5c051eabd97a",
+          "MNXM2": "THG_mam02040l_c_6cc02955dfea",
+          "MNXM3": "THG_mam01371l_c_5539f3f7b899",
+          "MNXM7": "THG_mam01285l_c_bbe594c4901c",
+          "MNXM9": "THG_mam02751l_c_485776d36e80"
+        },
+        "status": "optimal",
+        "target": "MNXM3",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01371m_c_edeb9d022c24",
+        "equation": {
+          "MAM02751c": 1,
+          "THG_mam01285m_c_b18d142f0f19": 1,
+          "THG_mam01371m_c_edeb9d022c24": -1,
+          "THG_mam02039m_c_556e5a4fdda8": 1,
+          "THG_mam02040m_c_62b218acf673": -1
+        },
+        "maximum": 0.0,
+        "origin": "m",
+        "partners": {
+          "MNXM1": "THG_mam02039m_c_556e5a4fdda8",
+          "MNXM2": "THG_mam02040m_c_62b218acf673",
+          "MNXM3": "THG_mam01371m_c_edeb9d022c24",
+          "MNXM7": "THG_mam01285m_c_b18d142f0f19",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM3",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01371x_c_fb7b70d44d05",
+        "equation": {
+          "MAM02751c": 1,
+          "THG_mam01285x_c_a8e140c7d647": 1,
+          "THG_mam01371x_c_fb7b70d44d05": -1,
+          "THG_mam02039x_c_3eee87b3267a": 1,
+          "THG_mam02040x_c_0b111e9df51c": -1
+        },
+        "maximum": 0.0,
+        "origin": "x",
+        "partners": {
+          "MNXM1": "THG_mam02039x_c_3eee87b3267a",
+          "MNXM2": "THG_mam02040x_c_0b111e9df51c",
+          "MNXM3": "THG_mam01371x_c_fb7b70d44d05",
+          "MNXM7": "THG_mam01285x_c_a8e140c7d647",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM3",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM01623c",
+        "equation": {
+          "MAM01424c": 1,
+          "MAM01623c": -1,
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02751c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM2": "MAM02040c",
+          "MNXM220": "MAM01424c",
+          "MNXM63": "MAM01623c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM63",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM02034c",
+        "equation": {
+          "MAM01948c": 1,
+          "MAM02034c": -1,
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02751c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM2": "MAM02040c",
+          "MNXM30": "MAM01948c",
+          "MNXM51": "MAM02034c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM51",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02034e_c_a948fb899db6",
+        "equation": {
+          "THG_mam01948e_c_e35e5d959271": 1,
+          "THG_mam02034e_c_a948fb899db6": -1,
+          "THG_mam02039e_c_784382e8178a": 1,
+          "THG_mam02040e_c_559df47e3cef": -1,
+          "THG_mam02751e_c_afef37c262b9": 1
+        },
+        "maximum": 0.0,
+        "origin": "e",
+        "partners": {
+          "MNXM1": "THG_mam02039e_c_784382e8178a",
+          "MNXM2": "THG_mam02040e_c_559df47e3cef",
+          "MNXM30": "THG_mam01948e_c_e35e5d959271",
+          "MNXM51": "THG_mam02034e_c_a948fb899db6",
+          "MNXM9": "THG_mam02751e_c_afef37c262b9"
+        },
+        "status": "optimal",
+        "target": "MNXM51",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM03130c",
+        "equation": {
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02751c": 1,
+          "MAM03106c": 1,
+          "MAM03130c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM121": "MAM03130c",
+          "MNXM17": "MAM03106c",
+          "MNXM2": "MAM02040c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM121",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM02193c",
+        "equation": {
+          "MAM02039c": 1,
+          "MAM02040c": -1,
+          "MAM02161c": 1,
+          "MAM02193c": -1,
+          "MAM02751c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM2": "MAM02040c",
+          "MNXM423": "MAM02193c",
+          "MNXM495": "MAM02161c",
+          "MNXM9": "MAM02751c"
+        },
+        "status": "optimal",
+        "target": "MNXM423",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM02555c",
+        "equation": {
+          "MAM02039c": 1,
+          "MAM02554c": 1,
+          "MAM02555c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM5": "MAM02554c",
+          "MNXM6": "MAM02555c"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02555m_c_4c705f75582f",
+        "equation": {
+          "THG_mam02039m_c_556e5a4fdda8": 1,
+          "THG_mam02554m_c_98f75519be92": 1,
+          "THG_mam02555m_c_4c705f75582f": -1
+        },
+        "maximum": 0.0,
+        "origin": "m",
+        "partners": {
+          "MNXM1": "THG_mam02039m_c_556e5a4fdda8",
+          "MNXM5": "THG_mam02554m_c_98f75519be92",
+          "MNXM6": "THG_mam02555m_c_4c705f75582f"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02555n_c_0a72e288e9a4",
+        "equation": {
+          "THG_mam02039n_c_d6eef64127c4": 1,
+          "THG_mam02554n_c_363b27e98ce8": 1,
+          "THG_mam02555n_c_0a72e288e9a4": -1
+        },
+        "maximum": 0.0,
+        "origin": "n",
+        "partners": {
+          "MNXM1": "THG_mam02039n_c_d6eef64127c4",
+          "MNXM5": "THG_mam02554n_c_363b27e98ce8",
+          "MNXM6": "THG_mam02555n_c_0a72e288e9a4"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02555r_c_45422571efcc",
+        "equation": {
+          "THG_mam02039r_c_2a12b63a0725": 1,
+          "THG_mam02554r_c_755611d2aaf1": 1,
+          "THG_mam02555r_c_45422571efcc": -1
+        },
+        "maximum": 0.0,
+        "origin": "r",
+        "partners": {
+          "MNXM1": "THG_mam02039r_c_2a12b63a0725",
+          "MNXM5": "THG_mam02554r_c_755611d2aaf1",
+          "MNXM6": "THG_mam02555r_c_45422571efcc"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02555x_c_d4959049f492",
+        "equation": {
+          "THG_mam02039x_c_3eee87b3267a": 1,
+          "THG_mam02554x_c_ebb76d07b8cd": 1,
+          "THG_mam02555x_c_d4959049f492": -1
+        },
+        "maximum": 0.0,
+        "origin": "x",
+        "partners": {
+          "MNXM1": "THG_mam02039x_c_3eee87b3267a",
+          "MNXM5": "THG_mam02554x_c_ebb76d07b8cd",
+          "MNXM6": "THG_mam02555x_c_d4959049f492"
+        },
+        "status": "optimal",
+        "target": "MNXM6",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM02553c",
+        "equation": {
+          "MAM02039c": 1,
+          "MAM02552c": 1,
+          "MAM02553c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM10": "MAM02553c",
+          "MNXM8": "MAM02552c"
+        },
+        "status": "optimal",
+        "target": "MNXM10",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02553m_c_a60ec4b96ccb",
+        "equation": {
+          "THG_mam02039m_c_556e5a4fdda8": 1,
+          "THG_mam02552m_c_3f3a9c7bac41": 1,
+          "THG_mam02553m_c_a60ec4b96ccb": -1
+        },
+        "maximum": 0.0,
+        "origin": "m",
+        "partners": {
+          "MNXM1": "THG_mam02039m_c_556e5a4fdda8",
+          "MNXM10": "THG_mam02553m_c_a60ec4b96ccb",
+          "MNXM8": "THG_mam02552m_c_3f3a9c7bac41"
+        },
+        "status": "optimal",
+        "target": "MNXM10",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02553n_c_f4b715c7b16a",
+        "equation": {
+          "THG_mam02039n_c_d6eef64127c4": 1,
+          "THG_mam02552n_c_45a175571fa5": 1,
+          "THG_mam02553n_c_f4b715c7b16a": -1
+        },
+        "maximum": 0.0,
+        "origin": "n",
+        "partners": {
+          "MNXM1": "THG_mam02039n_c_d6eef64127c4",
+          "MNXM10": "THG_mam02553n_c_f4b715c7b16a",
+          "MNXM8": "THG_mam02552n_c_45a175571fa5"
+        },
+        "status": "optimal",
+        "target": "MNXM10",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam02553r_c_93a5a3a6a739",
+        "equation": {
+          "THG_mam02039r_c_2a12b63a0725": 1,
+          "THG_mam02552r_c_5a7723e2355e": 1,
+          "THG_mam02553r_c_93a5a3a6a739": -1
+        },
+        "maximum": 0.0,
+        "origin": "r",
+        "partners": {
+          "MNXM1": "THG_mam02039r_c_2a12b63a0725",
+          "MNXM10": "THG_mam02553r_c_93a5a3a6a739",
+          "MNXM8": "THG_mam02552r_c_5a7723e2355e"
+        },
+        "status": "optimal",
+        "target": "MNXM10",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM01803c",
+        "equation": {
+          "MAM01802c": 1,
+          "MAM01803c": -1,
+          "MAM02039c": 2
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM33": "MAM01802c",
+          "MNXM38": "MAM01803c"
+        },
+        "status": "optimal",
+        "target": "MNXM38",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01803x_c_745e7fdd4b9a",
+        "equation": {
+          "THG_mam01802x_c_4e9ed1edb8bd": 1,
+          "THG_mam01803x_c_745e7fdd4b9a": -1,
+          "THG_mam02039x_c_3eee87b3267a": 2
+        },
+        "maximum": 0.0,
+        "origin": "x",
+        "partners": {
+          "MNXM1": "THG_mam02039x_c_3eee87b3267a",
+          "MNXM33": "THG_mam01802x_c_4e9ed1edb8bd",
+          "MNXM38": "THG_mam01803x_c_745e7fdd4b9a"
+        },
+        "status": "optimal",
+        "target": "MNXM38",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM20019c",
+        "equation": {
+          "MAM01828c": 1,
+          "MAM02039c": 2,
+          "MAM20019c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM119": "MAM01828c",
+          "MNXM208": "MAM20019c"
+        },
+        "status": "optimal",
+        "target": "MNXM208",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM01261c",
+        "equation": {
+          "MAM01252c": 1,
+          "MAM01261c": -1,
+          "MAM01597c": 1,
+          "MAM02039c": 1,
+          "MAM02040c": -1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM12": "MAM01597c",
+          "MNXM2": "MAM02040c",
+          "MNXM21": "MAM01261c",
+          "MNXM26": "MAM01252c"
+        },
+        "status": "optimal",
+        "target": "MNXM21",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01261m_c_a6adacb9c4ac",
+        "equation": {
+          "MAM01252c": 1,
+          "THG_mam01261m_c_a6adacb9c4ac": -1,
+          "THG_mam01597m_c_5fc7e5a6da18": 1,
+          "THG_mam02039m_c_556e5a4fdda8": 1,
+          "THG_mam02040m_c_62b218acf673": -1
+        },
+        "maximum": 0.0,
+        "origin": "m",
+        "partners": {
+          "MNXM1": "THG_mam02039m_c_556e5a4fdda8",
+          "MNXM12": "THG_mam01597m_c_5fc7e5a6da18",
+          "MNXM2": "THG_mam02040m_c_62b218acf673",
+          "MNXM21": "THG_mam01261m_c_a6adacb9c4ac",
+          "MNXM26": "MAM01252c"
+        },
+        "status": "optimal",
+        "target": "MNXM21",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "THG_mam01261x_c_9b385f3f57cd",
+        "equation": {
+          "MAM01252c": 1,
+          "THG_mam01261x_c_9b385f3f57cd": -1,
+          "THG_mam01597x_c_7ed8b957c7b8": 1,
+          "THG_mam02039x_c_3eee87b3267a": 1,
+          "THG_mam02040x_c_0b111e9df51c": -1
+        },
+        "maximum": 0.0,
+        "origin": "x",
+        "partners": {
+          "MNXM1": "THG_mam02039x_c_3eee87b3267a",
+          "MNXM12": "THG_mam01597x_c_7ed8b957c7b8",
+          "MNXM2": "THG_mam02040x_c_0b111e9df51c",
+          "MNXM21": "THG_mam01261x_c_9b385f3f57cd",
+          "MNXM26": "MAM01252c"
+        },
+        "status": "optimal",
+        "target": "MNXM21",
+        "witness": {}
+      },
+      {
+        "energy_metabolite": "MAM01974c",
+        "equation": {
+          "MAM01306c": 1,
+          "MAM01974c": -1,
+          "MAM02039c": 2,
+          "MAM02040c": -1,
+          "MAM02579c": 1
+        },
+        "maximum": 0.0,
+        "origin": "c",
+        "partners": {
+          "MNXM1": "MAM02039c",
+          "MNXM15": "MAM02579c",
+          "MNXM2": "MAM02040c",
+          "MNXM20": "MAM01306c",
+          "MNXM89557": "MAM01974c"
+        },
+        "status": "optimal",
+        "target": "MNXM89557",
+        "witness": {}
+      }
+    ],
+    "candidates": {
+      "MNXM1": [
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "MAM02039c",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039m_c_556e5a4fdda8",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039m"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039x_c_3eee87b3267a",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039x"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039r_c_2a12b63a0725",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039r"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039e_c_784382e8178a",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039e"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039n_c_d6eef64127c4",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039n"
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H",
+          "id": "THG_mam02039l_c_5c051eabd97a",
+          "inchi": "InChI=1S/p+1/i/hH",
+          "matched_references": [
+            "C00080",
+            "MNXM1",
+            "cpd00067",
+            "h"
+          ],
+          "name": "H+",
+          "shortlisted": true,
+          "source": "MAM02039l"
+        }
+      ],
+      "MNXM10": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C21H27N7O14P2",
+          "id": "MAM02553c",
+          "inchi": "InChI=1S/C21H29N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1,3-4,7-8,10-11,13-16,20-21,29-32H,2,5-6H2,(H2,23,33)(H,34,35)(H,36,37)(H2,22,24,25)/p-2/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00004",
+            "MNXM10",
+            "cpd00004",
+            "nadh"
+          ],
+          "name": "NADH",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C21H27N7O14P2",
+          "id": "THG_mam02553m_c_a60ec4b96ccb",
+          "inchi": "InChI=1S/C21H29N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1,3-4,7-8,10-11,13-16,20-21,29-32H,2,5-6H2,(H2,23,33)(H,34,35)(H,36,37)(H2,22,24,25)/p-2/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00004",
+            "MNXM10",
+            "cpd00004",
+            "nadh"
+          ],
+          "name": "NADH",
+          "shortlisted": true,
+          "source": "MAM02553m"
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C21H27N7O14P2",
+          "id": "THG_mam02553r_c_93a5a3a6a739",
+          "inchi": "InChI=1S/C21H29N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1,3-4,7-8,10-11,13-16,20-21,29-32H,2,5-6H2,(H2,23,33)(H,34,35)(H,36,37)(H2,22,24,25)/p-2/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00004",
+            "MNXM10",
+            "cpd00004",
+            "nadh"
+          ],
+          "name": "NADH",
+          "shortlisted": true,
+          "source": "MAM02553r"
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C21H27N7O14P2",
+          "id": "THG_mam02553n_c_f4b715c7b16a",
+          "inchi": "InChI=1S/C21H29N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1,3-4,7-8,10-11,13-16,20-21,29-32H,2,5-6H2,(H2,23,33)(H,34,35)(H,36,37)(H2,22,24,25)/p-2/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00004",
+            "MNXM10",
+            "cpd00004",
+            "nadh"
+          ],
+          "name": "NADH",
+          "shortlisted": true,
+          "source": "MAM02553n"
+        }
+      ],
+      "MNXM119": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C17H19N4O9P",
+          "id": "MAM01828c",
+          "inchi": "InChI=1S/C17H21N4O9P/c1-7-3-9-10(4-8(7)2)21(15-13(18-9)16(25)20-17(26)19-15)5-11(22)14(24)12(23)6-30-31(27,28)29/h3-4,11-12,14,22-24H,5-6H2,1-2H3,(H,20,25,26)(H2,27,28,29)/p-2/t11-,12+,14-/m0/s1",
+          "matched_references": [
+            "C00061",
+            "MNXM119",
+            "cpd00050",
+            "fmn"
+          ],
+          "name": "FMN",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM12": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H32N7O16P3S",
+          "id": "MAM01597c",
+          "inchi": "InChI=1S/C21H36N7O16P3S/c1-21(2,16(31)19(32)24-4-3-12(29)23-5-6-48)8-41-47(38,39)44-46(36,37)40-7-11-15(43-45(33,34)35)14(30)20(42-11)28-10-27-13-17(22)25-9-26-18(13)28/h9-11,14-16,20,30-31,48H,3-8H2,1-2H3,(H,23,29)(H,24,32)(H,36,37)(H,38,39)(H2,22,25,26)(H2,33,34,35)/p-4/t11-,14-,15-,16+,20-/m1/s1",
+          "matched_references": [
+            "C00010",
+            "coa",
+            "cpd00010"
+          ],
+          "name": "CoA",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H32N7O16P3S",
+          "id": "THG_mam01597m_c_5fc7e5a6da18",
+          "inchi": "InChI=1S/C21H36N7O16P3S/c1-21(2,16(31)19(32)24-4-3-12(29)23-5-6-48)8-41-47(38,39)44-46(36,37)40-7-11-15(43-45(33,34)35)14(30)20(42-11)28-10-27-13-17(22)25-9-26-18(13)28/h9-11,14-16,20,30-31,48H,3-8H2,1-2H3,(H,23,29)(H,24,32)(H,36,37)(H,38,39)(H2,22,25,26)(H2,33,34,35)/p-4/t11-,14-,15-,16+,20-/m1/s1",
+          "matched_references": [
+            "C00010",
+            "coa",
+            "cpd00010"
+          ],
+          "name": "CoA",
+          "shortlisted": true,
+          "source": "MAM01597m"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H32N7O16P3S",
+          "id": "THG_mam01597x_c_7ed8b957c7b8",
+          "inchi": "InChI=1S/C21H36N7O16P3S/c1-21(2,16(31)19(32)24-4-3-12(29)23-5-6-48)8-41-47(38,39)44-46(36,37)40-7-11-15(43-45(33,34)35)14(30)20(42-11)28-10-27-13-17(22)25-9-26-18(13)28/h9-11,14-16,20,30-31,48H,3-8H2,1-2H3,(H,23,29)(H,24,32)(H,36,37)(H,38,39)(H2,22,25,26)(H2,33,34,35)/p-4/t11-,14-,15-,16+,20-/m1/s1",
+          "matched_references": [
+            "C00010",
+            "coa",
+            "cpd00010"
+          ],
+          "name": "CoA",
+          "shortlisted": true,
+          "source": "MAM01597x"
+        }
+      ],
+      "MNXM121": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C9H11N2O15P3",
+          "id": "MAM03130c",
+          "inchi": "InChI=1S/C9H15N2O15P3/c12-5-1-2-11(9(15)10-5)8-7(14)6(13)4(24-8)3-23-28(19,20)26-29(21,22)25-27(16,17)18/h1-2,4,6-8,13-14H,3H2,(H,19,20)(H,21,22)(H,10,12,15)(H2,16,17,18)/p-4/t4-,6-,7-,8-/m1/s1",
+          "matched_references": [
+            "C00075",
+            "cpd00062",
+            "utp"
+          ],
+          "name": "UTP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM12233": [],
+      "MNXM12235": [],
+      "MNXM12236": [
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "C46H64O2",
+          "id": "MAM03774c",
+          "inchi": "InChI=1S/C46H64O2/c1-34(2)18-12-19-35(3)20-13-21-36(4)22-14-23-37(5)24-15-25-38(6)26-16-27-39(7)28-17-29-40(8)32-33-42-41(9)45(47)43-30-10-11-31-44(43)46(42)48/h10-11,18,20,22,24,26,28,30-32H,12-17,19,21,23,25,27,29,33H2,1-9H3/b35-20+,36-22+,37-24+,38-26+,39-28+,40-32+",
+          "matched_references": [
+            "MNXM12236",
+            "cpd11606",
+            "mqn7"
+          ],
+          "name": "Menaquinone-7",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM15": [
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H3N",
+          "id": "MAM02578c",
+          "inchi": "InChI=1S/H3N/h1H3",
+          "matched_references": [
+            "C00014",
+            "cpd00013",
+            "nh3"
+          ],
+          "name": "NH3",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": 1,
+          "compartment": "c",
+          "formula": "H4N",
+          "id": "MAM02579c",
+          "inchi": "InChI=1S/H3N/h1H3/p+1",
+          "matched_references": [
+            "C01342",
+            "cpd00013",
+            "nh4"
+          ],
+          "name": "NH4+",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H3N",
+          "id": "THG_mam02578x_c_d5b42d815a2f",
+          "inchi": "InChI=1S/H3N/h1H3",
+          "matched_references": [
+            "C00014",
+            "cpd00013",
+            "nh3"
+          ],
+          "name": "NH3",
+          "shortlisted": true,
+          "source": "MAM02578x"
+        }
+      ],
+      "MNXM17": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C9H11N2O12P2",
+          "id": "MAM03106c",
+          "inchi": "InChI=1S/C9H14N2O12P2/c12-5-1-2-11(9(15)10-5)8-7(14)6(13)4(22-8)3-21-25(19,20)23-24(16,17)18/h1-2,4,6-8,13-14H,3H2,(H,19,20)(H,10,12,15)(H2,16,17,18)/p-3/t4-,6-,7-,8-/m1/s1",
+          "matched_references": [
+            "C00015",
+            "cpd00014",
+            "udp"
+          ],
+          "name": "UDP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM191": [],
+      "MNXM2": [
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "MAM02040c",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "HO",
+          "id": "MAM02147c",
+          "inchi": "InChI=1S/H2O/h1H2/p-1",
+          "matched_references": [
+            "C01328",
+            "cpd15275",
+            "oh1"
+          ],
+          "name": "hydroxide",
+          "shortlisted": false,
+          "source": null
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040l_c_6cc02955dfea",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040l"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040e_c_559df47e3cef",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040e"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040m_c_62b218acf673",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040m"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040x_c_0b111e9df51c",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040x"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040r_c_5b38c7a1ee9c",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040r"
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "H2O",
+          "id": "THG_mam02040n_c_9521f6d37bf1",
+          "inchi": "InChI=1S/H2O/h1H2",
+          "matched_references": [
+            "C00001",
+            "WATER",
+            "cpd00001",
+            "h2o"
+          ],
+          "name": "H2O",
+          "shortlisted": true,
+          "source": "MAM02040n"
+        }
+      ],
+      "MNXM20": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C5H4O5",
+          "id": "MAM01306c",
+          "inchi": "InChI=1S/C5H6O5/c6-3(5(9)10)1-2-4(7)8/h1-2H2,(H,7,8)(H,9,10)/p-2",
+          "matched_references": [
+            "C00026",
+            "akg",
+            "cpd00024"
+          ],
+          "name": "AKG",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM208": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C17H21N4O9P",
+          "id": "MAM20019c",
+          "inchi": "InChI=1S/C17H23N4O9P/c1-7-3-9-10(4-8(7)2)21(15-13(18-9)16(25)20-17(26)19-15)5-11(22)14(24)12(23)6-30-31(27,28)29/h3-4,11-12,14,18,22-24H,5-6H2,1-2H3,(H2,27,28,29)(H2,19,20,25,26)/p-2/t11-,12+,14-/m0/s1",
+          "matched_references": [
+            "C01847",
+            "cpd01270",
+            "fmnh2"
+          ],
+          "name": "FMNH2",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM21": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C23H34N7O17P3S",
+          "id": "MAM01261c",
+          "inchi": "InChI=1S/C23H38N7O17P3S/c1-12(31)51-7-6-25-14(32)4-5-26-21(35)18(34)23(2,3)9-44-50(41,42)47-49(39,40)43-8-13-17(46-48(36,37)38)16(33)22(45-13)30-11-29-15-19(24)27-10-28-20(15)30/h10-11,13,16-18,22,33-34H,4-9H2,1-3H3,(H,25,32)(H,26,35)(H,39,40)(H,41,42)(H2,24,27,28)(H2,36,37,38)/p-4/t13-,16-,17-,18+,22-/m1/s1",
+          "matched_references": [
+            "C00024",
+            "LMFA07050281",
+            "accoa",
+            "cpd00022"
+          ],
+          "name": "acetyl-CoA",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "C9H12N2O5",
+          "id": "MAM01673c",
+          "inchi": "InChI=1S/C9H12N2O5/c12-4-6-5(13)3-8(16-6)11-2-1-7(14)10-9(11)15/h1-2,5-6,8,12-13H,3-4H2,(H,10,14,15)/t5-,6+,8+/m0/s1",
+          "matched_references": [
+            "13712"
+          ],
+          "name": "deoxyuridine",
+          "shortlisted": false,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C23H34N7O17P3S",
+          "id": "THG_mam01261m_c_a6adacb9c4ac",
+          "inchi": "InChI=1S/C23H38N7O17P3S/c1-12(31)51-7-6-25-14(32)4-5-26-21(35)18(34)23(2,3)9-44-50(41,42)47-49(39,40)43-8-13-17(46-48(36,37)38)16(33)22(45-13)30-11-29-15-19(24)27-10-28-20(15)30/h10-11,13,16-18,22,33-34H,4-9H2,1-3H3,(H,25,32)(H,26,35)(H,39,40)(H,41,42)(H2,24,27,28)(H2,36,37,38)/p-4/t13-,16-,17-,18+,22-/m1/s1",
+          "matched_references": [
+            "C00024",
+            "LMFA07050281",
+            "accoa",
+            "cpd00022"
+          ],
+          "name": "acetyl-CoA",
+          "shortlisted": true,
+          "source": "MAM01261m"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C23H34N7O17P3S",
+          "id": "THG_mam01261x_c_9b385f3f57cd",
+          "inchi": "InChI=1S/C23H38N7O17P3S/c1-12(31)51-7-6-25-14(32)4-5-26-21(35)18(34)23(2,3)9-44-50(41,42)47-49(39,40)43-8-13-17(46-48(36,37)38)16(33)22(45-13)30-11-29-15-19(24)27-10-28-20(15)30/h10-11,13,16-18,22,33-34H,4-9H2,1-3H3,(H,25,32)(H,26,35)(H,39,40)(H,41,42)(H2,24,27,28)(H2,36,37,38)/p-4/t13-,16-,17-,18+,22-/m1/s1",
+          "matched_references": [
+            "C00024",
+            "LMFA07050281",
+            "accoa",
+            "cpd00022"
+          ],
+          "name": "acetyl-CoA",
+          "shortlisted": true,
+          "source": "MAM01261x"
+        }
+      ],
+      "MNXM2178": [],
+      "MNXM220": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C9H12N3O11P2",
+          "id": "MAM01424c",
+          "inchi": "InChI=1S/C9H15N3O11P2/c10-5-1-2-12(9(15)11-5)8-7(14)6(13)4(22-8)3-21-25(19,20)23-24(16,17)18/h1-2,4,6-8,13-14H,3H2,(H,19,20)(H2,10,11,15)(H2,16,17,18)/p-3/t4-,6-,7-,8-/m1/s1",
+          "matched_references": [
+            "C00112",
+            "cdp",
+            "cpd00096"
+          ],
+          "name": "CDP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM223": [],
+      "MNXM232": [],
+      "MNXM26": [
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C2H3O2",
+          "id": "MAM01252c",
+          "inchi": "InChI=1S/C2H4O2/c1-2(3)4/h1H3,(H,3,4)/p-1",
+          "matched_references": [
+            "C00033",
+            "LMFA01010002",
+            "MNXM26",
+            "ac",
+            "cpd00029"
+          ],
+          "name": "acetate",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM3": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O13P3",
+          "id": "MAM01371c",
+          "inchi": "InChI=1S/C10H16N5O13P3/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(26-10)1-25-30(21,22)28-31(23,24)27-29(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H,23,24)(H2,11,12,13)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00002",
+            "MNXM3",
+            "atp",
+            "cpd00002"
+          ],
+          "name": "ATP",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O13P3",
+          "id": "THG_mam01371x_c_fb7b70d44d05",
+          "inchi": "InChI=1S/C10H16N5O13P3/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(26-10)1-25-30(21,22)28-31(23,24)27-29(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H,23,24)(H2,11,12,13)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00002",
+            "MNXM3",
+            "atp",
+            "cpd00002"
+          ],
+          "name": "ATP",
+          "shortlisted": true,
+          "source": "MAM01371x"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O13P3",
+          "id": "THG_mam01371m_c_edeb9d022c24",
+          "inchi": "InChI=1S/C10H16N5O13P3/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(26-10)1-25-30(21,22)28-31(23,24)27-29(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H,23,24)(H2,11,12,13)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00002",
+            "MNXM3",
+            "atp",
+            "cpd00002"
+          ],
+          "name": "ATP",
+          "shortlisted": true,
+          "source": "MAM01371m"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O13P3",
+          "id": "THG_mam01371l_c_5539f3f7b899",
+          "inchi": "InChI=1S/C10H16N5O13P3/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(26-10)1-25-30(21,22)28-31(23,24)27-29(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H,23,24)(H2,11,12,13)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00002",
+            "MNXM3",
+            "atp",
+            "cpd00002"
+          ],
+          "name": "ATP",
+          "shortlisted": true,
+          "source": "MAM01371l"
+        }
+      ],
+      "MNXM30": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O11P2",
+          "id": "MAM01948c",
+          "inchi": "InChI=1S/C10H15N5O11P2/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(25-9)1-24-28(22,23)26-27(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H2,19,20,21)(H3,11,13,14,18)/p-3/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00035",
+            "cpd00031",
+            "gdp"
+          ],
+          "name": "GDP",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O11P2",
+          "id": "THG_mam01948e_c_e35e5d959271",
+          "inchi": "InChI=1S/C10H15N5O11P2/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(25-9)1-24-28(22,23)26-27(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H2,19,20,21)(H3,11,13,14,18)/p-3/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00035",
+            "cpd00031",
+            "gdp"
+          ],
+          "name": "GDP",
+          "shortlisted": true,
+          "source": "MAM01948e"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O11P2",
+          "id": "THG_mam01948m_c_45e11a5d3bc1",
+          "inchi": "InChI=1S/C10H15N5O11P2/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(25-9)1-24-28(22,23)26-27(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H2,19,20,21)(H3,11,13,14,18)/p-3/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00035",
+            "cpd00031",
+            "gdp"
+          ],
+          "name": "GDP",
+          "shortlisted": true,
+          "source": "MAM01948m"
+        }
+      ],
+      "MNXM33": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C27H31N9O15P2",
+          "id": "MAM01802c",
+          "inchi": "InChI=1S/C27H33N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H,34,42,43)/p-2/t14-,15+,16+,19-,20+,21+,26+/m0/s1",
+          "matched_references": [
+            "C00016",
+            "cpd00015",
+            "fad"
+          ],
+          "name": "FAD",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C27H31N9O15P2",
+          "id": "THG_mam01802x_c_4e9ed1edb8bd",
+          "inchi": "InChI=1S/C27H33N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H,34,42,43)/p-2/t14-,15+,16+,19-,20+,21+,26+/m0/s1",
+          "matched_references": [
+            "C00016",
+            "cpd00015",
+            "fad"
+          ],
+          "name": "FAD",
+          "shortlisted": true,
+          "source": "MAM01802x"
+        }
+      ],
+      "MNXM38": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C27H33N9O15P2",
+          "id": "MAM01803c",
+          "inchi": "InChI=1S/C27H35N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,32,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H2,33,34,42,43)/p-2/t14-,15+,16+,19-,20+,21+,26+/m0/s1",
+          "matched_references": [
+            "C01352",
+            "cpd00982",
+            "fadh2"
+          ],
+          "name": "FADH2",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "C27H33N9O15P2",
+          "id": "THG_mam01803x_c_745e7fdd4b9a",
+          "inchi": "InChI=1S/C27H35N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,32,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H2,33,34,42,43)/p-2/t14-,15+,16+,19-,20+,21+,26+/m0/s1",
+          "matched_references": [
+            "C01352",
+            "cpd00982",
+            "fadh2"
+          ],
+          "name": "FADH2",
+          "shortlisted": true,
+          "source": "MAM01803x"
+        }
+      ],
+      "MNXM423": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H11N4O14P3",
+          "id": "MAM02193c",
+          "inchi": "InChI=1S/C10H15N4O14P3/c15-6-4(1-25-30(21,22)28-31(23,24)27-29(18,19)20)26-10(7(6)16)14-3-13-5-8(14)11-2-12-9(5)17/h2-4,6-7,10,15-16H,1H2,(H,21,22)(H,23,24)(H,11,12,17)(H2,18,19,20)/p-4/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00081",
+            "cpd00068",
+            "itp"
+          ],
+          "name": "ITP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM495": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H11N4O11P2",
+          "id": "MAM02161c",
+          "inchi": "InChI=1S/C10H14N4O11P2/c15-6-4(1-23-27(21,22)25-26(18,19)20)24-10(7(6)16)14-3-13-5-8(14)11-2-12-9(5)17/h2-4,6-7,10,15-16H,1H2,(H,21,22)(H,11,12,17)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00104",
+            "cpd00090",
+            "idp"
+          ],
+          "name": "IDP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM5": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "MAM02554c",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "THG_mam02554m_c_98f75519be92",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": "MAM02554m"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "THG_mam02554x_c_ebb76d07b8cd",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": "MAM02554x"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "THG_mam02554r_c_755611d2aaf1",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": "MAM02554r"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C21H25N7O17P3",
+          "id": "THG_mam02554n_c_363b27e98ce8",
+          "inchi": "InChI=1S/C21H28N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1-4,7-8,10-11,13-16,20-21,29-31H,5-6H2,(H7-,22,23,24,25,32,33,34,35,36,37,38,39)/p-3/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00006",
+            "MNXM5",
+            "cpd00006",
+            "nadp"
+          ],
+          "name": "NADP+",
+          "shortlisted": true,
+          "source": "MAM02554n"
+        }
+      ],
+      "MNXM509": [
+        {
+          "charge": 0,
+          "compartment": "c",
+          "formula": "C51H72O2",
+          "id": "MAM03775c",
+          "inchi": "InChI=1S/C51H72O2/c1-38(2)20-13-21-39(3)22-14-23-40(4)24-15-25-41(5)26-16-27-42(6)28-17-29-43(7)30-18-31-44(8)32-19-33-45(9)36-37-47-46(10)50(52)48-34-11-12-35-49(48)51(47)53/h11-12,20,22,24,26,28,30,32,34-36H,13-19,21,23,25,27,29,31,33,37H2,1-10H3/b39-22+,40-24+,41-26+,42-28+,43-30+,44-32+,45-36+",
+          "matched_references": [
+            "cpd15500",
+            "mqn8"
+          ],
+          "name": "Menaquinone-8",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM51": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O14P3",
+          "id": "MAM02034c",
+          "inchi": "InChI=1S/C10H16N5O14P3/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(27-9)1-26-31(22,23)29-32(24,25)28-30(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H,24,25)(H2,19,20,21)(H3,11,13,14,18)/p-4/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00044",
+            "cpd00038",
+            "gtp"
+          ],
+          "name": "GTP",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C10H12N5O14P3",
+          "id": "THG_mam02034e_c_a948fb899db6",
+          "inchi": "InChI=1S/C10H16N5O14P3/c11-10-13-7-4(8(18)14-10)12-2-15(7)9-6(17)5(16)3(27-9)1-26-31(22,23)29-32(24,25)28-30(19,20)21/h2-3,5-6,9,16-17H,1H2,(H,22,23)(H,24,25)(H2,19,20,21)(H3,11,13,14,18)/p-4/t3-,5-,6-,9-/m1/s1",
+          "matched_references": [
+            "C00044",
+            "cpd00038",
+            "gtp"
+          ],
+          "name": "GTP",
+          "shortlisted": true,
+          "source": "MAM02034e"
+        }
+      ],
+      "MNXM558": [],
+      "MNXM6": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "MAM02555c",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "THG_mam02555m_c_4c705f75582f",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": "MAM02555m"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "THG_mam02555x_c_d4959049f492",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": "MAM02555x"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "THG_mam02555r_c_45422571efcc",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": "MAM02555r"
+        },
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C21H26N7O17P3",
+          "id": "THG_mam02555n_c_0a72e288e9a4",
+          "inchi": "InChI=1S/C21H30N7O17P3/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(44-46(33,34)35)14(30)11(43-21)6-41-48(38,39)45-47(36,37)40-5-10-13(29)15(31)20(42-10)27-3-1-2-9(4-27)18(23)32/h1,3-4,7-8,10-11,13-16,20-21,29-31H,2,5-6H2,(H2,23,32)(H,36,37)(H,38,39)(H2,22,24,25)(H2,33,34,35)/p-4/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00005",
+            "cpd00005",
+            "nadph"
+          ],
+          "name": "NADPH",
+          "shortlisted": true,
+          "source": "MAM02555n"
+        }
+      ],
+      "MNXM63": [
+        {
+          "charge": -4,
+          "compartment": "c",
+          "formula": "C9H12N3O14P3",
+          "id": "MAM01623c",
+          "inchi": "InChI=1S/C9H16N3O14P3/c10-5-1-2-12(9(15)11-5)8-7(14)6(13)4(24-8)3-23-28(19,20)26-29(21,22)25-27(16,17)18/h1-2,4,6-8,13-14H,3H2,(H,19,20)(H,21,22)(H2,10,11,15)(H2,16,17,18)/p-4/t4-,6-,7-,8-/m1/s1",
+          "matched_references": [
+            "C00063",
+            "cpd00052",
+            "ctp"
+          ],
+          "name": "CTP",
+          "shortlisted": true,
+          "source": null
+        }
+      ],
+      "MNXM7": [
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O10P2",
+          "id": "MAM01285c",
+          "inchi": "InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00008",
+            "adp",
+            "cpd00008"
+          ],
+          "name": "ADP",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O10P2",
+          "id": "THG_mam01285x_c_a8e140c7d647",
+          "inchi": "InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00008",
+            "adp",
+            "cpd00008"
+          ],
+          "name": "ADP",
+          "shortlisted": true,
+          "source": "MAM01285x"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O10P2",
+          "id": "THG_mam01285m_c_b18d142f0f19",
+          "inchi": "InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00008",
+            "adp",
+            "cpd00008"
+          ],
+          "name": "ADP",
+          "shortlisted": true,
+          "source": "MAM01285m"
+        },
+        {
+          "charge": -3,
+          "compartment": "c",
+          "formula": "C10H12N5O10P2",
+          "id": "THG_mam01285l_c_bbe594c4901c",
+          "inchi": "InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/p-3/t4-,6-,7-,10-/m1/s1",
+          "matched_references": [
+            "C00008",
+            "adp",
+            "cpd00008"
+          ],
+          "name": "ADP",
+          "shortlisted": true,
+          "source": "MAM01285l"
+        }
+      ],
+      "MNXM7517": [],
+      "MNXM8": [
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C21H26N7O14P2",
+          "id": "MAM02552c",
+          "inchi": "InChI=1S/C21H27N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1-4,7-8,10-11,13-16,20-21,29-32H,5-6H2,(H5-,22,23,24,25,33,34,35,36,37)/p-1/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00003",
+            "MNXM8",
+            "cpd00003",
+            "nad"
+          ],
+          "name": "NAD+",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C21H26N7O14P2",
+          "id": "THG_mam02552m_c_3f3a9c7bac41",
+          "inchi": "InChI=1S/C21H27N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1-4,7-8,10-11,13-16,20-21,29-32H,5-6H2,(H5-,22,23,24,25,33,34,35,36,37)/p-1/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00003",
+            "MNXM8",
+            "cpd00003",
+            "nad"
+          ],
+          "name": "NAD+",
+          "shortlisted": true,
+          "source": "MAM02552m"
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C21H26N7O14P2",
+          "id": "THG_mam02552r_c_5a7723e2355e",
+          "inchi": "InChI=1S/C21H27N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1-4,7-8,10-11,13-16,20-21,29-32H,5-6H2,(H5-,22,23,24,25,33,34,35,36,37)/p-1/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00003",
+            "MNXM8",
+            "cpd00003",
+            "nad"
+          ],
+          "name": "NAD+",
+          "shortlisted": true,
+          "source": "MAM02552r"
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C21H26N7O14P2",
+          "id": "THG_mam02552n_c_45a175571fa5",
+          "inchi": "InChI=1S/C21H27N7O14P2/c22-17-12-19(25-7-24-17)28(8-26-12)21-16(32)14(30)11(41-21)6-39-44(36,37)42-43(34,35)38-5-10-13(29)15(31)20(40-10)27-3-1-2-9(4-27)18(23)33/h1-4,7-8,10-11,13-16,20-21,29-32H,5-6H2,(H5-,22,23,24,25,33,34,35,36,37)/p-1/t10-,11-,13-,14-,15-,16-,20-,21-/m1/s1",
+          "matched_references": [
+            "C00003",
+            "MNXM8",
+            "cpd00003",
+            "nad"
+          ],
+          "name": "NAD+",
+          "shortlisted": true,
+          "source": "MAM02552n"
+        }
+      ],
+      "MNXM89557": [
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C5H8NO4",
+          "id": "MAM01974c",
+          "inchi": "InChI=1S/C5H9NO4/c6-3(5(9)10)1-2-4(7)8/h3H,1-2,6H2,(H,7,8)(H,9,10)/p-1/t3-/m0/s1",
+          "matched_references": [
+            "C00025",
+            "cpd00023",
+            "glu__L"
+          ],
+          "name": "glutamate",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -1,
+          "compartment": "c",
+          "formula": "C5H8NO4",
+          "id": "THG_mam01974l_c_f40dba450275",
+          "inchi": "InChI=1S/C5H9NO4/c6-3(5(9)10)1-2-4(7)8/h3H,1-2,6H2,(H,7,8)(H,9,10)/p-1/t3-/m0/s1",
+          "matched_references": [
+            "C00025",
+            "cpd00023",
+            "glu__L"
+          ],
+          "name": "glutamate",
+          "shortlisted": true,
+          "source": "MAM01974l"
+        }
+      ],
+      "MNXM9": [
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "HO4P",
+          "id": "MAM02751c",
+          "inchi": "InChI=1S/H3O4P/c1-5(2,3)4/h(H3,1,2,3,4)/p-2",
+          "matched_references": [
+            "C00009",
+            "MNXM9",
+            "cpd00009",
+            "pi"
+          ],
+          "name": "Pi",
+          "shortlisted": true,
+          "source": null
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "HO4P",
+          "id": "THG_mam02751l_c_485776d36e80",
+          "inchi": "InChI=1S/H3O4P/c1-5(2,3)4/h(H3,1,2,3,4)/p-2",
+          "matched_references": [
+            "C00009",
+            "MNXM9",
+            "cpd00009",
+            "pi"
+          ],
+          "name": "Pi",
+          "shortlisted": true,
+          "source": "MAM02751l"
+        },
+        {
+          "charge": -2,
+          "compartment": "c",
+          "formula": "HO4P",
+          "id": "THG_mam02751e_c_afef37c262b9",
+          "inchi": "InChI=1S/H3O4P/c1-5(2,3)4/h(H3,1,2,3,4)/p-2",
+          "matched_references": [
+            "C00009",
+            "MNXM9",
+            "cpd00009",
+            "pi"
+          ],
+          "name": "Pi",
+          "shortlisted": true,
+          "source": "MAM02751e"
+        }
+      ]
+    },
+    "cycles": {},
+    "missing_pools": {
+      "MNXM51": [
+        {
+          "missing_pool_partners": [
+            "MNXM51"
+          ],
+          "origin": "m"
+        }
+      ],
+      "MNXM89557": [
+        {
+          "missing_pool_partners": [
+            "MNXM20"
+          ],
+          "origin": "l"
+        }
+      ]
+    },
+    "not_found": {
+      "MNXM12233": [
+        "MNXM12233"
+      ],
+      "MNXM191": [
+        "MNXM191",
+        "MNXM232"
+      ],
+      "MNXM223": [
+        "MNXM223"
+      ],
+      "MNXM558": [
+        "MNXM558",
+        "MNXM2178"
+      ],
+      "MNXM7517": [
+        "MNXM7517",
+        "MNXM12235"
+      ]
+    },
+    "passed": true,
+    "requested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM121",
+      "MNXM423",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558",
+      "MNXM21",
+      "MNXM89557"
+    ],
+    "solver": "optlang.gurobi_interface",
+    "status": "evaluated",
+    "tested": [
+      "MAM01371c",
+      "THG_mam01371l_c_5539f3f7b899",
+      "THG_mam01371m_c_edeb9d022c24",
+      "THG_mam01371x_c_fb7b70d44d05",
+      "MAM01623c",
+      "MAM02034c",
+      "THG_mam02034e_c_a948fb899db6",
+      "MAM03130c",
+      "MAM02193c",
+      "MAM02555c",
+      "THG_mam02555m_c_4c705f75582f",
+      "THG_mam02555n_c_0a72e288e9a4",
+      "THG_mam02555r_c_45422571efcc",
+      "THG_mam02555x_c_d4959049f492",
+      "MAM02553c",
+      "THG_mam02553m_c_a60ec4b96ccb",
+      "THG_mam02553n_c_f4b715c7b16a",
+      "THG_mam02553r_c_93a5a3a6a739",
+      "MAM01803c",
+      "THG_mam01803x_c_745e7fdd4b9a",
+      "MAM20019c",
+      "MAM01261c",
+      "THG_mam01261m_c_a6adacb9c4ac",
+      "THG_mam01261x_c_9b385f3f57cd",
+      "MAM01974c"
+    ],
+    "tolerance": 1e-07
+  }
+}

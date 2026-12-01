@@ -1,5 +1,16 @@
 # Publication evidence and internal draft
 
+## Draft v2 review and reconstruction findings, December 1, 2026
+
+| Question | Markdown record |
+|---|---|
+| What should change in the manuscript and its four figures? Why did the corrected reference produce fewer copies, and why were so many blocked? | [Scientific review, build identity and placement diagnosis](manuscript/draft-v2-review.md) |
+| What happened when β2 reused chemically matched metabolite pools? | [Paired experiment, flux counts, ATP-cycle evidence and reproduction command](manuscript/draft-v2-results/pool-reuse/README.md) |
+| How many legacy copies could carry flux? | [Original 2023 reconstruction and both 2025 transport comparisons](ws3/legacy-copy-flux.md) |
+| Where are the corrected reference, lung, validation and timing records behind the draft? | [Draft v2 results and provenance](manuscript/draft-v2-results/README.md) |
+
+## Earlier publication records
+
 - [Remaining publication work, November 26](remaining-work.md)
 - [November 23 progress and handoff](HANDOFF-2026-11-23.md)
 - [Human transport evidence and Build B comparison](ws1/rhea/README.md)
