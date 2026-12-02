@@ -131,6 +131,26 @@ def _ec_numbers(value: object) -> list[str]:
     )
 
 
+def _location_gpr(gpr: str, candidate_sgpr: object, genes: object) -> str:
+    """The rule whose genes are localized: the sGPR only over the model's genes.
+
+    External sGPR candidates (KEGG, Rhea) can name genes in another namespace,
+    such as Entrez IDs, that have no location evidence; using them would
+    silently drop every placement of the reaction.
+    """
+    from thg_protocol.gpr import genes_in_sgpr, parse_sgpr, to_gpr
+
+    if not candidate_sgpr:
+        return gpr
+    try:
+        node = parse_sgpr(str(candidate_sgpr))
+    except ValueError:
+        return gpr
+    if not set(genes_in_sgpr(node)) <= {str(gene) for gene in genes or ()}:
+        return gpr
+    return to_gpr(node)
+
+
 def _resolve_location_payload(
     payload: tuple[
         str,
@@ -145,10 +165,13 @@ def _resolve_location_payload(
 
     reaction_id, gpr, location_items, raw_location_items, fallback, record = payload
     locations = dict(location_items)
-    effective_gpr = str(record.get("candidate_sgpr") or gpr)
-    result = resolve_gpr_locations(effective_gpr, locations, fallback_location=fallback)
-    evidence = [{"reaction_id": reaction_id, **item} for item in result.evidence]
     genes = record.get("genes", [])
+    result = resolve_gpr_locations(
+        _location_gpr(gpr, record.get("candidate_sgpr"), genes),
+        locations,
+        fallback_location=fallback,
+    )
+    evidence = [{"reaction_id": reaction_id, **item} for item in result.evidence]
     for gene, value in raw_location_items:
         if isinstance(value, Mapping) and gene in genes:
             evidence.append(
