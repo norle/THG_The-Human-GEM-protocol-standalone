@@ -1,6 +1,6 @@
 # Why the current β2 has fewer copies than legacy, and what the fix changes
 
-December 2, 2026. Measured on the frozen inputs of the November 30 corrected reference replay (`runs/draft-v2-reference-replay`). Nothing here has been run through gapfill or task validation. These numbers stand until a full replay with the fix replaces them.
+December 2, 2026. The plan analysis below used the frozen inputs of the November 30 corrected reference replay (`runs/draft-v2-reference-replay`). The full replay with the fix is reported in its own section further down.
 
 ## The cause: localization used a GPR from the wrong gene namespace
 
@@ -73,6 +73,26 @@ A copy carries flux only if every participant connects to the rest of the networ
 Most copies need a metabolite the destination compartment does not contain. None of the 2,150 copies in the five added compartments (cell membrane, inner mitochondria, vesicle, cytoskeleton, cilium) can use only native pools. Gapfill transport selection exists to connect these pools, and the low pre-gapfill rate is therefore expected. The legacy rate was probably higher mainly because 2,139 of its copies sat in cytosol and extracellular space, where pools exist. Their flux-capable rates were 69% and 44%.
 
 Native pool reuse is what makes the connected copies possible. Without it, the fixed plan has 47 flux-capable copies of 5,152. With reuse and the energy gate there are 720. Reuse requires the same MAM stem, name, formula, charge and standard InChI, and the gate removes the 17 copies that create energy-generating cycles.
+
+## Full reference replay with the fix
+
+Commit `e382de2` was replayed end to end on rigs-server on December 2, 2026 as `draft-v3-sgpr-fix-reference`. The run used the frozen inputs and settings of the November 30 replay; only the paths and run name were changed ([config](../ws1/sgpr-fix-reference-rigs.json)). Pool reuse and both energy gates, after β2 and after gapfill, were on. The environment was pinned to the local versions: Python 3.12, cobra 0.31.1, optlang 1.9.1, Gurobi 12.0.1 and memote 0.17.0. The run directory is `runs/draft-v3-sgpr-fix-reference` and is not tracked in git.
+
+| | November 30 reference | sGPR fix |
+|---|---:|---:|
+| β2 copies proposed | 2,140 | 5,102 |
+| Removed by the β2 energy gate | — | 17 |
+| Copies in the reference | 2,140 | 5,085 |
+| Flux-capable copies before gapfill | 4 (0.2%) | 720 (14.2%) |
+| Flux-capable copies after gapfill | 9 (0.4%) | 775 (15.2%) |
+| Copies rescued by gapfill | 5 | 55 |
+| Transports added by gapfill | 177 | 170 |
+| Flux-capable transports | 52 | 78 |
+| Reference reactions | 15,065 | 18,003 |
+| Largest network component, before → after gapfill | 75.3% → 95.1% | 85.8% → 97.1% |
+| Closed-boundary energy cycles, JSON and XML exports | 0 of 11 tested | 0 of 11 tested |
+
+The plan and β2 counts match the offline estimate above exactly. Gapfill stopped with a partial plan when the energy-cycle gate rejected further additions. The gate warnings are the same nine as in the November 30 run. The blocked-reaction count rises from 5,542 to 5,553 after gapfill only because 92 of the 170 added transports are blocked themselves. No inherited reaction or copy lost flux capability. Metabolic tasks were not part of this run.
 
 ## Reproduce
 
