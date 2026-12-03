@@ -293,3 +293,17 @@ def test_energy_assay_lists_carrier_pools_outside_the_cytosol():
     report = energy_generating_cycles(model, ["MNXM3"])
     assert report["tested"] == ["atp_c"]
     assert report["unassayed_pools"]["MNXM3"] == ["atp_a"]
+
+
+@pytest.mark.solver
+@pytest.mark.parametrize("profile", ["post-gapfill", "final-standard"])
+def test_metabolite_leaks_agree_between_validation_and_direct_call(profile):
+    pytest.importorskip("memote")
+    direct = metabolite_leaks(leaky_model())
+    # Validation solves flux consistency and the objective first, on the same
+    # model object, so the leak search starts from a different solver state.
+    report = validate_model(leaky_model(), profile, run_solver=True)
+    checks = {item["id"]: item for item in report["checks"]}
+    details = checks["metabolite-leaks"]["details"]
+    assert {key: details[key] for key in ("produced", "consumed")} == direct
+    assert direct == {"produced": ["c_c"], "consumed": ["d_c"]}

@@ -1,0 +1,36 @@
+{
+ "mode": "final-standard",
+ "solver": "optlang.gurobi_interface",
+ "feas": 1e-07,
+ "opt": 1e-07,
+ "tol": 1e-07,
+ "objective": "1.0*MAR13082 - 1.0*MAR13082_reverse_11d67",
+ "result": [
+  {
+   "id": "metabolite-leaks",
+   "family": "stoichiometry",
+   "status": "passed",
+   "passed": true,
+   "details": {
+    "produced": [],
+    "consumed": [],
+    "by_compartment": {
+     "produced": {},
+     "consumed": {}
+    },
+    "passed": true
+   },
+   "release_blocking": false
+  }
+ ],
+ "validation_keys": [
+  "schema_version",
+  "profile",
+  "run_loop_detection",
+  "passed",
+  "checks",
+  "solver",
+  "compartments"
+ ],
+ "seconds": 1663.3807165622711
+}

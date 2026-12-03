@@ -1,0 +1,32 @@
+{
+ "result": {
+  "produced": [
+   "MAM02039c",
+   "MAM02039e",
+   "MAM02039g",
+   "MAM02039i",
+   "MAM02039l",
+   "MAM02039m",
+   "MAM02039n",
+   "MAM02039r",
+   "MAM02039x",
+   "MAM02738c",
+   "MAM02759c",
+   "MAM02759n",
+   "MAM02759r",
+   "MAM02759x",
+   "MAM02956c",
+   "MAM02956e",
+   "MAM02956l",
+   "THG_mam02956e_a_aad7cbafd080",
+   "THG_mam02956e_c_b9bd3d4c940e",
+   "THG_mam02956e_l_c8fa7e0a1e1b",
+   "THG_mam02956e_m_746ba8da06a6",
+   "THG_mam02956e_r_3eeddc71dce6",
+   "THG_mam02956e_v_0607ecad4b3b",
+   "THG_mam02959e_a_c063b090a064"
+  ],
+  "consumed": []
+ },
+ "seconds": 92.85084652900696
+}

@@ -1,0 +1,13 @@
+{
+ "mode": "direct",
+ "solver": "optlang.gurobi_interface",
+ "feas": 1e-07,
+ "opt": 1e-07,
+ "tol": 1e-07,
+ "objective": "1.0*MAR13082 - 1.0*MAR13082_reverse_11d67",
+ "result": {
+  "produced": [],
+  "consumed": []
+ },
+ "seconds": 88.88150954246521
+}
