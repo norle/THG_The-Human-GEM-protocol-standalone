@@ -5,7 +5,7 @@
 | Reference | Status | Compartments added | Metabolites added | Reactions added | Unmatched names |
 |---|---|---|---:|---:|---|
 | draft v3 (`runs/draft-v3-sgpr-fix-reference`) | validated | `gl` (`ck` already present as a β2 compartment) | 256 | 338 | none |
-| draft v4 | pending the Task 8 replay | | | | |
+| draft v4 (`runs/draft-v4-reference`, `thg-reference.json` SHA-256 `3e4596b7…`) | validated | `ck`, `gl` (v4 has no `ck`) | 256 | 338 | none |
 
 The legacy `endoA_250917_3.json` input fails on `PAPS[c]`, which it does not name. That model is not a target.
 
