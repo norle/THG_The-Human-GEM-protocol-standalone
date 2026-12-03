@@ -200,7 +200,11 @@ def create_compartment_metabolites(
     if targets:
         needed_targets: set[str] = set()
         for reaction in config.get("reactions", []):
-            parsed = parse_reaction_equation(reaction.get("equation", ""))
+            try:
+                parsed = parse_reaction_equation(reaction.get("equation", ""))
+            except ValueError:
+                # Reported with its reaction ID by create_compartment_reactions.
+                continue
             if parsed:
                 needed_targets.update(
                     term["name"]
@@ -279,8 +283,16 @@ def create_compartment_reactions(
     compartment_abbrev: str,
     config: dict[str, Any],
     abbrev_map: dict[str, str] | None = None,
+    errors: list[str] | None = None,
 ) -> int:
-    """Create configured reactions in a model dictionary and return its count."""
+    """Create configured reactions in a model dictionary and return its count.
+
+    A reaction whose equation is malformed or names a metabolite the model and
+    ID database cannot resolve raises ``ValueError``. With ``errors`` given,
+    the message (prefixed with the reaction ID) is appended there instead and
+    the reaction is skipped, so every problem in a config is reported at once.
+    No metabolite is created for a skipped reaction.
+    """
     del compartment_abbrev  # retained for compatibility with the workflow API
     new_reactions: list[dict[str, Any]] = []
     existing_ids = {reaction["id"] for reaction in model.get("reactions", [])}
@@ -319,11 +331,15 @@ def create_compartment_reactions(
         equation = substitute_compartment_abbreviations(
             reaction_config.get("equation", ""), abbrev_map
         )
-        reaction_data = parse_universal_reaction(equation, model, id_database)
-        if not reaction_data:
-            raise ValueError(
-                f"Invalid equation for reaction {reaction_id}: {equation!r}"
-            )
+        try:
+            reaction_data = parse_universal_reaction(equation, model, id_database)
+            if not reaction_data:
+                raise ValueError(f"Invalid equation: {equation!r}")
+        except ValueError as error:
+            if errors is None:
+                raise ValueError(f"reaction {reaction_id}: {error}") from error
+            errors.append(f"reaction {reaction_id}: {error}")
+            continue
         config_entry = {**reaction_config, "id": reaction_id}
         reaction = build_reaction_from_config(config_entry, reaction_data)
         if reaction_id in existing_ids:

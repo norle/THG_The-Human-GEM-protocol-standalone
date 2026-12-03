@@ -92,7 +92,7 @@ def implement_pathway(
         )
 
     reactions_added = create_compartment_reactions(
-        model, id_database, "", config, abbreviation_map
+        model, id_database, "", config, abbreviation_map, errors
     )
 
     metabolite_ids = [item.get("id") for item in model.get("metabolites", [])]

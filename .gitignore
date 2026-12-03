@@ -54,6 +54,8 @@ models/
 /files/*
 !/files/pathway/
 !/files/pathway/**
+!/files/pathways/
+!/files/pathways/**
 !/files/metabolic_tasks/
 !/files/metabolic_tasks/**
 /files/caches/
