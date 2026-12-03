@@ -1,0 +1,419 @@
+[
+ {
+  "blocked_copies_after": {
+   "a": 464,
+   "c": 107,
+   "e": 234,
+   "g": 135,
+   "i": 442,
+   "l": 88,
+   "m": 408,
+   "n": 403,
+   "r": 455,
+   "v": 374,
+   "x": 142
+  },
+  "blocked_copies_before": {
+   "a": 464,
+   "c": 109,
+   "e": 235,
+   "g": 136,
+   "i": 442,
+   "l": 88,
+   "m": 431,
+   "n": 404,
+   "r": 464,
+   "v": 374,
+   "x": 159
+  },
+  "blocked_copies_total": {
+   "after": 3252,
+   "before": 3306
+  },
+  "blocking_findings": [],
+  "carrier_compartments": [],
+  "copies": {
+   "a": 549,
+   "c": 191,
+   "e": 366,
+   "g": 183,
+   "i": 491,
+   "l": 100,
+   "m": 588,
+   "n": 469,
+   "r": 749,
+   "v": 386,
+   "x": 309
+  },
+  "energy_cycle_gate_status": "checked",
+  "final_energy": {
+   "cycles": {},
+   "missing_pools": {},
+   "not_found": {
+    "MNXM12233": [
+     "MNXM12233"
+    ],
+    "MNXM191": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM223": [
+     "MNXM223"
+    ],
+    "MNXM558": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM7517": [
+     "MNXM7517",
+     "MNXM12235"
+    ]
+   },
+   "passed": true,
+   "status": "evaluated",
+   "tested": [
+    "MAM01371c",
+    "MAM01623c",
+    "MAM02034c",
+    "MAM03130c",
+    "MAM02193c",
+    "MAM02555c",
+    "MAM02553c",
+    "MAM01803c",
+    "MAM20019c",
+    "MAM01261c",
+    "MAM01974c"
+   ],
+   "unassayed_pools": {
+    "MNXM10": [
+     "MAM02553e",
+     "MAM02553m",
+     "MAM02553n",
+     "MAM02553r",
+     "MAM02553x",
+     "THG_mam02553_a_5d2326e7618b",
+     "THG_mam02553_g_4f6d667f8ad6",
+     "THG_mam02553_i_2c3d7eb6b3e4",
+     "THG_mam02553_l_f1b0f9d3f0d5",
+     "THG_mam02553_v_f65843eee1bf"
+    ],
+    "MNXM121": [
+     "MAM03130e",
+     "MAM03130m",
+     "MAM03130n",
+     "THG_mam03130_a_c4400c85191d",
+     "THG_mam03130_i_30529b012961"
+    ],
+    "MNXM208": [
+     "THG_mam20019_i_8a041a08e299"
+    ],
+    "MNXM21": [
+     "MAM01261g",
+     "MAM01261m",
+     "MAM01261n",
+     "MAM01261r",
+     "MAM01261x",
+     "THG_mam01261_a_b00f2132aad8",
+     "THG_mam01261_e_ded5515064ec",
+     "THG_mam01261_i_21535f4510c6",
+     "THG_mam01261_l_c851515bc710",
+     "THG_mam01261_v_98adec2a4b33"
+    ],
+    "MNXM3": [
+     "MAM01371e",
+     "MAM01371g",
+     "MAM01371l",
+     "MAM01371m",
+     "MAM01371n",
+     "MAM01371r",
+     "MAM01371x",
+     "THG_mam01371_a_f7ecb0edc31c",
+     "THG_mam01371_i_31f281171690",
+     "THG_mam01371_v_56eb60afdc55"
+    ],
+    "MNXM38": [
+     "MAM01803m",
+     "MAM01803r",
+     "MAM01803x",
+     "THG_mam01803_a_96f5f76f4da6",
+     "THG_mam01803_e_a6e16469d055",
+     "THG_mam01803_g_69aa00f91e12",
+     "THG_mam01803_i_8c511526bc10",
+     "THG_mam01803_n_2b9fcfa4f904"
+    ],
+    "MNXM423": [
+     "MAM02193e",
+     "MAM02193m",
+     "MAM02193n",
+     "THG_mam02193_a_04a0225d6f77",
+     "THG_mam02193_i_34f25c62d0fb"
+    ],
+    "MNXM51": [
+     "MAM02034e",
+     "MAM02034m",
+     "MAM02034n",
+     "THG_mam02034_a_9ea3d727ce66",
+     "THG_mam02034_g_2a742cfbd9d0",
+     "THG_mam02034_i_a84b1a5b6444",
+     "THG_mam02034_l_07973cfb59cd",
+     "THG_mam02034_r_3b18793e200b",
+     "THG_mam02034_v_731f23781aea",
+     "THG_mam02034_x_ff19b467b482"
+    ],
+    "MNXM6": [
+     "MAM02555g",
+     "MAM02555l",
+     "MAM02555m",
+     "MAM02555n",
+     "MAM02555r",
+     "MAM02555x",
+     "THG_mam02555_a_98ddbe47304f",
+     "THG_mam02555_e_8a8cd8dd1840",
+     "THG_mam02555_i_fba6d3e1dd05",
+     "THG_mam02555_v_6d776e3eec35"
+    ],
+    "MNXM63": [
+     "MAM01623e",
+     "MAM01623m",
+     "MAM01623n",
+     "THG_mam01623_a_93cf2c05e40d",
+     "THG_mam01623_i_4d9a0efbfb94",
+     "THG_mam01623_r_e3ce4eb0105b"
+    ],
+    "MNXM89557": [
+     "MAM01974e",
+     "MAM01974l",
+     "MAM01974m",
+     "MAM01974r",
+     "THG_mam01974_a_8be60f64aa08",
+     "THG_mam01974_g_abce13dc6ddb",
+     "THG_mam01974_i_d3bfb249ee50",
+     "THG_mam01974_n_fef5c9ca2abc",
+     "THG_mam01974_v_23a4b6dbf868"
+    ]
+   }
+  },
+  "gate_rejected": {
+   "GAPFILL_PTR_MAM02530c_MAM02530m": [
+    "MAM01261c"
+   ]
+  },
+  "gate_rejected_by_carrier": {
+   "MAM01261c": 1
+  },
+  "gate_status": "warning",
+  "inactive_dropped": 0,
+  "run": "carrier-none",
+  "transports_added": 55
+ },
+ {
+  "blocked_copies_after": {
+   "a": 464,
+   "c": 107,
+   "e": 234,
+   "g": 135,
+   "i": 442,
+   "l": 88,
+   "m": 408,
+   "n": 403,
+   "r": 455,
+   "v": 374,
+   "x": 142
+  },
+  "blocked_copies_before": {
+   "a": 464,
+   "c": 109,
+   "e": 235,
+   "g": 136,
+   "i": 442,
+   "l": 88,
+   "m": 431,
+   "n": 404,
+   "r": 464,
+   "v": 374,
+   "x": 159
+  },
+  "blocked_copies_total": {
+   "after": 3252,
+   "before": 3306
+  },
+  "blocking_findings": [],
+  "carrier_compartments": [
+   "a",
+   "v"
+  ],
+  "copies": {
+   "a": 549,
+   "c": 191,
+   "e": 366,
+   "g": 183,
+   "i": 491,
+   "l": 100,
+   "m": 588,
+   "n": 469,
+   "r": 749,
+   "v": 386,
+   "x": 309
+  },
+  "energy_cycle_gate_status": "checked",
+  "final_energy": {
+   "cycles": {},
+   "missing_pools": {},
+   "not_found": {
+    "MNXM12233": [
+     "MNXM12233"
+    ],
+    "MNXM191": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM223": [
+     "MNXM223"
+    ],
+    "MNXM558": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM7517": [
+     "MNXM7517",
+     "MNXM12235"
+    ]
+   },
+   "passed": true,
+   "status": "evaluated",
+   "tested": [
+    "MAM01371c",
+    "MAM01623c",
+    "MAM02034c",
+    "MAM03130c",
+    "MAM02193c",
+    "MAM02555c",
+    "MAM02553c",
+    "MAM01803c",
+    "MAM20019c",
+    "MAM01261c",
+    "MAM01974c"
+   ],
+   "unassayed_pools": {
+    "MNXM10": [
+     "MAM02553e",
+     "MAM02553m",
+     "MAM02553n",
+     "MAM02553r",
+     "MAM02553x",
+     "THG_mam02553_a_5d2326e7618b",
+     "THG_mam02553_g_4f6d667f8ad6",
+     "THG_mam02553_i_2c3d7eb6b3e4",
+     "THG_mam02553_l_f1b0f9d3f0d5",
+     "THG_mam02553_v_f65843eee1bf"
+    ],
+    "MNXM121": [
+     "MAM03130e",
+     "MAM03130m",
+     "MAM03130n",
+     "THG_mam03130_a_c4400c85191d",
+     "THG_mam03130_i_30529b012961"
+    ],
+    "MNXM208": [
+     "THG_mam20019_i_8a041a08e299"
+    ],
+    "MNXM21": [
+     "MAM01261g",
+     "MAM01261m",
+     "MAM01261n",
+     "MAM01261r",
+     "MAM01261x",
+     "THG_mam01261_a_b00f2132aad8",
+     "THG_mam01261_e_ded5515064ec",
+     "THG_mam01261_i_21535f4510c6",
+     "THG_mam01261_l_c851515bc710",
+     "THG_mam01261_v_98adec2a4b33"
+    ],
+    "MNXM3": [
+     "MAM01371e",
+     "MAM01371g",
+     "MAM01371l",
+     "MAM01371m",
+     "MAM01371n",
+     "MAM01371r",
+     "MAM01371x",
+     "THG_mam01371_a_f7ecb0edc31c",
+     "THG_mam01371_i_31f281171690",
+     "THG_mam01371_v_56eb60afdc55"
+    ],
+    "MNXM38": [
+     "MAM01803m",
+     "MAM01803r",
+     "MAM01803x",
+     "THG_mam01803_a_96f5f76f4da6",
+     "THG_mam01803_e_a6e16469d055",
+     "THG_mam01803_g_69aa00f91e12",
+     "THG_mam01803_i_8c511526bc10",
+     "THG_mam01803_n_2b9fcfa4f904"
+    ],
+    "MNXM423": [
+     "MAM02193e",
+     "MAM02193m",
+     "MAM02193n",
+     "THG_mam02193_a_04a0225d6f77",
+     "THG_mam02193_i_34f25c62d0fb"
+    ],
+    "MNXM51": [
+     "MAM02034e",
+     "MAM02034m",
+     "MAM02034n",
+     "THG_mam02034_a_9ea3d727ce66",
+     "THG_mam02034_g_2a742cfbd9d0",
+     "THG_mam02034_i_a84b1a5b6444",
+     "THG_mam02034_l_07973cfb59cd",
+     "THG_mam02034_r_3b18793e200b",
+     "THG_mam02034_v_731f23781aea",
+     "THG_mam02034_x_ff19b467b482"
+    ],
+    "MNXM6": [
+     "MAM02555g",
+     "MAM02555l",
+     "MAM02555m",
+     "MAM02555n",
+     "MAM02555r",
+     "MAM02555x",
+     "THG_mam02555_a_98ddbe47304f",
+     "THG_mam02555_e_8a8cd8dd1840",
+     "THG_mam02555_i_fba6d3e1dd05",
+     "THG_mam02555_v_6d776e3eec35"
+    ],
+    "MNXM63": [
+     "MAM01623e",
+     "MAM01623m",
+     "MAM01623n",
+     "THG_mam01623_a_93cf2c05e40d",
+     "THG_mam01623_i_4d9a0efbfb94",
+     "THG_mam01623_r_e3ce4eb0105b"
+    ],
+    "MNXM89557": [
+     "MAM01974e",
+     "MAM01974l",
+     "MAM01974m",
+     "MAM01974r",
+     "THG_mam01974_a_8be60f64aa08",
+     "THG_mam01974_g_abce13dc6ddb",
+     "THG_mam01974_i_d3bfb249ee50",
+     "THG_mam01974_n_fef5c9ca2abc",
+     "THG_mam01974_v_23a4b6dbf868"
+    ]
+   }
+  },
+  "gate_rejected": {
+   "GAPFILL_PTR_MAM02530c_MAM02530m": [
+    "MAM01261c"
+   ]
+  },
+  "gate_rejected_by_carrier": {
+   "MAM01261c": 1
+  },
+  "gate_status": "warning",
+  "inactive_dropped": 0,
+  "run": "carrier-av",
+  "transports_added": 55
+ }
+]
