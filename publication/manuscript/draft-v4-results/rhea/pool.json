@@ -1,0 +1,65 @@
+{
+  "catalog_sha256": "385c5bed87600e0bc3a7214d5fbc8f7e8c1ee8b8aca1834dbd5f7e1824f48573",
+  "allowed_connections": [
+    [
+      "a",
+      "c"
+    ],
+    [
+      "a",
+      "e"
+    ],
+    [
+      "a",
+      "r"
+    ],
+    [
+      "a",
+      "v"
+    ],
+    [
+      "c",
+      "g"
+    ],
+    [
+      "c",
+      "l"
+    ],
+    [
+      "c",
+      "m"
+    ],
+    [
+      "c",
+      "n"
+    ],
+    [
+      "c",
+      "r"
+    ],
+    [
+      "c",
+      "v"
+    ],
+    [
+      "c",
+      "x"
+    ],
+    [
+      "e",
+      "l"
+    ],
+    [
+      "i",
+      "m"
+    ],
+    [
+      "r",
+      "v"
+    ]
+  ],
+  "rhea_placements": 0,
+  "rhea_placement_ids": [],
+  "putative_candidates": 4225,
+  "putative_already_present": 62
+}
