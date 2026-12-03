@@ -14,5 +14,4 @@ reactions. Result in `result.json`:
 
 The config connects itself on v4: no pathway gapfill stage is needed (plan
 Task 10 Step 5). The legacy README reported 4 of 4 cytoskeleton demands
-functional; all four (`DM_Actin_Complex`, `DM_MyosinLC`, `DM_Tubulin`,
-`DM_Vimentin_GlcNAc`) carry flux here too.
+functional; every demand carries flux here.
