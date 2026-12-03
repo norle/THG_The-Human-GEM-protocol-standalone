@@ -234,3 +234,181 @@ def test_expansion_gate_keeps_harmless_copies():
     report = energy_gate_expansion(model, ledger)
     assert report["rejected"] == {}
     assert ledger[0]["status"] == "applied" and "R_t1" in model.reactions
+
+
+def _registered_config(tmp_path, model, *, name="egc"):
+    source = tmp_path / "source.json"
+    cobra.io.save_json_model(model, str(source))
+    config = tmp_path / "config.json"
+    run = tmp_path / "run"
+    config.write_text(
+        json.dumps(
+            {
+                "workflow": "gapfill",
+                "run": {"name": name, "output_dir": str(run)},
+                "gapfill": {
+                    "input_model": str(source),
+                    "external_input": True,
+                    "method": "greedy",
+                    "max_additions": 10,
+                    "allowed_connections": [["c", "e"]],
+                    "candidate_types": ["A"],
+                    "validation_profile": "structural-fast",
+                    "require_energy_cycle_gate": True,
+                },
+            }
+        )
+    )
+    return source, config, run
+
+
+def _output(run, steps, stage, role):
+    path = next(row["path"] for row in steps[stage]["outputs"] if row["role"] == role)
+    return run / path
+
+
+def harmless_model() -> cobra.Model:
+    """x_e is made from an uptake and x_c drained; a transport joins them."""
+    model = egc_model(with_transport=False)
+    x_c = model.metabolites.x_c
+    x_e = model.metabolites.x_e
+    a_e = cobra.Metabolite("a_e", compartment="e")
+    b_c = cobra.Metabolite("b_c", compartment="c")
+    for identifier, stoichiometry in (
+        ("EX_a_e", {a_e: 1}),
+        ("R_make_x", {a_e: -1, x_e: 1}),
+        ("R_use_x", {x_c: -1, b_c: 1}),
+        ("EX_b_c", {b_c: -1}),
+    ):
+        reaction = cobra.Reaction(identifier, lower_bound=0, upper_bound=1000)
+        model.add_reactions([reaction])
+        reaction.add_metabolites(stoichiometry)
+    # Without R_down's cycle partner the ATP couple stays uncharged.
+    model.remove_reactions(["R_t2"])
+    return model
+
+
+def test_registered_gapfill_blocks_release_when_required_gate_is_unevaluable(
+    tmp_path, monkeypatch
+):
+    from thg_protocol.gapfill import gate as gate_module
+    from thg_protocol.workflow.runner import WorkflowError, get_status, start
+
+    def unevaluable(model, couples=None):
+        return {
+            "requested": ["MNXM3"],
+            "cycles": {},
+            "tested": [],
+            "not_found": {"MNXM3": ["MNXM3"]},
+            "ambiguous": {},
+            "missing_pools": {},
+            "assays": [],
+            "candidates": {},
+            "solver": "stub",
+            "tolerance": 1e-7,
+        }
+
+    monkeypatch.setattr(gate_module, "energy_generating_cycles", unevaluable)
+    _, config, run = _registered_config(tmp_path, egc_model(with_transport=False))
+    with pytest.raises(WorkflowError):
+        start(config)
+    steps = get_status(run)["steps"]
+    # A blocked gate fails its stage; the decision is kept with the failed attempt.
+    gate = json.loads(
+        (
+            run / "failed" / "gate-gapfill" / "attempt-0001" / "gapfill-gate.json"
+        ).read_text()
+    )
+    assert gate["status"] == "blocked"
+    assert "required energy-cycle gate was unevaluable" in gate["blocking_findings"]
+    assert steps["export-gapfilled-reference"]["status"] != "completed"
+
+
+def test_export_rechecks_energy_when_the_last_candidate_was_rejected(tmp_path):
+    from thg_protocol.workflow.runner import get_status, start
+
+    source, config, run = _registered_config(tmp_path, egc_model(with_transport=False))
+    start(config)
+    steps = get_status(run)["steps"]
+    plan_lines = [
+        json.loads(line)
+        for line in _output(run, steps, "generate-gapfill-plan", "plan")
+        .read_text()
+        .splitlines()
+        if line.strip()
+    ]
+    assert not [row for row in plan_lines if row.get("reaction_id")]
+    energy = json.loads(
+        _output(
+            run, steps, "export-gapfilled-reference", "energy-validation"
+        ).read_text()
+    )
+    assert energy["json"]["passed"] is True
+    exported = json.loads(
+        _output(run, steps, "export-gapfilled-reference", "model").read_text()
+    )
+    assert {r["id"] for r in exported["reactions"]} == {
+        r["id"] for r in json.loads(source.read_text())["reactions"]
+    }
+
+
+def test_resumed_gapfill_reuses_the_saved_plan(tmp_path, monkeypatch):
+    from thg_protocol.runtime.hashing import sha256_file
+    from thg_protocol.workflow import gapfill as workflow_gapfill
+    from thg_protocol.workflow.runner import WorkflowError, get_status, resume, start
+
+    _, config, run = _registered_config(tmp_path, harmless_model())
+    original = workflow_gapfill.GapfillStage.run
+
+    def stop_in_gate(self, context, work_dir):
+        if self.id == "gate-gapfill":
+            raise RuntimeError("stopped in gate-gapfill")
+        return original(self, context, work_dir)
+
+    monkeypatch.setattr(workflow_gapfill.GapfillStage, "run", stop_in_gate)
+    with pytest.raises(WorkflowError):
+        start(config)
+    before = get_status(run)["steps"]
+    assert before["gate-gapfill"]["status"] != "completed"
+    plan_path = _output(run, before, "generate-gapfill-plan", "plan")
+    selected = _output(run, before, "generate-gapfill-plan", "report")
+    plan_sum = sha256_file(plan_path)
+    selected_ids = json.loads(selected.read_text())["selected"]
+    assert selected_ids
+    monkeypatch.setattr(workflow_gapfill.GapfillStage, "run", original)
+    resume(run)
+    after = get_status(run)["steps"]
+    assert after["generate-gapfill-plan"]["attempt"] == 1
+    assert sha256_file(_output(run, after, "generate-gapfill-plan", "plan")) == plan_sum
+    assert (
+        json.loads(_output(run, after, "generate-gapfill-plan", "report").read_text())[
+            "selected"
+        ]
+        == selected_ids
+    )
+    assert after["export-gapfilled-reference"]["status"] == "completed"
+
+
+def test_exported_reactions_match_retained_plan(tmp_path):
+    from thg_protocol.workflow.runner import get_status, start
+
+    source, config, run = _registered_config(tmp_path, harmless_model())
+    start(config)
+    steps = get_status(run)["steps"]
+    report = json.loads(
+        _output(run, steps, "generate-gapfill-plan", "report").read_text()
+    )
+    retained = (
+        set(report["selected"])
+        - set(report.get("inactive_selected", []))
+        - set(report.get("inactive_connectors", []))
+    )
+    assert retained
+    exported = json.loads(
+        _output(run, steps, "export-gapfilled-reference", "model").read_text()
+    )
+    added = {r["id"] for r in exported["reactions"]} - {
+        r["id"] for r in json.loads(source.read_text())["reactions"]
+    }
+    assert added == retained
+    assert {i for i in added if i.startswith("GAPFILL_")} == retained
