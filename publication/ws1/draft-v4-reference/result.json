@@ -97,6 +97,7 @@
   "gapfill_gate_status": "warning",
   "gapfill_inactive_dropped": 0,
   "gapfill_selected": 170,
+  "gapfill_selected_blocked": 92,
   "reactions_unblocked_by_gapfill": 81,
   "reference_sha256": {
    "thg-reference.json": "b32001f94a0db981dfad2aa542ad97cbd3deec2544aa30fd979c635694d36d86",
@@ -402,6 +403,7 @@
   "gapfill_gate_status": "warning",
   "gapfill_inactive_dropped": 0,
   "gapfill_selected": 55,
+  "gapfill_selected_blocked": 0,
   "reactions_unblocked_by_gapfill": 77,
   "reference_sha256": {
    "thg-reference.json": "3e4596b7c1fa43230786c56a59720ef9d5efc616f6d0303f825522168adeca36",

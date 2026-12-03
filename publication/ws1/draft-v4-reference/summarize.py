@@ -80,6 +80,9 @@ def summarize(run: Path) -> dict[str, object]:
         ),
         "gapfill_candidates": len(report.get("candidate_coverage", {})),
         "gapfill_selected": len(report.get("selected", [])),
+        "gapfill_selected_blocked": len(
+            set(report.get("selected", [])) & blocked["after"]
+        ),
         "gapfill_inactive_dropped": len(report.get("inactive_selected", []))
         + len(report.get("inactive_connectors", [])),
         "gapfill_gate_status": gate.get("status"),
