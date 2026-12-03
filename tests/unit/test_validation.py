@@ -524,3 +524,23 @@ def test_biomass_reaction_missing_charge_does_not_block_charge_balance():
     check = next(c for c in report["checks"] if c["id"] == "charge-balance")
     assert "biomass_human" not in check["details"]["not_evaluable"]
     assert check["passed"] is True
+
+
+def test_blocked_reactions_share_the_gapfill_flux_threshold():
+    from cobra import Metabolite, Model, Reaction
+
+    from thg_protocol.analysis import consistency
+    from thg_protocol.gapfill import ptr
+
+    assert ptr.EPSILON == consistency.FLUX_EPSILON
+    model = Model("tiny-flux")
+    a, b = Metabolite("A_c", compartment="c"), Metabolite("B_c", compartment="c")
+    supply = Reaction("EX_A", lower_bound=0, upper_bound=1e-6)
+    supply.add_metabolites({a: 1})
+    convert = Reaction("R1", lower_bound=0, upper_bound=1000)
+    convert.add_metabolites({a: -1, b: 1})
+    drain = Reaction("EX_B", lower_bound=0, upper_bound=1000)
+    drain.add_metabolites({b: -1})
+    model.add_reactions([supply, convert, drain])
+    # 1e-6 is solver noise at bounds of 1000, not flux.
+    assert sorted(consistency.blocked_reactions(model)) == ["EX_A", "EX_B", "R1"]

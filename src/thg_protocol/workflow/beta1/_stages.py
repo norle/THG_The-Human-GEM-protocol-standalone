@@ -1137,20 +1137,18 @@ class Beta1Stage:
                     }
             if bool(section.get("run_blocked_reactions", False)):
                 try:
-                    from cobra.flux_analysis import find_blocked_reactions
+                    from thg_protocol.analysis.consistency import blocked_reactions
 
-                    validation["blocked_reactions"] = sorted(
-                        find_blocked_reactions(model)
-                    )
+                    validation["blocked_reactions"] = sorted(blocked_reactions(model))
                 except Exception as error:  # pragma: no cover - solver-specific
                     validation["blocked_reactions"] = {
                         "error": f"{type(error).__name__}: {error}"
                     }
             if bool(section.get("run_flux_consistency", False)):
                 try:
-                    from cobra.flux_analysis import find_blocked_reactions
+                    from thg_protocol.analysis.consistency import blocked_reactions
 
-                    blocked = sorted(find_blocked_reactions(model))
+                    blocked = sorted(blocked_reactions(model))
                     validation["flux_consistency"] = {
                         "method": "cobra.flux_analysis.find_blocked_reactions",
                         "blocked_reactions": blocked,

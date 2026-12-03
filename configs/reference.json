@@ -45,6 +45,7 @@
       "x": "GO:0005777"
     },
     "compartment_go_aliases": {
+      "GO:0005576": "e",
       "GO:0005737": "c"
     },
     "location_sources": [
@@ -105,11 +106,11 @@
       ["ci", "ck"],
       ["ci", "e"],
       ["e", "l"],
-      ["g", "i"],
-      ["m", "n"],
+      ["i", "m"],
       ["r", "v"]
     ],
     "candidate_types": ["A", "B", "C"],
-    "validation_profile": "structural-fast"
+    "validation_profile": "post-gapfill",
+    "task_suite": "../files/metabolic_tasks/metabolicTasks_Essential.txt"
   }
 }

@@ -189,6 +189,13 @@ No locations from other species remain (no Periplasm, Glyoxysome and so on). The
 
   The 29 remaining rejections are specific terms that don't sit under a configured compartment ("Microsome membrane", "Membrane", "Secreted", sarcomere bands, "Chromosome"). ALDOA is left only with sarcomere-band terms, and TKT, ASL and FBP1 have no UniProt location at all. GOA should cover these.
 
+
+### Extracellular region → extracellular alias
+
+- **The problem.** UniProt "Secreted" resolves to extracellular region (GO:0005576). The `e` target is extracellular space (GO:0005615), which sits *below* extracellular region, so walking up never reaches it and no gene was placed in `e`. The reference build therefore had no extracellular copies at all.
+- **What changed.** `compartment_go_aliases` now also maps GO:0005576 to `e` in `configs/reference.json` and `configs/beta2.json`. As with the cytoplasm alias, it applies only to annotations made to exactly that term. Children such as extracellular exosome (GO:0070062) do not inherit it.
+- **Expected size.** Measured before the sGPR localization fix, accepting all rejected GO:0005576 records placed 168 more genes in `e` and proposed 285 more copies (`publication/ws3/beta2-rebuild-comparison.md`). The count with the fix in place needs a fresh run.
+
 ### GOA vs UniProt, and the multi-compartment "conflict" bug
 
 - **The two sources agree.** For the same 50 genes (current human GOA, all evidence codes):

@@ -2091,7 +2091,11 @@ class Beta2Stage:
                 encoding="utf-8",
             )
             return StageResult(
-                (("model", output), ("ledger", ledger_path), ("energy-gate", gate_path)),
+                (
+                    ("model", output),
+                    ("ledger", ledger_path),
+                    ("energy-gate", gate_path),
+                ),
                 {
                     "applied": sum(item.get("status") == "applied" for item in ledger),
                     "energy_gate": gate.get("status"),

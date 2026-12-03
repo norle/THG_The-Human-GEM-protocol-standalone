@@ -69,7 +69,8 @@ Two deviations from legacy:
 
 - Targets that the temporary sinks unblock on their own (`sink_only`) are not
   credited to any candidate, so the MILP never pays for what the sinks did.
-- A reaction counts as unblocked at a flux of 1e-4. Legacy used 10× the solver
+- A reaction counts as unblocked at a flux of 1e-4, the same threshold
+  validation uses for its blocked-reaction counts. Legacy used 10× the solver
   tolerance, which equals Gurobi's feasibility tolerance and accepted blocked
   reactions. Blocked reactions are found in batches (FASTCC's LP7 for
   irreversible reactions, a random-direction LP pair for reversible ones), not
@@ -77,11 +78,12 @@ Two deviations from legacy:
 
 Temporary sinks and sources never reach the output model. The plan's
 `solver.verification` reports, without sinks, which targets the final model
-actually unblocks (`verified_unblocked`) and which connectors carry no flux
-(`inactive_connectors`). Connectors that carry no flux are removed from the
-plan, with the model verified again after each removal, and are listed under
-`inactive_connectors` with the candidate status `connector-inactive`. The plan
-status is not changed by this. Targets that fail verification are only
+actually unblocks (`verified_unblocked`), which connectors carry no flux
+(`inactive_connectors`) and which selected transports carry none
+(`inactive_selected`). Both kinds are removed from the plan, with the model
+verified again after each removal, and keep the candidate status
+`connector-inactive` or `selected-inactive`. The plan status is not changed by
+this. Targets that fail verification are only
 reported.
 
 The canonical pipeline always runs gapfill before producing a **THG candidate**.

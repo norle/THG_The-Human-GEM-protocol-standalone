@@ -508,6 +508,34 @@ def test_verification_reports_inactive_connectors():
     assert result.solver["verification"]["inactive_connectors"] == ["GAPFILL_PTR_Ke_Km"]
 
 
+def test_selected_transport_that_carries_no_flux_is_dropped():
+    # Coverage credits Xc/Xm with J only through the temporary sink on Zm.
+    # Without that sink J and the transport stay blocked.
+    model = build(
+        {
+            "EXX": {"Xc": -1},
+            "R1": {"Xc": -1, "Dc": 1},
+            "EXD": {"Dc": -1},
+            "J": {"Xm": -1, "Zm": 1},
+        },
+        reversible={"EXX"},
+    )
+    candidate = PtrCandidate(
+        "Xc", "Xm", "X", ("c", "m"), (1, 2), "C", "GAPFILL_PTR_Xc_Xm"
+    )
+    result = run_sink_milp(
+        model,
+        {**SINK_MILP, "energy_cycle_gate": False},
+        candidates=[candidate],
+        connectors=[],
+        coverage=[ComponentCoverage(2, ["J"], [], {candidate.reaction_id: ["J"]})],
+    )
+    assert result.selected == []
+    assert candidate.reaction_id not in result.model.reactions
+    assert result.candidate_coverage[candidate.reaction_id] == "selected-inactive"
+    assert result.solver["verification"]["inactive_selected"] == [candidate.reaction_id]
+
+
 def test_connector_that_carries_no_flux_is_not_proposed():
     result = run_sink_milp(
         three_components(),

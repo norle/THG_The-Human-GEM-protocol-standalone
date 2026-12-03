@@ -10,8 +10,9 @@ The legacy three-phase pipeline, as pure functions over COBRApy models:
    MILP preserves the primary optimum, prefers supported placements when configured,
    then breaks ties by candidate type and ID.
 
-A connector that cannot carry flux in the final model, which has no temporary
-sinks, is dropped from the result. Coverage tests can run in a process pool.
+A connector or selected PTR that cannot carry flux in the final model, which
+has no temporary sinks, is dropped from the result. Coverage tests can run in
+a process pool.
 """
 
 from __future__ import annotations
@@ -25,6 +26,7 @@ from contextlib import contextmanager
 from dataclasses import asdict, dataclass, field, replace
 from typing import Any
 
+from thg_protocol.analysis.consistency import FLUX_EPSILON
 from thg_protocol.workflow.ids import metabolite_base_ids
 
 from .core import (
@@ -48,10 +50,10 @@ from .exclusions import is_excluded
 from .gate import apply_energy_cycle_gate
 
 _RANK = {"A": 0, "B": 1, "C": 2}
-# Flux a reaction must reach to count as unblocked (FASTCC's default). Legacy
-# used 10x the solver tolerance, which equals Gurobi's feasibility tolerance,
-# so forcing that flux "succeeded" on fully blocked networks.
-EPSILON = 1e-4
+# Flux a reaction must reach to count as unblocked, shared with validation.
+# Legacy used 10x the solver tolerance, which equals Gurobi's feasibility
+# tolerance, so forcing that flux "succeeded" on fully blocked networks.
+EPSILON = FLUX_EPSILON
 
 
 @dataclass(frozen=True)
@@ -980,21 +982,27 @@ def verify_selection(
 ) -> dict[str, list[str]]:
     """Check the final model without sinks; report, never act.
 
-    ``verified_unblocked`` are the targets that now carry flux and
-    ``inactive_connectors`` the phase-2 reactions that carry none. Connectors
+    ``verified_unblocked`` are the targets that now carry flux,
+    ``inactive_connectors`` the phase-2 reactions that carry none and
+    ``inactive_selected`` the phase-3 reactions that carry none. Connectors
     and selected PTRs missing from ``model`` are added for the check only.
     """
     with model:
         for candidate in [*connectors, *selected]:
             if candidate.reaction_id not in model.reactions:
                 _add_ptr(model, candidate)
-        connector_ids = {candidate.reaction_id for candidate in connectors}
-        active = unblockable(model, set(targets) | connector_ids, EPSILON)
+        added = {candidate.reaction_id for candidate in [*connectors, *selected]}
+        active = unblockable(model, set(targets) | added, EPSILON)
     return {
         "verified_unblocked": sorted(active & set(targets)),
         "inactive_connectors": [
             candidate.reaction_id
             for candidate in connectors
+            if candidate.reaction_id not in active
+        ],
+        "inactive_selected": [
+            candidate.reaction_id
+            for candidate in selected
             if candidate.reaction_id not in active
         ],
     }
@@ -1041,7 +1049,9 @@ def run_sink_milp(
     The result selects the connectors (phase 2) that carry flux in the final
     model and then the MILP's PTRs (phase 3). A connector that stays inactive
     is removed, listed in ``verification["inactive_connectors"]`` and marked
-    ``connector-inactive`` in the candidate coverage. ``solver`` carries MILP
+    ``connector-inactive`` in the candidate coverage; a selected PTR that
+    carries no flux likewise goes to ``inactive_selected`` and
+    ``selected-inactive``. ``solver`` carries MILP
     metadata and the verification report.
     """
     parameters = _resolved_parameters("sink-milp", parameters)
@@ -1120,17 +1130,25 @@ def run_sink_milp(
     connectors = [item for item in connectors if item.reaction_id not in rejected]
     chosen = [item for item in chosen if item.reaction_id not in rejected]
     targets = {target for item in coverage for target in item.targets}
-    # A connector joins components on paper only until it can carry flux. One
-    # that cannot is left out: removing a blocked reaction changes no flux.
+    # Connectors and selections are chosen with temporary sinks; without them
+    # some carry no flux. Those are left out: removing a blocked reaction
+    # changes no flux.
     inactive: list[str] = []
+    inactive_selected: list[str] = []
     while True:
         verification = verify_selection(result_model, connectors, chosen, targets)
-        if not verification["inactive_connectors"]:
+        dropped = (
+            verification["inactive_connectors"] + verification["inactive_selected"]
+        )
+        if not dropped:
             break
         inactive += verification["inactive_connectors"]
-        result_model.remove_reactions(verification["inactive_connectors"])
+        inactive_selected += verification["inactive_selected"]
+        result_model.remove_reactions(dropped)
         connectors = [item for item in connectors if item.reaction_id not in inactive]
+        chosen = [item for item in chosen if item.reaction_id not in inactive_selected]
     verification["inactive_connectors"] = inactive
+    verification["inactive_selected"] = inactive_selected
     connector_ids = {candidate.reaction_id for candidate in connectors}
     chosen_ids = {candidate.reaction_id for candidate in chosen}
     candidate_coverage = {
@@ -1140,6 +1158,8 @@ def run_sink_milp(
         if candidate.present
         else "connector-inactive"
         if candidate.reaction_id in inactive
+        else "selected-inactive"
+        if candidate.reaction_id in inactive_selected
         else "connector"
         if candidate.reaction_id in connector_ids
         else "selected"

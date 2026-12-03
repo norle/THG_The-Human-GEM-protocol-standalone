@@ -8,6 +8,11 @@ from typing import Any
 
 from thg_protocol.model_build.mass_balance import formula_atoms
 
+#: Flux a reaction must reach to count as unblocked, in gapfill and in
+#: validation alike (FASTCC's default). At bounds of 1000, smaller values are
+#: within solver tolerance of zero.
+FLUX_EPSILON = 1e-4
+
 
 def reaction_balance(reaction: Any) -> dict[str, float]:
     """Return elemental totals for a COBRA reaction (products minus reactants)."""
@@ -126,7 +131,7 @@ def blocked_reactions(model: Any) -> list[str]:
         from cobra.flux_analysis import find_blocked_reactions
     except ImportError as error:  # pragma: no cover - optional dependency path
         raise RuntimeError("blocked-reaction checks require COBRA") from error
-    return list(find_blocked_reactions(model))
+    return list(find_blocked_reactions(model, zero_cutoff=FLUX_EPSILON))
 
 
 def _close_boundaries_keeping_direction(model: Any) -> None:

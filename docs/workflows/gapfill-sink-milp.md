@@ -45,7 +45,12 @@ The method comes from the legacy `gapfill/` scripts (strategy `sink_milp` in
    removed (`MAM01234c`, `MAM01234m` → `MAM01234`).
 3. Within a group, every pair of metabolites in an **allowed compartment
    pair** is a possible PTR. The allowed pairs are the curated
-   `allowed_connections` list in the config (21 pairs taken from legacy).
+   `allowed_connections` list in the config (20 pairs in the reference config).
+   Most follow the legacy adjacency matrix (`ListOfCompartments_sept2024.xlsx`,
+   sheets EndoB and EndoA); a–r, r–v and e–l come from the hardcoded list in
+   the legacy gapfill scripts. Inner mitochondria (`i`) connects to
+   mitochondria (`m`) only, as in the matrix. The hardcoded list paired `i`
+   with the Golgi and `m` with the nucleus instead; those two pairs are dropped.
 4. Each pair gets a type from the dead-end status of its two ends:
    - **A**: a dead-end product and a dead-end substrate (the best fit: one
      side makes what the other side needs);
@@ -88,7 +93,9 @@ This is the expensive step. It runs on the model with the connectors added.
    coverage list `candidate → {targets it unblocks}`. A candidate between two
    components is tested once, against the targets of both.
 
-A reaction counts as unblocked if it can carry |v| ≥ 1e-4. The test does not
+A reaction counts as unblocked if it can carry |v| ≥ 1e-4
+(`thg_protocol.analysis.consistency.FLUX_EPSILON`, which validation's
+blocked-reaction counts use as well). The test does not
 run two LPs per reaction:
 
 - **Irreversible reactions** use FASTCC's LP7, which maximises the number of
@@ -186,13 +193,14 @@ selected PTRs (`phase: 3`), with IDs `GAPFILL_PTR_<met1>_<met2>`. Status is:
 Finally, `verify_selection` checks the model with the connectors and selected
 PTRs but **without** the temporary sinks. It reports which targets really carry
 flux (`verified_unblocked`) and which connectors carry none
-(`inactive_connectors`). A connector that carries no flux is removed from the
-plan, one at a time, and the model is verified again after each removal, so
-`verification` describes the final model. The removed IDs stay in
-`verification["inactive_connectors"]` and their candidate status is
-`connector-inactive`. The plan status stays `solved`: dropping a blocked
-reaction changes no flux, so it is not a partial result. Targets that fail
-verification are only reported.
+(`inactive_connectors`) and which selected PTRs carry none
+(`inactive_selected`). Both are removed from the plan, and the model is
+verified again after each removal, so `verification` describes the final
+model. The removed IDs stay in `verification` and their candidate status is
+`connector-inactive` or `selected-inactive`. The plan status stays `solved`:
+dropping a blocked reaction changes no flux, so it is not a partial result.
+Targets that fail verification are only reported. The selection is not
+re-solved after the removals.
 
 ## Why the two legacy fixes matter
 
@@ -283,9 +291,12 @@ tests and the selection MILP are fine. A faster HiGHS path would call
 
 - The full reference run has not been repeated with `sink-milp` and the
   current β2 output (which now has location evidence). Numbers will change.
-- `allowed_connections` contains no c–e (cytosol–extracellular) or m–i
-  (mitochondria–inner mitochondrial membrane) pair. Those transports can never
-  be proposed. Whether that is intended needs a decision.
+- `allowed_connections` contains no c–e (cytosol–extracellular) pair; such
+  transports go through the cell membrane (`a`). Whether that is intended
+  needs a decision.
+- Selected PTRs that carry no flux are dropped, but the MILP is not re-solved
+  on what remains, so targets they were meant to cover are not offered to
+  other candidates.
 - Targets that fail verification are only reported. Nothing acts on them.
 - Connectors are still chosen and counted against `max_additions` before the
   inactive ones are dropped. Removing the connector stage altogether, or

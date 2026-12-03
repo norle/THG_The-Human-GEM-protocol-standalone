@@ -971,8 +971,11 @@ class GapfillStage:
             energy_check = validation.get("energy_cycle_check", {})
             if status == "partial":
                 if report.get("stop_reason") == "energy-cycle-gate":
+                    removed = len(energy_gate.get("rejected", {}))
+                    kept = len(report.get("selected", []))
                     warnings.append(
-                        "energy-cycle additions rejected from retained plan"
+                        f"energy-cycle gate removed {removed} of "
+                        f"{removed + kept} additions; the rest are retained"
                     )
                 else:
                     blocking.append("gapfill algorithm returned a partial result")

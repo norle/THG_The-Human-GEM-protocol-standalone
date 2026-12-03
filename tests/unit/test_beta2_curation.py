@@ -202,7 +202,10 @@ def test_expansion_skips_unbalanced_parent_reactions():
     ]
 
 
-def _pool_model(*, native_inchi="InChI=1S/C6H12O6/c7-1-2-3(8)4(9)5(10)6(11)12-2/h2-11H,1H2"):
+_GLUCOSE_INCHI = "InChI=1S/C6H12O6/c7-1-2-3(8)4(9)5(10)6(11)12-2/h2-11H,1H2"
+
+
+def _pool_model(*, native_inchi=_GLUCOSE_INCHI):
     """Human-GEM style IDs: the compartment suffix leaves the MAM stem intact."""
     model = Model("pools")
 
@@ -267,11 +270,107 @@ def test_expansion_can_still_isolate_pools_when_reuse_is_off():
     assert plan["metabolite_ids"]["MAM00001c"].startswith("THG_")
 
 
+def test_expansion_reuses_a_native_pool_when_neither_side_has_an_inchi():
+    model = _pool_model(native_inchi=None)
+    (plan,) = [p for p in _plans(model) if p["action"] == "create"]
+    assert plan["reused_pools"] == {"MAM00001c": "MAM00001m"}
+
+
+def test_expansion_reuses_a_native_pool_when_only_one_side_has_an_inchi():
+    model = _pool_model()
+    model.metabolites.MAM00001m.annotation.pop("inchi")
+    (plan,) = [p for p in _plans(model) if p["action"] == "create"]
+    assert plan["reused_pools"] == {"MAM00001c": "MAM00001m"}
+
+
+def _two_source_model(*, second_formula="C6H12O6"):
+    """The same metabolite in c and r, each used by a reaction copied to m."""
+    model = Model("shared")
+
+    def met(stem, compartment, formula="C6H12O6"):
+        return Metabolite(
+            f"MAM{stem}{compartment}",
+            name=f"metabolite {stem}",
+            formula=formula,
+            charge=0,
+            compartment=compartment,
+        )
+
+    first = Reaction("R1")
+    first.gene_reaction_rule = "G1"
+    first.add_metabolites({met("00001", "c"): -1, met("00002", "c"): 1})
+    second = Reaction("R2")
+    second.gene_reaction_rule = "G2"
+    second.add_metabolites(
+        {met("00001", "r", second_formula): -1, met("00003", "r", second_formula): 1}
+    )
+    model.add_reactions([first, second])
+    return model
+
+
+def _shared_plans(model):
+    return {
+        plan["reaction_id"]: plan
+        for plan in generate_expansion_plan(
+            model,
+            {"R1": {"Mitochondria": "G1"}, "R2": {"Mitochondria": "G2"}},
+            compartments={"c": "Cytosol", "r": "ER", "m": "Mitochondria"},
+        )
+        if plan["action"] == "create"
+    }
+
+
+def test_copies_into_one_compartment_share_one_generated_pool_per_metabolite():
+    model = _two_source_model()
+    plans = _shared_plans(model)
+    from_c = plans["R1"]["metabolite_ids"]["MAM00001c"]
+    from_r = plans["R2"]["metabolite_ids"]["MAM00001r"]
+    assert from_c == from_r
+    expanded, _ = apply_expansion_plan(model, list(plans.values()))
+    pool = expanded.metabolites.get_by_id(from_c)
+    assert pool.compartment == "m"
+    assert {r.id for r in pool.reactions} == {
+        plans["R1"]["new_reaction_id"],
+        plans["R2"]["new_reaction_id"],
+    }
+
+
+def test_generated_pools_stay_separate_when_the_chemistry_differs():
+    model = _two_source_model(second_formula="C6H12O7")
+    plans = _shared_plans(model)
+    assert (
+        plans["R1"]["metabolite_ids"]["MAM00001c"]
+        != plans["R2"]["metabolite_ids"]["MAM00001r"]
+    )
+
+
+def test_isolated_pools_stay_per_source_when_reuse_is_off():
+    model = _two_source_model()
+    plans = {
+        plan["reaction_id"]: plan
+        for plan in generate_expansion_plan(
+            model,
+            {"R1": {"Mitochondria": "G1"}, "R2": {"Mitochondria": "G2"}},
+            compartments={"c": "Cytosol", "r": "ER", "m": "Mitochondria"},
+            reuse_pools=False,
+        )
+        if plan["action"] == "create"
+    }
+    assert (
+        plans["R1"]["metabolite_ids"]["MAM00001c"]
+        != plans["R2"]["metabolite_ids"]["MAM00001r"]
+    )
+
+
 def test_reused_pools_expose_a_copy_that_repeats_an_existing_reaction():
     model = _pool_model()
     # Native mitochondrial MAM00002 as well, plus the reaction the copy would repeat.
     b_m = Metabolite(
-        "MAM00002m", name="metabolite 00002", formula="C6H12O6", charge=0, compartment="m"
+        "MAM00002m",
+        name="metabolite 00002",
+        formula="C6H12O6",
+        charge=0,
+        compartment="m",
     )
     b_m.annotation = {"inchi": model.metabolites.MAM00001c.annotation["inchi"]}
     twin = Reaction("TWIN")

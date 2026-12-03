@@ -99,6 +99,12 @@ work remain serial.
    the imbalance and the β2 release gate rejects unbalanced additions. Fix the
    parent's balance in β1 to make it eligible. A reaction with no compartment
    evidence keeps its original compartment.
+   A copy uses the target compartment's existing metabolite when it has the
+   same Human-GEM `MAM` stem, name, formula and charge, and agreeing InChI and
+   cross-references where both have them. Otherwise it uses one generated
+   metabolite per stem and compartment, shared by every copy placed there.
+   Stems whose compartments disagree on name, formula or charge keep separate
+   metabolites. `reuse_pools: false` gives every copy metabolites of its own.
 
 ## Stages
 

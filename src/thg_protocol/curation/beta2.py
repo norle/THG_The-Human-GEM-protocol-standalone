@@ -337,13 +337,13 @@ def native_pool(
     """Return the existing metabolite that is ``source`` in ``compartment``.
 
     Human-GEM IDs keep the curated ``MAM`` stem and add a compartment suffix.
-    A match needs the same stem, name, formula, charge and standard InChI, and
-    agreeing ChEBI, KEGG and MetaNetX identifiers when both sides have them.
-    Anything weaker keeps the metabolite separate rather than guess.
+    A match needs the same stem, name, formula and charge, and agreeing InChI,
+    ChEBI, KEGG and MetaNetX identifiers when both sides have them. Human-GEM
+    gives many generic and macromolecular species no InChI; the curated stem
+    identifies them across compartments.
     """
-    suffix = str(getattr(source, "compartment", "") or "")
-    stem = str(source.id).removesuffix(suffix) if suffix else str(source.id)
-    if not (stem.startswith("MAM") and stem[3:].isdigit() and stem != source.id):
+    stem = _mam_stem(source)
+    if stem is None:
         return None
     target = metabolites.get(stem + compartment)
     if target is None or target.compartment != compartment:
@@ -356,17 +356,25 @@ def native_pool(
         target.charge,
     ):
         return None
-    structure = (source.annotation or {}).get("inchi")
-    if not isinstance(structure, str) or not structure.startswith("InChI=1S/"):
-        return None
-    if structure != (target.annotation or {}).get("inchi"):
-        return None
-    for namespace in ("chebi", "kegg.compound", "metanetx.chemical"):
+    for namespace in ("inchi", "chebi", "kegg.compound", "metanetx.chemical"):
         left = (source.annotation or {}).get(namespace)
         right = (target.annotation or {}).get(namespace)
         if left and right and left != right:
             return None
     return str(target.id)
+
+
+def _mam_stem(source: Any) -> str | None:
+    """The compartment-free Human-GEM ``MAM`` stem of ``source``, if it has one."""
+    suffix = str(getattr(source, "compartment", "") or "")
+    stem = str(source.id).removesuffix(suffix) if suffix else str(source.id)
+    if not (stem.startswith("MAM") and stem[3:].isdigit() and stem != source.id):
+        return None
+    return stem
+
+
+def _chemistry(source: Any) -> tuple[object, ...]:
+    return (source.name, source.formula, source.charge)
 
 
 def _signature(
@@ -388,8 +396,10 @@ def generate_expansion_plan(
 
     With ``reuse_pools`` a copy uses the model's existing metabolite for each
     participant that already has a chemically identical pool in the target
-    compartment, so the copy connects to the network there. Only participants
-    without such a pool receive new generated metabolites.
+    compartment, so the copy connects to the network there. Participants
+    without such a pool get one generated pool per metabolite and compartment,
+    shared by every copy placed there. Without ``reuse_pools`` each copy's
+    participants stay in pools of their own.
     """
     registry = registry or DeterministicIdRegistry()
     compartment_registry = normalize_compartment_registry(compartments)
@@ -447,6 +457,33 @@ def generate_expansion_plan(
         return "missing" not in charge and abs(float(charge["charge"])) < 1e-9
 
     native_index = {str(item.id): item for item in model.metabolites}
+    # One generated pool per MAM stem and target compartment, shared by every
+    # copy placed there, whatever compartment its parent came from. Keyed on
+    # the stem and chemistry, so a stem whose compartments disagree keeps its
+    # copies apart rather than merge different species.
+    shared_pools: dict[tuple[str, str, tuple[object, ...]], str] = {}
+
+    def shared_pool(metabolite: Any, compartment: str) -> str | None:
+        stem = _mam_stem(metabolite)
+        if stem is None:
+            return None
+        chemistry = _chemistry(metabolite)
+        key = (stem, compartment, chemistry)
+        if key not in shared_pools:
+            agreeing = not any(
+                other_stem == stem
+                and other_compartment == compartment
+                and other_chemistry != chemistry
+                for other_stem, other_compartment, other_chemistry in shared_pools
+            )
+            shared_pools[key] = registry.generate(
+                object_type="metabolite",
+                source_id=stem if agreeing else str(metabolite.id),
+                compartment=compartment,
+                prefix="THG",
+            )
+        return shared_pools[key]
+
     signatures: dict[tuple[object, ...], str] = {}
     for existing in ordered_reactions:
         signatures.setdefault(
@@ -560,6 +597,7 @@ def generate_expansion_plan(
                     reused = {}
             metabolite_ids = {
                 str(metabolite.id): reused.get(str(metabolite.id))
+                or (shared_pool(metabolite, target) if reuse_pools else None)
                 or registry.generate(
                     object_type="metabolite",
                     source_id=str(metabolite.id),
@@ -568,6 +606,18 @@ def generate_expansion_plan(
                 )
                 for metabolite in reaction.metabolites
             }
+            if len(set(metabolite_ids.values())) != len(metabolite_ids):
+                # Two participants cannot share one species in a copy.
+                reused = {}
+                metabolite_ids = {
+                    str(metabolite.id): registry.generate(
+                        object_type="metabolite",
+                        source_id=str(metabolite.id),
+                        compartment=target,
+                        prefix="THG",
+                    )
+                    for metabolite in reaction.metabolites
+                }
             equivalent = [
                 identifier
                 for identifier in equivalent_index.get(
