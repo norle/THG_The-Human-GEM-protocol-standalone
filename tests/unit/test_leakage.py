@@ -274,3 +274,22 @@ def test_nonoptimal_energy_solve_is_unevaluable(monkeypatch):
     assert report["tested"] == []
     assert report["assays"][0]["status"] == "infeasible"
     assert report["assays"][0]["maximum"] is None
+
+
+@pytest.mark.solver
+def test_energy_assay_lists_carrier_pools_outside_the_cytosol():
+    pytest.importorskip("memote")
+    model = energy_model(cycle=False)
+    native = model.metabolites.atp_c
+    outside = cobra.Metabolite(
+        "atp_a",
+        name="atp",
+        formula=native.formula,
+        charge=native.charge,
+        compartment="a",
+    )
+    outside.annotation = dict(native.annotation)
+    model.add_metabolites([outside])
+    report = energy_generating_cycles(model, ["MNXM3"])
+    assert report["tested"] == ["atp_c"]
+    assert report["unassayed_pools"]["MNXM3"] == ["atp_a"]

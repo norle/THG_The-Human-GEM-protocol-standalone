@@ -142,6 +142,7 @@ def energy_generating_cycles(
     not_found: dict[str, list[str]] = {}
     ambiguous: dict[str, list[dict[str, Any]]] = {}
     missing_pools: dict[str, list[dict[str, Any]]] = {}
+    unassayed_pools: dict[str, list[str]] = {}
     assays: list[dict[str, Any]] = []
     candidates: dict[str, list[dict[str, Any]]] = {}
     report = {
@@ -151,6 +152,7 @@ def energy_generating_cycles(
         "not_found": not_found,
         "ambiguous": ambiguous,
         "missing_pools": missing_pools,
+        "unassayed_pools": unassayed_pools,
         "assays": assays,
         "candidates": candidates,
         "solver": model.solver.interface.__name__,
@@ -163,6 +165,28 @@ def energy_generating_cycles(
     except RuntimeError:
         not_found.update({key: [key] for key in requested})
         return report
+
+    # Each target is assayed only in the cytosol; name its pools elsewhere
+    # (best MetaNetX match per compartment) so the report shows what was left out.
+    for charged in requested:
+        references = _values(METANETX_SHORTLIST[charged])
+        by_compartment: dict[str, dict[Any, int]] = {}
+        for metabolite in model.metabolites:
+            if metabolite.compartment == compartment:
+                continue
+            score = len(_values(metabolite.annotation.values()) & references)
+            if score:
+                by_compartment.setdefault(metabolite.compartment, {})[metabolite] = (
+                    score
+                )
+        found = sorted(
+            metabolite.id
+            for scores in by_compartment.values()
+            for metabolite, score in scores.items()
+            if score == max(scores.values())
+        )
+        if found:
+            unassayed_pools[charged] = found
 
     pools: dict[str, list[tuple[Any, str]]] = {}
     cytosol = [

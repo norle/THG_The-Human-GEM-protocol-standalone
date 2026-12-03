@@ -345,7 +345,7 @@ class GapfillStage:
         elif stage_id == "validate-gapfill":
             self.implementation_version = 7
         elif stage_id == "gate-gapfill":
-            self.implementation_version = 4
+            self.implementation_version = 5
         elif stage_id == "generate-gapfill-plan":
             self.implementation_version = 8
         elif stage_id == "export-gapfilled-reference":
@@ -1092,6 +1092,13 @@ class GapfillStage:
                 "blocking_findings": blocking,
                 "warnings": warnings,
                 "energy_cycle_gate_status": energy_gate.get("status", "not-run"),
+                "energy_rejected": [
+                    {"reaction": str(reaction), "energy_metabolite": str(energy)}
+                    for reaction, energies in sorted(
+                        energy_gate.get("rejected", {}).items()
+                    )
+                    for energy in energies
+                ],
                 "source_model_checksum": plan["header"].get("source_model_checksum"),
                 "method": section.get("method"),
                 "software": _software(),

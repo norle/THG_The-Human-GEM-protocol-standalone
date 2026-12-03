@@ -412,3 +412,15 @@ def test_exported_reactions_match_retained_plan(tmp_path):
     }
     assert added == retained
     assert {i for i in added if i.startswith("GAPFILL_")} == retained
+
+
+def test_gapfill_gate_names_rejected_additions(tmp_path):
+    from thg_protocol.workflow.runner import get_status, start
+
+    _, config, run = _registered_config(tmp_path, egc_model(with_transport=False))
+    start(config)
+    steps = get_status(run)["steps"]
+    gate = json.loads(_output(run, steps, "gate-gapfill", "gate").read_text())
+    assert gate["energy_rejected"] == [
+        {"reaction": "GAPFILL_x_c_x_e", "energy_metabolite": "atp_c"}
+    ]

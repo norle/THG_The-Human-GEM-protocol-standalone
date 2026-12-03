@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import shutil
 from collections.abc import Mapping
 from pathlib import Path
@@ -41,6 +42,102 @@ def _changes(diff: Mapping[str, object]) -> dict[str, dict[str, int]]:
     }
 
 
+def _optional_json(
+    context: StageContext, stage_id: str, role: str
+) -> dict[str, Any] | None:
+    """An earlier stage's JSON output, or None when that stage did not write it."""
+    try:
+        path = dependency_path(context, stage_id, role)
+    except RuntimeError:
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+_ASSAY_KEYS = (
+    "requested",
+    "tested",
+    "not_found",
+    "missing_pools",
+    "ambiguous",
+    "unassayed_pools",
+    "cycles",
+)
+
+
+def energy_section(
+    *,
+    expansion_gate: Mapping[str, Any] | None,
+    gapfill_gate: Mapping[str, Any] | None,
+    energy_validation: Mapping[str, Any] | None,
+) -> dict[str, Any]:
+    """Collect the energy outcome from artifacts the run already wrote.
+
+    The denominator (requested, tested, not found, missing and unassayed
+    pools) comes from the exported JSON model's assay; nothing is recomputed.
+    """
+    validation = energy_validation or {}
+    assay = validation.get("json", {}) if isinstance(validation, Mapping) else {}
+    rejected = (expansion_gate or {}).get("rejected", {})
+    return {
+        **{
+            key: assay.get(key, [] if key in {"requested", "tested"} else {})
+            for key in _ASSAY_KEYS
+        },
+        "expansion_rejected": {
+            "count": len(rejected),
+            "ids": sorted(str(item) for item in rejected),
+        },
+        "gapfill_rejected": list((gapfill_gate or {}).get("energy_rejected", [])),
+        "export_passed": {
+            kind: (validation.get(kind) or {}).get("passed") for kind in ("json", "xml")
+        },
+    }
+
+
+def _energy_markdown(energy: Mapping[str, Any]) -> list[str]:
+    def listed(value: object) -> str:
+        if isinstance(value, Mapping):
+            items = [
+                f"{key}: {', '.join(map(str, v)) if isinstance(v, list) else v}"
+                for key, v in value.items()
+            ]
+        else:
+            items = [str(item) for item in value or []]
+        return "; ".join(items) if items else "none"
+
+    lines = [
+        "",
+        "## Energy-generating cycles",
+        "",
+        "| Item | Value |",
+        "|---|---|",
+        f"| Targets requested | {len(energy['requested'])} |",
+        f"| Pools assayed | {len(energy['tested'])} ({listed(energy['tested'])}) |",
+        f"| Targets not found | {listed(energy['not_found'])} |",
+        f"| Missing pool partners | {len(energy['missing_pools'])} targets |",
+        f"| Ambiguous targets | {listed(list(energy['ambiguous']))} |",
+        f"| Cycles in exported model | {listed(energy['cycles'])} |",
+        f"| β2 copies rejected | {energy['expansion_rejected']['count']} |",
+        f"| Gapfill additions rejected | {len(energy['gapfill_rejected'])} |",
+        "| Export re-assay passed | "
+        f"JSON {energy['export_passed']['json']}, "
+        f"SBML {energy['export_passed']['xml']} |",
+        "",
+        "Carrier pools outside the assayed compartment (not assayed): "
+        f"{listed(energy['unassayed_pools'])}.",
+        "",
+        "Rejected additions:",
+        "",
+    ]
+    rejected = [
+        f"- β2 copy `{item}`" for item in energy["expansion_rejected"]["ids"]
+    ] + [
+        f"- gapfill `{item['reaction']}` ({item['energy_metabolite']})"
+        for item in energy["gapfill_rejected"]
+    ]
+    return lines + (rejected or ["- none"])
+
+
 def _markdown(report: Mapping[str, object]) -> str:
     lines = [
         "# THG Reference Model Construction Report",
@@ -70,6 +167,8 @@ def _markdown(report: Mapping[str, object]) -> str:
     for key, before in overall["counts_before"].items():
         after = overall["counts_after"][key]
         lines.append(f"| {key.title()} | {before} | {after} | {after - before:+d} |")
+    if isinstance(report.get("energy"), Mapping):
+        lines.extend(_energy_markdown(report["energy"]))
     return "\n".join(lines) + "\n"
 
 
@@ -79,7 +178,7 @@ class ReferenceReportStage:
     def __init__(self, stage_id: str, dependencies: tuple[str, ...]) -> None:
         self.id, self.dependencies = stage_id, dependencies
         if stage_id == "export-reference":
-            self.implementation_version = 2
+            self.implementation_version = 3
         self.output_role, self.kind = "artifact", "analysis"
 
     def enabled(self, config: Any) -> bool:
@@ -231,6 +330,7 @@ class ReferenceReportStage:
         save_json(model, model_path)
         save_sbml(model, sbml_path)
         outputs = [("model", model_path), ("sbml", sbml_path)]
+        energy_path = None
         if context.config.sections.get("gapfill", {}).get("require_energy_cycle_gate"):
             from thg_protocol.gapfill.solvers import default_solver, resolve_solver
             from thg_protocol.validation import verify_exported_energy
@@ -246,15 +346,25 @@ class ReferenceReportStage:
             if isinstance(entry, Mapping) and entry.get("status") == "completed"
         }
         checksums[self.id] = [sha256_file(model_path), sha256_file(sbml_path)]
-        report = dependency_path(context, "summarize-reference", "report")
-        markdown = dependency_path(context, "summarize-reference", "report-markdown")
-        for role, source, name in (
-            ("report", report, "reference-report.json"),
-            ("report-markdown", markdown, "reference-report.md"),
-        ):
-            target = work_dir / name
-            shutil.copy2(source, target)
-            outputs.append((role, target))
+        report = json.loads(
+            dependency_path(context, "summarize-reference", "report").read_text(
+                encoding="utf-8"
+            )
+        )
+        if energy_path is not None:
+            report["energy"] = energy_section(
+                expansion_gate=_optional_json(
+                    context, "apply-expansion", "energy-gate"
+                ),
+                gapfill_gate=_optional_json(context, "gate-gapfill", "gate"),
+                energy_validation=json.loads(energy_path.read_text(encoding="utf-8")),
+            )
+        outputs.append(
+            ("report", dump_json(work_dir / "reference-report.json", report))
+        )
+        markdown = work_dir / "reference-report.md"
+        markdown.write_text(_markdown(report), encoding="utf-8")
+        outputs.append(("report-markdown", markdown))
         for artifact in context.manifest["steps"]["summarize-reference"]["outputs"]:
             if artifact.get("role") in {"semantic-diff", "overall-diff"}:
                 source = context.run_dir / str(artifact["path"])

@@ -88,7 +88,10 @@ reported.
 
 The canonical pipeline always runs gapfill before producing a **THG candidate**.
 The final gapfill stage writes `thg-reference-gapfilled.json` and `.xml` only after
-`gapfill-gate.json` is `passed` or a non-blocking `warning`. Plans, ledgers,
+`gapfill-gate.json` is `passed` or a non-blocking `warning`. The gate JSON names
+each addition the energy-cycle gate removed in `energy_rejected`
+(`reaction`, `energy_metabolite`). When `require_energy_cycle_gate` is set, a gate
+that could not evaluate blocks release. Plans, ledgers,
 validation reports, semantic diffs, and provenance are exported alongside the
 model. This stage-level gate does not replace standalone `validate` and
 release export.
