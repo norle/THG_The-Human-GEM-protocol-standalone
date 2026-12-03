@@ -202,12 +202,22 @@ class CellSpecificStage:
                 value = section.get(key)
                 if isinstance(value, str) and Path(value).is_file():
                     result[f"{key}_sha256"] = sha256_file(value)
+            pathways = section.get("pathways")
+            if self.id == "apply-pathways" and isinstance(pathways, Mapping):
+                result["pathway_sha256"] = [
+                    sha256_file(path)
+                    for path in [*pathways["configs"], pathways["id_database"]]
+                ]
         return result
 
     def run(self, context: StageContext, work_dir: Path) -> StageResult:
         section = context.config.sections.get("cell_specific", {})
         if not isinstance(section, Mapping):
             raise ValueError("cell_specific section is required")
+        if self.id not in {"load-source-model", "apply-pathways"}:
+            section = _with_pathway_preserved(context, section)
+        if self.id == "apply-pathways":
+            return _apply_pathways(context, section, work_dir)
         if self.id == "load-source-model":
             source = Path(str(section["input_model"]))
             _load_cobra_model(source)
@@ -349,9 +359,7 @@ class CellSpecificStage:
                 {"records": len(normalized)},
             )
 
-        model = _load_cobra_model(
-            _dependency_path(context, "load-source-model", "model")
-        )
+        model = _load_cobra_model(_dependency_path(context, "apply-pathways", "model"))
         if self.id == "map-expression-to-model":
             rows = _iter_jsonl(
                 _dependency_path(context, "normalize-gene-identifiers", "evidence")
@@ -837,7 +845,7 @@ class CellSpecificStage:
 
         if self.id == "validate-cell-specific":
             before = _load_cobra_model(
-                _dependency_path(context, "load-source-model", "model")
+                _dependency_path(context, "apply-pathways", "model")
             )
             after = _load_cobra_model(
                 _dependency_path(context, "configure-context-exchanges", "model")
@@ -978,9 +986,7 @@ class CellSpecificStage:
                 output_map[role] = destination
             validation = json.loads(output_map["validation"].read_text())
             diff = compare_semantic_models(
-                _load_cobra_model(
-                    _dependency_path(context, "load-source-model", "model")
-                ),
+                _load_cobra_model(_dependency_path(context, "apply-pathways", "model")),
                 model,
             )
             output_map["model-diff"] = _dump(work_dir / "model-diff.json", diff)
@@ -1091,37 +1097,168 @@ class CellSpecificStage:
             raise ValueError(f"stage '{self.id}' produced incomplete artifacts")
 
 
+def _with_pathway_preserved(
+    context: StageContext, section: Mapping[str, Any]
+) -> Mapping[str, Any]:
+    """The section with reactions ``apply-pathways`` asked to keep preserved."""
+    manifest = getattr(context, "manifest", None)
+    steps = manifest.get("steps", {}) if isinstance(manifest, Mapping) else {}
+    if not isinstance(steps.get("apply-pathways"), Mapping):
+        return section
+    try:
+        report = json.loads(
+            _dependency_path(context, "apply-pathways", "report").read_text(
+                encoding="utf-8"
+            )
+        )
+    except RuntimeError:
+        return section
+    extra = [item for item in report.get("preserved", []) if isinstance(item, str)]
+    if not extra:
+        return section
+    return {
+        **section,
+        "preserved_reactions": sorted(
+            {*section.get("preserved_reactions", []), *extra}
+        ),
+    }
+
+
+def _apply_pathways(
+    context: StageContext, section: Mapping[str, Any], work_dir: Path
+) -> StageResult:
+    """Add configured pathways to the source model before any expression step.
+
+    Without ``cell_specific.pathways`` the source model passes through
+    unchanged. A pathway config that does not validate fails the stage.
+    """
+    source = _dependency_path(context, "load-source-model", "model")
+    pathways = section.get("pathways")
+    if not isinstance(pathways, Mapping):
+        destination = work_dir / source.name
+        shutil.copy2(source, destination)
+        report = _dump(
+            work_dir / "pathway-report.json",
+            {"status": "not-configured", "configs": [], "preserved": []},
+        )
+        return StageResult(
+            (("model", destination), ("report", report)), {"status": "not-configured"}
+        )
+    from cobra.io import model_from_dict, model_to_dict
+
+    from thg_protocol.analysis.consistency import FLUX_EPSILON
+    from thg_protocol.pathway.workflow import implement_pathway
+
+    model = model_to_dict(_load_cobra_model(source))
+    id_database = json.loads(Path(pathways["id_database"]).read_text("utf-8"))
+    entries = []
+    added_reactions: list[str] = []
+    for path in pathways["configs"]:
+        config = json.loads(Path(path).read_text(encoding="utf-8"))
+        before_compartments = set(model.get("compartments", {}))
+        before_metabolites = {item["id"] for item in model.get("metabolites", [])}
+        before_reactions = {item["id"] for item in model.get("reactions", [])}
+        result = implement_pathway(model, config, id_database)
+        entry = {
+            "config": str(path),
+            "config_sha256": sha256_file(path),
+            "status": result["status"],
+            "errors": list(result["errors"]),
+            "compartments": sorted(
+                set(result["model"].get("compartments", {})) - before_compartments
+            ),
+            "metabolites": sorted(
+                {item["id"] for item in result["model"]["metabolites"]}
+                - before_metabolites
+            ),
+            "reactions": sorted(
+                {item["id"] for item in result["model"]["reactions"]} - before_reactions
+            ),
+        }
+        entries.append(entry)
+        if result["status"] != "validated":
+            _dump(
+                work_dir / "pathway-report.json",
+                {"status": "failed", "configs": entries, "preserved": []},
+            )
+            raise ValueError(
+                f"pathway config {path} did not validate: " + "; ".join(entry["errors"])
+            )
+        model = result["model"]
+        added_reactions.extend(entry["reactions"])
+    cobra_model = model_from_dict(model)
+    blocked = set()
+    if added_reactions:
+        from cobra.flux_analysis import find_blocked_reactions
+
+        blocked = set(
+            find_blocked_reactions(
+                cobra_model,
+                reaction_list=cobra_model.reactions.get_by_any(added_reactions),
+                zero_cutoff=FLUX_EPSILON,
+            )
+        )
+    for entry in entries:
+        entry["flux_capable"] = sum(
+            reaction not in blocked for reaction in entry["reactions"]
+        )
+    from thg_protocol.io.models import save_json
+
+    destination = work_dir / "pathway-model.json"
+    save_json(cobra_model, destination)
+    preserve = bool(pathways.get("preserve", True))
+    report = _dump(
+        work_dir / "pathway-report.json",
+        {
+            "status": "validated",
+            "configs": entries,
+            "preserve": preserve,
+            "preserved": sorted(added_reactions) if preserve else [],
+            "flux_epsilon": FLUX_EPSILON,
+        },
+    )
+    return StageResult(
+        (("model", destination), ("report", report)),
+        {
+            "status": "validated",
+            "reactions_added": len(added_reactions),
+            "flux_capable": len(added_reactions) - len(blocked),
+        },
+    )
+
+
 def cell_specific_stages() -> tuple[CellSpecificStage, ...]:
     ids = (
         ("load-source-model", ()),
+        ("apply-pathways", ("load-source-model",)),
         ("collect-expression-evidence", ("load-source-model",)),
         ("normalize-gene-identifiers", ("collect-expression-evidence",)),
         (
             "map-expression-to-model",
-            ("load-source-model", "normalize-gene-identifiers"),
+            ("apply-pathways", "normalize-gene-identifiers"),
         ),
         (
             "compute-reaction-expression",
-            ("load-source-model", "map-expression-to-model"),
+            ("apply-pathways", "map-expression-to-model"),
         ),
-        ("run-gimme", ("load-source-model", "compute-reaction-expression")),
+        ("run-gimme", ("apply-pathways", "compute-reaction-expression")),
         ("aggregate-gimme-activity", ("run-gimme",)),
         (
             "evaluate-gpr-activity",
             (
-                "load-source-model",
+                "apply-pathways",
                 "map-expression-to-model",
                 "aggregate-gimme-activity",
             ),
         ),
         ("generate-reduction-plan", ("evaluate-gpr-activity",)),
         ("apply-reduction-decisions", ("generate-reduction-plan",)),
-        ("apply-reduction", ("load-source-model", "apply-reduction-decisions")),
+        ("apply-reduction", ("apply-pathways", "apply-reduction-decisions")),
         ("configure-context-exchanges", ("apply-reduction",)),
         (
             "validate-cell-specific",
             (
-                "load-source-model",
+                "apply-pathways",
                 "configure-context-exchanges",
                 "evaluate-gpr-activity",
             ),
@@ -1129,7 +1266,7 @@ def cell_specific_stages() -> tuple[CellSpecificStage, ...]:
         (
             "export-cell-specific",
             (
-                "load-source-model",
+                "apply-pathways",
                 "normalize-gene-identifiers",
                 "compute-reaction-expression",
                 "run-gimme",

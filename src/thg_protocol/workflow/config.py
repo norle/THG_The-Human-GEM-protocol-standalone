@@ -160,6 +160,7 @@ WORKFLOW_SECTION_KEYS = {
         "gimme",
         "consensus",
         "allow_internal_bound_override",
+        "pathways",
     },
     "pathway": {
         "input_model",
@@ -284,6 +285,34 @@ def _positive_integer(value: object, label: str) -> int:
     if isinstance(value, bool) or not isinstance(value, int) or value < 1:
         raise ConfigError(f"'{label}' must be a positive integer")
     return value
+
+
+def _cell_specific_pathways(value: object, base: Path) -> dict[str, Any]:
+    """Validate ``cell_specific.pathways`` and resolve its file paths."""
+    label = "cell_specific.pathways"
+    section = _object(value, label)
+    _keys(section, {"configs", "id_database", "preserve"}, label)
+    configs = section.get("configs")
+    if not isinstance(configs, list) or not configs:
+        raise ConfigError(f"'{label}.configs' must be a non-empty list of files")
+    preserve = section.get("preserve", True)
+    if not isinstance(preserve, bool):
+        raise ConfigError(f"'{label}.preserve' must be true or false")
+    return {
+        "configs": [
+            str(_input_path(str(item), base, f"{label}.configs", {".json"}))
+            for item in configs
+        ],
+        "id_database": str(
+            _input_path(
+                _required_string(section, "id_database", label),
+                base,
+                f"{label}.id_database",
+                {".json"},
+            )
+        ),
+        "preserve": preserve,
+    }
 
 
 def _input_path(
@@ -496,6 +525,10 @@ def _parse_workflow(
                         "gpr-threshold, activity-matrix, or gimme"
                     )
                 value["reduction_strategy"] = reduction
+                if "pathways" in value:
+                    value["pathways"] = _cell_specific_pathways(
+                        value["pathways"], input_base
+                    )
                 if reduction == "activity-matrix":
                     expression = Path(value["expression_file"])
                     labeled = False

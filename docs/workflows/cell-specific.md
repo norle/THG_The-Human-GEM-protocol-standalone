@@ -54,3 +54,35 @@ Save the configuration as `configs/cell-specific.json` and run:
 ```bash
 thg-run cell-specific configs/cell-specific.json
 ```
+
+## Cell-type pathways before GIMME
+
+`cell_specific.pathways` adds pathway configs to the parent model before any
+expression step, in the order the legacy endothelial model used: pathways onto
+the reference, then GIMME. The reference workflow never reads them.
+
+```json
+"pathways": {
+  "configs": ["../files/pathways/endothelial/config_glycocalyx_cytoskeleton_contractile.corrected.json"],
+  "id_database": "../files/pathways/endothelial/metabolite_id_database.json",
+  "preserve": true
+}
+```
+
+The `apply-pathways` stage runs between `load-source-model` and every stage that
+reads the model. Expression mapping, GIMME, GPR evaluation, reduction and
+validation all receive the pathway-augmented model. Without `pathways` the
+source model passes through unchanged and the report says `not-configured`.
+
+- **`preserve`** (default `true`): the added reaction IDs join
+  `preserved_reactions`, so GIMME keeps every pathway reaction, as in the legacy
+  model. With `false`, they are reduced like any other reaction.
+- **`pathway-report.json`**: per config, the added compartments, metabolites and
+  reactions, the status and errors, and `flux_capable`, the number of added
+  reactions that can carry flux (|v| ≥ 1e-4) in the augmented model.
+- **Failure:** a config whose status is not `validated` fails the run. That
+  includes a metabolite name the model and ID database cannot resolve; it is
+  named in the errors and never created.
+
+The endothelial configs and their provenance are in `files/pathways/endothelial/`
+(see `SOURCE.md` there).

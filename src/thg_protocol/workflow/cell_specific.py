@@ -8,6 +8,7 @@ CELL_SPECIFIC_WORKFLOW = WorkflowDefinition(
     cell_specific_stages(),
     frozenset({"cell_specific"}),
     "Context-specific model reduction from normalized expression evidence",
+    version=2,
 )
 
 __all__ = ["CELL_SPECIFIC_WORKFLOW", "CellSpecificStage", "cell_specific_stages"]
