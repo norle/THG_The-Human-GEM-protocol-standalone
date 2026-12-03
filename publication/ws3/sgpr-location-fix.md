@@ -94,6 +94,35 @@ Commit `e382de2` was replayed end to end on rigs-server on December 2, 2026 as `
 
 The plan and β2 counts match the offline estimate above exactly. Gapfill stopped with a partial plan when the energy-cycle gate rejected further additions. The gate warnings are the same nine as in the November 30 run. The blocked-reaction count rises from 5,542 to 5,553 after gapfill only because 92 of the 170 added transports are blocked themselves. No inherited reaction or copy lost flux capability. Metabolic tasks were not part of this run.
 
+## Shared metabolite pools
+
+Measured December 2, 2026, offline, with `fixed_beta2.py` on the same frozen inputs as the "Fixed, pool reuse, gated" column above. Before this change, a copy reused a native pool only when the standard InChI matched, and every other participant got a pool keyed on its source compartment. Copies from c and r into the same compartment therefore used two separate pools of one metabolite. In the gapfilled sGPR-fix reference, 1,621 metabolite–compartment combinations had two or more pools, and 185 of them duplicated a native pool, mostly InChI-less glycoproteins. Gapfill only pairs metabolites across compartments, so it could never join them.
+
+The planner now uses one generated pool per `MAM` stem and target compartment, and reuses a native pool without an InChI when stem, name, formula and charge match. Pools stay apart when the chemistry differs. The only remaining case is dehydrodolichol diphosphate (MAM01657), which Human-GEM gives formula C100H161O7P2 in c and C40H65O7P2 in r.
+
+| | Separate pools | Shared pools |
+|---|---:|---:|
+| Copies proposed | 5,102 | 4,238 |
+| Removed by the energy gate | 17 | 13 |
+| Copies retained | 5,085 | 4,225 |
+| Flux-capable before gapfill | 720 (14.2%) | 967 (22.9%) |
+| Metabolite–compartment combinations with more than one pool | 1,621 | 1 |
+
+Fewer copies are proposed because copies of chemically identical parents from different source compartments become identical in the target compartment and are recorded as equivalent. Flux-capable copies by compartment with shared pools: r 285, m 158, x 150, a 85, c 82, n 65, i 49, g 47, ci 13, v 12, l 12, ck 9. [Retained and flux-capable copy IDs](sgpr-location-fix/shared_pools_result.json)
+
+## Pipeline changes not yet replayed
+
+These changes were made after the replay above and have no full-run numbers yet:
+
+- shared metabolite pools (above);
+- gapfill compartment pairs: Golgi–inner mitochondria replaced by mitochondria–inner mitochondria, and mitochondria–nucleus removed, matching the legacy adjacency matrix. In the replay above, 586 of 596 inner-mitochondria copies were blocked, and 11 transports were added on the removed pairs;
+- gapfill drops selected transports that carry no flux without temporary sinks. In the replay above, 92 of the 170 added transports were blocked;
+- extracellular region (GO:0005576, UniProt "Secreted") resolves to `e`;
+- validation counts blocked reactions at the gapfill threshold of 1e-4;
+- the reference gapfill validates with the `post-gapfill` profile and the Essential task suite.
+
+Copies that need energy carriers in compartments without native pools are an open decision in [remaining-work.md](../remaining-work.md).
+
 ## Reproduce
 
 Scripts are in [sgpr-location-fix/](sgpr-location-fix/). Run them from the repository root in `thg_standalone`, passing an output directory as the first argument:
@@ -103,5 +132,6 @@ Scripts are in [sgpr-location-fix/](sgpr-location-fix/). Run them from the repos
 3. `crosswalk.py` classifies each legacy placement.
 4. `fixed_beta2.py` and `fixed_noreuse.py` run the energy gate and flux assay.
 5. `conn.py` relates flux capability to pool connectivity.
+6. `blocked_after_gapfill.py` classifies the copies still blocked in the gapfilled replay. It reads `runs/draft-v3-sgpr-fix-reference` and takes no argument.
 
-The two `*_result.json` files list the retained and flux-capable copy IDs.
+The `*_result.json` files list the retained and flux-capable copy IDs. `fixed_beta2_result.json` and `fixed_noreuse_result.json` predate shared pools. `shared_pools_result.json` is `fixed_beta2.py` rerun with them.
