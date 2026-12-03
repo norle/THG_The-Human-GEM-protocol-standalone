@@ -46,8 +46,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("matrix", type=Path)
     parser.add_argument("reference", type=Path)
+    parser.add_argument(
+        "--results",
+        type=Path,
+        default=RESULTS,
+        help="directory holding lung-result.json and model-diff.json",
+    )
     args = parser.parse_args()
-    result = json.loads((RESULTS / "lung-result.json").read_text())
+    results = args.results
+    result = json.loads((results / "lung-result.json").read_text())
 
     digest = checked(
         args.matrix,
@@ -66,7 +73,7 @@ def main():
         "active_in_at_least_half": int((active.mean(axis=1) >= 0.5).sum()),
         "per_sample_active": {sample: int(n) for sample, n in per_sample.items()},
     }
-    out = RESULTS / "per-sample-activity.json"
+    out = results / "per-sample-activity.json"
     out.write_text(json.dumps(summary, indent=2) + "\n")
     print(f"wrote {out}")
 
@@ -76,7 +83,7 @@ def main():
     reactions = {
         r["id"]: r for r in json.loads(args.reference.read_text())["reactions"]
     }
-    diff = json.loads((RESULTS / "model-diff.json").read_text())
+    diff = json.loads((results / "model-diff.json").read_text())
     removed = sorted(
         change["id"]
         for changes in diff["categories"].values()
@@ -89,7 +96,7 @@ def main():
         source = reactions.get(parent) if parent else None
         subsystem = (source or reactions[reaction_id]).get("subsystem") or "unassigned"
         records.append({"id": reaction_id, "origin": kind, "subsystem": subsystem})
-    out = RESULTS / "removed-reactions.json"
+    out = results / "removed-reactions.json"
     out.write_text(
         json.dumps(
             {
