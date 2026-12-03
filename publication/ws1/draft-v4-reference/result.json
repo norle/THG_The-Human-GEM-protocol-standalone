@@ -1,0 +1,422 @@
+[
+ {
+  "blocked_reactions_after_gapfill": 5553,
+  "blocked_reactions_before_gapfill": 5542,
+  "copies_flux_capable_after_gapfill": 775,
+  "copies_flux_capable_after_gapfill_by_compartment": {
+   "a": 17,
+   "c": 72,
+   "ci": 3,
+   "ck": 3,
+   "g": 13,
+   "i": 10,
+   "l": 6,
+   "m": 161,
+   "n": 54,
+   "r": 274,
+   "x": 162
+  },
+  "copies_flux_capable_before_gapfill": 720,
+  "copies_proposed": 5102,
+  "copies_proposed_by_compartment": {
+   "a": 776,
+   "c": 193,
+   "ci": 58,
+   "ck": 208,
+   "g": 206,
+   "i": 596,
+   "l": 119,
+   "m": 676,
+   "n": 553,
+   "r": 792,
+   "v": 512,
+   "x": 413
+  },
+  "copies_retained": 5085,
+  "copies_retained_by_compartment": {
+   "a": 776,
+   "c": 191,
+   "ci": 58,
+   "ck": 208,
+   "g": 206,
+   "i": 596,
+   "l": 119,
+   "m": 671,
+   "n": 553,
+   "r": 785,
+   "v": 512,
+   "x": 410
+  },
+  "counts_after": {
+   "genes": 2870,
+   "metabolites": 15870,
+   "reactions": 18003
+  },
+  "energy_export": {
+   "json": {
+    "cycles": {},
+    "passed": true,
+    "status": "evaluated",
+    "tested": [
+     "MAM01371c",
+     "MAM01623c",
+     "MAM02034c",
+     "MAM03130c",
+     "MAM02193c",
+     "MAM02555c",
+     "MAM02553c",
+     "MAM01803c",
+     "MAM20019c",
+     "MAM01261c",
+     "MAM01974c"
+    ]
+   },
+   "xml": {
+    "cycles": {},
+    "passed": true,
+    "status": "evaluated",
+    "tested": [
+     "MAM01371c",
+     "MAM01623c",
+     "MAM02034c",
+     "MAM03130c",
+     "MAM02193c",
+     "MAM02555c",
+     "MAM02553c",
+     "MAM01803c",
+     "MAM20019c",
+     "MAM01261c",
+     "MAM01974c"
+    ]
+   }
+  },
+  "energy_section": null,
+  "expansion_gate_rejected": 17,
+  "gapfill_candidates": 10007,
+  "gapfill_energy_rejected": null,
+  "gapfill_gate_status": "warning",
+  "gapfill_inactive_dropped": 0,
+  "gapfill_selected": 170,
+  "reactions_unblocked_by_gapfill": 81,
+  "reference_sha256": {
+   "thg-reference.json": "b32001f94a0db981dfad2aa542ad97cbd3deec2544aa30fd979c635694d36d86",
+   "thg-reference.xml": "cd9154003cb4521012acf4ac903d42656b5b854c4074f188ee90d0515c0d44e5"
+  },
+  "run": "draft-v3-sgpr-fix-reference",
+  "tasks": {
+   "n_tasks": 0,
+   "passed": null,
+   "status": "not-requested"
+  }
+ },
+ {
+  "blocked_reactions_after_gapfill": 4379,
+  "blocked_reactions_before_gapfill": 4456,
+  "copies_flux_capable_after_gapfill": 1129,
+  "copies_flux_capable_after_gapfill_by_compartment": {
+   "a": 85,
+   "c": 84,
+   "e": 132,
+   "g": 48,
+   "i": 49,
+   "l": 12,
+   "m": 180,
+   "n": 66,
+   "r": 294,
+   "v": 12,
+   "x": 167
+  },
+  "copies_flux_capable_before_gapfill": 1075,
+  "copies_proposed": 4395,
+  "copies_proposed_by_compartment": {
+   "a": 549,
+   "c": 192,
+   "e": 366,
+   "g": 183,
+   "i": 491,
+   "l": 100,
+   "m": 593,
+   "n": 469,
+   "r": 756,
+   "v": 386,
+   "x": 310
+  },
+  "copies_retained": 4381,
+  "copies_retained_by_compartment": {
+   "a": 549,
+   "c": 191,
+   "e": 366,
+   "g": 183,
+   "i": 491,
+   "l": 100,
+   "m": 588,
+   "n": 469,
+   "r": 749,
+   "v": 386,
+   "x": 309
+  },
+  "counts_after": {
+   "genes": 2870,
+   "metabolites": 13577,
+   "reactions": 17184
+  },
+  "energy_export": {
+   "json": {
+    "cycles": {},
+    "passed": true,
+    "status": "evaluated",
+    "tested": [
+     "MAM01371c",
+     "MAM01623c",
+     "MAM02034c",
+     "MAM03130c",
+     "MAM02193c",
+     "MAM02555c",
+     "MAM02553c",
+     "MAM01803c",
+     "MAM20019c",
+     "MAM01261c",
+     "MAM01974c"
+    ]
+   },
+   "xml": {
+    "cycles": {},
+    "passed": true,
+    "status": "evaluated",
+    "tested": [
+     "MAM01371c",
+     "MAM01623c",
+     "MAM02034c",
+     "MAM03130c",
+     "MAM02193c",
+     "MAM02555c",
+     "MAM02553c",
+     "MAM01803c",
+     "MAM20019c",
+     "MAM01261c",
+     "MAM01974c"
+    ]
+   }
+  },
+  "energy_section": {
+   "ambiguous": {},
+   "cycles": {},
+   "expansion_rejected": {
+    "count": 14,
+    "ids": [
+     "THG_mar01684_m_219e9b93e07f",
+     "THG_mar01692_m_07dfa4752236",
+     "THG_mar02950_c_94639e0f3b18",
+     "THG_mar02950_x_ec46f10bf4d7",
+     "THG_mar04332_m_19b2f97306c4",
+     "THG_mar04654_m_2cb03b8ee770",
+     "THG_mar04655_m_9bfe0e508fe2",
+     "THG_mar05338_r_b23f594b080e",
+     "THG_mar05339_r_ebe184d007ae",
+     "THG_mar07611_r_316b9ed03255",
+     "THG_mar07613_r_266068ed53b7",
+     "THG_mar08357_r_805aeb178cbc",
+     "THG_mar08518_r_fa2e59ca56d8",
+     "THG_mar08521_r_9edfb7d94eb9"
+    ]
+   },
+   "export_passed": {
+    "json": true,
+    "xml": true
+   },
+   "gapfill_rejected": [
+    {
+     "energy_metabolite": "MAM01261c",
+     "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+    }
+   ],
+   "missing_pools": {},
+   "not_found": {
+    "MNXM12233": [
+     "MNXM12233"
+    ],
+    "MNXM191": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM223": [
+     "MNXM223"
+    ],
+    "MNXM558": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM7517": [
+     "MNXM7517",
+     "MNXM12235"
+    ]
+   },
+   "requested": [
+    "MNXM3",
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM6",
+    "MNXM10",
+    "MNXM38",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558",
+    "MNXM21",
+    "MNXM89557"
+   ],
+   "tested": [
+    "MAM01371c",
+    "MAM01623c",
+    "MAM02034c",
+    "MAM03130c",
+    "MAM02193c",
+    "MAM02555c",
+    "MAM02553c",
+    "MAM01803c",
+    "MAM20019c",
+    "MAM01261c",
+    "MAM01974c"
+   ],
+   "unassayed_pools": {
+    "MNXM10": [
+     "MAM02553e",
+     "MAM02553m",
+     "MAM02553n",
+     "MAM02553r",
+     "MAM02553x",
+     "THG_mam02553_a_5d2326e7618b",
+     "THG_mam02553_g_4f6d667f8ad6",
+     "THG_mam02553_i_2c3d7eb6b3e4",
+     "THG_mam02553_l_f1b0f9d3f0d5",
+     "THG_mam02553_v_f65843eee1bf"
+    ],
+    "MNXM121": [
+     "MAM03130e",
+     "MAM03130m",
+     "MAM03130n",
+     "THG_mam03130_a_c4400c85191d",
+     "THG_mam03130_i_30529b012961"
+    ],
+    "MNXM208": [
+     "THG_mam20019_i_8a041a08e299"
+    ],
+    "MNXM21": [
+     "MAM01261g",
+     "MAM01261m",
+     "MAM01261n",
+     "MAM01261r",
+     "MAM01261x",
+     "THG_mam01261_a_b00f2132aad8",
+     "THG_mam01261_e_ded5515064ec",
+     "THG_mam01261_i_21535f4510c6",
+     "THG_mam01261_l_c851515bc710",
+     "THG_mam01261_v_98adec2a4b33"
+    ],
+    "MNXM3": [
+     "MAM01371e",
+     "MAM01371g",
+     "MAM01371l",
+     "MAM01371m",
+     "MAM01371n",
+     "MAM01371r",
+     "MAM01371x",
+     "THG_mam01371_a_f7ecb0edc31c",
+     "THG_mam01371_i_31f281171690",
+     "THG_mam01371_v_56eb60afdc55"
+    ],
+    "MNXM38": [
+     "MAM01803m",
+     "MAM01803r",
+     "MAM01803x",
+     "THG_mam01803_a_96f5f76f4da6",
+     "THG_mam01803_e_a6e16469d055",
+     "THG_mam01803_g_69aa00f91e12",
+     "THG_mam01803_i_8c511526bc10",
+     "THG_mam01803_n_2b9fcfa4f904"
+    ],
+    "MNXM423": [
+     "MAM02193e",
+     "MAM02193m",
+     "MAM02193n",
+     "THG_mam02193_a_04a0225d6f77",
+     "THG_mam02193_i_34f25c62d0fb"
+    ],
+    "MNXM51": [
+     "MAM02034e",
+     "MAM02034m",
+     "MAM02034n",
+     "THG_mam02034_a_9ea3d727ce66",
+     "THG_mam02034_g_2a742cfbd9d0",
+     "THG_mam02034_i_a84b1a5b6444",
+     "THG_mam02034_l_07973cfb59cd",
+     "THG_mam02034_r_3b18793e200b",
+     "THG_mam02034_v_731f23781aea",
+     "THG_mam02034_x_ff19b467b482"
+    ],
+    "MNXM6": [
+     "MAM02555g",
+     "MAM02555l",
+     "MAM02555m",
+     "MAM02555n",
+     "MAM02555r",
+     "MAM02555x",
+     "THG_mam02555_a_98ddbe47304f",
+     "THG_mam02555_e_8a8cd8dd1840",
+     "THG_mam02555_i_fba6d3e1dd05",
+     "THG_mam02555_v_6d776e3eec35"
+    ],
+    "MNXM63": [
+     "MAM01623e",
+     "MAM01623m",
+     "MAM01623n",
+     "THG_mam01623_a_93cf2c05e40d",
+     "THG_mam01623_i_4d9a0efbfb94",
+     "THG_mam01623_r_e3ce4eb0105b"
+    ],
+    "MNXM89557": [
+     "MAM01974e",
+     "MAM01974l",
+     "MAM01974m",
+     "MAM01974r",
+     "THG_mam01974_a_8be60f64aa08",
+     "THG_mam01974_g_abce13dc6ddb",
+     "THG_mam01974_i_d3bfb249ee50",
+     "THG_mam01974_n_fef5c9ca2abc",
+     "THG_mam01974_v_23a4b6dbf868"
+    ]
+   }
+  },
+  "expansion_gate_rejected": 14,
+  "gapfill_candidates": 4225,
+  "gapfill_energy_rejected": [
+   {
+    "energy_metabolite": "MAM01261c",
+    "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+   }
+  ],
+  "gapfill_gate_status": "warning",
+  "gapfill_inactive_dropped": 0,
+  "gapfill_selected": 55,
+  "reactions_unblocked_by_gapfill": 77,
+  "reference_sha256": {
+   "thg-reference.json": "3e4596b7c1fa43230786c56a59720ef9d5efc616f6d0303f825522168adeca36",
+   "thg-reference.xml": "c67a510926e0de5ede3eb788287ab1bb0742d4aab87c9c4fbe0d475578c722ed"
+  },
+  "run": "draft-v4-reference",
+  "tasks": {
+   "n_tasks": 57,
+   "passed": true,
+   "schema_version": 2,
+   "status": "passed",
+   "suite": "metabolicTasks_Essential",
+   "suite_version": "d0c58503fc44d1eb",
+   "task_schema_version": 2,
+   "tolerance": 1e-06
+  }
+ }
+]
