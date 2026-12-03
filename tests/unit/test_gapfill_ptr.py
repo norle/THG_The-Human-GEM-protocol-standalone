@@ -962,3 +962,66 @@ def test_hybrid_plan_replay_preserves_evidence_and_fallback(tmp_path):
         "RHEA:123"
     ]
     assert "GAPFILL_PTR_Yc_Ym" in applied.reactions
+
+
+def carrier_pools():
+    """ATP and H+ in c (cycling), a dead-end ATP pool in a, H+ also in m."""
+    model = build(
+        {
+            "R1": {"ATPc": -1, "Hc": -1, "Yc": 1},
+            "R2": {"Yc": -1, "ATPc": 1, "Hc": 1},
+            "R3": {"ATPa": -1, "Za": 1},
+            "R4": {"Za": -1, "Qa": 1},
+            "R5": {"Qa": -1, "Za": 1},
+            "R6": {"Hm": -1, "Wm": 1},
+            "R7": {"Wm": -1, "Hm": 1},
+        }
+    )
+    for identifier, mnx in (
+        ("ATPc", "MNXM3"),
+        ("ATPa", "MNXM3"),
+        ("Hc", "MNXM1"),
+        ("Hm", "MNXM1"),
+    ):
+        model.metabolites.get_by_id(identifier).annotation = {"metanetx.chemical": mnx}
+    return model
+
+
+def _carrier_candidates(carrier_compartments):
+    from thg_protocol.gapfill.exclusions import DEFAULT_EXCLUDED_METABOLITES
+
+    model = carrier_pools()
+    return {
+        candidate.reaction_id
+        for candidate in generate_ptr_candidates(
+            model,
+            [("a", "c"), ("c", "m")],
+            ["A", "B", "C"],
+            network_components(model),
+            excluded_metabolites=DEFAULT_EXCLUDED_METABOLITES,
+            carrier_compartments=carrier_compartments,
+        )
+    }
+
+
+def test_carriers_pair_into_carrier_compartments():
+    assert "GAPFILL_PTR_ATPa_ATPc" in _carrier_candidates(["a"])
+    assert "GAPFILL_PTR_ATPa_ATPc" not in _carrier_candidates([])
+
+
+def test_carriers_stay_excluded_on_other_pairs():
+    assert not {c for c in _carrier_candidates(["a"]) if "_Hc" in c or "Hm" in c}
+
+
+def test_carrier_compartments_are_validated_and_not_for_milp():
+    assert _resolved_parameters(
+        "sink-milp",
+        {"allowed_connections": [("a", "c")], "carrier_compartments": ["a", "v"]},
+    )["carrier_compartments"] == ["a", "v"]
+    with pytest.raises(ValueError, match="carrier_compartments"):
+        _resolved_parameters(
+            "sink-milp",
+            {"allowed_connections": [("a", "c")], "carrier_compartments": "a"},
+        )
+    with pytest.raises(ValueError, match="carrier_compartments"):
+        _resolved_parameters("milp", {"carrier_compartments": ["a"]})

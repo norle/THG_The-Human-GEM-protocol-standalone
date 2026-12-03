@@ -111,9 +111,7 @@ def test_closed_boundary_cycle_is_still_reported():
     assert stoichiometrically_balanced_cycles(model) == ["R1", "R2"]
 
 
-@pytest.mark.parametrize(
-    "bounds,direction", [((-10, 0), "max"), ((0, 10), "min")]
-)
+@pytest.mark.parametrize("bounds,direction", [((-10, 0), "max"), ((0, 10), "min")])
 def test_cycle_check_does_not_constrain_the_original_objective(bounds, direction):
     model = _chain([bounds, (-10, 10), (-10, 10)])
     back = cobra.Reaction("R2", lower_bound=bounds[0], upper_bound=bounds[1])

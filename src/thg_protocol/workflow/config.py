@@ -188,6 +188,7 @@ WORKFLOW_SECTION_KEYS = {
         "coverage_workers",
         "solver",
         "excluded_metabolites",
+        "carrier_compartments",
         "energy_cycle_gate",
         "require_energy_cycle_gate",
         "connection_costs",
@@ -247,6 +248,13 @@ def _check_transport_settings(value: dict[str, Any]) -> None:
     ):
         raise ConfigError(
             "'gapfill.excluded_metabolites' must be a list of non-empty identifiers"
+        )
+    carriers = value.get("carrier_compartments", [])
+    if not isinstance(carriers, list) or any(
+        not isinstance(item, str) or not item.strip() for item in carriers
+    ):
+        raise ConfigError(
+            "'gapfill.carrier_compartments' must be a list of compartment IDs"
         )
     if not isinstance(value.get("energy_cycle_gate", True), bool):
         raise ConfigError("'gapfill.energy_cycle_gate' must be true or false")
@@ -920,6 +928,7 @@ def _parse_workflow(
                         "allowed_connections",
                         "candidate_types",
                         "excluded_metabolites",
+                        "carrier_compartments",
                         "energy_cycle_gate",
                         "require_energy_cycle_gate",
                     }

@@ -159,7 +159,7 @@ dearer, so they are chosen only when they unblock proportionally more.
 ### Keeping transports plausible
 
 A free transport can do harm: moving ATP, NADH or a proton between
-compartments at no cost lets a model charge them from nothing. Three settings
+compartments at no cost lets a model charge them from nothing. These settings
 limit that, for `sink-milp`, `greedy` and `deadends` alike:
 
 - `excluded_metabolites` lists identifiers that are never paired into a
@@ -167,6 +167,14 @@ limit that, for `sink-milp`, `greedy` and `deadends` alike:
   a cross-reference such as a MetaNetX ID. The default is the MEMOTE energy
   couples (ATP/ADP, NAD(P)H/NAD(P)⁺, FADH₂/FAD and relatives) and H⁺
   (`thg_protocol.gapfill.exclusions`). Pass `[]` to turn it off.
+- `carrier_compartments` (default `[]`) lifts that exclusion for any pair with
+  at least one compartment on the list. Use it for compartments with no energy
+  metabolism of their own, such as the plasma membrane (`a`) or vesicles (`v`),
+  whose β2 copies can only get ATP, NAD(P)H or H⁺ by transport. Legacy gapfill
+  had no exclusion at all and added such transports into every compartment.
+  Leave out `i`: the `i`–`m` pair is the inner mitochondrial membrane, where a
+  free proton runs ATP synthase. The energy-cycle gate below rejects any
+  carrier transport that charges a carrier for free.
 - Type A transports are irreversible and run from the product-only to the
   substrate-only dead end. The coverage test and the final model use the same
   definition of every transport.

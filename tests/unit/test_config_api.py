@@ -333,9 +333,11 @@ def test_transport_gapfill_accepts_cofactor_and_gate_settings(tmp_path):
             excluded_metabolites=["MNXM3", "custom_id"],
             energy_cycle_gate=False,
             connection_costs={"c:e": 1, "c:m": 2.5},
+            carrier_compartments=["a", "v"],
         )
     )
     section = config.sections["gapfill"]
+    assert section["carrier_compartments"] == ["a", "v"]
     assert section["excluded_metabolites"] == ["MNXM3", "custom_id"]
     assert section["energy_cycle_gate"] is False
 
@@ -349,6 +351,8 @@ def test_transport_gapfill_accepts_cofactor_and_gate_settings(tmp_path):
         ({"connection_costs": {"c:e": 0}}, "connection_costs"),
         ({"connection_costs": {"ce": 1}}, "connection_costs"),
         ({"connection_costs": [1]}, "connection_costs"),
+        ({"carrier_compartments": "a"}, "carrier_compartments"),
+        ({"carrier_compartments": [""]}, "carrier_compartments"),
     ],
 )
 def test_transport_gapfill_rejects_invalid_cofactor_and_gate_settings(
@@ -359,10 +363,18 @@ def test_transport_gapfill_rejects_invalid_cofactor_and_gate_settings(
 
 
 @pytest.mark.parametrize(
-    "key", ["excluded_metabolites", "energy_cycle_gate", "connection_costs"]
+    "key",
+    [
+        "excluded_metabolites",
+        "energy_cycle_gate",
+        "connection_costs",
+        "carrier_compartments",
+    ],
 )
 def test_milp_gapfill_rejects_transport_only_settings(tmp_path, key):
-    value = {"connection_costs": {"c:e": 1}}.get(key, [] if key[0] == "e" else True)
+    value = {"connection_costs": {"c:e": 1}, "carrier_compartments": ["a"]}.get(
+        key, [] if key[0] == "e" else True
+    )
     section = {
         "method": "milp",
         "max_additions": 5,

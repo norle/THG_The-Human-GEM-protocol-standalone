@@ -424,3 +424,57 @@ def test_gapfill_gate_names_rejected_additions(tmp_path):
     assert gate["energy_rejected"] == [
         {"reaction": "GAPFILL_x_c_x_e", "energy_metabolite": "atp_c"}
     ]
+
+
+def proton_motive_model() -> cobra.Model:
+    """ATP synthase driven by H+ moving from a to c; h_a is only consumed.
+
+    A free H+ transport c -> a would return the proton and charge ATP from
+    nothing.
+    """
+    model = egc_model(with_transport=False)
+    model.remove_reactions(["R_down", "R_t1", "R_t2"])
+    met = model.metabolites
+    h_a = cobra.Metabolite("h_a", compartment="a")
+    h_a.annotation = {"metanetx.chemical": "MNXM1"}
+    model.compartments = {"c": "cytosol", "e": "extracellular space", "a": "membrane"}
+    synthase = cobra.Reaction("R_synthase", lower_bound=0, upper_bound=1000)
+    model.add_reactions([synthase])
+    synthase.add_metabolites(
+        {
+            met.adp_c: -1,
+            met.pi_c: -1,
+            h_a: -2,
+            met.atp_c: 1,
+            met.h2o_c: 1,
+            met.h_c: 1,
+        }
+    )
+    return model
+
+
+def test_gate_rejects_a_proton_transport_that_closes_a_cycle():
+    from thg_protocol.gapfill.ptr import generate_ptr_candidates, network_components
+
+    model = proton_motive_model()
+    parameters = {
+        "allowed_connections": [["a", "c"]],
+        "max_additions": 10,
+        "carrier_compartments": ["a"],
+    }
+    candidates = generate_ptr_candidates(
+        model,
+        [("a", "c")],
+        ["A", "B", "C"],
+        network_components(model),
+        excluded_metabolites=["MNXM1", "MNXM3", "MNXM7"],
+        carrier_compartments=["a"],
+    )
+    proton = [c for c in candidates if c.base == "h"]
+    assert [c.reaction_id for c in proton] == ["GAPFILL_PTR_h_a_h_c"]
+    result = run_sink_milp(
+        model, parameters, candidates=proton, connectors=proton, coverage=[]
+    )
+    rejected = result.solver["energy_cycle_gate"]["rejected"]
+    assert rejected == {"GAPFILL_PTR_h_a_h_c": ["atp_c"]}
+    assert "GAPFILL_PTR_h_a_h_c" not in result.model.reactions

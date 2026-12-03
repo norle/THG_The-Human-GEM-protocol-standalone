@@ -97,4 +97,20 @@ def is_excluded(
     )
 
 
-__all__ = ["DEFAULT_EXCLUDED_METABOLITES", "is_excluded"]
+def pair_excluded(
+    excluded: Iterable[bool],
+    compartments: Iterable[str],
+    carrier_compartments: Collection[str] = (),
+) -> bool:
+    """Whether a transport pair must not be proposed.
+
+    A pair is excluded when either metabolite is on the exclusion list, unless
+    one of its compartments is in ``carrier_compartments``: compartments
+    without their own energy metabolism (e.g. plasma membrane, vesicles),
+    whose carriers can only arrive by transport. The energy-cycle gate then
+    rejects any such transport that charges a carrier for free.
+    """
+    return any(excluded) and not set(compartments) & set(carrier_compartments)
+
+
+__all__ = ["DEFAULT_EXCLUDED_METABOLITES", "is_excluded", "pair_excluded"]

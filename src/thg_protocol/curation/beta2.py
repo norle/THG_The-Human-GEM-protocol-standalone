@@ -377,9 +377,7 @@ def _chemistry(source: Any) -> tuple[object, ...]:
     return (source.name, source.formula, source.charge)
 
 
-def _signature(
-    stoichiometry: Mapping[str, float], bounds: Any
-) -> tuple[object, ...]:
+def _signature(stoichiometry: Mapping[str, float], bounds: Any) -> tuple[object, ...]:
     return tuple(sorted(stoichiometry.items())), tuple(float(v) for v in bounds)
 
 
@@ -826,8 +824,7 @@ def energy_gate_expansion(model: Any, ledger: list[dict[str, Any]]) -> dict[str,
     orphans = [
         item
         for item in model.metabolites
-        if not item.reactions
-        and (item.annotation or {}).get("thg_source_metabolite")
+        if not item.reactions and (item.annotation or {}).get("thg_source_metabolite")
     ]
     if orphans:
         model.remove_metabolites(orphans)

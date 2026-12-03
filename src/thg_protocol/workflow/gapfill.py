@@ -400,6 +400,8 @@ class GapfillStage:
                 data["rhea_sha256"] = _hash(section.get("rhea_transport_file"))
             if "excluded_metabolites" in section:
                 data["excluded_metabolites"] = section["excluded_metabolites"]
+            if section.get("carrier_compartments"):
+                data["carrier_compartments"] = section["carrier_compartments"]
             data["allowed_connections"] = section.get("allowed_connections")
             data["candidate_types"] = section.get("candidate_types")
         elif self.id == "compute-gapfill-coverage":
@@ -546,6 +548,7 @@ class GapfillStage:
                 transport_mode=parameters["transport_mode"],
                 rhea_transport_file=parameters.get("rhea_transport_file"),
                 excluded_metabolites=parameters["excluded_metabolites"],
+                carrier_compartments=parameters["carrier_compartments"],
             )
             return StageResult(
                 (

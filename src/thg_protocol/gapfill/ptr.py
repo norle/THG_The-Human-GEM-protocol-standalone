@@ -46,7 +46,7 @@ from .core import (
     _UnionFind,
     directed_transport,
 )
-from .exclusions import is_excluded
+from .exclusions import is_excluded, pair_excluded
 from .gate import apply_energy_cycle_gate
 
 _RANK = {"A": 0, "B": 1, "C": 2}
@@ -182,6 +182,7 @@ def generate_ptr_candidates(
     transport_mode: str = "ptr-only",
     rhea_transport_file: str | None = None,
     excluded_metabolites: Collection[str] = (),
+    carrier_compartments: Collection[str] = (),
 ) -> list[PtrCandidate]:
     """Pairs that join two components, or two main-component dead ends.
 
@@ -189,7 +190,8 @@ def generate_ptr_candidates(
     component qualifies only as type A or B, i.e. when it links dead ends.
     Candidates sorted by ``reaction_id``. Metabolites matching
     ``excluded_metabolites`` (by ID, base ID or cross-reference, see
-    :mod:`thg_protocol.gapfill.exclusions`) are never paired.
+    :mod:`thg_protocol.gapfill.exclusions`) are paired only when one side of
+    the pair lies in ``carrier_compartments``.
 
     Dead ends here are sign-only, as in legacy typing (agreed spec); the
     temporary sinks of :func:`compute_coverage` are bounds-aware instead.
@@ -199,17 +201,21 @@ def generate_ptr_candidates(
     produced, consumed = _produced_consumed(mapped)
     buckets: dict[str, list[tuple[str, str]]] = {}
     bases = metabolite_base_ids({met["id"]: met for met in mapped["metabolites"]})
+    excluded: set[str] = set()
     for metabolite in model.metabolites:
-        if metabolite.id in components.of and not is_excluded(
+        if metabolite.id not in components.of:
+            continue
+        if is_excluded(
             metabolite.id,
             bases[metabolite.id],
             metabolite.annotation,
             excluded_metabolites,
         ):
-            compartment = metabolite.compartment or _suffix(metabolite.id)
-            buckets.setdefault(bases[metabolite.id], []).append(
-                (metabolite.id, compartment)
-            )
+            excluded.add(metabolite.id)
+        compartment = metabolite.compartment or _suffix(metabolite.id)
+        buckets.setdefault(bases[metabolite.id], []).append(
+            (metabolite.id, compartment)
+        )
     search = _TransportSearch(mapped)
     result = []
     for base, members in buckets.items():
@@ -217,6 +223,12 @@ def generate_ptr_candidates(
         for index, (met1, compartment1) in enumerate(members):
             for met2, compartment2 in members[index + 1 :]:
                 if tuple(sorted((compartment1, compartment2))) not in allowed:
+                    continue
+                if pair_excluded(
+                    (met1 in excluded, met2 in excluded),
+                    (compartment1, compartment2),
+                    carrier_compartments,
+                ):
                     continue
                 kinds = (
                     _metabolite_kind(met1, produced, consumed),
@@ -1071,6 +1083,7 @@ def run_sink_milp(
             transport_mode=parameters["transport_mode"],
             rhea_transport_file=parameters.get("rhea_transport_file"),
             excluded_metabolites=parameters["excluded_metabolites"],
+            carrier_compartments=parameters.get("carrier_compartments", ()),
         )
     if connectors is None:
         connectors = select_connectors(candidates)

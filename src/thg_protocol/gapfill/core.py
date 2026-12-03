@@ -12,7 +12,7 @@ from typing import Any
 
 from thg_protocol.workflow.ids import metabolite_base_ids
 
-from .exclusions import DEFAULT_EXCLUDED_METABOLITES, is_excluded
+from .exclusions import DEFAULT_EXCLUDED_METABOLITES, is_excluded, pair_excluded
 
 __all__ = [
     "GapfillCandidate",
@@ -285,6 +285,7 @@ _DEFAULTS = {
         "allowed_connections": [("c", "e"), ("c", "m")],
         "candidate_types": ["A", "B", "C"],
         "excluded_metabolites": list(DEFAULT_EXCLUDED_METABOLITES),
+        "carrier_compartments": [],
         "energy_cycle_gate": True,
     },
     "deadends": {
@@ -292,6 +293,7 @@ _DEFAULTS = {
         "allowed_connections": [("c", "e")],
         "candidate_types": ["A", "B"],
         "excluded_metabolites": list(DEFAULT_EXCLUDED_METABOLITES),
+        "carrier_compartments": [],
         "energy_cycle_gate": True,
     },
     "milp": {"minimum_flux": 0.05, "penalties": {}, "max_additions": 100},
@@ -301,6 +303,7 @@ _DEFAULTS = {
         "tradeoff_lambda": 0.01,
         "min_component_size": 4,
         "excluded_metabolites": list(DEFAULT_EXCLUDED_METABOLITES),
+        "carrier_compartments": [],
         "energy_cycle_gate": True,
         "connection_costs": {},
         "transport_mode": "ptr-only",
@@ -424,17 +427,21 @@ def _transport_candidates(
     allowed_connections: list[tuple[str, str]],
     candidate_types: list[str],
     excluded_metabolites: Any = (),
+    carrier_compartments: Any = (),
 ) -> list[GapfillCandidate]:
     mapped = _as_mapping(model)
     allowed = {tuple(sorted(pair)) for pair in allowed_connections}
     produced, consumed = _produced_consumed(mapped)
     buckets: dict[str, list[dict[str, Any]]] = {}
     bases = metabolite_base_ids({met["id"]: met for met in mapped["metabolites"]})
-    for met in mapped["metabolites"]:
+    excluded = {
+        met["id"]
+        for met in mapped["metabolites"]
         if is_excluded(
             met["id"], bases[met["id"]], met.get("annotation"), excluded_metabolites
-        ):
-            continue
+        )
+    }
+    for met in mapped["metabolites"]:
         buckets.setdefault(bases[met["id"]], []).append(met)
     result = []
     for base, metabolites in sorted(buckets.items()):
@@ -450,6 +457,12 @@ def _transport_candidates(
                     )
                 )
                 if compartments not in allowed:
+                    continue
+                if pair_excluded(
+                    (left["id"] in excluded, right["id"] in excluded),
+                    compartments,
+                    carrier_compartments,
+                ):
                     continue
                 first, second = sorted((left["id"], right["id"]))
                 kinds = (
@@ -486,6 +499,7 @@ def _resolved_parameters(
     foreign = (
         {"allowed_connections", "candidate_types", "tradeoff_lambda"}
         | {"min_component_size", "excluded_metabolites", "energy_cycle_gate"}
+        | {"carrier_compartments"}
         | {"connection_costs"}
         if method == "milp"
         else {"universal_model", "objective", "minimum_flux", "penalties"}
@@ -546,6 +560,12 @@ def _resolved_parameters(
         ):
             raise ValueError("excluded_metabolites must be a list of identifiers")
         values["excluded_metabolites"] = list(excluded)
+        carriers = values["carrier_compartments"]
+        if not isinstance(carriers, (list, tuple)) or any(
+            not isinstance(item, str) or not item for item in carriers
+        ):
+            raise ValueError("carrier_compartments must be a list of compartment IDs")
+        values["carrier_compartments"] = list(carriers)
         if not isinstance(values["energy_cycle_gate"], bool):
             raise ValueError("energy_cycle_gate must be true or false")
         if method == "sink-milp":
@@ -653,6 +673,7 @@ def _run_transport(
         parameters["allowed_connections"],
         parameters["candidate_types"],
         parameters["excluded_metabolites"],
+        parameters["carrier_compartments"],
     )
     known_compartments = {met.get("compartment") for met in mapped["metabolites"]}
     for pair in parameters["allowed_connections"]:
