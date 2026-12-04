@@ -1,0 +1,1149 @@
+{
+  "beta2": {
+    "source_sha256": "5ccc624ac93ab4435954f17aac070aa4fe399ee01f6ad146369ab9e4860b43aa",
+    "reactions": 17129,
+    "blocked": 4456,
+    "by_kind": {
+      "copy:a": {
+        "total": 549,
+        "flux_capable": 85
+      },
+      "copy:c": {
+        "total": 191,
+        "flux_capable": 82
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 131
+      },
+      "copy:g": {
+        "total": 183,
+        "flux_capable": 47
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 49
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 12
+      },
+      "copy:m": {
+        "total": 588,
+        "flux_capable": 157
+      },
+      "copy:n": {
+        "total": 469,
+        "flux_capable": 65
+      },
+      "copy:r": {
+        "total": 749,
+        "flux_capable": 285
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 12
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 150
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11598
+      }
+    },
+    "copies_flux_capable": 1075,
+    "seconds": 1141.6
+  },
+  "rhea": {
+    "source_sha256": "5ccc624ac93ab4435954f17aac070aa4fe399ee01f6ad146369ab9e4860b43aa",
+    "placement": {
+      "added": [
+        "THG_RHEA_29351_ec",
+        "THG_RHEA_29655_lc",
+        "THG_RHEA_29823_lc",
+        "THG_RHEA_60368_ec",
+        "THG_RHEA_66324_ec",
+        "THG_RHEA_66616_ec",
+        "THG_RHEA_71059_ec",
+        "THG_RHEA_71067_ec",
+        "THG_RHEA_71071_ec",
+        "THG_RHEA_71075_ec",
+        "THG_RHEA_72855_mc",
+        "THG_RHEA_73699_mc",
+        "THG_RHEA_73703_rc",
+        "THG_RHEA_76339_ec"
+      ],
+      "rejected_energy": {},
+      "present": [
+        "RHEA:27950",
+        "RHEA:29283",
+        "RHEA:29351",
+        "RHEA:29575",
+        "RHEA:29671",
+        "RHEA:29823",
+        "RHEA:32823",
+        "RHEA:34919",
+        "RHEA:34959",
+        "RHEA:34999",
+        "RHEA:66332",
+        "RHEA:66336",
+        "RHEA:68228",
+        "RHEA:68236",
+        "RHEA:68240",
+        "RHEA:68572",
+        "RHEA:69404",
+        "RHEA:69883",
+        "RHEA:69999",
+        "RHEA:70687",
+        "RHEA:70827",
+        "RHEA:70947",
+        "RHEA:71063",
+        "RHEA:71247",
+        "RHEA:71255",
+        "RHEA:71383",
+        "RHEA:71515",
+        "RHEA:71519",
+        "RHEA:71523",
+        "RHEA:71527",
+        "RHEA:71531",
+        "RHEA:71583",
+        "RHEA:71811",
+        "RHEA:71819",
+        "RHEA:73011",
+        "RHEA:73043",
+        "RHEA:73419",
+        "RHEA:74319",
+        "RHEA:74391",
+        "RHEA:74891",
+        "RHEA:75039",
+        "RHEA:75343",
+        "RHEA:75363",
+        "RHEA:75367",
+        "RHEA:75371",
+        "RHEA:75375",
+        "RHEA:75687",
+        "RHEA:76267",
+        "RHEA:76271"
+      ],
+      "ambiguous": [
+        "RHEA:28747"
+      ],
+      "missing_pool": [
+        "RHEA:28987",
+        "RHEA:29303",
+        "RHEA:29351",
+        "RHEA:29415",
+        "RHEA:29419",
+        "RHEA:29467",
+        "RHEA:29671",
+        "RHEA:34963",
+        "RHEA:34979",
+        "RHEA:45680",
+        "RHEA:45688",
+        "RHEA:64412",
+        "RHEA:64720",
+        "RHEA:66172",
+        "RHEA:66320",
+        "RHEA:66324",
+        "RHEA:66616",
+        "RHEA:66816",
+        "RHEA:71539",
+        "RHEA:71803",
+        "RHEA:72127",
+        "RHEA:72599",
+        "RHEA:74835",
+        "RHEA:75839",
+        "RHEA:76159",
+        "RHEA:76179",
+        "RHEA:76191",
+        "RHEA:76263",
+        "RHEA:76355",
+        "RHEA:76371",
+        "RHEA:76375",
+        "RHEA:76379",
+        "RHEA:76383",
+        "RHEA:76391",
+        "RHEA:76411",
+        "RHEA:76415"
+      ],
+      "unbalanced": [],
+      "new_genes": [
+        "ENSG00000151475",
+        "ENSG00000152128",
+        "ENSG00000161091",
+        "ENSG00000164073"
+      ],
+      "per_record": [
+        {
+          "rhea": "RHEA:27950",
+          "uniprot": "Q8TF71",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:28747",
+          "uniprot": "Q9H310",
+          "membrane": "Cell membrane",
+          "outcome": "ambiguous",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:28747",
+          "uniprot": "Q9UBD6",
+          "membrane": "Cell membrane",
+          "outcome": "ambiguous",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:28987",
+          "uniprot": "Q9NRA2",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29283",
+          "uniprot": "Q969I6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29303",
+          "uniprot": "P53985",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29351",
+          "uniprot": "Q8TC26",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_29351_ec"
+        },
+        {
+          "rhea": "RHEA:29351",
+          "uniprot": "Q9NP94",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_29351_ec"
+        },
+        {
+          "rhea": "RHEA:29351",
+          "uniprot": "Q9NY26",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_29351_ec"
+        },
+        {
+          "rhea": "RHEA:29351",
+          "uniprot": "Q9ULF5",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_29351_ec"
+        },
+        {
+          "rhea": "RHEA:29351",
+          "uniprot": "Q8TC26",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29351",
+          "uniprot": "Q9NY26",
+          "membrane": "Endoplasmic reticulum membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29415",
+          "uniprot": "O15427",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29415",
+          "uniprot": "P53985",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29419",
+          "uniprot": "Q14940",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29419",
+          "uniprot": "Q96T83",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29467",
+          "uniprot": "Q96T83",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29575",
+          "uniprot": "Q969I6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29655",
+          "uniprot": "Q6NUT3",
+          "membrane": "Lysosome membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_29655_lc"
+        },
+        {
+          "rhea": "RHEA:29671",
+          "uniprot": "Q8NHX9",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29671",
+          "uniprot": "Q9ULQ1",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29671",
+          "uniprot": "Q96D31",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29671",
+          "uniprot": "Q96SN7",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29671",
+          "uniprot": "Q9BRQ5",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29823",
+          "uniprot": "O43511",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:29823",
+          "uniprot": "Q8NHS3",
+          "membrane": "Lysosome membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_29823_lc"
+        },
+        {
+          "rhea": "RHEA:32823",
+          "uniprot": "Q9UBH6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:34919",
+          "uniprot": "Q8IZD6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:34959",
+          "uniprot": "Q7RTY1",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:34959",
+          "uniprot": "Q8IZD6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:34963",
+          "uniprot": "Q8NHX9",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:34963",
+          "uniprot": "Q9ULQ1",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:34979",
+          "uniprot": "Q96D96",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:34999",
+          "uniprot": "Q9H0C2",
+          "membrane": "Mitochondrion inner membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:45680",
+          "uniprot": "Q5TA50",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:45688",
+          "uniprot": "Q5TA50",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:60368",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_60368_ec"
+        },
+        {
+          "rhea": "RHEA:64412",
+          "uniprot": "Q8N697",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:64720",
+          "uniprot": "O60669",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66172",
+          "uniprot": "O60931",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66320",
+          "uniprot": "Q6NSJ5",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66320",
+          "uniprot": "Q8IWT6",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66320",
+          "uniprot": "Q8TDW0",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66320",
+          "uniprot": "Q6NSJ5",
+          "membrane": "Endoplasmic reticulum membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66320",
+          "uniprot": "Q6NSJ5",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66320",
+          "uniprot": "Q8IWT6",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66324",
+          "uniprot": "O43511",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_66324_ec"
+        },
+        {
+          "rhea": "RHEA:66324",
+          "uniprot": "Q8TE54",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_66324_ec"
+        },
+        {
+          "rhea": "RHEA:66324",
+          "uniprot": "Q8NHS3",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66332",
+          "uniprot": "Q9NRA2",
+          "membrane": "Lysosome membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66336",
+          "uniprot": "Q9NRA2",
+          "membrane": "Lysosome membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66616",
+          "uniprot": "Q8IVJ1",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_66616_ec"
+        },
+        {
+          "rhea": "RHEA:66616",
+          "uniprot": "Q96GZ6",
+          "membrane": "Mitochondrion inner membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:66816",
+          "uniprot": "Q8NBS3",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:68228",
+          "uniprot": "Q969I6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:68236",
+          "uniprot": "Q969I6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:68240",
+          "uniprot": "Q969I6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:68572",
+          "uniprot": "Q8NBW4",
+          "membrane": "Lysosome membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:68572",
+          "uniprot": "Q8TF71",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:69404",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:69883",
+          "uniprot": "Q9UHI7",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:69999",
+          "uniprot": "Q969I6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:70687",
+          "uniprot": "Q9NSD5",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:70827",
+          "uniprot": "P82251",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:70947",
+          "uniprot": "Q8TF71",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71059",
+          "uniprot": "P82251",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_71059_ec"
+        },
+        {
+          "rhea": "RHEA:71063",
+          "uniprot": "P82251",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71067",
+          "uniprot": "P82251",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_71067_ec"
+        },
+        {
+          "rhea": "RHEA:71071",
+          "uniprot": "P82251",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_71071_ec"
+        },
+        {
+          "rhea": "RHEA:71075",
+          "uniprot": "P82251",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_71075_ec"
+        },
+        {
+          "rhea": "RHEA:71247",
+          "uniprot": "Q9NSD5",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71255",
+          "uniprot": "Q06495",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71383",
+          "uniprot": "Q969I6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71515",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71519",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71523",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71527",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71531",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71539",
+          "uniprot": "Q9NRA2",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71583",
+          "uniprot": "Q969I6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71803",
+          "uniprot": "P53985",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71811",
+          "uniprot": "Q8TF71",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:71819",
+          "uniprot": "Q8TF71",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:72127",
+          "uniprot": "Q96FL8",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:72599",
+          "uniprot": "Q9NRA2",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:72855",
+          "uniprot": "Q9H0C2",
+          "membrane": "Mitochondrion inner membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_72855_mc"
+        },
+        {
+          "rhea": "RHEA:73011",
+          "uniprot": "Q8NBW4",
+          "membrane": "Lysosome membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:73043",
+          "uniprot": "Q7RTY1",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:73043",
+          "uniprot": "Q8IZD6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:73419",
+          "uniprot": "Q8NBW4",
+          "membrane": "Lysosome membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:73699",
+          "uniprot": "Q9H0C2",
+          "membrane": "Mitochondrion inner membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_73699_mc"
+        },
+        {
+          "rhea": "RHEA:73703",
+          "uniprot": "Q9NTN3",
+          "membrane": "Endoplasmic reticulum membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_73703_rc"
+        },
+        {
+          "rhea": "RHEA:74319",
+          "uniprot": "Q8IZD6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:74391",
+          "uniprot": "Q9H310",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:74391",
+          "uniprot": "Q9UBD6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:74835",
+          "uniprot": "Q9NTN3",
+          "membrane": "Endoplasmic reticulum membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:74891",
+          "uniprot": "Q9H310",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:74891",
+          "uniprot": "Q9UBD6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75039",
+          "uniprot": "O00400",
+          "membrane": "Endoplasmic reticulum membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75343",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75343",
+          "uniprot": "Q7RTT9",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75363",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75367",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75371",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75375",
+          "uniprot": "Q14542",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75687",
+          "uniprot": "Q9HCJ1",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:75839",
+          "uniprot": "P31645",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76159",
+          "uniprot": "Q8NHS3",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76179",
+          "uniprot": "Q16348",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76191",
+          "uniprot": "Q16348",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76263",
+          "uniprot": "Q8IZD6",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76267",
+          "uniprot": "Q8IZD6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76271",
+          "uniprot": "Q8IZD6",
+          "membrane": "Cell membrane",
+          "outcome": "present",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76339",
+          "uniprot": "Q9UHI7",
+          "membrane": "Cell membrane",
+          "outcome": "added",
+          "reaction": "THG_RHEA_76339_ec"
+        },
+        {
+          "rhea": "RHEA:76355",
+          "uniprot": "Q9BY10",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76371",
+          "uniprot": "Q8N697",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76371",
+          "uniprot": "Q9BY10",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76375",
+          "uniprot": "Q16348",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76379",
+          "uniprot": "Q8IY34",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76379",
+          "uniprot": "Q8N697",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76383",
+          "uniprot": "Q8IY34",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76383",
+          "uniprot": "Q8N697",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76391",
+          "uniprot": "Q8IY34",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76391",
+          "uniprot": "Q8N697",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76411",
+          "uniprot": "Q7Z3Q1",
+          "membrane": "Lysosome membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76411",
+          "uniprot": "Q9BY10",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        },
+        {
+          "rhea": "RHEA:76415",
+          "uniprot": "Q9BY10",
+          "membrane": "Cell membrane",
+          "outcome": "missing-pool",
+          "reaction": null
+        }
+      ],
+      "counts": {
+        "added": 14,
+        "rejected_energy": 0,
+        "present": 49,
+        "ambiguous": 1,
+        "missing_pool": 36,
+        "unbalanced": 0,
+        "new_genes": 4,
+        "records": 127
+      }
+    },
+    "catalogue_sha256": "c2943ec3c47b2629fbfefbeacd7fc7f47a93ff9a9e2e9f25ccbe61c56f001b32",
+    "reactions": 17143,
+    "blocked": 4456,
+    "by_kind": {
+      "copy:a": {
+        "total": 549,
+        "flux_capable": 85
+      },
+      "copy:c": {
+        "total": 191,
+        "flux_capable": 82
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 131
+      },
+      "copy:g": {
+        "total": 183,
+        "flux_capable": 47
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 49
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 12
+      },
+      "copy:m": {
+        "total": 588,
+        "flux_capable": 157
+      },
+      "copy:n": {
+        "total": 469,
+        "flux_capable": 65
+      },
+      "copy:r": {
+        "total": 749,
+        "flux_capable": 285
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 12
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 150
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11599
+      },
+      "rhea": {
+        "total": 14,
+        "flux_capable": 13
+      }
+    },
+    "copies_flux_capable": 1075,
+    "seconds": 1179.0,
+    "unblocked_vs_beta2": {
+      "total": 1,
+      "by_kind": {
+        "native": 1
+      },
+      "native_ids": [
+        "MAR09586"
+      ]
+    }
+  }
+}
