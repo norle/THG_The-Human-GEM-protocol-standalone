@@ -7,6 +7,7 @@ import cobra
 import pytest
 
 from thg_protocol.curation.directions import (
+    RULES,
     curate_directions,
     freeze_direction_evidence,
     proposals,
@@ -408,3 +409,26 @@ def test_reference_workflow_runs_direction_curation_before_beta2():
     assert ids.index("curate-directions") < ids.index("load-beta1")
     load = next(stage for stage in REFERENCE_STAGES if stage.id == "load-beta1")
     assert "curate-directions" in load.dependencies
+
+
+def test_boundary_reactions_are_never_restricted():
+    # Review finding: the O2 exchange (O2 on one side only) was made
+    # secretion-only by the oxygenation rule, closing O2 uptake.
+    s = m("o2@e", "pi")
+    model = model_with(
+        ("EX_o2", {s["o2@e"]: -1}, (-1000, 1000)),
+        ("EX_pi", {s["pi"]: 1}, (-1000, 1000)),
+    )
+    report = curate_directions(model, rules=list(RULES))
+    assert report["applied"] == []
+    assert model.reactions.EX_o2.bounds == (-1000, 1000)
+    assert model.reactions.EX_pi.bounds == (-1000, 1000)
+
+
+def test_uniprot_protein_without_a_direction_blocks_agreement():
+    model = model_with(converter(), genes={"CONV": ("G1 or G2", "RHEA:100")})
+    report = curate_directions(
+        model, evidence=evidence({"P1": ["left-to-right"], "P2": []})
+    )
+    assert report["applied"] == []
+    assert model.reactions.CONV.bounds == (-1000, 1000)

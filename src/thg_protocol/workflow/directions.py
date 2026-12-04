@@ -83,7 +83,7 @@ def _energy(model: Any) -> dict[str, Any] | None:
 
 
 class DirectionCurationStage:
-    implementation_version = 1
+    implementation_version = 2
     id = "curate-directions"
     dependencies = ("export-beta1",)
     kind = "mutation"

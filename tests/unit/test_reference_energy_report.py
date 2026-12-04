@@ -194,3 +194,43 @@ def test_export_reference_assays_the_configured_compartments(tmp_path, monkeypat
         config, tmp_path / "m.json", tmp_path / "m.xml", tmp_path / "e.json"
     )
     assert seen == ["all"]
+
+
+def test_stage_table_attributes_direction_and_rhea_changes_to_their_stages():
+    from thg_protocol.workflow.reference_reporting import _diff_chain
+
+    def steps(*completed):
+        return {"steps": {key: {"status": "completed"} for key in completed}}
+
+    base = ("export-beta1", "export-beta2", "export-gapfilled-reference")
+    assert _diff_chain(steps(*base)) == [
+        ("beta1", "input", "export-beta1", "export-beta1"),
+        ("beta2", "export-beta1", "export-beta2", "export-beta2"),
+        ("gapfill", "export-beta2", "export-gapfilled-reference", "apply-gapfill"),
+    ]
+    full = steps(
+        *base, "curate-directions", "integrate-human-database", "add-rhea-transports"
+    )
+    assert _diff_chain(full) == [
+        ("beta1", "input", "export-beta1", "export-beta1"),
+        ("directions", "export-beta1", "curate-directions", "curate-directions"),
+        ("beta2", "curate-directions", "export-beta2", "export-beta2"),
+        (
+            "human-database",
+            "export-beta2",
+            "integrate-human-database",
+            "integrate-human-database",
+        ),
+        (
+            "rhea-transports",
+            "integrate-human-database",
+            "add-rhea-transports",
+            "add-rhea-transports",
+        ),
+        (
+            "gapfill",
+            "add-rhea-transports",
+            "export-gapfilled-reference",
+            "apply-gapfill",
+        ),
+    ]

@@ -212,8 +212,35 @@ def _markdown(report: Mapping[str, object]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def _diff_chain(manifest: Mapping[str, object]) -> list[tuple[str, str, str, str]]:
+    """``(row, before stage, after stage, metrics stage)`` for the stage table.
+
+    Optional stages get their own row when they completed, so direction
+    curation is not counted under β2 nor Rhea placements under gapfill.
+    """
+    steps = manifest.get("steps", {})
+
+    def completed(stage_id: str) -> bool:
+        entry = steps.get(stage_id, {}) if isinstance(steps, Mapping) else {}
+        return isinstance(entry, Mapping) and entry.get("status") == "completed"
+
+    chain = [("beta1", "input", "export-beta1", "export-beta1")]
+    last = "export-beta1"
+    for name, stage_id, consumer in (
+        ("directions", "curate-directions", None),
+        ("beta2", "export-beta2", "always"),
+        ("human-database", "integrate-human-database", None),
+        ("rhea-transports", "add-rhea-transports", None),
+    ):
+        if consumer or completed(stage_id):
+            chain.append((name, last, stage_id, stage_id))
+            last = stage_id
+    chain.append(("gapfill", last, "export-gapfilled-reference", "apply-gapfill"))
+    return chain
+
+
 class ReferenceReportStage:
-    implementation_version = 1
+    implementation_version = 2
 
     def __init__(self, stage_id: str, dependencies: tuple[str, ...]) -> None:
         self.id, self.dependencies = stage_id, dependencies
@@ -240,42 +267,28 @@ class ReferenceReportStage:
     def run(self, context: StageContext, work_dir: Path) -> StageResult:
         if self.id == "summarize-reference":
             input_path = Path(str(context.config.sections["beta1"]["input_model"]))
+
+            def model_path(stage_id: str) -> Path:
+                if stage_id == "input":
+                    return input_path
+                return dependency_path(context, stage_id, "model")
+
+            chain = _diff_chain(context.manifest)
             paths = [
-                (
-                    "beta1",
-                    input_path,
-                    dependency_path(context, "export-beta1", "model"),
-                ),
-                (
-                    "beta2",
-                    dependency_path(context, "export-beta1", "model"),
-                    dependency_path(context, "export-beta2", "model"),
-                ),
+                (name, model_path(before), model_path(after))
+                for name, before, after, _ in chain
             ]
-            integrated = context.manifest.get("steps", {}).get(
-                "integrate-human-database", {}
-            )
-            if (
-                isinstance(integrated, Mapping)
-                and integrated.get("status") == "completed"
-            ):
-                paths.append(
-                    (
-                        "human-database",
-                        dependency_path(context, "export-beta2", "model"),
-                        dependency_path(context, "integrate-human-database", "model"),
-                    )
-                )
-            pre_gapfill = paths[-1][2]
-            final = dependency_path(context, "export-gapfilled-reference", "model")
-            paths.append(("gapfill", pre_gapfill, final))
+            metric_stage = {name: stage for name, _, _, stage in chain}
+            final = model_path("export-gapfilled-reference")
             stages = []
             artifacts: dict[str, str] = {}
             semantic_paths: list[Path] = []
             for stage_id in (
                 "export-beta1",
+                "curate-directions",
                 "export-beta2",
                 "integrate-human-database",
+                "add-rhea-transports",
                 "export-gapfilled-reference",
             ):
                 entry = context.manifest.get("steps", {}).get(stage_id, {})
@@ -296,12 +309,7 @@ class ReferenceReportStage:
                 diff_path = dump_json(work_dir / f"{name}-semantic-diff.json", semantic)
                 semantic_paths.append(diff_path)
                 artifacts[f"{name}-semantic-diff"] = diff_path.name
-                source_stage = {
-                    "beta1": "export-beta1",
-                    "beta2": "export-beta2",
-                    "human-database": "integrate-human-database",
-                    "gapfill": "apply-gapfill",
-                }[name]
+                source_stage = metric_stage[name]
                 entry = context.manifest.get("steps", {}).get(source_stage, {})
                 metrics = entry.get("summary", {}) if isinstance(entry, Mapping) else {}
                 stages.append(

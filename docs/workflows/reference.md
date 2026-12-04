@@ -41,14 +41,16 @@ for the β2 expansion gate. Absent keys keep the cytosol-only assay.
 
 Both are off unless configured, and absent keys keep the earlier behaviour.
 
-- **`curate-directions`** runs on the β1 export, so β2 copies inherit its
+- **`curate-directions`** runs on the β1 export (boundary reactions are never
+  touched), so β2 copies inherit its
   directions. Configure `reference.direction_curation`:
   `rules` (`oxygenation`: O2-consuming reactions run in that direction;
   `phosphate-hydrolysis`: water-consuming, phosphate-releasing reactions run
   as hydrolyses; H+/Na+ gradient-coupled reactions are left alone),
   `evidence_file` (frozen UniProt physiological directions joined to Rhea,
-  `configs/direction-evidence.json`; a reaction follows it when every protein
-  of its gene rule gives the same one direction), `task_suite`/`task_mapping`
+  `configs/direction-evidence.json`; a reaction follows it when every
+  gene-rule protein annotated with that Rhea reaction gives the same single
+  direction; a protein with the activity but no direction blocks it), `task_suite`/`task_mapping`
   and `energy_assay` (default true: assay all compartments before and after).
   Reactions written against their physiological direction are reoriented.
   Biomass and every task that passed before gate each change; a change that
@@ -62,7 +64,8 @@ Both are off unless configured, and absent keys keep the earlier behaviour.
   term maps to exactly one model pool, the equation balances and no reaction
   already covers it; the energy gate then runs over
   `gapfill.energy_assay_compartments` (default `"all"`). Report:
-  `rhea-placement.json`. `load-gapfill-source` takes the first completed of
+  `rhea-placement.json`. The reference report's stage table gives each of these
+  stages its own row when it ran. `load-gapfill-source` takes the first completed of
   `add-rhea-transports`, `integrate-human-database` and `export-beta2`.
 
 The `beta2` section must name an evidence source: `gene_locations`, an

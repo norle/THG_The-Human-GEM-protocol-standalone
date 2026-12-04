@@ -160,8 +160,12 @@ def _uniprot_proposal(
             for accession, value in record["proteins"].items()
             if accession in proteins
         }
+        # Every gene-rule protein annotated with this activity must give the
+        # same single direction; one without a direction blocks agreement.
         directions = {d for value in annotated.values() for d in value["directions"]}
-        if len(directions) != 1:
+        if len(directions) != 1 or any(
+            len(set(value["directions"])) != 1 for value in annotated.values()
+        ):
             continue
         rhea = _rhea_orientation(reaction, record)
         if not rhea:
@@ -196,7 +200,9 @@ def proposals(
         raise ValueError(f"unknown direction rule(s): {', '.join(unknown)}")
     rows = []
     for reaction in sorted(model.reactions, key=lambda item: item.id):
-        if not reaction.lower_bound < 0 < reaction.upper_bound:
+        # Boundary reactions (exchanges, sinks, demands) set the medium, not
+        # a chemical direction: an O2 exchange has O2 on one side only.
+        if reaction.boundary or not reaction.lower_bound < 0 < reaction.upper_bound:
             continue
         votes: dict[str, int] = {}
         row: dict[str, Any] = {"reaction": reaction.id, "evidence": {}}
