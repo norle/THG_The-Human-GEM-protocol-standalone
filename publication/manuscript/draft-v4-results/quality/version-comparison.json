@@ -1,0 +1,770 @@
+{
+  "human211-patched": {
+    "label": "human211-patched",
+    "path": "/home/rmui0001/v4-compare/in/runs/human211-patched/Human_211_patched.xml",
+    "sha256": "04cb9de9e9ea3236c2ba06487847348ec2b7d5576d2e1c33e2f1ef9c58ab3f38",
+    "reactions": 12748,
+    "metabolites": 8374,
+    "genes": 2870,
+    "compartments": {
+      "c": 3298,
+      "e": 1654,
+      "l": 449,
+      "r": 968,
+      "m": 931,
+      "x": 502,
+      "n": 212,
+      "g": 358,
+      "i": 2
+    },
+    "boundary_reactions": 1654,
+    "exchanges": 1654,
+    "reactions_with_gpr": 7746,
+    "thg_copies": 0,
+    "gapfill_reactions": 0,
+    "pathway_demands": 0,
+    "metabolites_without_formula": 7,
+    "metabolites_without_charge": 0,
+    "objective": [
+      "MAR13082"
+    ],
+    "objective_value_default_bounds": 124.86814837744572,
+    "seconds": 703.6,
+    "checks": {
+      "reference-integrity": {
+        "status": "passed",
+        "count": null
+      },
+      "identifier-uniqueness": {
+        "status": "passed",
+        "count": null
+      },
+      "gpr": {
+        "status": "passed",
+        "count": null
+      },
+      "mass-balance": {
+        "status": "failed",
+        "count": 21
+      },
+      "charge-balance": {
+        "status": "failed",
+        "count": 156
+      },
+      "fractional-coefficients": {
+        "status": "failed",
+        "count": 20
+      },
+      "formula-disagreement": {
+        "status": "failed",
+        "count": null
+      },
+      "annotation-conflict": {
+        "status": "passed",
+        "count": null
+      },
+      "unusual-protons": {
+        "status": "failed",
+        "count": 61
+      },
+      "dead-end-topology": {
+        "status": "failed",
+        "count": 623
+      },
+      "stoichiometric-consistency": {
+        "status": "passed",
+        "count": 0
+      },
+      "workflow-specific-invariants": {
+        "status": "passed",
+        "count": null
+      },
+      "ledger-to-diff-consistency": {
+        "status": "passed",
+        "count": null
+      },
+      "obligatory-loops": {
+        "status": "not-evaluated",
+        "count": null
+      },
+      "flux-consistency": {
+        "status": "failed",
+        "count": 1257
+      },
+      "objective-feasibility": {
+        "status": "passed",
+        "count": null
+      },
+      "metabolite-leaks": {
+        "status": "passed",
+        "count": 0
+      },
+      "energy-generating-cycles": {
+        "status": "passed",
+        "count": 0
+      }
+    },
+    "report_sha256": "4a9a3cbab03a8c9df94e52d97b5febd0293189a4022efc2ef49b68a7312251dc"
+  },
+  "thg-2023": {
+    "label": "thg-2023",
+    "path": "/home/rmui0001/v4-compare/in/models/THG-2023-02-25.xml",
+    "sha256": "72e90e562689eacd66fbfa1c20e2950826bd40fdea368ddf47aac1728dd014d1",
+    "reactions": 20677,
+    "metabolites": 14058,
+    "genes": 3394,
+    "compartments": {
+      "c": 4346,
+      "e": 2527,
+      "l": 630,
+      "r": 1646,
+      "m": 1607,
+      "x": 903,
+      "g": 967,
+      "n": 1430,
+      "i": 2
+    },
+    "boundary_reactions": 1665,
+    "exchanges": 1665,
+    "reactions_with_gpr": 15651,
+    "thg_copies": 0,
+    "gapfill_reactions": 0,
+    "pathway_demands": 0,
+    "metabolites_without_formula": 13,
+    "metabolites_without_charge": 0,
+    "objective": [
+      "MAR13082"
+    ],
+    "objective_value_default_bounds": 187.35362997658078,
+    "seconds": 1813.7,
+    "checks": {
+      "reference-integrity": {
+        "status": "passed",
+        "count": null
+      },
+      "identifier-uniqueness": {
+        "status": "passed",
+        "count": null
+      },
+      "gpr": {
+        "status": "passed",
+        "count": null
+      },
+      "mass-balance": {
+        "status": "failed",
+        "count": 93
+      },
+      "charge-balance": {
+        "status": "failed",
+        "count": 621
+      },
+      "fractional-coefficients": {
+        "status": "failed",
+        "count": 203
+      },
+      "formula-disagreement": {
+        "status": "passed",
+        "count": null
+      },
+      "annotation-conflict": {
+        "status": "failed",
+        "count": null
+      },
+      "unusual-protons": {
+        "status": "failed",
+        "count": 85
+      },
+      "dead-end-topology": {
+        "status": "failed",
+        "count": 3550
+      },
+      "stoichiometric-consistency": {
+        "status": "failed",
+        "count": 7331
+      },
+      "workflow-specific-invariants": {
+        "status": "passed",
+        "count": null
+      },
+      "ledger-to-diff-consistency": {
+        "status": "passed",
+        "count": null
+      },
+      "obligatory-loops": {
+        "status": "not-evaluated",
+        "count": null
+      },
+      "flux-consistency": {
+        "status": "failed",
+        "count": 5022
+      },
+      "objective-feasibility": {
+        "status": "passed",
+        "count": null
+      },
+      "metabolite-leaks": {
+        "status": "failed",
+        "count": 9
+      },
+      "energy-generating-cycles": {
+        "status": "failed",
+        "count": 10
+      }
+    },
+    "report_sha256": "34cadadf0b9882c16bdebbb7bd5704cb89966335c52eb041f14c07a1788a039f"
+  },
+  "legacy-251106": {
+    "label": "legacy-251106",
+    "path": "/home/rmui0001/v4-compare/in/models/THG-beta-batch_251106_connected_minptr_canonical_compartments_with_glycocalyx_cytoskeleton.json",
+    "sha256": "0b98a20d5e56e465aa1507792e6d4d1d88c8b8f405d127ed491f0182e2f9518f",
+    "reactions": 23042,
+    "metabolites": 16240,
+    "genes": 3178,
+    "compartments": {
+      "c": 3885,
+      "e": 2744,
+      "l": 734,
+      "r": 1063,
+      "m": 1852,
+      "x": 1023,
+      "g": 1121,
+      "n": 1776,
+      "i": 1221,
+      "ci": 667,
+      "v": 40,
+      "a": 27,
+      "gl": 51,
+      "ck": 36
+    },
+    "boundary_reactions": 2117,
+    "exchanges": 1716,
+    "reactions_with_gpr": 16752,
+    "thg_copies": 0,
+    "gapfill_reactions": 0,
+    "pathway_demands": 60,
+    "metabolites_without_formula": 7,
+    "metabolites_without_charge": 0,
+    "objective": [
+      "MAR13082"
+    ],
+    "objective_value_default_bounds": 187.35362997658078,
+    "seconds": 2115.1,
+    "checks": {
+      "reference-integrity": {
+        "status": "passed",
+        "count": null
+      },
+      "identifier-uniqueness": {
+        "status": "passed",
+        "count": null
+      },
+      "gpr": {
+        "status": "passed",
+        "count": null
+      },
+      "mass-balance": {
+        "status": "failed",
+        "count": 585
+      },
+      "charge-balance": {
+        "status": "failed",
+        "count": 636
+      },
+      "fractional-coefficients": {
+        "status": "failed",
+        "count": 61
+      },
+      "formula-disagreement": {
+        "status": "failed",
+        "count": null
+      },
+      "annotation-conflict": {
+        "status": "failed",
+        "count": null
+      },
+      "unusual-protons": {
+        "status": "failed",
+        "count": 88
+      },
+      "dead-end-topology": {
+        "status": "failed",
+        "count": 3844
+      },
+      "stoichiometric-consistency": {
+        "status": "failed",
+        "count": 8221
+      },
+      "workflow-specific-invariants": {
+        "status": "passed",
+        "count": null
+      },
+      "ledger-to-diff-consistency": {
+        "status": "passed",
+        "count": null
+      },
+      "obligatory-loops": {
+        "status": "not-evaluated",
+        "count": null
+      },
+      "flux-consistency": {
+        "status": "failed",
+        "count": 6106
+      },
+      "objective-feasibility": {
+        "status": "passed",
+        "count": null
+      },
+      "metabolite-leaks": {
+        "status": "failed",
+        "count": 4354
+      },
+      "energy-generating-cycles": {
+        "status": "failed",
+        "count": 11
+      }
+    },
+    "report_sha256": "de51208d9b91a56cac9001b41b6883d7a3ddc9488b208585c86876b29eaaf693"
+  },
+  "build-b": {
+    "label": "build-b",
+    "path": "/home/rmui0001/v4-compare/in/runs/thg-ws1-b/artifacts/export-reference/attempt-0002/thg-reference.json",
+    "sha256": "fd7da017ad2cd616b26829b5d04f5270aa28ca3c1cf822213cdd780b07636dda",
+    "reactions": 15066,
+    "metabolites": 12927,
+    "genes": 2870,
+    "compartments": {
+      "c": 3505,
+      "e": 1654,
+      "l": 643,
+      "r": 1593,
+      "m": 1402,
+      "x": 686,
+      "n": 782,
+      "g": 645,
+      "i": 356,
+      "v": 463,
+      "a": 855,
+      "ck": 247,
+      "ci": 96
+    },
+    "boundary_reactions": 1654,
+    "exchanges": 1654,
+    "reactions_with_gpr": 9886,
+    "thg_copies": 2140,
+    "gapfill_reactions": 178,
+    "pathway_demands": 0,
+    "metabolites_without_formula": 7,
+    "metabolites_without_charge": 0,
+    "objective": [
+      "MAR13082"
+    ],
+    "objective_value_default_bounds": 124.86842502565382,
+    "seconds": 971.3,
+    "checks": {
+      "reference-integrity": {
+        "status": "passed",
+        "count": null
+      },
+      "identifier-uniqueness": {
+        "status": "passed",
+        "count": null
+      },
+      "gpr": {
+        "status": "passed",
+        "count": null
+      },
+      "mass-balance": {
+        "status": "failed",
+        "count": 21
+      },
+      "charge-balance": {
+        "status": "failed",
+        "count": 156
+      },
+      "fractional-coefficients": {
+        "status": "failed",
+        "count": 20
+      },
+      "formula-disagreement": {
+        "status": "failed",
+        "count": null
+      },
+      "annotation-conflict": {
+        "status": "passed",
+        "count": null
+      },
+      "unusual-protons": {
+        "status": "failed",
+        "count": 129
+      },
+      "dead-end-topology": {
+        "status": "failed",
+        "count": 3651
+      },
+      "stoichiometric-consistency": {
+        "status": "passed",
+        "count": 0
+      },
+      "workflow-specific-invariants": {
+        "status": "passed",
+        "count": null
+      },
+      "ledger-to-diff-consistency": {
+        "status": "passed",
+        "count": null
+      },
+      "obligatory-loops": {
+        "status": "not-evaluated",
+        "count": null
+      },
+      "flux-consistency": {
+        "status": "failed",
+        "count": 3471
+      },
+      "objective-feasibility": {
+        "status": "passed",
+        "count": null
+      },
+      "metabolite-leaks": {
+        "status": "passed",
+        "count": 0
+      },
+      "energy-generating-cycles": {
+        "status": "failed",
+        "count": 1
+      }
+    },
+    "report_sha256": "1ac8f5815dd7ae0c1f29bbd66214cebbb21c2ec5412cf18d73b1679d1dac0b52"
+  },
+  "v2": {
+    "label": "v2",
+    "path": "/home/rmui0001/v4-compare/in/runs/draft-v2-reference-replay/artifacts/export-reference/attempt-0003/thg-reference.json",
+    "sha256": "3041eef341e831ea67fb40f6b16c90da1d32479e9d97612139d89d42a74c787e",
+    "reactions": 15065,
+    "metabolites": 12927,
+    "genes": 2870,
+    "compartments": {
+      "c": 3505,
+      "e": 1654,
+      "l": 643,
+      "r": 1593,
+      "m": 1402,
+      "x": 686,
+      "n": 782,
+      "g": 645,
+      "i": 356,
+      "v": 463,
+      "a": 855,
+      "ck": 247,
+      "ci": 96
+    },
+    "boundary_reactions": 1654,
+    "exchanges": 1654,
+    "reactions_with_gpr": 9886,
+    "thg_copies": 2140,
+    "gapfill_reactions": 177,
+    "pathway_demands": 0,
+    "metabolites_without_formula": 7,
+    "metabolites_without_charge": 0,
+    "objective": [
+      "MAR13082"
+    ],
+    "objective_value_default_bounds": 124.8684250256538,
+    "seconds": 963.8,
+    "checks": {
+      "reference-integrity": {
+        "status": "passed",
+        "count": null
+      },
+      "identifier-uniqueness": {
+        "status": "passed",
+        "count": null
+      },
+      "gpr": {
+        "status": "passed",
+        "count": null
+      },
+      "mass-balance": {
+        "status": "failed",
+        "count": 21
+      },
+      "charge-balance": {
+        "status": "failed",
+        "count": 156
+      },
+      "fractional-coefficients": {
+        "status": "failed",
+        "count": 20
+      },
+      "formula-disagreement": {
+        "status": "failed",
+        "count": null
+      },
+      "annotation-conflict": {
+        "status": "passed",
+        "count": null
+      },
+      "unusual-protons": {
+        "status": "failed",
+        "count": 129
+      },
+      "dead-end-topology": {
+        "status": "failed",
+        "count": 3651
+      },
+      "stoichiometric-consistency": {
+        "status": "passed",
+        "count": 0
+      },
+      "workflow-specific-invariants": {
+        "status": "passed",
+        "count": null
+      },
+      "ledger-to-diff-consistency": {
+        "status": "passed",
+        "count": null
+      },
+      "obligatory-loops": {
+        "status": "not-evaluated",
+        "count": null
+      },
+      "flux-consistency": {
+        "status": "failed",
+        "count": 3472
+      },
+      "objective-feasibility": {
+        "status": "passed",
+        "count": null
+      },
+      "metabolite-leaks": {
+        "status": "passed",
+        "count": 0
+      },
+      "energy-generating-cycles": {
+        "status": "passed",
+        "count": 0
+      }
+    },
+    "report_sha256": "dae367c108ce70d3c1ee51644e44c009f9d64fc68da637d2e395c6fa69ddeffa"
+  },
+  "v3": {
+    "label": "v3",
+    "path": "/home/rmui0001/v4-compare/in/runs/draft-v3-sgpr-fix-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+    "sha256": "b32001f94a0db981dfad2aa542ad97cbd3deec2544aa30fd979c635694d36d86",
+    "reactions": 18003,
+    "metabolites": 15870,
+    "genes": 2870,
+    "compartments": {
+      "c": 3458,
+      "e": 1654,
+      "l": 641,
+      "r": 1835,
+      "m": 1680,
+      "x": 940,
+      "n": 1056,
+      "g": 708,
+      "i": 975,
+      "a": 1372,
+      "v": 973,
+      "ck": 442,
+      "ci": 136
+    },
+    "boundary_reactions": 1654,
+    "exchanges": 1654,
+    "reactions_with_gpr": 12831,
+    "thg_copies": 5085,
+    "gapfill_reactions": 170,
+    "pathway_demands": 0,
+    "metabolites_without_formula": 7,
+    "metabolites_without_charge": 0,
+    "objective": [
+      "MAR13082"
+    ],
+    "objective_value_default_bounds": 124.86814837744572,
+    "seconds": 1372.6,
+    "checks": {
+      "reference-integrity": {
+        "status": "passed",
+        "count": null
+      },
+      "identifier-uniqueness": {
+        "status": "passed",
+        "count": null
+      },
+      "gpr": {
+        "status": "passed",
+        "count": null
+      },
+      "mass-balance": {
+        "status": "failed",
+        "count": 21
+      },
+      "charge-balance": {
+        "status": "failed",
+        "count": 156
+      },
+      "fractional-coefficients": {
+        "status": "failed",
+        "count": 22
+      },
+      "formula-disagreement": {
+        "status": "failed",
+        "count": null
+      },
+      "annotation-conflict": {
+        "status": "passed",
+        "count": null
+      },
+      "unusual-protons": {
+        "status": "failed",
+        "count": 130
+      },
+      "dead-end-topology": {
+        "status": "failed",
+        "count": 5218
+      },
+      "stoichiometric-consistency": {
+        "status": "passed",
+        "count": 0
+      },
+      "workflow-specific-invariants": {
+        "status": "passed",
+        "count": null
+      },
+      "ledger-to-diff-consistency": {
+        "status": "passed",
+        "count": null
+      },
+      "obligatory-loops": {
+        "status": "not-evaluated",
+        "count": null
+      },
+      "flux-consistency": {
+        "status": "failed",
+        "count": 5553
+      },
+      "objective-feasibility": {
+        "status": "passed",
+        "count": null
+      },
+      "metabolite-leaks": {
+        "status": "passed",
+        "count": 0
+      },
+      "energy-generating-cycles": {
+        "status": "passed",
+        "count": 0
+      }
+    },
+    "report_sha256": "b81489dc6bcdd04a26a76511ea5640be310758f9392b00198f47678399301582"
+  },
+  "v4": {
+    "label": "v4",
+    "path": "runs/draft-v4-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+    "sha256": "3e4596b7c1fa43230786c56a59720ef9d5efc616f6d0303f825522168adeca36",
+    "reactions": 17184,
+    "metabolites": 13577,
+    "genes": 2870,
+    "compartments": {
+      "c": 3428,
+      "e": 2007,
+      "l": 584,
+      "r": 1707,
+      "m": 1537,
+      "x": 770,
+      "n": 861,
+      "g": 593,
+      "i": 663,
+      "a": 795,
+      "v": 632
+    },
+    "boundary_reactions": 1654,
+    "exchanges": 1654,
+    "reactions_with_gpr": 12127,
+    "thg_copies": 4381,
+    "gapfill_reactions": 55,
+    "pathway_demands": 0,
+    "metabolites_without_formula": 7,
+    "metabolites_without_charge": 0,
+    "objective": [
+      "MAR13082"
+    ],
+    "objective_value_default_bounds": 124.93999489016838,
+    "seconds": 1277.1,
+    "checks": {
+      "reference-integrity": {
+        "status": "passed",
+        "count": null
+      },
+      "identifier-uniqueness": {
+        "status": "passed",
+        "count": null
+      },
+      "gpr": {
+        "status": "passed",
+        "count": null
+      },
+      "mass-balance": {
+        "status": "failed",
+        "count": 21
+      },
+      "charge-balance": {
+        "status": "failed",
+        "count": 156
+      },
+      "fractional-coefficients": {
+        "status": "failed",
+        "count": 22
+      },
+      "formula-disagreement": {
+        "status": "failed",
+        "count": null
+      },
+      "annotation-conflict": {
+        "status": "passed",
+        "count": null
+      },
+      "unusual-protons": {
+        "status": "failed",
+        "count": 158
+      },
+      "dead-end-topology": {
+        "status": "failed",
+        "count": 3825
+      },
+      "stoichiometric-consistency": {
+        "status": "passed",
+        "count": 0
+      },
+      "workflow-specific-invariants": {
+        "status": "passed",
+        "count": null
+      },
+      "ledger-to-diff-consistency": {
+        "status": "passed",
+        "count": null
+      },
+      "obligatory-loops": {
+        "status": "not-evaluated",
+        "count": null
+      },
+      "flux-consistency": {
+        "status": "failed",
+        "count": 4379
+      },
+      "objective-feasibility": {
+        "status": "passed",
+        "count": null
+      },
+      "metabolite-leaks": {
+        "status": "passed",
+        "count": 0
+      },
+      "energy-generating-cycles": {
+        "status": "passed",
+        "count": 0
+      }
+    },
+    "report_sha256": "52f492fa63bddabc2c4ac69d10bf6ba32e64ff63d50360155cc54b9de3483732"
+  }
+}
