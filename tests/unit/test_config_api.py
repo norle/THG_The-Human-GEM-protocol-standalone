@@ -413,3 +413,42 @@ def test_greedy_rejects_connection_costs(tmp_path):
                 connection_costs={"c:e": 2},
             )
         )
+
+
+def test_reference_accepts_direction_curation_without_human_database(tmp_path):
+    path = _reference_config(
+        tmp_path, beta2={"gene_locations": {"ENSG000001": ["cytosol"]}}
+    )
+    payload = json.loads(path.read_text())
+    evidence = tmp_path / "evidence.json"
+    evidence.write_text("{}")
+    payload["reference"] = {
+        "direction_curation": {
+            "rules": ["oxygenation", "phosphate-hydrolysis"],
+            "evidence_file": "evidence.json",
+        }
+    }
+    path.write_text(json.dumps(payload))
+    settings = load_workflow_config(path).sections["reference"]["direction_curation"]
+    assert settings["evidence_file"] == str(evidence.resolve())
+
+
+@pytest.mark.parametrize(
+    ("settings", "message"),
+    [
+        ({"rules": ["guess"]}, "rules"),
+        ({"rules": "oxygenation"}, "rules"),
+        ({"evidence_file": "missing.json"}, "evidence_file"),
+        ({"surprise": 1}, "surprise"),
+        ({"energy_assay": "yes"}, "energy_assay"),
+    ],
+)
+def test_reference_rejects_invalid_direction_curation(tmp_path, settings, message):
+    path = _reference_config(
+        tmp_path, beta2={"gene_locations": {"ENSG000001": ["cytosol"]}}
+    )
+    payload = json.loads(path.read_text())
+    payload["reference"] = {"direction_curation": settings}
+    path.write_text(json.dumps(payload))
+    with pytest.raises(ConfigError, match=message):
+        load_workflow_config(path)

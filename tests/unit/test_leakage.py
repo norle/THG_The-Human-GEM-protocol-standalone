@@ -451,4 +451,3 @@ def test_copy_pools_from_two_origins_are_assayed_once_and_not_ambiguous():
     assert report["ambiguous"] == {}
     assert report["tested"] == ["MNXM3@a"]
     assert len(report["assays"]) == 1
-

@@ -36,7 +36,7 @@ def test_reference_beta2_declares_its_beta1_dependency():
     from thg_protocol.workflow.reference import REFERENCE_STAGES
 
     load = next(stage for stage in REFERENCE_STAGES if stage.id == "load-beta1")
-    assert load.dependencies == ("export-beta1",)
+    assert load.dependencies == ("export-beta1", "curate-directions")
 
 
 def test_reference_fingerprint_tracks_artifacts_not_its_own_manifest(tmp_path):

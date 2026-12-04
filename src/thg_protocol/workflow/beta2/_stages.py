@@ -199,12 +199,18 @@ def _model(context: StageContext, stage: str, role: str = "model") -> Any:
 
 
 def _reference_beta1_upstream(context: StageContext) -> dict[str, object] | None:
+    """The β1 model a reference run hands to β2: the direction-curated model
+    when ``curate-directions`` completed, else the β1 export."""
     if context.config.workflow != "reference":
         return None
     steps = context.manifest.get("steps")
     if not isinstance(steps, Mapping):
         return None
-    outputs = steps.get("export-beta1", {}).get("outputs", [])
+    stage_id = "export-beta1"
+    curated = steps.get("curate-directions")
+    if isinstance(curated, Mapping) and curated.get("status") == "completed":
+        stage_id = "curate-directions"
+    outputs = steps.get(stage_id, {}).get("outputs", [])
     models = [
         item
         for item in outputs
@@ -214,7 +220,7 @@ def _reference_beta1_upstream(context: StageContext) -> dict[str, object] | None
         return None
     return {
         "run_dir": str(context.run_dir),
-        "stage_id": "export-beta1",
+        "stage_id": stage_id,
         "role": "model",
         "sha256": models[0].get("sha256"),
     }
@@ -269,7 +275,9 @@ class Beta2Stage:
                     # The same run's manifest changes after every stage.
                     result["upstream"] = {
                         "reference": implicit_upstream,
-                        "output_hashes": dependency_hashes(context, ("export-beta1",)),
+                        "output_hashes": dependency_hashes(
+                            context, (str(implicit_upstream["stage_id"]),)
+                        ),
                     }
                 else:
                     result["upstream"] = upstream_fingerprint(
@@ -2078,7 +2086,11 @@ class Beta2Stage:
             from thg_protocol.io.models import save_json
 
             if section.get("energy_cycle_gate", True):
-                gate = energy_gate_expansion(model, ledger)
+                gate = energy_gate_expansion(
+                    model,
+                    ledger,
+                    compartments=section.get("energy_assay_compartments"),
+                )
             else:
                 gate = {"status": "disabled", "rejected": {}}
             gate_path = _dump(work_dir / "beta2-energy-gate.json", gate)
@@ -2525,7 +2537,7 @@ class Beta2Stage:
 
 def beta2_stages(*, reference: bool = False) -> tuple[Beta2Stage, ...]:
     dependencies = {
-        "load-beta1": ("export-beta1",) if reference else (),
+        "load-beta1": ("export-beta1", "curate-directions") if reference else (),
         "collect-catalysis-evidence": ("load-beta1",),
         "collect-gpr-evidence": ("collect-catalysis-evidence",),
         "resolve-gprs": ("collect-catalysis-evidence", "collect-gpr-evidence"),

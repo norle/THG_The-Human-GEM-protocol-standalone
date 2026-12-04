@@ -81,6 +81,7 @@ WORKFLOW_SECTION_KEYS = {
         "n_jobs",
         "reuse_pools",
         "energy_cycle_gate",
+        "energy_assay_compartments",
         "upstream",
         "input_model",
         "decisions_file",
@@ -198,7 +199,7 @@ WORKFLOW_SECTION_KEYS = {
         "task_suite",
         "task_mapping",
     },
-    "reference": {"human_database_integration"},
+    "reference": {"human_database_integration", "direction_curation"},
 }
 
 
@@ -242,6 +243,43 @@ def _required_string(value: dict[str, Any], key: str, name: str) -> str:
     return result
 
 
+def _direction_curation(value: Any, base: Path) -> dict[str, Any]:
+    from thg_protocol.curation.directions import RULES
+    from thg_protocol.workflow.directions import SETTINGS
+
+    name = "reference.direction_curation"
+    value = dict(_object(value, name))
+    _keys(value, set(SETTINGS), name)
+    rules = value.get("rules", [])
+    if not isinstance(rules, list) or set(rules) - set(RULES):
+        raise ConfigError(f"'{name}.rules' must be a list drawn from {list(RULES)}")
+    if not isinstance(value.get("energy_assay", True), bool):
+        raise ConfigError(f"'{name}.energy_assay' must be true or false")
+    for key in ("evidence_file", "task_suite", "task_mapping"):
+        if key in value:
+            value[key] = str(
+                _input_path(_required_string(value, key, name), base, f"{name}.{key}")
+            )
+    return value
+
+
+def _check_assay_compartments(value: dict[str, Any], section: str) -> None:
+    assay = value.get("energy_assay_compartments")
+    if (
+        assay is not None
+        and assay != "all"
+        and (
+            not isinstance(assay, list)
+            or not assay
+            or any(not isinstance(item, str) or not item.strip() for item in assay)
+        )
+    ):
+        raise ConfigError(
+            f"'{section}.energy_assay_compartments' must be \"all\" or a list of "
+            "compartment IDs"
+        )
+
+
 def _check_transport_settings(value: dict[str, Any]) -> None:
     """Validate the cofactor blocklist, cycle gate and cost settings of gapfill."""
     excluded = value.get("excluded_metabolites", [])
@@ -260,16 +298,7 @@ def _check_transport_settings(value: dict[str, Any]) -> None:
         )
     if not isinstance(value.get("energy_cycle_gate", True), bool):
         raise ConfigError("'gapfill.energy_cycle_gate' must be true or false")
-    assay = value.get("energy_assay_compartments")
-    if assay is not None and assay != "all" and (
-        not isinstance(assay, list)
-        or not assay
-        or any(not isinstance(item, str) or not item.strip() for item in assay)
-    ):
-        raise ConfigError(
-            "'gapfill.energy_assay_compartments' must be \"all\" or a list of "
-            "compartment IDs"
-        )
+    _check_assay_compartments(value, "gapfill")
     required = value.get("require_energy_cycle_gate", False)
     if not isinstance(required, bool) or (
         required and not value.get("energy_cycle_gate", True)
@@ -410,7 +439,7 @@ def _parse_workflow(
         )
     if (
         workflow == "reference"
-        and "reference" in payload
+        and "human_database_integration" in (payload.get("reference") or {})
         and "human_database" not in payload
     ):
         raise ConfigError(
@@ -755,6 +784,10 @@ def _parse_workflow(
                     raise ConfigError("'human_database.mode' must be offline or live")
             if section == "reference":
                 value = dict(value)
+                if "direction_curation" in value:
+                    value["direction_curation"] = _direction_curation(
+                        value["direction_curation"], input_base
+                    )
                 integration = value.get("human_database_integration", {})
                 if not isinstance(integration, dict):
                     raise ConfigError(
@@ -1000,6 +1033,7 @@ def _parse_workflow(
                 for flag in ("reuse_pools", "energy_cycle_gate"):
                     if not isinstance(value.get(flag, True), bool):
                         raise ConfigError(f"'beta2.{flag}' must be true or false")
+                _check_assay_compartments(value, "beta2")
                 evidence_mode = value.get("evidence_mode", "provided")
                 if evidence_mode not in {"provided", "snapshot", "live"}:
                     raise ConfigError(

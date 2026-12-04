@@ -2,6 +2,7 @@
 
 from .beta1._stages import beta1_stages
 from .beta2._stages import beta2_stages
+from .directions import DirectionCurationStage
 from .gapfill import Beta2GateStage, gapfill_stages
 from .human_database import human_database_stages
 from .human_database_integration import HumanDatabaseIntegrationStage
@@ -10,6 +11,7 @@ from .registry import WorkflowDefinition
 
 REFERENCE_STAGES = (
     *beta1_stages(),
+    DirectionCurationStage(),
     *beta2_stages(reference=True),
     Beta2GateStage(),
     *human_database_stages(),

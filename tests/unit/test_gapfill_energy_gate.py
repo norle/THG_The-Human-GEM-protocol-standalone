@@ -226,6 +226,30 @@ def test_expansion_gate_rejects_a_copy_that_closes_an_energy_cycle():
     assert ledger[0]["energy_metabolites"] == ["atp_c"]
 
 
+def test_expansion_gate_over_all_compartments_rejects_a_mitochondrial_copy():
+    from thg_protocol.curation.beta2 import energy_gate_expansion
+
+    def mito():
+        model = egc_model(with_transport=True)
+        for metabolite in list(model.metabolites):
+            if metabolite.compartment == "c":
+                metabolite.id = metabolite.id[:-2] + "_m"
+                metabolite.compartment = "m"
+        model.repair()
+        idle = cobra.Metabolite("atp_c", compartment="c")
+        idle.annotation = {"metanetx.chemical": "MNXM3"}
+        model.add_metabolites([idle])
+        return model
+
+    ledger = [{"proposal_id": "p1", "status": "applied", "object_id": PTR_ID}]
+    model = mito()
+    assert energy_gate_expansion(model, [dict(ledger[0])])["rejected"] == {}
+    model = mito()
+    report = energy_gate_expansion(model, ledger, compartments="all")
+    assert report["rejected"] == {PTR_ID: ["atp_m"]}
+    assert ledger[0]["status"] == "rejected-energy-cycle"
+
+
 def test_expansion_gate_keeps_harmless_copies():
     from thg_protocol.curation.beta2 import energy_gate_expansion
 

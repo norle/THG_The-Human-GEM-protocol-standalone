@@ -799,7 +799,9 @@ def _feasibility(model: Any, *, run_solver_checks: bool) -> dict[str, object]:
     }
 
 
-def energy_gate_expansion(model: Any, ledger: list[dict[str, Any]]) -> dict[str, Any]:
+def energy_gate_expansion(
+    model: Any, ledger: list[dict[str, Any]], *, compartments: Any = None
+) -> dict[str, Any]:
     """Remove copies that create an energy-generating cycle, in place.
 
     Copies share metabolite pools with the network, so a copy can close a
@@ -807,7 +809,8 @@ def energy_gate_expansion(model: Any, ledger: list[dict[str, Any]]) -> dict[str,
     The assay compares the expanded model with the same model without its
     copies and removes every copy that takes part in a new or larger witness,
     repeating until none does. Rejected copies keep their ledger entry with
-    status ``rejected-energy-cycle``.
+    status ``rejected-energy-cycle``. ``compartments`` is passed to the
+    energy assay: ``None`` is the cytosol only, ``"all"`` every compartment.
     """
     from thg_protocol.gapfill.gate import apply_energy_cycle_gate
 
@@ -816,7 +819,7 @@ def energy_gate_expansion(model: Any, ledger: list[dict[str, Any]]) -> dict[str,
         for item in ledger
         if item.get("status") == "applied" and item.get("object_id")
     }
-    report = apply_energy_cycle_gate(model, sorted(applied))
+    report = apply_energy_cycle_gate(model, sorted(applied), compartments=compartments)
     for identifier, energies in report["rejected"].items():
         applied[identifier].update(
             status="rejected-energy-cycle", energy_metabolites=list(energies)
