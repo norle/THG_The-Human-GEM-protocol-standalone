@@ -428,3 +428,27 @@ def test_copy_compartment_partners_from_single_pools_are_assayed():
     assert report["missing_pools"] == {}
     assert report["tested"] == ["MNXM3@a"]
     assert report["cycles"] == {"MNXM3@a": ["free_synthase_a"]}
+
+
+@pytest.mark.solver
+def test_copy_pools_from_two_origins_are_assayed_once_and_not_ambiguous():
+    pytest.importorskip("memote")
+    model = energy_model(cycle=False)
+    sources = {"atp": "e", "adp": "n", "pi": "e", "h": "g", "h2o": "e"}
+    for key, compartment in sources.items():
+        native = model.metabolites.get_by_id(key + "_c")
+        source = cobra.Metabolite(f"{key}_{compartment}", compartment=compartment)
+        copy = cobra.Metabolite(
+            key + "_a",
+            name=key,
+            formula=native.formula,
+            charge=native.charge,
+            compartment="a",
+        )
+        copy.annotation = {**native.annotation, "thg_source_metabolite": source.id}
+        model.add_metabolites([source, copy])
+    report = energy_generating_cycles(model, ["MNXM3"], compartments=["a"])
+    assert report["ambiguous"] == {}
+    assert report["tested"] == ["MNXM3@a"]
+    assert len(report["assays"]) == 1
+

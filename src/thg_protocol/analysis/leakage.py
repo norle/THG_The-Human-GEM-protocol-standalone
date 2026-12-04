@@ -395,11 +395,14 @@ def _dissipations(
             )
             continue
         combinations = []
+        repeated = False
         for items in product(*options.values()):
             if len(set(items)) != len(items):
                 continue
             identity = frozenset(item.id for item in items)
             if identity in seen:
+                # Assayed already under another origin: not a new equation.
+                repeated = True
                 continue
             seen.add(identity)
             dissipation = Reaction("__energy_dissipation", lower_bound=0, upper_bound=1)
@@ -422,7 +425,7 @@ def _dissipations(
                 if all(item.elements and item.charge is not None for item in items)
                 and reaction.check_mass_balance() == expected
             ]
-        if not combinations:
+        if not combinations and not repeated:
             ambiguous.setdefault(label, []).append(
                 {
                     "origin": origin,
