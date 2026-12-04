@@ -100,6 +100,35 @@ v4 problem 2: today `energy_generating_cycles` assays the cytosol only and lists
 - [ ] **Step 5: Baseline on v4.** On rigs-server, assay the v4 reference (`runs/draft-v4-reference/.../thg-reference.json`, SHA `3e4596b7…`) with `compartments="all"`. Do the same for Human-GEM patched. Save the results to `publication/manuscript/draft-v5-results/energy-all-compartments/` with a README listing tested, cycles, not_found and missing pools per compartment. If v4 has cycles outside the cytosol, stop and report them before Task 3.
 - [ ] **Step 6:** Commit `analysis: assay energy cycles in every requested compartment`.
 
+### Task 1b: Curate reaction directions before β2 (added 2026-12-04)
+
+Task 1 found five cell-membrane cycles in v4, all running through β2 copies of
+the reversible dTTP hydrolysis MAR02125. It also found `MNXM21@r`, inherited
+from Human-GEM through two reversible O2-consuming CYP17A1 lyases. The user
+approved automatic curation of physiological directions in place of
+per-reaction fixes.
+
+**Files:** `src/thg_protocol/curation/directions.py`,
+`src/thg_protocol/workflow/directions.py`, `configs/direction-evidence.json`,
+`publication/scripts/freeze_direction_evidence.py`,
+`tests/unit/test_direction_curation.py`.
+
+- [x] Stage `curate-directions` runs on the β1 export, before β2 expansion. It
+  is off unless `reference.direction_curation` is set. β2 loads its model when
+  it completed.
+- [x] Rules: O2-consuming oxygenations, and phosphate/PPi hydrolyses, become
+  irreversible in that direction. Reactions moving H+ or Na+ across a
+  membrane are left alone.
+- [x] UniProt physiological direction via Rhea (frozen evidence file). Applied
+  only when every protein of the gene rule gives the same single direction.
+  Reactions written against it are reoriented.
+- [x] Gate: biomass plus the configured task suite. A change that breaks a
+  check is found by bisection and reverted. The report lists the evidence for
+  every change.
+- [x] `beta2.energy_assay_compartments: "all"` in v5 as a safety net.
+- [x] Measured on the v4 β1 export: 65 applied, 0 reverted, Essential tasks
+  unchanged, `MNXM21@r` removed (`draft-v5-results/directions/`).
+
 ### Task 2: Expanded Rhea catalogue (schema 2)
 
 **Files:**
@@ -205,7 +234,8 @@ v4 problem 4. With the contractile config applied, H⁺ is unconserved in all 11
   - `run.name` `draft-v5-reference` and the matching `run.output_dir`;
   - `gapfill.rhea_before_ptr` true and `gapfill.rhea_catalogue` `configs/rhea-transports-v2.json`;
   - `gapfill.transport_mode` `ptr-only`;
-  - `gapfill.energy_assay_compartments` `"all"`.
+  - `gapfill.energy_assay_compartments` `"all"`;
+  - `beta2.energy_assay_compartments` `"all"` and `reference.direction_curation` (Task 1b).
   Validate it with `load_config`.
 - [ ] **Step 2:** Sync to rigs-server and run `pytest -q tests/unit` there. Expected: PASS.
 - [ ] **Step 3:** Run `thg-run reference publication/ws1/draft-v5-reference-rigs.json` in the background, logging to `runs/draft-v5-reference.log`.
