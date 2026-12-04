@@ -125,11 +125,9 @@ Source: [`ptr-ceiling/`](ptr-ceiling/README.md), with the gapfill report under
 
 ## Next steps
 
-1. Run MEMOTE on the v4 reference (Task 11, Step 4).
-2. Decide what to do about blocked copies (problem 1) and the energy-assay
-   scope (problem 2) before the text is written.
-3. Fill in `plot_draft_v3.py`, regenerate Figures 1–4 and Table 1, then write
-   `draft-v3.md` (Task 11, Step 5).
+Continued in the [v5 plan](../../../docs/plans/2026-12-04-reference-v5-rhea-first.md):
+Rhea transports before PTR gapfill, an energy assay in every compartment, and
+MEMOTE, figures, Table 1 and `draft-v3.md` on the v5 reference.
 
 ## Where the full outputs are
 

@@ -220,11 +220,10 @@ Follow the legacy order: pathways go onto the reference, then GIMME runs. There 
 
 Each item writes to a new `draft-v4-results/` path and leaves the v2/v3 evidence in place.
 
-- [ ] **Step 1:** Lung-informed GIMME, 604 samples, on rigs-server. Use the preserved-reactions config from `draft-v2-results/lung-preserved`, re-pinned to the v4 checksum. Record reactions kept, tasks and the energy check.
-- [ ] **Step 2:** Endothelial model with pathways (Task 10 config). Record what the pathways add and whether their demand reactions carry flux.
-- [ ] **Step 3:** PTR/Rhea comparison (`publication/ws1/rhea/`) on the v4 gapfill, if the selection changed.
-- [ ] **Step 4:** MEMOTE on the v4 reference on rigs-server. Pair it with the server patched run in `ws4/matched-refresh/memote-patched-server/`, which also settles the thread-count item.
-- [ ] **Step 5:** Regenerate Figures 1–4 and Table 1. Update the numbers in `publication/manuscript/draft-v2.md` (or a `draft-v3.md`) and `evidence-audit.md`. Tick the items in `remaining-work.md` and `draft-v2-work-plan.md` §1.
+- [x] **Step 1:** Lung-informed GIMME, 604 samples, on rigs-server. Use the preserved-reactions config from `draft-v2-results/lung-preserved`, re-pinned to the v4 checksum. Record reactions kept, tasks and the energy check.
+- [x] **Step 2:** Endothelial model with pathways (Task 10 config). Record what the pathways add and whether their demand reactions carry flux.
+- [x] **Step 3:** PTR/Rhea comparison (`publication/ws1/rhea/`) on the v4 gapfill, if the selection changed.
+- [ ] **Steps 4–5:** Moved to [v5 plan](2026-12-04-reference-v5-rhea-first.md) Tasks 7–8.
 - [ ] **Step 6:** Commit each refreshed result separately.
 
 ## Order and dependencies
