@@ -1,0 +1,618 @@
+[
+ {
+  "label": "v4",
+  "path": "runs/draft-v4-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "sha256": "3e4596b7c1fa43230786c56a59720ef9d5efc616f6d0303f825522168adeca36",
+  "seconds": 55.6,
+  "requested": 16,
+  "assays": 90,
+  "all_assays_solved": true,
+  "ambiguous": [],
+  "cycles": {
+   "MNXM3@a": [
+    "THG_mar02125_a_3c0b92b481e2",
+    "THG_mar04635_a_688b6ada734f"
+   ],
+   "MNXM63@a": [
+    "THG_mar02125_a_3c0b92b481e2",
+    "THG_mar04028_a_d1410e3ab967",
+    "THG_mar04635_a_688b6ada734f"
+   ],
+   "MNXM51@a": [
+    "THG_mar02125_a_3c0b92b481e2",
+    "THG_mar04016_a_34af70233c22",
+    "THG_mar04635_a_688b6ada734f"
+   ],
+   "MNXM121@a": [
+    "THG_mar02125_a_3c0b92b481e2",
+    "THG_mar04006_a_66e6a1a14ed5",
+    "THG_mar04635_a_688b6ada734f"
+   ],
+   "MNXM423@a": [
+    "THG_mar02125_a_3c0b92b481e2",
+    "THG_mar04291_a_87e712873bd0",
+    "THG_mar04635_a_688b6ada734f"
+   ],
+   "MNXM21@r": [
+    "MAR00057",
+    "MAR00060",
+    "MAR01568",
+    "MAR01987",
+    "MAR02590",
+    "MAR02593",
+    "MAR02778",
+    "MAR02780",
+    "MAR03119",
+    "MAR03911",
+    "MAR03982",
+    "MAR04002",
+    "MAR04004",
+    "MAR04097",
+    "MAR04099",
+    "MAR04283",
+    "MAR04883",
+    "MAR04888",
+    "MAR04894",
+    "MAR04898",
+    "MAR04913",
+    "MAR06328",
+    "MAR06912",
+    "MAR06916",
+    "MAR06918",
+    "MAR06921",
+    "MAR07638",
+    "MAR07938",
+    "MAR08356",
+    "MAR08357",
+    "MAR08358",
+    "MAR08410",
+    "MAR08566",
+    "MAR08987",
+    "MAR13081",
+    "MAR13083"
+   ]
+  },
+  "by_compartment": {
+   "c": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "a": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423"
+    ]
+   },
+   "e": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "g": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "i": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "l": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "m": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "n": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "r": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": [
+     "MNXM21"
+    ]
+   },
+   "v": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "x": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   }
+  }
+ },
+ {
+  "label": "patched",
+  "path": "runs/human211-patched/Human_211_patched.xml",
+  "sha256": "04cb9de9e9ea3236c2ba06487847348ec2b7d5576d2e1c33e2f1ef9c58ab3f38",
+  "seconds": 37.7,
+  "requested": 16,
+  "assays": 53,
+  "all_assays_solved": true,
+  "ambiguous": [],
+  "cycles": {
+   "MNXM21@r": [
+    "MAR00057",
+    "MAR00060",
+    "MAR01960",
+    "MAR02590",
+    "MAR02593",
+    "MAR02778",
+    "MAR02780",
+    "MAR03119",
+    "MAR03982",
+    "MAR04002",
+    "MAR04004",
+    "MAR04097",
+    "MAR04099",
+    "MAR04283",
+    "MAR04883",
+    "MAR04888",
+    "MAR04894",
+    "MAR04898",
+    "MAR04913",
+    "MAR06328",
+    "MAR06912",
+    "MAR06916",
+    "MAR06918",
+    "MAR06921",
+    "MAR07638",
+    "MAR07936",
+    "MAR08356",
+    "MAR08357",
+    "MAR08358",
+    "MAR08410",
+    "MAR08497",
+    "MAR08499",
+    "MAR08566",
+    "MAR08987",
+    "MAR13081"
+   ]
+  },
+  "by_compartment": {
+   "c": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "e": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM6",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "g": {
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "i": {
+    "tested": [],
+    "not_found": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "l": {
+    "tested": [
+     "MNXM3",
+     "MNXM6"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "m": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "n": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "r": {
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": [
+     "MNXM21"
+    ]
+   },
+   "x": {
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   }
+  }
+ }
+]

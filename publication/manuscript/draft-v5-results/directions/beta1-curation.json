@@ -1,0 +1,2073 @@
+{
+ "applied": [
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR01093",
+   "reoriented": true,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:10140": {
+      "P42330": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR01329",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:26132": {
+      "O00519": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR01347",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR01352",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:21036": {
+      "Q9BWD1": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR01434",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:47156": {
+      "Q9H2F3": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR01778",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR01960",
+   "reoriented": false,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:42116": {
+      "P17516": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR01978",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR01987",
+   "reoriented": false,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:21952": {
+      "P18405": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "P31213": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR02002",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:24616": {
+      "O14756": {
+       "directions": [],
+       "evidence": []
+      },
+      "P14061": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      },
+      "P56937": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "Q53GQ0": {
+       "directions": [],
+       "evidence": []
+      },
+      "Q8NBQ5": {
+       "directions": [],
+       "evidence": []
+      }
+     }
+    }
+   },
+   "reaction": "MAR02036",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:24616": {
+      "O14756": {
+       "directions": [],
+       "evidence": []
+      },
+      "P14061": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      },
+      "P56937": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "Q53GQ0": {
+       "directions": [],
+       "evidence": []
+      },
+      "Q8NBQ5": {
+       "directions": [],
+       "evidence": []
+      }
+     }
+    }
+   },
+   "reaction": "MAR02041",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:53088": {
+      "P21964": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR02045",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:53100": {
+      "P21964": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR02058",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:53100": {
+      "P21964": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR02059",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR02124",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR02125",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR02186",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR02446",
+   "reoriented": true,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:69416": {
+      "P22079": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR02529",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:69416": {
+      "P05164": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR02531",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:21136": {
+      "P43155": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR02593",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:21136": {
+      "P43155": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR02780",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR02781",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR02782",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR02950",
+   "reoriented": false,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR03010",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR03012",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:21136": {
+      "P43155": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR03030",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:46740": {
+      "Q9UBM7": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR03061",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:21036": {
+      "Q9BWD1": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR03105",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:45752": {
+      "O75521": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "P42126": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR03298",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:45752": {
+      "O75521": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "P42126": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "Q08426": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR03323",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR03383",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR03481",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR03776",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:20736": {
+      "O75600": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR03847",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:67440": {
+      "Q03154": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR03919",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:46680": {
+      "P00387": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "Q6BCY4": {
+       "directions": [],
+       "evidence": []
+      },
+      "Q6IPT4": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      },
+      "Q7L1T6": {
+       "directions": [],
+       "evidence": []
+      },
+      "Q9UHQ9": {
+       "directions": [],
+       "evidence": []
+      }
+     }
+    }
+   },
+   "reaction": "MAR03992",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR04071",
+   "reoriented": true,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR04190",
+   "reoriented": false,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR04220",
+   "reoriented": true,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:59924": {
+      "P15121": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR04316",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR04390",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:22812": {
+      "P11586": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR04442",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:22812": {
+      "P11586": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR04444",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:24388": {
+      "O95045": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "Q16831": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR04579",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:22824": {
+      "O95045": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "Q16831": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR04680",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:10792": {
+      "P22234": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR04804",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:69416": {
+      "P11678": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      },
+      "P22079": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR06523",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR06611",
+   "reoriented": false,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:42052": {
+      "O75452": {
+       "directions": [],
+       "evidence": []
+      },
+      "P08319": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      },
+      "Q92781": {
+       "directions": [],
+       "evidence": []
+      }
+     }
+    }
+   },
+   "reaction": "MAR06644",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:42084": {
+      "P00352": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR06652",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:55324": {
+      "Q6E213": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR06671",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:67332": {
+      "P00352": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR06675",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:67332": {
+      "P00352": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000250"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR06676",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR07019",
+   "reoriented": false,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR07048",
+   "reoriented": false,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:phosphate-hydrolysis": true
+   },
+   "reaction": "MAR07139",
+   "reoriented": false,
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:50208": {
+      "P80365": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269",
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR07943",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:11636": {
+      "P16152": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR08546",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR09048",
+   "reoriented": false,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:21992": {
+      "O95251": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      },
+      "Q09472": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      },
+      "Q92793": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      },
+      "Q92830": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      },
+      "Q92831": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269"
+       ]
+      },
+      "Q92993": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269",
+        "ECO:0000305"
+       ]
+      },
+      "Q9H7Z6": {
+       "directions": [
+        "left-to-right"
+       ],
+       "evidence": [
+        "ECO:0000269",
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR09495",
+   "reoriented": true,
+   "sources": [
+    "uniprot"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "rule:oxygenation": true
+   },
+   "reaction": "MAR09542",
+   "reoriented": true,
+   "sources": [
+    "rule:oxygenation"
+   ]
+  },
+  {
+   "bounds": [
+    0,
+    1000.0
+   ],
+   "evidence": {
+    "uniprot": {
+     "RHEA:23908": {
+      "Q9UBK8": {
+       "directions": [
+        "right-to-left"
+       ],
+       "evidence": [
+        "ECO:0000305"
+       ]
+      }
+     }
+    }
+   },
+   "reaction": "MAR09550",
+   "reoriented": false,
+   "sources": [
+    "uniprot"
+   ]
+  }
+ ],
+ "checks": {
+  "baseline_failures": [],
+  "final_failures": []
+ },
+ "counts": {
+  "applied": 65,
+  "reverted": 0,
+  "rule:oxygenation": 13,
+  "rule:phosphate-hydrolysis": 13,
+  "skipped": 13,
+  "uniprot": 39
+ },
+ "energy_after": {
+  "ambiguous": [],
+  "by_compartment": {
+   "c": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21",
+     "MNXM89557"
+    ]
+   },
+   "e": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM6",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM21",
+     "MNXM89557"
+    ]
+   },
+   "g": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM21"
+    ]
+   },
+   "i": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "tested": []
+   },
+   "l": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM6"
+    ]
+   },
+   "m": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ]
+   },
+   "n": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM21"
+    ]
+   },
+   "r": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ]
+   },
+   "x": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ]
+   }
+  },
+  "cycles": {}
+ },
+ "energy_before": {
+  "ambiguous": [],
+  "by_compartment": {
+   "c": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21",
+     "MNXM89557"
+    ]
+   },
+   "e": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM6",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM21",
+     "MNXM89557"
+    ]
+   },
+   "g": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM21"
+    ]
+   },
+   "i": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "tested": []
+   },
+   "l": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM6"
+    ]
+   },
+   "m": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ]
+   },
+   "n": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM21"
+    ]
+   },
+   "r": {
+    "cycles": [
+     "MNXM21"
+    ],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ]
+   },
+   "x": {
+    "cycles": [],
+    "missing_pools": [],
+    "not_found": [
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "tested": [
+     "MNXM3",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ]
+   }
+  },
+  "cycles": {
+   "MNXM21@r": [
+    "MAR00057",
+    "MAR00060",
+    "MAR01960",
+    "MAR02590",
+    "MAR02593",
+    "MAR02778",
+    "MAR02780",
+    "MAR03119",
+    "MAR03982",
+    "MAR04002",
+    "MAR04004",
+    "MAR04097",
+    "MAR04099",
+    "MAR04283",
+    "MAR04883",
+    "MAR04888",
+    "MAR04894",
+    "MAR04898",
+    "MAR04913",
+    "MAR06328",
+    "MAR06912",
+    "MAR06916",
+    "MAR06918",
+    "MAR06921",
+    "MAR07638",
+    "MAR07936",
+    "MAR08356",
+    "MAR08357",
+    "MAR08358",
+    "MAR08410",
+    "MAR08497",
+    "MAR08499",
+    "MAR08566",
+    "MAR08987",
+    "MAR13081"
+   ]
+  }
+ },
+ "reverted": [],
+ "rules": [
+  "oxygenation",
+  "phosphate-hydrolysis"
+ ],
+ "seconds": 228.8,
+ "skipped": [
+  {
+   "reaction": "MAR03239",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR03355",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR03775",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR03829",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR03929",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR04458",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR04501",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR04589",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR04693",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR04814",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR07133",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR08559",
+   "reason": "orientation-unresolved"
+  },
+  {
+   "reaction": "MAR09541",
+   "reason": "orientation-unresolved"
+  }
+ ],
+ "uniprot": true
+}
