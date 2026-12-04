@@ -338,6 +338,11 @@ def test_transport_gapfill_accepts_cofactor_and_gate_settings(tmp_path):
     )
     section = config.sections["gapfill"]
     assert section["carrier_compartments"] == ["a", "v"]
+    for value in ("all", ["c", "m"]):
+        assay = load_workflow_config(
+            _sink_milp_config(tmp_path, energy_assay_compartments=value)
+        )
+        assert assay.sections["gapfill"]["energy_assay_compartments"] == value
     assert section["excluded_metabolites"] == ["MNXM3", "custom_id"]
     assert section["energy_cycle_gate"] is False
 
@@ -353,6 +358,9 @@ def test_transport_gapfill_accepts_cofactor_and_gate_settings(tmp_path):
         ({"connection_costs": [1]}, "connection_costs"),
         ({"carrier_compartments": "a"}, "carrier_compartments"),
         ({"carrier_compartments": [""]}, "carrier_compartments"),
+        ({"energy_assay_compartments": "every"}, "energy_assay_compartments"),
+        ({"energy_assay_compartments": []}, "energy_assay_compartments"),
+        ({"energy_assay_compartments": ["c", ""]}, "energy_assay_compartments"),
     ],
 )
 def test_transport_gapfill_rejects_invalid_cofactor_and_gate_settings(
@@ -367,6 +375,7 @@ def test_transport_gapfill_rejects_invalid_cofactor_and_gate_settings(
     [
         "excluded_metabolites",
         "energy_cycle_gate",
+        "energy_assay_compartments",
         "connection_costs",
         "carrier_compartments",
     ],

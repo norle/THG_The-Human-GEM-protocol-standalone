@@ -10,7 +10,7 @@ import itertools
 import json
 import re
 from collections import Counter
-from collections.abc import Callable, Iterable, Mapping
+from collections.abc import Callable, Iterable, Mapping, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -684,10 +684,14 @@ def metabolite_leakage(model: Any) -> dict[str, object]:
     }
 
 
-def energy_cycles(model: Any) -> dict[str, object]:
+def energy_cycles(
+    model: Any, compartments: str | Sequence[str] | None = None
+) -> dict[str, object]:
     """Energy metabolites charged without uptake (MEMOTE's EGC test).
 
     Not evaluated without MEMOTE or when no energy couple is in the model.
+    ``compartments`` as in ``energy_generating_cycles``: ``None`` is the
+    cytosol only.
     """
     try:
         import memote.support.consistency  # noqa: F401
@@ -699,7 +703,7 @@ def energy_cycles(model: Any) -> dict[str, object]:
         }
     from .analysis.leakage import energy_assay_complete, energy_generating_cycles
 
-    result = energy_generating_cycles(model)
+    result = energy_generating_cycles(model, compartments=compartments)
     complete = energy_assay_complete(result)
     return {
         **result,
@@ -708,10 +712,15 @@ def energy_cycles(model: Any) -> dict[str, object]:
     }
 
 
-def verify_exported_energy(json_path: Path, sbml_path: Path, report: Path) -> None:
+def verify_exported_energy(
+    json_path: Path,
+    sbml_path: Path,
+    report: Path,
+    compartments: str | Sequence[str] | None = None,
+) -> None:
     """Re-assay serialized models and retain diagnostics if verification fails."""
     checks = {
-        path.suffix[1:]: energy_cycles(load_model(path))
+        path.suffix[1:]: energy_cycles(load_model(path), compartments)
         for path in (json_path, sbml_path)
     }
     report.write_text(json.dumps(checks, indent=2, sort_keys=True) + "\n")
@@ -756,6 +765,7 @@ def validate_model(
     conservation_exclusions: Iterable[str] = (),
     reference_model: Any | None = None,
     propose_fixes: bool = False,
+    energy_compartments: str | Sequence[str] | None = None,
 ) -> dict[str, object]:
     """Run an independently callable validation profile and return JSON data.
 
@@ -961,7 +971,7 @@ def validate_model(
                 _check(
                     "energy-generating-cycles",
                     "stoichiometry",
-                    lambda: energy_cycles(model),
+                    lambda: energy_cycles(model, energy_compartments),
                     blocking="energy-generating-cycles" in blocking,
                 ),
             ]

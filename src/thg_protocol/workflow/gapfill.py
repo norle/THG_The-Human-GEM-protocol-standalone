@@ -828,6 +828,7 @@ class GapfillStage:
                 profile,
                 run_loop_detection=section.get("run_loop_detection", True),
                 propose_fixes=True,
+                energy_compartments=section.get("energy_assay_compartments"),
                 ledger_diff={
                     "passed": _model_diff_is_clean(
                         json.loads(
@@ -901,7 +902,9 @@ class GapfillStage:
                     None,
                 )
                 if payload["energy_cycle_check"] is None:
-                    payload["energy_cycle_check"] = energy_cycles(result)
+                    payload["energy_cycle_check"] = energy_cycles(
+                        result, section.get("energy_assay_compartments")
+                    )
             warnings = [
                 str(item.get("id"))
                 for item in validation.get("checks", [])
@@ -1180,7 +1183,12 @@ class GapfillStage:
                 from thg_protocol.validation import verify_exported_energy
 
                 energy_path = work_dir / "reference-energy-validation.json"
-                verify_exported_energy(json_model, xml_model, energy_path)
+                verify_exported_energy(
+                    json_model,
+                    xml_model,
+                    energy_path,
+                    section.get("energy_assay_compartments"),
+                )
                 outputs.append(("energy-validation", energy_path))
             for role, (source, name) in copies.items():
                 destination = work_dir / name

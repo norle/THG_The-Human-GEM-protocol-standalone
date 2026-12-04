@@ -287,6 +287,7 @@ _DEFAULTS = {
         "excluded_metabolites": list(DEFAULT_EXCLUDED_METABOLITES),
         "carrier_compartments": [],
         "energy_cycle_gate": True,
+        "energy_assay_compartments": None,
     },
     "deadends": {
         "max_additions": 1000,
@@ -295,6 +296,7 @@ _DEFAULTS = {
         "excluded_metabolites": list(DEFAULT_EXCLUDED_METABOLITES),
         "carrier_compartments": [],
         "energy_cycle_gate": True,
+        "energy_assay_compartments": None,
     },
     "milp": {"minimum_flux": 0.05, "penalties": {}, "max_additions": 100},
     "sink-milp": {
@@ -305,6 +307,7 @@ _DEFAULTS = {
         "excluded_metabolites": list(DEFAULT_EXCLUDED_METABOLITES),
         "carrier_compartments": [],
         "energy_cycle_gate": True,
+        "energy_assay_compartments": None,
         "connection_costs": {},
         "transport_mode": "ptr-only",
     },
@@ -499,6 +502,7 @@ def _resolved_parameters(
     foreign = (
         {"allowed_connections", "candidate_types", "tradeoff_lambda"}
         | {"min_component_size", "excluded_metabolites", "energy_cycle_gate"}
+        | {"energy_assay_compartments"}
         | {"carrier_compartments"}
         | {"connection_costs"}
         if method == "milp"
@@ -744,7 +748,9 @@ def _run_transport(
             from .gate import apply_energy_cycle_gate
 
             gate = apply_energy_cycle_gate(
-                result_model, [candidate.id for candidate in selected]
+                result_model,
+                [candidate.id for candidate in selected],
+                compartments=parameters["energy_assay_compartments"],
             )
     at_limit = len(selected) == parameters["max_additions"]
     rejected = set(gate.get("rejected", {}))

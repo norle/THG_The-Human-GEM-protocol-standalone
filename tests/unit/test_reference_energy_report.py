@@ -1,6 +1,10 @@
 """The reference report carries the energy assay and its denominator."""
 
-from thg_protocol.workflow.reference_reporting import _markdown, energy_section
+from thg_protocol.workflow.reference_reporting import (
+    _energy_markdown,
+    _markdown,
+    energy_section,
+)
 
 KEYS = {
     "requested",
@@ -10,6 +14,8 @@ KEYS = {
     "ambiguous",
     "unassayed_pools",
     "cycles",
+    "compartments",
+    "by_compartment",
     "expansion_rejected",
     "gapfill_rejected",
     "export_passed",
@@ -130,3 +136,61 @@ def test_export_reference_writes_the_energy_section(tmp_path):
     assert report["energy"]["export_passed"] == {"json": True, "xml": True}
     assert report["energy"]["tested"] == ["atp_c"]
     assert "Energy-generating cycles" in outputs["report-markdown"].read_text()
+
+
+def test_reference_energy_report_shows_the_denominator_per_compartment():
+    assay = {
+        **_assay(),
+        "tested": ["MNXM3@c", "MNXM3@m"],
+        "not_found": {"MNXM6@m": ["MNXM6"]},
+        "unassayed_pools": {},
+        "compartments": ["c", "m"],
+        "by_compartment": {
+            "c": {
+                "tested": ["MNXM3"],
+                "not_found": [],
+                "missing_pools": [],
+                "cycles": [],
+            },
+            "m": {
+                "tested": ["MNXM3"],
+                "not_found": ["MNXM6"],
+                "missing_pools": [],
+                "cycles": [],
+            },
+        },
+    }
+    section = energy_section(
+        expansion_gate=None,
+        gapfill_gate=None,
+        energy_validation={"json": assay, "xml": assay},
+    )
+    assert section["compartments"] == ["c", "m"]
+    text = "\n".join(_energy_markdown(section))
+    assert "| m | 1 | 1 (MNXM6) | 0 | 0 |" in text
+
+
+def test_export_reference_assays_the_configured_compartments(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    import thg_protocol.validation as validation
+    from thg_protocol.workflow import reference_reporting
+
+    seen = []
+    monkeypatch.setattr(
+        validation,
+        "verify_exported_energy",
+        lambda *args: seen.append(args[3] if len(args) > 3 else None),
+    )
+    config = SimpleNamespace(
+        sections={
+            "gapfill": {
+                "require_energy_cycle_gate": True,
+                "energy_assay_compartments": "all",
+            }
+        }
+    )
+    reference_reporting._verify_energy(
+        config, tmp_path / "m.json", tmp_path / "m.xml", tmp_path / "e.json"
+    )
+    assert seen == ["all"]

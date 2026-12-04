@@ -307,3 +307,124 @@ def test_metabolite_leaks_agree_between_validation_and_direct_call(profile):
     details = checks["metabolite-leaks"]["details"]
     assert {key: details[key] for key in ("produced", "consumed")} == direct
     assert direct == {"produced": ["c_c"], "consumed": ["d_c"]}
+
+
+def _mitochondrial_copy(model, *, cycle):
+    """Add native ``_m`` pools of every carrier partner and, with ``cycle``, a
+    free ATP synthesis in ``m`` only."""
+    model.compartments = {"c": "cytosol", "m": "mitochondrion"}
+    copies = {}
+    for metabolite in list(model.metabolites):
+        copy = cobra.Metabolite(
+            metabolite.id[:-2] + "_m",
+            name=metabolite.name,
+            formula=metabolite.formula,
+            charge=metabolite.charge,
+            compartment="m",
+        )
+        copy.annotation = dict(metabolite.annotation)
+        copies[metabolite.id] = copy
+    model.add_metabolites(list(copies.values()))
+    hydrolysis = cobra.Reaction("hydrolysis_m", lower_bound=0, upper_bound=1000)
+    hydrolysis.add_metabolites(
+        {
+            copies[key]: value
+            for key, value in {
+                "atp_c": -1,
+                "h2o_c": -1,
+                "adp_c": 1,
+                "pi_c": 1,
+                "h_c": 1,
+            }.items()
+        }
+    )
+    model.add_reactions([hydrolysis])
+    if cycle:
+        synthase = cobra.Reaction("free_synthase_m", lower_bound=0, upper_bound=1000)
+        synthase.add_metabolites(
+            {
+                copies[key]: value
+                for key, value in {
+                    "adp_c": -1,
+                    "pi_c": -1,
+                    "h_c": -1,
+                    "atp_c": 1,
+                    "h2o_c": 1,
+                }.items()
+            }
+        )
+        model.add_reactions([synthase])
+    return model
+
+
+@pytest.mark.solver
+def test_energy_cycle_found_outside_cytosol():
+    pytest.importorskip("memote")
+    model = _mitochondrial_copy(energy_model(cycle=False), cycle=True)
+    default = energy_generating_cycles(model, ["MNXM3"])
+    assert default["cycles"] == {}
+    assert default["tested"] == ["atp_c"]
+    report = energy_generating_cycles(model, ["MNXM3"], compartments=["c", "m"])
+    assert set(report["cycles"]) == {"MNXM3@m"}
+    assert "free_synthase_m" in report["cycles"]["MNXM3@m"]
+    assert report["tested"] == ["MNXM3@c", "MNXM3@m"]
+    assert {row["compartment"] for row in report["assays"]} == {"c", "m"}
+    assert report["by_compartment"]["m"]["cycles"] == ["MNXM3"]
+    every = energy_generating_cycles(model, ["MNXM3"], compartments="all")
+    assert every["cycles"].keys() == report["cycles"].keys()
+
+
+@pytest.mark.solver
+def test_unassayed_pools_exclude_requested_compartments():
+    pytest.importorskip("memote")
+    model = _mitochondrial_copy(energy_model(cycle=False), cycle=False)
+    assert energy_generating_cycles(model, ["MNXM3"])["unassayed_pools"] == {
+        "MNXM3": ["atp_m"]
+    }
+    report = energy_generating_cycles(model, ["MNXM3"], compartments=["c", "m"])
+    assert report["unassayed_pools"] == {}
+    assert report["cycles"] == {}
+    only = energy_generating_cycles(model, ["MNXM3", "MNXM6"], compartments=["m"])
+    assert only["unassayed_pools"] == {"MNXM3": ["atp_c"]}
+    assert only["not_found"] == {"MNXM6@m": ["MNXM6", "MNXM5"]}
+
+
+@pytest.mark.solver
+def test_copy_compartment_partners_from_single_pools_are_assayed():
+    """A THG copy compartment holds one pool per chemical, each copied from a
+    different source compartment; every partner is still that compartment's."""
+    pytest.importorskip("memote")
+    model = energy_model(cycle=False)
+    model.compartments = {"c": "cytosol", "a": "copy"}
+    sources = {"atp": "c", "adp": "c", "pi": "c", "h": "c", "h2o": "c"}
+    origin = {}
+    for key in sources:
+        native = model.metabolites.get_by_id(key + "_c")
+        source = cobra.Metabolite(
+            key + ("_g" if key == "h" else "_e"), compartment="g" if key == "h" else "e"
+        )
+        copy = cobra.Metabolite(
+            key + "_a",
+            name=key,
+            formula=native.formula,
+            charge=native.charge,
+            compartment="a",
+        )
+        copy.annotation = {**native.annotation, "thg_source_metabolite": source.id}
+        model.add_metabolites([source, copy])
+        origin[key] = copy
+    synthase = cobra.Reaction("free_synthase_a", lower_bound=0, upper_bound=1000)
+    synthase.add_metabolites(
+        {
+            origin["adp"]: -1,
+            origin["pi"]: -1,
+            origin["h"]: -1,
+            origin["atp"]: 1,
+            origin["h2o"]: 1,
+        }
+    )
+    model.add_reactions([synthase])
+    report = energy_generating_cycles(model, ["MNXM3"], compartments=["a"])
+    assert report["missing_pools"] == {}
+    assert report["tested"] == ["MNXM3@a"]
+    assert report["cycles"] == {"MNXM3@a": ["free_synthase_a"]}

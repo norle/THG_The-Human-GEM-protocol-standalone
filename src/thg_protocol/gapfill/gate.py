@@ -12,9 +12,21 @@ from thg_protocol.analysis.leakage import (
 
 
 def apply_energy_cycle_gate(
-    model: Any, added: Sequence[str], *, source: Any = None
+    model: Any,
+    added: Sequence[str],
+    *,
+    source: Any = None,
+    compartments: str | Sequence[str] | None = None,
 ) -> dict[str, Any]:
-    """Screen additions and verify the model after the last rejection."""
+    """Screen additions and verify the model after the last rejection.
+
+    ``compartments`` is passed to ``energy_generating_cycles``: ``None`` assays
+    the cytosol only, ``"all"`` or a list each named compartment.
+    """
+
+    def assay(target: Any) -> dict[str, Any]:
+        return energy_generating_cycles(target, compartments=compartments)
+
     report: dict[str, Any] = {
         "status": "skipped",
         "tested": [],
@@ -27,9 +39,9 @@ def apply_energy_cycle_gate(
         if source is None and kept:
             with model:
                 model.remove_reactions(sorted(kept))
-                baseline = energy_generating_cycles(model)
+                baseline = assay(model)
         else:
-            baseline = energy_generating_cycles(model if source is None else source)
+            baseline = assay(model if source is None else source)
     except ImportError:
         report["reason"] = "memote is not installed"
         return report
@@ -38,7 +50,7 @@ def apply_energy_cycle_gate(
         tuple(sorted(row["equation"].items())): row["maximum"]
         for row in baseline["assays"]
     }
-    outcome = energy_generating_cycles(model) if kept else baseline
+    outcome = assay(model) if kept else baseline
     while True:
         offenders: dict[str, set[str]] = {}
         for row in outcome["assays"]:
@@ -67,7 +79,7 @@ def apply_energy_cycle_gate(
             {identifier: sorted(items) for identifier, items in offenders.items()}
         )
         report["rounds"] += 1
-        outcome = energy_generating_cycles(model)
+        outcome = assay(model)
     report.update(tested=outcome["tested"], final=outcome)
     report["review_proposals"] = [
         {

@@ -192,6 +192,7 @@ WORKFLOW_SECTION_KEYS = {
         "carrier_compartments",
         "energy_cycle_gate",
         "require_energy_cycle_gate",
+        "energy_assay_compartments",
         "connection_costs",
         "validation_profile",
         "task_suite",
@@ -259,6 +260,16 @@ def _check_transport_settings(value: dict[str, Any]) -> None:
         )
     if not isinstance(value.get("energy_cycle_gate", True), bool):
         raise ConfigError("'gapfill.energy_cycle_gate' must be true or false")
+    assay = value.get("energy_assay_compartments")
+    if assay is not None and assay != "all" and (
+        not isinstance(assay, list)
+        or not assay
+        or any(not isinstance(item, str) or not item.strip() for item in assay)
+    ):
+        raise ConfigError(
+            "'gapfill.energy_assay_compartments' must be \"all\" or a list of "
+            "compartment IDs"
+        )
     required = value.get("require_energy_cycle_gate", False)
     if not isinstance(required, bool) or (
         required and not value.get("energy_cycle_gate", True)
@@ -964,6 +975,7 @@ def _parse_workflow(
                         "carrier_compartments",
                         "energy_cycle_gate",
                         "require_energy_cycle_gate",
+                        "energy_assay_compartments",
                     }
                     if incompatible & set(value):
                         raise ConfigError(

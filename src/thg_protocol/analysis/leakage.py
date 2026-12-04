@@ -10,7 +10,7 @@ destroy it, and an energy metabolite only if flux can actually charge it.
 
 from __future__ import annotations
 
-from collections.abc import Iterable, Iterator
+from collections.abc import Iterable, Iterator, Sequence
 from contextlib import contextmanager
 from itertools import product
 from math import isfinite
@@ -122,13 +122,37 @@ def _pool(model: Any, metabolite: Any, compartment: str) -> str:
     return str(source)
 
 
+def _assay_compartments(
+    model: Any, requested: str | Sequence[str] | None, cytosol: str
+) -> list[str]:
+    if requested is None:
+        return [cytosol]
+    present = list(dict.fromkeys(m.compartment for m in model.metabolites))
+    if isinstance(requested, str):
+        if requested != "all":
+            raise ValueError("compartments must be None, 'all' or a list of IDs")
+        return [cytosol, *sorted(item for item in present if item != cytosol)]
+    chosen = list(dict.fromkeys(requested))
+    unknown = sorted(set(chosen) - set(present))
+    if unknown:
+        raise ValueError(f"no metabolites in compartment(s): {', '.join(unknown)}")
+    return chosen
+
+
 def energy_generating_cycles(
-    model: Any, couples: Iterable[str] | None = None
+    model: Any,
+    couples: Iterable[str] | None = None,
+    compartments: str | Sequence[str] | None = None,
 ) -> dict[str, Any]:
-    """Assay MEMOTE energy couples without uptake, resolving explicit pools."""
-    from cobra import Reaction
+    """Assay MEMOTE energy couples without uptake, resolving explicit pools.
+
+    ``compartments=None`` assays the cytosol only (MEMOTE parity) and keys
+    results by energy metabolite. ``"all"`` or a list assays each compartment
+    with its own coupled and dissipation partners; ``tested``, ``cycles``,
+    ``not_found`` and ``missing_pools`` are then keyed ``<target>@<compartment>``
+    and ``by_compartment`` summarises the denominator per compartment.
+    """
     from cobra.exceptions import OptimizationError
-    from cobra.flux_analysis import pfba
     from memote.support.consistency import ENERGY_COUPLES
     from memote.support.helpers import (
         METANETX_SHORTLIST,
@@ -145,7 +169,7 @@ def energy_generating_cycles(
     unassayed_pools: dict[str, list[str]] = {}
     assays: list[dict[str, Any]] = []
     candidates: dict[str, list[dict[str, Any]]] = {}
-    report = {
+    report: dict[str, Any] = {
         "requested": requested,
         "cycles": cycles,
         "tested": tested,
@@ -158,21 +182,28 @@ def energy_generating_cycles(
         "solver": model.solver.interface.__name__,
         "tolerance": model.tolerance,
     }
+    keyed = compartments is not None
+    if keyed:
+        report["by_compartment"] = {}
     if not requested:
         return report
     try:
-        compartment = find_compartment_id_in_model(model, "c")
-    except RuntimeError:
+        cytosol = find_compartment_id_in_model(model, "c")
+    except (RuntimeError, KeyError):
+        if keyed:
+            raise
         not_found.update({key: [key] for key in requested})
         return report
+    assayed = _assay_compartments(model, compartments, cytosol)
+    report["compartments"] = assayed
 
-    # Each target is assayed only in the cytosol; name its pools elsewhere
-    # (best MetaNetX match per compartment) so the report shows what was left out.
+    # Name each target's pools in compartments that were not requested (best
+    # MetaNetX match per compartment) so the report shows what was left out.
     for charged in requested:
         references = _values(METANETX_SHORTLIST[charged])
         by_compartment: dict[str, dict[Any, int]] = {}
         for metabolite in model.metabolites:
-            if metabolite.compartment == compartment:
+            if metabolite.compartment in assayed:
                 continue
             score = len(_values(metabolite.annotation.values()) & references)
             if score:
@@ -188,119 +219,50 @@ def energy_generating_cycles(
         if found:
             unassayed_pools[charged] = found
 
-    pools: dict[str, list[tuple[Any, str]]] = {}
-    cytosol = [
-        (metabolite, _values(metabolite.annotation.values()))
-        for metabolite in model.metabolites
-        if metabolite.compartment == compartment
-    ]
-    for key in dict.fromkeys(
-        partner
-        for charged in requested
-        for partner in (charged, ENERGY_COUPLES[charged], *_DISSIPATION[charged])
-    ):
-        references = _values(METANETX_SHORTLIST[key])
-        scores = {
-            metabolite: len(ids & references)
-            for metabolite, ids in cytosol
-            if ids & references
-        }
-        best = max(scores.values(), default=0)
-        pools[key] = [
-            (metabolite, _pool(model, metabolite, compartment))
-            for metabolite in scores
-            if scores[metabolite] == best
-        ]
-        candidates[key] = [
-            {
-                "id": metabolite.id,
-                "name": metabolite.name,
-                "compartment": metabolite.compartment,
-                "formula": metabolite.formula,
-                "charge": metabolite.charge,
-                "source": metabolite.annotation.get("thg_source_metabolite"),
-                "inchi": metabolite.annotation.get("inchi"),
-                "matched_references": sorted(
-                    _values(metabolite.annotation.values()) & references
-                ),
-                "shortlisted": scores[metabolite] == best,
-            }
-            for metabolite in scores
-        ]
+    def key(charged: str, compartment: str) -> str:
+        return f"{charged}@{compartment}" if keyed else charged
 
     with model:
         close_boundaries_sensibly(model)
         model.objective = model.problem.Objective(Zero, direction="max")
-        for charged in requested:
-            coefficients = {
-                charged: -1,
-                ENERGY_COUPLES[charged]: 1,
-                **_DISSIPATION[charged],
-            }
-            missing = [key for key in coefficients if not pools[key]]
-            if missing:
-                not_found[charged] = missing
-                continue
-            reduced = ENERGY_COUPLES[charged]
-            origins = {origin for key in (charged, reduced) for _, origin in pools[key]}
-            for origin in sorted(origins):
-                options = {}
-                for key in coefficients:
-                    local = [item for item, pool in pools[key] if pool == origin]
-                    native = [item for item, pool in pools[key] if pool == compartment]
-                    options[key] = local or (
-                        native if key not in (charged, reduced) else []
-                    )
-                absent = [key for key, items in options.items() if not items]
-                if absent:
-                    missing_pools.setdefault(charged, []).append(
-                        {"origin": origin, "missing_pool_partners": absent}
-                    )
+        for compartment in assayed:
+            summary = {"tested": [], "not_found": [], "missing_pools": [], "cycles": []}
+            if keyed:
+                report["by_compartment"][compartment] = summary
+            pools = _compartment_pools(
+                model,
+                requested,
+                compartment,
+                METANETX_SHORTLIST,
+                ENERGY_COUPLES,
+                candidates if compartment == cytosol else None,
+            )
+            for charged in requested:
+                label = key(charged, compartment)
+                coefficients = {
+                    charged: -1,
+                    ENERGY_COUPLES[charged]: 1,
+                    **_DISSIPATION[charged],
+                }
+                missing = [item for item in coefficients if not pools[item]]
+                if missing:
+                    not_found[label] = missing
+                    summary["not_found"].append(charged)
                     continue
-                combinations = []
-                for items in product(*options.values()):
-                    if len(set(items)) != len(items):
-                        continue
-                    dissipation = Reaction(
-                        "__energy_dissipation", lower_bound=0, upper_bound=1
-                    )
-                    dissipation.add_metabolites(
-                        dict(zip(items, coefficients.values(), strict=False))
-                    )
-                    combinations.append((items, dissipation))
-                # MetaNetX can conflate protonation states. Resolve those ties
-                # using the whole equation, allowing the redox half-reaction charge.
-                if any(
-                    len({(item.formula, item.charge) for item in items}) > 1
-                    for items in options.values()
+                for items, dissipation, origin in _dissipations(
+                    model,
+                    pools,
+                    coefficients,
+                    charged,
+                    compartment,
+                    label,
+                    missing_pools,
+                    ambiguous,
+                    single_pools=keyed,
                 ):
-                    expected = (
-                        {"charge": 2}
-                        if charged in {"MNXM6", "MNXM10", "MNXM89557"}
-                        else {}
-                    )
-                    combinations = [
-                        (items, reaction)
-                        for items, reaction in combinations
-                        if all(
-                            item.elements and item.charge is not None for item in items
-                        )
-                        and reaction.check_mass_balance() == expected
-                    ]
-                if not combinations:
-                    ambiguous.setdefault(charged, []).append(
-                        {
-                            "origin": origin,
-                            "candidates": {
-                                key: [item.id for item in items]
-                                for key, items in options.items()
-                            },
-                            "reason": "no unambiguous dissipation chemistry",
-                        }
-                    )
-                for items, dissipation in combinations:
                     row: dict[str, Any] = {
                         "target": charged,
+                        "compartment": compartment,
                         "energy_metabolite": items[0].id,
                         "origin": origin,
                         "partners": dict(
@@ -314,45 +276,197 @@ def energy_generating_cycles(
                         "witness": {},
                     }
                     assays.append(row)
-                    with model:
-                        model.add_reactions([dissipation])
-                        model.objective.set_linear_coefficients(
-                            {dissipation.forward_variable: 1}
+                    _solve_assay(model, dissipation, row, OptimizationError)
+                    if row["maximum"] is None:
+                        continue
+                    name = label if keyed else items[0].id
+                    if name not in tested:
+                        tested.append(name)
+                    if charged not in summary["tested"]:
+                        summary["tested"].append(charged)
+                    if row["maximum"] > model.tolerance:
+                        name = label if keyed else row["energy_metabolite"]
+                        cycles[name] = sorted(
+                            set(cycles.get(name, [])) | row["witness"].keys()
                         )
-                        try:
-                            maximum = model.slim_optimize()
-                            row["status"] = model.solver.status
-                            if row["status"] != "optimal" or not isfinite(maximum):
-                                continue
-                            row["maximum"] = maximum
-                            if items[0].id not in tested:
-                                tested.append(items[0].id)
-                            if maximum <= model.tolerance:
-                                continue
-                            # Keep the optimal primal as evidence if pFBA fails.
-                            fluxes = {
-                                reaction.id: reaction.flux
-                                for reaction in model.reactions
-                            }
-                            try:
-                                fluxes = pfba(model).fluxes.to_dict()
-                            except OptimizationError as error:
-                                row["witness_warning"] = str(error)
-                            row["witness"] = {
-                                identifier: flux
-                                for identifier, flux in fluxes.items()
-                                if identifier != dissipation.id
-                                and abs(flux) > model.tolerance
-                            }
-                            energy = items[0].id
-                            cycles[energy] = sorted(
-                                set(cycles.get(energy, [])) | row["witness"].keys()
-                            )
-                        except OptimizationError as error:
-                            row.update(
-                                status=str(model.solver.status), error=str(error)
-                            )
+                        if charged not in summary["cycles"]:
+                            summary["cycles"].append(charged)
+                if label in missing_pools:
+                    summary["missing_pools"].append(charged)
     return report
+
+
+def _compartment_pools(
+    model: Any,
+    requested: list[str],
+    compartment: str,
+    shortlist: Any,
+    couples: Any,
+    candidates: dict[str, list[dict[str, Any]]] | None,
+) -> dict[str, list[tuple[Any, str]]]:
+    """Best MetaNetX matches in one compartment, each with its origin pool."""
+    pools: dict[str, list[tuple[Any, str]]] = {}
+    local = [
+        (metabolite, _values(metabolite.annotation.values()))
+        for metabolite in model.metabolites
+        if metabolite.compartment == compartment
+    ]
+    for key in dict.fromkeys(
+        partner
+        for charged in requested
+        for partner in (charged, couples[charged], *_DISSIPATION[charged])
+    ):
+        references = _values(shortlist[key])
+        scores = {
+            metabolite: len(ids & references)
+            for metabolite, ids in local
+            if ids & references
+        }
+        best = max(scores.values(), default=0)
+        pools[key] = [
+            (metabolite, _pool(model, metabolite, compartment))
+            for metabolite in scores
+            if scores[metabolite] == best
+        ]
+        if candidates is not None:
+            candidates[key] = [
+                {
+                    "id": metabolite.id,
+                    "name": metabolite.name,
+                    "compartment": metabolite.compartment,
+                    "formula": metabolite.formula,
+                    "charge": metabolite.charge,
+                    "source": metabolite.annotation.get("thg_source_metabolite"),
+                    "inchi": metabolite.annotation.get("inchi"),
+                    "matched_references": sorted(
+                        _values(metabolite.annotation.values()) & references
+                    ),
+                    "shortlisted": scores[metabolite] == best,
+                }
+                for metabolite in scores
+            ]
+    return pools
+
+
+def _dissipations(
+    model: Any,
+    pools: dict[str, list[tuple[Any, str]]],
+    coefficients: dict[str, int],
+    charged: str,
+    compartment: str,
+    label: str,
+    missing_pools: dict[str, list[dict[str, Any]]],
+    ambiguous: dict[str, list[dict[str, Any]]],
+    *,
+    single_pools: bool,
+) -> Iterator[tuple[tuple[Any, ...], Any, str]]:
+    """Dissipation reactions for one target in one compartment, per origin.
+
+    Partners come from the target's origin pool, else from the compartment's
+    native pool. With ``single_pools`` a partner (charged and reduced forms
+    included) whose matches in the compartment all share one pool is used for
+    every origin: a THG copy compartment holds one pool per chemical, copied
+    from different source compartments.
+    """
+    from cobra import Reaction
+
+    reduced = next(key for key, value in coefficients.items() if value == 1)
+    sole = {
+        key: [item for item, _ in pools[key]]
+        for key in coefficients
+        if single_pools and len({pool for _, pool in pools[key]}) == 1
+    }
+    origins = {origin for key in (charged, reduced) for _, origin in pools[key]}
+    seen: set[frozenset[str]] = set()
+    for origin in sorted(origins):
+        options = {}
+        for key in coefficients:
+            local = [item for item, pool in pools[key] if pool == origin]
+            native = [item for item, pool in pools[key] if pool == compartment]
+            options[key] = (
+                local
+                or (native if key not in (charged, reduced) else [])
+                or sole.get(key, [])
+            )
+        absent = [key for key, items in options.items() if not items]
+        if absent:
+            missing_pools.setdefault(label, []).append(
+                {"origin": origin, "missing_pool_partners": absent}
+            )
+            continue
+        combinations = []
+        for items in product(*options.values()):
+            if len(set(items)) != len(items):
+                continue
+            identity = frozenset(item.id for item in items)
+            if identity in seen:
+                continue
+            seen.add(identity)
+            dissipation = Reaction("__energy_dissipation", lower_bound=0, upper_bound=1)
+            dissipation.add_metabolites(
+                dict(zip(items, coefficients.values(), strict=False))
+            )
+            combinations.append((items, dissipation))
+        # MetaNetX can conflate protonation states. Resolve those ties
+        # using the whole equation, allowing the redox half-reaction charge.
+        if any(
+            len({(item.formula, item.charge) for item in items}) > 1
+            for items in options.values()
+        ):
+            expected = (
+                {"charge": 2} if charged in {"MNXM6", "MNXM10", "MNXM89557"} else {}
+            )
+            combinations = [
+                (items, reaction)
+                for items, reaction in combinations
+                if all(item.elements and item.charge is not None for item in items)
+                and reaction.check_mass_balance() == expected
+            ]
+        if not combinations:
+            ambiguous.setdefault(label, []).append(
+                {
+                    "origin": origin,
+                    "candidates": {
+                        key: [item.id for item in items]
+                        for key, items in options.items()
+                    },
+                    "reason": "no unambiguous dissipation chemistry",
+                }
+            )
+        for items, dissipation in combinations:
+            yield items, dissipation, origin
+
+
+def _solve_assay(
+    model: Any, dissipation: Any, row: dict[str, Any], error_type: type
+) -> None:
+    """Maximise one dissipation; keep a least-flux witness if it is positive."""
+    from cobra.flux_analysis import pfba
+
+    with model:
+        model.add_reactions([dissipation])
+        model.objective.set_linear_coefficients({dissipation.forward_variable: 1})
+        try:
+            maximum = model.slim_optimize()
+            row["status"] = model.solver.status
+            if row["status"] != "optimal" or not isfinite(maximum):
+                return
+            row["maximum"] = maximum
+            if maximum <= model.tolerance:
+                return
+            # Keep the optimal primal as evidence if pFBA fails.
+            fluxes = {reaction.id: reaction.flux for reaction in model.reactions}
+            try:
+                fluxes = pfba(model).fluxes.to_dict()
+            except error_type as error:
+                row["witness_warning"] = str(error)
+            row["witness"] = {
+                identifier: flux
+                for identifier, flux in fluxes.items()
+                if identifier != dissipation.id and abs(flux) > model.tolerance
+            }
+        except error_type as error:
+            row.update(status=str(model.solver.status), error=str(error))
 
 
 def energy_assay_complete(result: dict[str, Any]) -> bool:

@@ -1138,6 +1138,7 @@ def run_sink_milp(
             result_model,
             [candidate.reaction_id for candidate in [*connectors, *chosen]],
             source=model,
+            compartments=parameters.get("energy_assay_compartments"),
         )
     rejected = set(gate.get("rejected", {}))
     connectors = [item for item in connectors if item.reaction_id not in rejected]

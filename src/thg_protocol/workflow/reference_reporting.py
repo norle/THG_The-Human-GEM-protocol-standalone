@@ -61,7 +61,26 @@ _ASSAY_KEYS = (
     "ambiguous",
     "unassayed_pools",
     "cycles",
+    "compartments",
+    "by_compartment",
 )
+
+
+def _verify_energy(
+    config: Any, model_path: Path, sbml_path: Path, energy_path: Path
+) -> None:
+    """Re-assay both exports in the configured compartments (cytosol if unset)."""
+    from thg_protocol import validation
+    from thg_protocol.gapfill.solvers import default_solver, resolve_solver
+
+    gapfill = config.sections["gapfill"]
+    with default_solver(resolve_solver(gapfill.get("solver"))):
+        validation.verify_exported_energy(
+            model_path,
+            sbml_path,
+            energy_path,
+            gapfill.get("energy_assay_compartments"),
+        )
 
 
 def energy_section(
@@ -80,7 +99,9 @@ def energy_section(
     rejected = (expansion_gate or {}).get("rejected", {})
     return {
         **{
-            key: assay.get(key, [] if key in {"requested", "tested"} else {})
+            key: assay.get(
+                key, [] if key in {"requested", "tested", "compartments"} else {}
+            )
             for key in _ASSAY_KEYS
         },
         "expansion_rejected": {
@@ -129,6 +150,25 @@ def _energy_markdown(energy: Mapping[str, Any]) -> list[str]:
         "Rejected additions:",
         "",
     ]
+    by_compartment = energy.get("by_compartment") or {}
+    if by_compartment:
+        lines[-2:-2] = [
+            f"Denominator per compartment (targets of {len(energy['requested'])}):",
+            "",
+            "| Compartment | Tested | Not found | Missing pool partners | Cycles |",
+            "|---|---:|---|---:|---:|",
+            *(
+                f"| {compartment} | {len(row['tested'])} | "
+                + (
+                    f"{len(row['not_found'])} ({', '.join(row['not_found'])})"
+                    if row["not_found"]
+                    else "0"
+                )
+                + f" | {len(row['missing_pools'])} | {len(row['cycles'])} |"
+                for compartment, row in by_compartment.items()
+            ),
+            "",
+        ]
     rejected = [
         f"- β2 copy `{item}`" for item in energy["expansion_rejected"]["ids"]
     ] + [
@@ -332,13 +372,8 @@ class ReferenceReportStage:
         outputs = [("model", model_path), ("sbml", sbml_path)]
         energy_path = None
         if context.config.sections.get("gapfill", {}).get("require_energy_cycle_gate"):
-            from thg_protocol.gapfill.solvers import default_solver, resolve_solver
-            from thg_protocol.validation import verify_exported_energy
-
             energy_path = work_dir / "reference-energy-validation.json"
-            solver = context.config.sections["gapfill"].get("solver")
-            with default_solver(resolve_solver(solver)):
-                verify_exported_energy(model_path, sbml_path, energy_path)
+            _verify_energy(context.config, model_path, sbml_path, energy_path)
             outputs.append(("energy-validation", energy_path))
         checksums = {
             stage: [item.get("sha256") for item in entry.get("outputs", [])]

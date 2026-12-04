@@ -294,7 +294,7 @@ def test_registered_gapfill_blocks_release_when_required_gate_is_unevaluable(
     from thg_protocol.gapfill import gate as gate_module
     from thg_protocol.workflow.runner import WorkflowError, get_status, start
 
-    def unevaluable(model, couples=None):
+    def unevaluable(model, couples=None, compartments=None):
         return {
             "requested": ["MNXM3"],
             "cycles": {},
@@ -478,3 +478,34 @@ def test_gate_rejects_a_proton_transport_that_closes_a_cycle():
     rejected = result.solver["energy_cycle_gate"]["rejected"]
     assert rejected == {"GAPFILL_PTR_h_a_h_c": ["atp_c"]}
     assert "GAPFILL_PTR_h_a_h_c" not in result.model.reactions
+
+
+def test_gate_rejects_addition_cycling_in_mitochondria():
+    """The same cycle as ``egc_model`` but in ``m``: the default (cytosol) gate
+    misses it, the gate over every compartment rejects it."""
+
+    def mito():
+        model = egc_model(with_transport=True)
+        model.compartments = {"c": "cytosol", "e": "extracellular space", "m": "mito"}
+        renamed = {}
+        for metabolite in model.metabolites:
+            if metabolite.compartment == "c":
+                renamed[metabolite] = metabolite.id[:-2] + "_m"
+        for metabolite, identifier in renamed.items():
+            metabolite.id = identifier
+            metabolite.compartment = "m"
+        model.repair()
+        # Keep a cytosol, or MEMOTE takes the largest compartment for it.
+        idle = cobra.Metabolite("atp_c", compartment="c")
+        idle.annotation = {"metanetx.chemical": "MNXM3"}
+        model.add_metabolites([idle])
+        return model
+
+    missed = mito()
+    assert apply_energy_cycle_gate(missed, [PTR_ID])["rejected"] == {}
+    model = mito()
+    report = apply_energy_cycle_gate(model, [PTR_ID], compartments="all")
+    assert report["status"] == "checked"
+    assert report["rejected"] == {PTR_ID: ["atp_m"]}
+    assert PTR_ID not in model.reactions
+    assert report["final"]["cycles"] == {}
