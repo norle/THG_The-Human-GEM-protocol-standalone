@@ -221,96 +221,6 @@
    ],
    "evidence": {
     "uniprot": {
-     "RHEA:24616": {
-      "O14756": {
-       "directions": [],
-       "evidence": []
-      },
-      "P14061": {
-       "directions": [
-        "right-to-left"
-       ],
-       "evidence": [
-        "ECO:0000250"
-       ]
-      },
-      "P56937": {
-       "directions": [
-        "right-to-left"
-       ],
-       "evidence": [
-        "ECO:0000305"
-       ]
-      },
-      "Q53GQ0": {
-       "directions": [],
-       "evidence": []
-      },
-      "Q8NBQ5": {
-       "directions": [],
-       "evidence": []
-      }
-     }
-    }
-   },
-   "reaction": "MAR02036",
-   "reoriented": false,
-   "sources": [
-    "uniprot"
-   ]
-  },
-  {
-   "bounds": [
-    0,
-    1000.0
-   ],
-   "evidence": {
-    "uniprot": {
-     "RHEA:24616": {
-      "O14756": {
-       "directions": [],
-       "evidence": []
-      },
-      "P14061": {
-       "directions": [
-        "right-to-left"
-       ],
-       "evidence": [
-        "ECO:0000250"
-       ]
-      },
-      "P56937": {
-       "directions": [
-        "right-to-left"
-       ],
-       "evidence": [
-        "ECO:0000305"
-       ]
-      },
-      "Q53GQ0": {
-       "directions": [],
-       "evidence": []
-      },
-      "Q8NBQ5": {
-       "directions": [],
-       "evidence": []
-      }
-     }
-    }
-   },
-   "reaction": "MAR02041",
-   "reoriented": false,
-   "sources": [
-    "uniprot"
-   ]
-  },
-  {
-   "bounds": [
-    0,
-    1000.0
-   ],
-   "evidence": {
-    "uniprot": {
      "RHEA:53088": {
       "P21964": {
        "directions": [
@@ -852,51 +762,6 @@
     1000.0
    ],
    "evidence": {
-    "uniprot": {
-     "RHEA:46680": {
-      "P00387": {
-       "directions": [
-        "left-to-right"
-       ],
-       "evidence": [
-        "ECO:0000305"
-       ]
-      },
-      "Q6BCY4": {
-       "directions": [],
-       "evidence": []
-      },
-      "Q6IPT4": {
-       "directions": [
-        "left-to-right"
-       ],
-       "evidence": [
-        "ECO:0000250"
-       ]
-      },
-      "Q7L1T6": {
-       "directions": [],
-       "evidence": []
-      },
-      "Q9UHQ9": {
-       "directions": [],
-       "evidence": []
-      }
-     }
-    }
-   },
-   "reaction": "MAR03992",
-   "reoriented": false,
-   "sources": [
-    "uniprot"
-   ]
-  },
-  {
-   "bounds": [
-    0,
-    1000.0
-   ],
-   "evidence": {
     "rule:oxygenation": true
    },
    "reaction": "MAR04071",
@@ -1167,39 +1032,6 @@
    ],
    "evidence": {
     "uniprot": {
-     "RHEA:42052": {
-      "O75452": {
-       "directions": [],
-       "evidence": []
-      },
-      "P08319": {
-       "directions": [
-        "left-to-right"
-       ],
-       "evidence": [
-        "ECO:0000305"
-       ]
-      },
-      "Q92781": {
-       "directions": [],
-       "evidence": []
-      }
-     }
-    }
-   },
-   "reaction": "MAR06644",
-   "reoriented": true,
-   "sources": [
-    "uniprot"
-   ]
-  },
-  {
-   "bounds": [
-    0,
-    1000.0
-   ],
-   "evidence": {
-    "uniprot": {
      "RHEA:42084": {
       "P00352": {
        "directions": [
@@ -1392,20 +1224,6 @@
     1000.0
    ],
    "evidence": {
-    "rule:oxygenation": true
-   },
-   "reaction": "MAR09048",
-   "reoriented": false,
-   "sources": [
-    "rule:oxygenation"
-   ]
-  },
-  {
-   "bounds": [
-    0,
-    1000.0
-   ],
-   "evidence": {
     "uniprot": {
      "RHEA:21992": {
       "O95251": {
@@ -1520,12 +1338,12 @@
   "final_failures": []
  },
  "counts": {
-  "applied": 65,
+  "applied": 60,
   "reverted": 0,
-  "rule:oxygenation": 13,
+  "rule:oxygenation": 12,
   "rule:phosphate-hydrolysis": 13,
-  "skipped": 13,
-  "uniprot": 39
+  "skipped": 10,
+  "uniprot": 35
  },
  "energy_after": {
   "ambiguous": [],
@@ -2014,7 +1832,7 @@
   "oxygenation",
   "phosphate-hydrolysis"
  ],
- "seconds": 228.8,
+ "seconds": 257.2,
  "skipped": [
   {
    "reaction": "MAR03239",
@@ -2029,19 +1847,11 @@
    "reason": "orientation-unresolved"
   },
   {
-   "reaction": "MAR03829",
-   "reason": "orientation-unresolved"
-  },
-  {
    "reaction": "MAR03929",
    "reason": "orientation-unresolved"
   },
   {
    "reaction": "MAR04458",
-   "reason": "orientation-unresolved"
-  },
-  {
-   "reaction": "MAR04501",
    "reason": "orientation-unresolved"
   },
   {
@@ -2058,10 +1868,6 @@
   },
   {
    "reaction": "MAR07133",
-   "reason": "orientation-unresolved"
-  },
-  {
-   "reaction": "MAR08559",
    "reason": "orientation-unresolved"
   },
   {
