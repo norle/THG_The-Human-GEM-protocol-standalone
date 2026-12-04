@@ -8,6 +8,7 @@ from .human_database import human_database_stages
 from .human_database_integration import HumanDatabaseIntegrationStage
 from .reference_reporting import ReferenceReportStage
 from .registry import WorkflowDefinition
+from .rhea_transports import RheaTransportStage
 
 REFERENCE_STAGES = (
     *beta1_stages(),
@@ -27,6 +28,7 @@ REFERENCE_STAGES = (
             "human-database-reconstruct",
         ),
     ),
+    RheaTransportStage(),
     *gapfill_stages(reference=True),
     ReferenceReportStage("summarize-reference", ("export-gapfilled-reference",)),
     ReferenceReportStage(

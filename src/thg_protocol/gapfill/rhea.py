@@ -7,6 +7,8 @@ from collections import defaultdict
 from dataclasses import replace
 from pathlib import Path
 
+from cobra import Reaction
+
 
 def merge_transport_evidence(model, candidates, path, mode):
     if mode not in {"ptr-only", "rhea-only", "hybrid"}:
@@ -168,3 +170,184 @@ def _balanced(model, equation):
         for element, count in {**met.elements, "charge": met.charge}.items():
             balance[element] += count * coefficient
     return all(abs(value) < 1e-9 for value in balance.values())
+
+
+def _pools(model, aliases):
+    """(ChEBI at pH 7.3, compartment) -> model metabolite IDs."""
+    pools = defaultdict(set)
+    for met in model.metabolites:
+        ids = met.annotation.get("chebi") or []
+        for chemical in [ids] if isinstance(ids, str) else ids:
+            chemical = str(chemical)
+            if not chemical.upper().startswith("CHEBI:"):
+                chemical = f"CHEBI:{chemical}"
+            pools[aliases.get(chemical, chemical), met.compartment].add(met.id)
+    return pools
+
+
+def _grouped(records):
+    """One entry per Rhea reaction and membrane; proteins are merged."""
+    groups = {}
+    for record in records:
+        sides = sorted({term[1] for term in record["terms"]} - {"c"}) or ["c"]
+        key = (record["rhea"], sides[0])
+        terms = [tuple(term) for term in record["terms"]]
+        group = groups.get(key)
+        if group is None:
+            groups[key] = {
+                "rhea": record["rhea"],
+                "outside": sides[0],
+                "terms": terms,
+                "direction": record["direction"],
+                "records": [record],
+            }
+            continue
+        group["records"].append(record)
+        if record["direction"] != group["direction"]:
+            # Proteins disagree on the one-way direction, or one is reversible.
+            group["direction"] = "both"
+    return list(groups.values())
+
+
+def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
+    """Add catalogue transports to ``model`` in place, before PTR gapfill.
+
+    Each Rhea reaction and membrane becomes one reaction
+    ``THG_RHEA_<number>_<out><in>`` with an OR rule over every protein's genes.
+    A record is placed only when every term maps to exactly one model pool,
+    the equation balances on the model's microspecies and no reaction already
+    covers it. Additions that create an energy-generating cycle in the assayed
+    compartments are removed again (``energy_compartments``; ``None`` skips
+    the gate).
+    """
+    if catalogue.get("schema_version") != 2 or catalogue.get("taxon") != 9606:
+        raise ValueError("expected human Rhea transport catalogue version 2")
+    pools = _pools(model, catalogue.get("aliases", {}))
+    genes_before = {gene.id for gene in model.genes}
+    report = {
+        "added": [],
+        "rejected_energy": {},
+        "present": [],
+        "ambiguous": [],
+        "missing_pool": [],
+        "unbalanced": [],
+        "new_genes": [],
+        "per_record": [],
+    }
+    for group in _grouped(catalogue["records"]):
+        rid = group["rhea"]
+        reaction_id = f"THG_RHEA_{rid.split(':')[1]}_{group['outside']}c"
+        matches = [
+            pools.get((chemical, side), set()) for chemical, side, _ in group["terms"]
+        ]
+        equation = {}
+        if any(not match for match in matches):
+            outcome = "missing-pool"
+        elif any(len(match) > 1 for match in matches):
+            outcome = "ambiguous"
+        else:
+            for (_, _, coefficient), match in zip(group["terms"], matches, strict=True):
+                identifier = next(iter(match))
+                equation[identifier] = equation.get(identifier, 0) + coefficient
+            reversible = group["direction"] == "both"
+            if any(value == 0 for value in equation.values()) or not _balanced(
+                model, equation
+            ):
+                outcome = "unbalanced"
+            elif any(
+                _covers(reaction, equation, reversible)
+                for identifier in equation
+                for reaction in model.metabolites.get_by_id(identifier).reactions
+            ):
+                outcome = "present"
+            elif model.reactions.has_id(reaction_id):
+                outcome = "present"
+            else:
+                outcome = "added"
+                genes = sorted(
+                    {g for r in group["records"] for g in r.get("genes", [])}
+                )
+                reaction = Reaction(
+                    reaction_id,
+                    name=group["records"][0]["equation"],
+                    subsystem="Transport reactions",
+                    lower_bound=-1000 if reversible else 0,
+                    upper_bound=1000,
+                )
+                model.add_reactions([reaction])
+                reaction.add_metabolites(equation)
+                reaction.gene_reaction_rule = " or ".join(genes)
+                reaction.annotation.update(
+                    {
+                        "rhea": [rid],
+                        "uniprot": sorted({r["uniprot"] for r in group["records"]}),
+                        "pubmed": sorted(
+                            {
+                                r["reference"].removeprefix("PMID:")
+                                for r in group["records"]
+                            }
+                        ),
+                        "sbo": "SBO:0000185",
+                    }
+                )
+                report["added"].append(reaction_id)
+        if outcome != "added":
+            key = outcome.replace("-", "_")
+            if rid not in report[key]:
+                report[key].append(rid)
+        for record in group["records"]:
+            report["per_record"].append(
+                {
+                    "rhea": rid,
+                    "uniprot": record["uniprot"],
+                    "membrane": record["membrane"],
+                    "outcome": outcome,
+                    "reaction": reaction_id if outcome == "added" else None,
+                }
+            )
+    if energy_compartments is not None and report["added"]:
+        from .gate import apply_energy_cycle_gate
+
+        gate = apply_energy_cycle_gate(
+            model, list(report["added"]), compartments=energy_compartments
+        )
+        report["energy_gate"] = gate
+        rejected = gate.get("rejected", {})
+        report["rejected_energy"] = {
+            key: list(value) for key, value in rejected.items()
+        }
+        report["added"] = [item for item in report["added"] if item not in rejected]
+        for row in report["per_record"]:
+            if row["reaction"] in rejected:
+                row["outcome"] = "rejected-energy"
+    unused = [
+        gene
+        for gene in model.genes
+        if gene.id not in genes_before and not gene.reactions
+    ]
+    if unused:
+        cobra_remove_genes(model, unused)
+    report["new_genes"] = sorted(
+        gene.id for gene in model.genes if gene.id not in genes_before
+    )
+    report["added"].sort()
+    report["counts"] = {
+        key: len(report[key])
+        for key in (
+            "added",
+            "rejected_energy",
+            "present",
+            "ambiguous",
+            "missing_pool",
+            "unbalanced",
+            "new_genes",
+        )
+    }
+    report["counts"]["records"] = len(report["per_record"])
+    return report
+
+
+def cobra_remove_genes(model, genes):
+    from cobra.manipulation import remove_genes
+
+    remove_genes(model, genes, remove_reactions=False)

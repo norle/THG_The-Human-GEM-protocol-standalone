@@ -28,6 +28,43 @@ It reads the artifacts the run already wrote and computes nothing new:
 A claim of no energy cycles holds only for the `tested` pools. Report
 `unassayed_pools` alongside it.
 
+`gapfill.energy_assay_compartments` (`"all"` or a list of compartment IDs)
+extends the gapfill gate, `validate-gapfill` and this export re-assay from the
+cytosol to each named compartment, with that compartment's own coupled and
+dissipation partners. Keys of `tested`, `cycles`, `not_found` and
+`missing_pools` then read `<target>@<compartment>`, `unassayed_pools` lists
+only compartments that were not requested, and `by_compartment` gives the
+denominator per compartment. `beta2.energy_assay_compartments` does the same
+for the β2 expansion gate. Absent keys keep the cytosol-only assay.
+
+## Optional stages
+
+Both are off unless configured, and absent keys keep the earlier behaviour.
+
+- **`curate-directions`** runs on the β1 export, so β2 copies inherit its
+  directions. Configure `reference.direction_curation`:
+  `rules` (`oxygenation`: O2-consuming reactions run in that direction;
+  `phosphate-hydrolysis`: water-consuming, phosphate-releasing reactions run
+  as hydrolyses; H+/Na+ gradient-coupled reactions are left alone),
+  `evidence_file` (frozen UniProt physiological directions joined to Rhea,
+  `configs/direction-evidence.json`; a reaction follows it when every protein
+  of its gene rule gives the same one direction), `task_suite`/`task_mapping`
+  and `energy_assay` (default true: assay all compartments before and after).
+  Reactions written against their physiological direction are reoriented.
+  Biomass and every task that passed before gate each change; a change that
+  breaks one is reverted. Report: `direction-curation.json`.
+- **`add-rhea-transports`** runs after `gate-beta2` and the optional Human
+  Database merge when `gapfill.rhea_before_ptr` is true. It places
+  `gapfill.rhea_catalogue` (schema 2, `configs/rhea-transports-v2.json`): one
+  reaction `THG_RHEA_<number>_<out><in>` per Rhea reaction and membrane, with an
+  OR rule over every protein's Ensembl genes, subsystem `Transport reactions`,
+  and bounds from the catalogue direction. A record is placed only when every
+  term maps to exactly one model pool, the equation balances and no reaction
+  already covers it; the energy gate then runs over
+  `gapfill.energy_assay_compartments` (default `"all"`). Report:
+  `rhea-placement.json`. `load-gapfill-source` takes the first completed of
+  `add-rhea-transports`, `integrate-human-database` and `export-beta2`.
+
 The `beta2` section must name an evidence source: `gene_locations`, an
 `evidence_file`, or `live`/`snapshot` `location_sources`. It should carry the same
 evidence settings as `configs/beta2.json`, and a test keeps the two shipped

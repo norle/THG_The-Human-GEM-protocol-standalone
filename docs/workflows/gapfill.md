@@ -18,6 +18,15 @@ between the compartment pairs in `allowed_connections`, so that list must name
 at least one pair. In the reference workflow, `gate-gapfill` blocks when no
 candidate exists while dead ends remain.
 
+## Rhea transports before PTR gapfill
+
+In the reference workflow, `gapfill.rhea_before_ptr` places the reviewed human
+Rhea catalogue (`gapfill.rhea_catalogue`) before gapfill, and PTR gapfill
+(`transport_mode: ptr-only`) fills only what it left. See
+[reference construction](reference.md#optional-stages). The hybrid
+`transport_mode` reads catalogue schema 1 and 2; from schema 2 it uses only
+records whose first two terms are the transported chemical.
+
 ## Sink-MILP putative transports
 
 `sink-milp` is the reference default (`configs/reference.json`). The reference config enables [hybrid Rhea and PTR selection](gapfill-sink-milp.md#human-transport-evidence). It uses the

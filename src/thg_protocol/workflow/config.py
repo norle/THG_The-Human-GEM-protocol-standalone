@@ -194,6 +194,8 @@ WORKFLOW_SECTION_KEYS = {
         "energy_cycle_gate",
         "require_energy_cycle_gate",
         "energy_assay_compartments",
+        "rhea_before_ptr",
+        "rhea_catalogue",
         "connection_costs",
         "validation_profile",
         "task_suite",
@@ -1015,7 +1017,14 @@ def _parse_workflow(
                             "gapfill milp does not accept: "
                             + ", ".join(sorted(incompatible & set(value)))
                         )
+                if not isinstance(value.get("rhea_before_ptr", False), bool):
+                    raise ConfigError("'gapfill.rhea_before_ptr' must be true or false")
+                if value.get("rhea_before_ptr") and not value.get("rhea_catalogue"):
+                    raise ConfigError(
+                        "'gapfill.rhea_before_ptr' requires gapfill.rhea_catalogue"
+                    )
                 for file_key in (
+                    "rhea_catalogue",
                     "rhea_transport_file",
                     "candidate_universe",
                     "task_suite",

@@ -452,3 +452,18 @@ def test_reference_rejects_invalid_direction_curation(tmp_path, settings, messag
     path.write_text(json.dumps(payload))
     with pytest.raises(ConfigError, match=message):
         load_workflow_config(path)
+
+
+def test_rhea_before_ptr_needs_a_catalogue(tmp_path):
+    with pytest.raises(ConfigError, match="rhea_catalogue"):
+        load_workflow_config(_sink_milp_config(tmp_path, rhea_before_ptr=True))
+    catalogue = tmp_path / "rhea.json"
+    catalogue.write_text("{}")
+    config = load_workflow_config(
+        _sink_milp_config(
+            tmp_path, rhea_before_ptr=True, rhea_catalogue=str(catalogue)
+        )
+    )
+    assert config.sections["gapfill"]["rhea_catalogue"] == str(catalogue.resolve())
+    with pytest.raises(ConfigError, match="rhea_before_ptr"):
+        load_workflow_config(_sink_milp_config(tmp_path, rhea_before_ptr="yes"))

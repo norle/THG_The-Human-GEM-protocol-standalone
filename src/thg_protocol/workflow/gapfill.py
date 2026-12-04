@@ -297,6 +297,20 @@ def _coverage_lines(path: Path) -> tuple[str | None, list[dict[str, Any]]]:
     return fingerprint, lines
 
 
+#: Reference gapfill takes the first of these that completed.
+_SOURCE_STAGES = ("add-rhea-transports", "integrate-human-database", "export-beta2")
+
+
+def _gapfill_source_stage(manifest: Mapping[str, object]) -> str:
+    """The stage whose model the reference gapfill starts from."""
+    steps = manifest.get("steps", {})
+    for stage_id in _SOURCE_STAGES[:-1]:
+        entry = steps.get(stage_id, {}) if isinstance(steps, Mapping) else {}
+        if isinstance(entry, Mapping) and entry.get("status") == "completed":
+            return stage_id
+    return _SOURCE_STAGES[-1]
+
+
 def _parameters(section: Mapping[str, object]) -> dict[str, Any]:
     """Algorithm parameters: the gapfill section without workflow-only keys."""
     return {
@@ -316,6 +330,8 @@ def _parameters(section: Mapping[str, object]) -> dict[str, Any]:
             "coverage_workers",
             "require_energy_cycle_gate",
             "solver",
+            "rhea_before_ptr",
+            "rhea_catalogue",
         }
     }
 
@@ -448,13 +464,7 @@ class GapfillStage:
                 )
                 if gate.get("status") not in {"passed", "warning"}:
                     raise ValueError("β2 gate did not pass")
-                source_stage = "integrate-human-database"
-                integrated = context.manifest.get("steps", {}).get(source_stage, {})
-                if (
-                    not isinstance(integrated, Mapping)
-                    or integrated.get("status") != "completed"
-                ):
-                    source_stage = "export-beta2"
+                source_stage = _gapfill_source_stage(context.manifest)
                 source = _dependency_path(context, source_stage, "model")
                 upstream = {
                     "workflow": "beta2",
@@ -1248,7 +1258,9 @@ def gapfill_stages(*, reference: bool = False) -> tuple[GapfillStage, ...]:
     return (
         GapfillStage(
             "load-gapfill-source",
-            ("gate-beta2", "integrate-human-database") if reference else (),
+            ("gate-beta2", "integrate-human-database", "add-rhea-transports")
+            if reference
+            else (),
         ),
         GapfillStage("characterize-gapfill-baseline", ("load-gapfill-source",)),
         GapfillStage("generate-gapfill-candidates", ("load-gapfill-source",)),
