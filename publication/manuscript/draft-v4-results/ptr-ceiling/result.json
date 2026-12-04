@@ -1,0 +1,202 @@
+{
+  "beta2": {
+    "source_sha256": "5ccc624ac93ab4435954f17aac070aa4fe399ee01f6ad146369ab9e4860b43aa",
+    "ptrs_added": 0,
+    "reactions": 17129,
+    "blocked": 4456,
+    "by_kind": {
+      "copy:a": {
+        "total": 549,
+        "flux_capable": 85
+      },
+      "copy:c": {
+        "total": 191,
+        "flux_capable": 82
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 131
+      },
+      "copy:g": {
+        "total": 183,
+        "flux_capable": 47
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 49
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 12
+      },
+      "copy:m": {
+        "total": 588,
+        "flux_capable": 157
+      },
+      "copy:n": {
+        "total": 469,
+        "flux_capable": 65
+      },
+      "copy:r": {
+        "total": 749,
+        "flux_capable": 285
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 12
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 150
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11598
+      }
+    },
+    "seconds": 1113.7
+  },
+  "selected": {
+    "source_sha256": "5ccc624ac93ab4435954f17aac070aa4fe399ee01f6ad146369ab9e4860b43aa",
+    "ptrs_added": 55,
+    "reactions": 17184,
+    "blocked": 4379,
+    "by_kind": {
+      "copy:a": {
+        "total": 549,
+        "flux_capable": 85
+      },
+      "copy:c": {
+        "total": 191,
+        "flux_capable": 84
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 132
+      },
+      "copy:g": {
+        "total": 183,
+        "flux_capable": 48
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 49
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 12
+      },
+      "copy:m": {
+        "total": 588,
+        "flux_capable": 180
+      },
+      "copy:n": {
+        "total": 469,
+        "flux_capable": 66
+      },
+      "copy:r": {
+        "total": 749,
+        "flux_capable": 294
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 12
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 167
+      },
+      "gapfill": {
+        "total": 55,
+        "flux_capable": 55
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11621
+      }
+    },
+    "seconds": 1152.8,
+    "unblocked_vs_beta2": 77
+  },
+  "all": {
+    "source_sha256": "5ccc624ac93ab4435954f17aac070aa4fe399ee01f6ad146369ab9e4860b43aa",
+    "ptrs_added": 4225,
+    "reactions": 21354,
+    "blocked": 4168,
+    "by_kind": {
+      "copy:a": {
+        "total": 549,
+        "flux_capable": 467
+      },
+      "copy:c": {
+        "total": 191,
+        "flux_capable": 95
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 196
+      },
+      "copy:g": {
+        "total": 183,
+        "flux_capable": 52
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 61
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 27
+      },
+      "copy:m": {
+        "total": 588,
+        "flux_capable": 206
+      },
+      "copy:n": {
+        "total": 469,
+        "flux_capable": 87
+      },
+      "copy:r": {
+        "total": 749,
+        "flux_capable": 431
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 309
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 168
+      },
+      "gapfill": {
+        "total": 4225,
+        "flux_capable": 3349
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11738
+      }
+    },
+    "seconds": 1606.5,
+    "energy_cycles": {
+      "solver": "optlang.gurobi_interface",
+      "tolerance": 1e-07,
+      "status": "evaluated",
+      "passed": false,
+      "positive": [
+        "MAM01371c",
+        "MAM01623c",
+        "MAM02034c",
+        "MAM03130c",
+        "MAM02193c",
+        "MAM02555c",
+        "MAM02553c",
+        "MAM01803c",
+        "MAM20019c",
+        "MAM01261c",
+        "MAM01974c"
+      ]
+    },
+    "unblocked_vs_beta2": 1164
+  }
+}
