@@ -921,6 +921,59 @@ def test_hybrid_equations_connectors_and_plan(tmp_path):
     assert not [c for c in candidates("rhea-only") if not c.present]
 
 
+def test_hybrid_reads_schema_2_catalogue_and_skips_coupled_records(tmp_path):
+    import json
+
+    model = two_islands()
+    for mid, cid in {
+        "Xc": "CHEBI:1",
+        "Xe": "CHEBI:1",
+        "Yc": "CHEBI:2",
+        "We": "CHEBI:2",
+    }.items():
+        model.metabolites.get_by_id(mid).annotation["chebi"] = cid
+        model.metabolites.get_by_id(mid).formula = "C"
+        model.metabolites.get_by_id(mid).charge = 0
+    path = tmp_path / "rhea.json"
+    record = {
+        "rhea": "RHEA:123",
+        "uniprot": "P12345",
+        "genes": ["ENSG1"],
+        "reference": "PMID:123",
+        "direction": "in-to-out",
+        "terms": [
+            ["CHEBI:1", "c", -1],
+            ["CHEBI:1", "e", 1],
+            ["CHEBI:2", "e", -2],
+            ["CHEBI:2", "c", 2],
+        ],
+    }
+    antiport = {
+        **record,
+        "rhea": "RHEA:456",
+        "direction": "both",
+        "terms": [
+            ["CHEBI:1", "c", -1],
+            ["CHEBI:2", "e", -1],
+            ["CHEBI:1", "e", 1],
+            ["CHEBI:2", "c", 1],
+        ],
+    }
+    path.write_text(
+        json.dumps({"schema_version": 2, "taxon": 9606, "records": [record, antiport]})
+    )
+    (backed,) = generate_ptr_candidates(
+        model,
+        [("c", "e")],
+        ["A", "B", "C"],
+        network_components(model),
+        transport_mode="rhea-only",
+        rhea_transport_file=str(path),
+    )
+    assert backed.as_gapfill_candidate().lower_bound == 0
+    assert backed.evidence["rhea"] == ["RHEA:123"]
+
+
 def test_hybrid_plan_replay_preserves_evidence_and_fallback(tmp_path):
     import json
 

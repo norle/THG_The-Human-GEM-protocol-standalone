@@ -16,8 +16,9 @@ def merge_transport_evidence(model, candidates, path, mode):
     if not path:
         raise ValueError("rhea_transport_file is required for hybrid and rhea-only")
     records = json.loads(Path(path).read_text())
-    if records["schema_version"] != 1 or records["taxon"] != 9606:
-        raise ValueError("expected human Rhea transport catalogue version 1")
+    version = records["schema_version"]
+    if version not in (1, 2) or records["taxon"] != 9606:
+        raise ValueError("expected human Rhea transport catalogue version 1 or 2")
 
     by_chemical = defaultdict(set)
     for met in model.metabolites:
@@ -29,6 +30,20 @@ def merge_transport_evidence(model, candidates, path, mode):
     merged = {c.reaction_id: c for c in candidates}
     mechanisms = {}
     for record in records["records"]:
+        if version == 2:
+            # Schema 2 states a direction and allows coupled terms in any order.
+            # This path places only records whose first two terms are the cargo.
+            record = {**record, "reversible": record["direction"] == "both"}
+            terms = record["terms"]
+            if (
+                len(terms) < 2
+                or terms[0][0] != terms[1][0]
+                or terms[0][1] == terms[1][1]
+                or terms[0][2] >= 0
+                or terms[0][2] != -terms[1][2]
+                or any(t[1] not in (terms[0][1], terms[1][1]) for t in terms)
+            ):
+                continue
         rid, protein = record["rhea"], record["uniprot"]
         terms = record["terms"]
         if not (
