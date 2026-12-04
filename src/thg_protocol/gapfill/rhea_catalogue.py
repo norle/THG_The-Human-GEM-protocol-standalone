@@ -1,0 +1,275 @@
+"""Freeze reviewed human Rhea transports (catalogue schema 2).
+
+A record is kept when its Rhea reaction is approved, chemically balanced and a
+transport; a reviewed human protein has experimental (``ECO:0000269``, PubMed)
+evidence for the activity and an experimental location on one of
+``MEMBRANES``; and UniProt gives at least one physiological direction (the
+``EFFLUX`` exceptions excepted). Rhea ``(in)`` is the cytosolic side, so every
+membrane maps ``in`` to ``c`` and ``out`` to the lumen or the outside.
+
+Each record carries all its terms, coupled ions included. One-way records are
+written in their physiological direction; ``direction`` names how the first
+transported chemical moves (``in-to-out`` or ``out-to-in``), or ``both``.
+Lipid flips between leaflets (equations naming a ``phospho`` chemical) are
+excluded.
+"""
+
+from __future__ import annotations
+
+import csv
+import gzip
+import hashlib
+import json
+import re
+import tarfile
+import xml.etree.ElementTree as ET
+from collections import defaultdict
+from pathlib import Path
+from typing import Any
+
+RH = "{http://rdf.rhea-db.org/}"
+RDF = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}"
+#: UniProt membrane -> (in-side, out-side) compartments.
+MEMBRANES = {
+    "Cell membrane": ("c", "e"),
+    "Lysosome membrane": ("c", "l"),
+    "Endoplasmic reticulum membrane": ("c", "r"),
+    "Golgi apparatus membrane": ("c", "g"),
+    "Peroxisome membrane": ("c", "x"),
+    "Mitochondrion inner membrane": ("c", "m"),
+    "Cytoplasmic vesicle membrane": ("c", "v"),
+}
+#: Experimentally characterized lysosomal efflux without a UniProt direction.
+EFFLUX = {
+    ("O60931", "66172"),
+    ("Q8NBW4", "73011"),
+    ("Q8NBW4", "68572"),
+    ("Q8NBW4", "73419"),
+}
+_TERM = re.compile(r"(?:(\d+) )?(.+)\((in|out)\)")
+
+
+def _payload(path: Path) -> bytes:
+    data = Path(path).read_bytes()
+    return gzip.decompress(data) if data[:2] == b"\x1f\x8b" else data
+
+
+def _experimental(evidences: list[dict[str, Any]]) -> set[str]:
+    return {
+        str(item["id"])
+        for item in evidences
+        if item.get("source") == "PubMed" and item.get("evidenceCode") == "ECO:0000269"
+    }
+
+
+def _transports(tar: tarfile.TarFile, release: str) -> set[str]:
+    ids: set[str] = set()
+    with gzip.open(tar.extractfile(f"{release}/rdf/rhea.rdf.gz")) as rdf:  # type: ignore[arg-type]
+        for _, element in ET.iterparse(rdf):
+            if element.tag != RDF + "Description":
+                continue
+            status = element.find(RH + "status")
+            if (
+                element.findtext(RH + "isTransport") == "true"
+                and element.findtext(RH + "isChemicallyBalanced") == "true"
+                and status is not None
+                and str(status.get(RDF + "resource", "")).endswith("/Approved")
+            ):
+                ids.add(str(element.findtext(RH + "id")))
+            element.clear()
+    return ids
+
+
+def _equations(
+    tar: tarfile.TarFile, release: str, wanted: set[str]
+) -> dict[str, dict[str, Any]]:
+    """Rhea ID -> definition and ``(chebi, side, coefficient)`` terms."""
+    text = gzip.decompress(
+        tar.extractfile(f"{release}/txt/rhea-reactions.txt.gz").read()  # type: ignore[union-attr]
+    ).decode()
+    result: dict[str, dict[str, Any]] = {}
+    for block in text.split("///"):
+        fields = dict(
+            (line[:12].strip(), line[12:].strip())
+            for line in block.strip().splitlines()
+            if line[:12].strip()
+        )
+        rid = fields.get("ENTRY", "").removeprefix("RHEA:")
+        if rid not in wanted or " = " not in fields.get("DEFINITION", ""):
+            continue
+        definition, equation = fields["DEFINITION"], fields.get("EQUATION", "")
+        names = [side.split(" + ") for side in definition.split(" = ")]
+        chemicals = [side.split(" + ") for side in equation.split(" = ")]
+        if len(names) != 2 or [len(s) for s in names] != [len(s) for s in chemicals]:
+            continue
+        terms = []
+        for sign, side_names, side_chemicals in zip(
+            (-1, 1), names, chemicals, strict=True
+        ):
+            for name, chemical in zip(side_names, side_chemicals, strict=True):
+                match = _TERM.fullmatch(name)
+                chebi = re.fullmatch(r"(?:(\d+) )?(CHEBI:\d+)", chemical)
+                if not match or not chebi:
+                    terms = []
+                    break
+                terms.append((chebi[2], match[3], sign * int(match[1] or 1)))
+            else:
+                continue
+            break
+        if terms:
+            result[rid] = {"definition": definition, "terms": terms}
+    return result
+
+
+def _ensembl_genes(path: Path | None) -> dict[str, list[str]]:
+    if path is None:
+        return {}
+    genes: dict[str, set[str]] = defaultdict(set)
+    for entry in json.loads(_payload(path))["results"]:
+        for reference in entry.get("uniProtKBCrossReferences", []):
+            if reference.get("database") != "Ensembl":
+                continue
+            for item in reference.get("properties", []):
+                if item.get("key") == "GeneId":
+                    genes[entry["primaryAccession"]].add(item["value"].split(".")[0])
+    return {key: sorted(value) for key, value in genes.items()}
+
+
+def _oriented(
+    terms: list[tuple[str, str, int]], physiological: str
+) -> tuple[list[tuple[str, str, int]], str]:
+    """Terms in the physiological direction and the direction label."""
+    if physiological == "right-to-left":
+        terms = [(c, side, -n) for c, side, n in terms]
+    terms = sorted(terms, key=lambda term: term[2] > 0)
+    if physiological == "both":
+        return terms, "both"
+    produced = {c for c, _, n in terms if n > 0}
+    cargo = next(term for term in terms if term[2] < 0 and term[0] in produced)
+    return terms, f"{cargo[1]}-to-{'out' if cargo[1] == 'in' else 'in'}"
+
+
+def _activities(entry: dict[str, Any], transports: set[str]):
+    """``(rhea id, references, directions, molecule)`` per experimental activity."""
+    for comment in entry.get("comments", []):
+        if comment.get("commentType") != "CATALYTIC ACTIVITY":
+            continue
+        reaction = comment.get("reaction", {})
+        references = _experimental(reaction.get("evidences", []))
+        if not references:
+            continue
+        for item in reaction.get("reactionCrossReferences", []):
+            rid = str(item.get("id", "")).removeprefix("RHEA:")
+            if item.get("database") == "Rhea" and rid in transports:
+                directions = {
+                    x["directionType"]
+                    for x in comment.get("physiologicalReactions", [])
+                }
+                yield rid, references, directions, comment.get("molecule")
+
+
+def _locations(entry: dict[str, Any], molecules: set[Any]) -> set[str]:
+    found = set()
+    for comment in entry.get("comments", []):
+        if comment.get("commentType") != "SUBCELLULAR LOCATION":
+            continue
+        if comment.get("molecule") not in molecules:
+            continue
+        for item in comment.get("subcellularLocations", []):
+            location = item.get("location", {})
+            if _experimental(location.get("evidences", [])):
+                found.add(location.get("value"))
+    return found
+
+
+def freeze(
+    archive: Path,
+    proteins: Path,
+    ensembl: Path | None = None,
+    ph_mapping: Path | None = None,
+    *,
+    release: str = "141",
+) -> dict[str, Any]:
+    """Build the schema 2 catalogue from a Rhea release and UniProt JSON."""
+    entries = json.loads(_payload(proteins))["results"]
+    with tarfile.open(archive) as tar:
+        transports = _transports(tar, release)
+        equations = _equations(tar, release, transports)
+    genes = _ensembl_genes(ensembl)
+    records = []
+    for entry in entries:
+        if entry.get("entryType") != "UniProtKB reviewed (Swiss-Prot)":
+            continue
+        accession = entry["primaryAccession"]
+        grouped: dict[str, dict[str, Any]] = {}
+        for rid, references, directions, molecule in _activities(entry, set(equations)):
+            group = grouped.setdefault(
+                rid, {"references": set(), "directions": set(), "molecules": set()}
+            )
+            group["references"] |= references
+            group["directions"] |= directions
+            group["molecules"].add(molecule)
+        for rid, group in sorted(grouped.items()):
+            equation = equations[rid]
+            if "phospho" in equation["definition"]:
+                continue
+            directions = group["directions"]
+            if directions == {"left-to-right", "right-to-left"}:
+                physiological = "both"
+            elif len(directions) == 1:
+                physiological = next(iter(directions))
+            elif (accession, rid) in EFFLUX:
+                left_cargo = equation["terms"][0][1]
+                physiological = (
+                    "left-to-right" if left_cargo == "out" else "right-to-left"
+                )
+            else:
+                continue
+            terms, direction = _oriented(list(equation["terms"]), physiological)
+            locations = _locations(entry, group["molecules"]) & MEMBRANES.keys()
+            for membrane in sorted(locations):
+                if (accession, rid) in EFFLUX and membrane != "Lysosome membrane":
+                    continue
+                inside, outside = MEMBRANES[membrane]
+                placement = {"in": inside, "out": outside}
+                records.append(
+                    {
+                        "rhea": f"RHEA:{rid}",
+                        "uniprot": accession,
+                        "genes": genes.get(accession, []),
+                        "reference": "PMID:" + min(group["references"], key=int),
+                        "membrane": membrane,
+                        "equation": equation["definition"],
+                        "direction": direction,
+                        "terms": [[c, placement[side], n] for c, side, n in terms],
+                    }
+                )
+    chemicals = {term[0] for record in records for term in record["terms"]}
+    aliases: dict[str, str] = {}
+    if ph_mapping is not None:
+        with open(ph_mapping, encoding="utf-8") as handle:
+            for row in csv.DictReader(handle, delimiter="\t"):
+                source, target = f"CHEBI:{row['CHEBI']}", f"CHEBI:{row['CHEBI_PH7_3']}"
+                if source != target and target in chemicals:
+                    aliases[source] = target
+    return {
+        "schema_version": 2,
+        "taxon": 9606,
+        "rhea_release": int(release),
+        "archive_sha256": hashlib.sha256(Path(archive).read_bytes()).hexdigest(),
+        "uniprot_input_sha256": hashlib.sha256(Path(proteins).read_bytes()).hexdigest(),
+        "ensembl_input_sha256": hashlib.sha256(Path(ensembl).read_bytes()).hexdigest()
+        if ensembl
+        else None,
+        "ph_mapping_sha256": hashlib.sha256(Path(ph_mapping).read_bytes()).hexdigest()
+        if ph_mapping
+        else None,
+        "aliases": dict(sorted(aliases.items())),
+        "records": sorted(
+            {json.dumps(r, sort_keys=True): r for r in records}.values(),
+            key=lambda r: (r["rhea"], r["uniprot"], r["membrane"]),
+        ),
+    }
+
+
+__all__ = ["EFFLUX", "MEMBRANES", "freeze"]
