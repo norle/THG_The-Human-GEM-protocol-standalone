@@ -56,8 +56,11 @@ def test_contractile_config_reproduces_legacy_reaction_set():
         r["id"] for r in model["reactions"]
     }
     assert added == {r["id"] for r in config["reactions"]}
-    assert len(added) == 338
-    assert set(result["model"]["compartments"]) - before == {"ck", "gl"}
+    assert len(added) == 307
+    # v5: the cytoskeleton reactions run in the cytosol (no `ck`), as in the
+    # v4 reference; amino acids and nucleotides come from its cytosolic pools.
+    assert set(result["model"]["compartments"]) - before == {"gl"}
+    assert result["imbalanced"] == {}
 
 
 def test_legacy_contractile_equation_fails_instead_of_dropping_atp():

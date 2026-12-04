@@ -8295,6 +8295,25 @@
    "formula": "C5H11NO2",
    "id": "THG_mam03135l_r_1021a23bbe34",
    "name": "valine"
+  },
+  {
+   "annotation": {
+    "bigg.metabolite": "pail45p_hs",
+    "chebi": "CHEBI:28910",
+    "kegg": [
+     "C04637"
+    ],
+    "kegg.compound": "C04637",
+    "metanetx.chemical": "MNXM2711",
+    "sbo": "SBO:0000247",
+    "seed.compound": "cpd12582",
+    "vmhmetabolite": "pail45p_hs"
+   },
+   "charge": -5,
+   "compartment": "c",
+   "formula": "C11H14O19P3R2",
+   "id": "MAM02736c",
+   "name": "phosphatidylinositol-4,5-bisphosphate"
   }
  ],
  "reactions": []

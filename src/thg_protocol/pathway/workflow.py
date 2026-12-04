@@ -5,6 +5,7 @@ from __future__ import annotations
 import copy
 import hashlib
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -13,6 +14,26 @@ from .core import (
     create_compartment_metabolites,
     create_compartment_reactions,
 )
+
+
+def _residual(
+    reaction: dict[str, Any], metabolites: dict[str, dict[str, Any]]
+) -> dict[str, float] | None:
+    """Element and charge residual (products minus substrates); ``None`` when
+    a participant has no formula or charge. Boundary reactions return ``{}``."""
+    coefficients = reaction.get("metabolites", {})
+    if len({value > 0 for value in coefficients.values()}) < 2:
+        return {}
+    balance: dict[str, float] = {}
+    for identifier, coefficient in coefficients.items():
+        metabolite = metabolites.get(identifier, {})
+        formula, charge = metabolite.get("formula"), metabolite.get("charge")
+        if not formula or charge is None:
+            return None
+        for element, count in re.findall(r"([A-Z][a-z]*)(\d*)", str(formula)):
+            balance[element] = balance.get(element, 0.0) + coefficient * int(count or 1)
+        balance["charge"] = balance.get("charge", 0.0) + coefficient * float(charge)
+    return {key: value for key, value in sorted(balance.items()) if abs(value) > 1e-9}
 
 
 def implement_pathway(
@@ -91,8 +112,38 @@ def implement_pathway(
             abbreviation_map,
         )
 
+    before = {item.get("id") for item in model.get("reactions", [])}
     reactions_added = create_compartment_reactions(
         model, id_database, "", config, abbreviation_map, errors
+    )
+    # A pathway reaction must be mass- and charge-balanced on the model's
+    # metabolites; an imbalance creates or destroys atoms or protons. A
+    # reaction the config marks ``"balance": "lumped"`` (macromolecule
+    # bookkeeping on placeholder formulas) is reported, not refused.
+    by_id = {item.get("id"): item for item in model.get("metabolites", [])}
+    lumped_ids = {
+        str(item.get("id"))
+        for item in config.get("reactions", [])
+        if item.get("balance") == "lumped"
+    }
+    imbalanced: dict[str, dict[str, float]] = {}
+    imbalanced_lumped: dict[str, dict[str, float]] = {}
+    unchecked: list[str] = []
+    for reaction in model.get("reactions", []):
+        if reaction.get("id") in before:
+            continue
+        residual = _residual(reaction, by_id)
+        if residual is None:
+            unchecked.append(str(reaction.get("id")))
+        elif residual:
+            target = (
+                imbalanced_lumped if reaction.get("id") in lumped_ids else imbalanced
+            )
+            target[str(reaction.get("id"))] = residual
+    errors.extend(
+        f"reaction {identifier} is imbalanced: "
+        + ", ".join(f"{key} {value:+g}" for key, value in residual.items())
+        for identifier, residual in imbalanced.items()
     )
 
     metabolite_ids = [item.get("id") for item in model.get("metabolites", [])]
@@ -127,6 +178,9 @@ def implement_pathway(
         "reactions_added": reactions_added,
         "status": status,
         "errors": errors,
+        "imbalanced": imbalanced,
+        "imbalanced_lumped": imbalanced_lumped,
+        "balance_unchecked": unchecked,
         "provenance": {"config_keys": sorted(config), "model_sha256": fingerprint},
     }
 

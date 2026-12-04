@@ -250,3 +250,62 @@ def test_pathway_workflow_copies_input_and_returns_validation_provenance():
     assert result["status"] == "validated"
     assert result["provenance"]["model_sha256"]
     assert result["model"] is not model
+
+
+def _balance_model():
+    return {
+        "compartments": {"c": "cytosol"},
+        "metabolites": [
+            {
+                "id": "MAM00001c",
+                "name": "A",
+                "compartment": "c",
+                "formula": "C2H4O2",
+                "charge": 0,
+            },
+            {
+                "id": "MAM00002c",
+                "name": "B",
+                "compartment": "c",
+                "formula": "C2H3O2",
+                "charge": -1,
+            },
+            {
+                "id": "MAM00003c",
+                "name": "H+",
+                "compartment": "c",
+                "formula": "H",
+                "charge": 1,
+            },
+        ],
+        "reactions": [],
+    }
+
+
+def test_apply_pathway_rejects_imbalanced_reaction():
+    config = {
+        "compartments": [{"abbreviation": "c", "name": "cytosol"}],
+        "reactions": [
+            {"id": "PW_BAD", "equation": "A[c] --> B[c]"},
+            {"id": "PW_GOOD", "equation": "A[c] --> B[c] + H+[c]"},
+            {"id": "DM_A", "equation": "A[c] --> "},
+        ],
+    }
+    result = implement_pathway(_balance_model(), config, {})
+    assert result["status"] == "failed"
+    assert result["imbalanced"] == {"PW_BAD": {"H": -1.0, "charge": -1.0}}
+    assert any("PW_BAD" in error and "H" in error for error in result["errors"])
+    assert not any("PW_GOOD" in error or "DM_A" in error for error in result["errors"])
+
+
+def test_lumped_reaction_imbalance_is_reported_not_refused():
+    config = {
+        "compartments": [{"abbreviation": "c", "name": "cytosol"}],
+        "reactions": [
+            {"id": "PW_LUMP", "equation": "A[c] --> B[c]", "balance": "lumped"},
+        ],
+    }
+    result = implement_pathway(_balance_model(), config, {})
+    assert result["status"] == "validated"
+    assert result["imbalanced"] == {}
+    assert result["imbalanced_lumped"] == {"PW_LUMP": {"H": -1.0, "charge": -1.0}}
