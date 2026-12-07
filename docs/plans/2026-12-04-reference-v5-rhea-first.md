@@ -251,19 +251,19 @@ v4 problem 4. With the contractile config applied, H⁺ is unconserved in all 11
   - PTRs selected;
   - flux-capable copies per compartment;
   - energy assay denominator per compartment.
-- [ ] **Step 6:** Commit `publication: add the draft v5 reference replay`.
+- [x] **Step 6:** Commit `publication: add the draft v5 reference replay`.
 
 ### Task 7: Downstream results on v5
 
 Each item writes to `publication/manuscript/draft-v5-results/<name>/` with a README, as in draft v4.
 
-- [ ] **Step 1: `quality/`.** Rerun `compare_versions.py` with v5 added, the same seven models plus v5.
-- [ ] **Step 2: `tasks/`.** Run VerifyModel with pinned Gurobi, and Essential and Full with GLPK, as in v4. Report numerical flags as unresolved.
-- [ ] **Step 3: `transport-arms/`.** Compare PTR-only (the v4 run) with Rhea-first (v5) on the same β2 export: transports added, of which Rhea, flux-capable copies, native reactions unblocked, and energy gate rejections. This replaces the three-arm Rhea table.
-- [ ] **Step 4: `lung-preserved/`.** Run lung GIMME on 604 samples with the config re-pinned to the v5 checksum. Trace the bile-acid tasks 241–244 (v4 problem 5): list the reactions each task needs that GIMME removed.
-- [ ] **Step 5: `endothelial/`.** Rerun the endothelial model with the Task 5 config. Expected: stoichiometric consistency passes.
-- [ ] **Step 6: `memote/`.** Run MEMOTE on v5 on rigs-server, paired with `ws4/matched-refresh/memote-patched-server/`.
-- [ ] **Step 7: `protons/`.** Check v4 problem 3: are the unusual-proton and fractional-coefficient reactions copies that inherit their parent's stoichiometry? List those that aren't.
+- [x] **Step 1: `quality/`.** Rerun `compare_versions.py` with v5 added, the same seven models plus v5.
+- [x] **Step 2: `tasks/`.** Run VerifyModel with pinned Gurobi, and Essential and Full with GLPK, as in v4. Report numerical flags as unresolved.
+- [x] **Step 3: `transport-arms/`.** Compare PTR-only (the v4 run) with Rhea-first (v5) on the same β2 export: transports added, of which Rhea, flux-capable copies, native reactions unblocked, and energy gate rejections. This replaces the three-arm Rhea table.
+- [x] **Step 4: `lung-preserved/`.** Run lung GIMME on 604 samples with the config re-pinned to the v5 checksum. Trace the bile-acid tasks 241–244 (v4 problem 5): list the reactions each task needs that GIMME removed.
+- [x] **Step 5: `endothelial/`.** Rerun the endothelial model with the Task 5 config. Expected: stoichiometric consistency passes.
+- [ ] **Step 6: `memote/`.** (Held back on 2026-12-07 at the user's request. The pipeline already ran it; results unread on rigs-server.) Run MEMOTE on v5 on rigs-server, paired with `ws4/matched-refresh/memote-patched-server/`.
+- [x] **Step 7: `protons/`.** Check v4 problem 3: are the unusual-proton and fractional-coefficient reactions copies that inherit their parent's stoichiometry? List those that aren't.
 - [ ] **Step 8:** Commit each result separately: `publication: <result> on the v5 reference`.
 
 ### Task 8: Figures, Table 1 and draft v3 text

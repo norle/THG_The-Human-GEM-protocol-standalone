@@ -1,0 +1,73 @@
+{
+  "removed": 242,
+  "tasks": {
+    "241": {
+      "description": "Glycocholate de novo synthesis and excretion (minimal substrates, physiological excretion)",
+      "passes_on_reference": true,
+      "passes_with_removed_closed": false,
+      "needs_removed": {
+        "MAR01768": {
+          "equation": "4-cholesten-7alpha,12alpha,27-triol-3-one + H+ + NADPH --> 5beta-cholestan-7alpha,12alpha,27-triol-3-one + NADP+",
+          "gene_rule": "ENSG00000122787",
+          "subsystem": "Bile acid biosynthesis"
+        },
+        "MAR01770": {
+          "equation": "5beta-cholestan-7alpha,12alpha,27-triol-3-one + H+ + NADPH --> 5beta-cholestane-3alpha,7alpha,12alpha,26-tetrol + NADP+",
+          "gene_rule": "ENSG00000198610",
+          "subsystem": "Bile acid biosynthesis"
+        }
+      }
+    },
+    "242": {
+      "description": "Glycochenodeoxycholate de novo synthesis and excretion",
+      "passes_on_reference": true,
+      "passes_with_removed_closed": false,
+      "needs_removed": {
+        "MAR01769": {
+          "equation": "4-cholesten-7alpha,27-diol-3-one + H+ + NADPH --> 5beta-cholestan-7alpha,27-diol-3-one + NADP+",
+          "gene_rule": "ENSG00000122787",
+          "subsystem": "Bile acid biosynthesis"
+        },
+        "MAR01771": {
+          "equation": "5beta-cholestan-7alpha,27-diol-3-one + H+ + NADPH --> 5beta-cholestane-3alpha,7alpha,26-triol + NADP+",
+          "gene_rule": "ENSG00000198610",
+          "subsystem": "Bile acid biosynthesis"
+        }
+      }
+    },
+    "243": {
+      "description": "Taurocholate de novo synthesis and excretion (minimal substrates, physiological excretion)",
+      "passes_on_reference": true,
+      "passes_with_removed_closed": false,
+      "needs_removed": {
+        "MAR01768": {
+          "equation": "4-cholesten-7alpha,12alpha,27-triol-3-one + H+ + NADPH --> 5beta-cholestan-7alpha,12alpha,27-triol-3-one + NADP+",
+          "gene_rule": "ENSG00000122787",
+          "subsystem": "Bile acid biosynthesis"
+        },
+        "MAR01770": {
+          "equation": "5beta-cholestan-7alpha,12alpha,27-triol-3-one + H+ + NADPH --> 5beta-cholestane-3alpha,7alpha,12alpha,26-tetrol + NADP+",
+          "gene_rule": "ENSG00000198610",
+          "subsystem": "Bile acid biosynthesis"
+        }
+      }
+    },
+    "244": {
+      "description": "Taurochenodeoxycholate de novo synthesis and excretion (minimal substrates, physiological excretion)",
+      "passes_on_reference": true,
+      "passes_with_removed_closed": false,
+      "needs_removed": {
+        "MAR01769": {
+          "equation": "4-cholesten-7alpha,27-diol-3-one + H+ + NADPH --> 5beta-cholestan-7alpha,27-diol-3-one + NADP+",
+          "gene_rule": "ENSG00000122787",
+          "subsystem": "Bile acid biosynthesis"
+        },
+        "MAR01771": {
+          "equation": "5beta-cholestan-7alpha,27-diol-3-one + H+ + NADPH --> 5beta-cholestane-3alpha,7alpha,26-triol + NADP+",
+          "gene_rule": "ENSG00000198610",
+          "subsystem": "Bile acid biosynthesis"
+        }
+      }
+    }
+  }
+}

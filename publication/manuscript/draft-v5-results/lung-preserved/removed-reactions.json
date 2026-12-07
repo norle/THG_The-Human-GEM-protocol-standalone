@@ -1,0 +1,1214 @@
+{
+  "reference": "thg-reference.json",
+  "reference_sha256": "ed14dbba57b575f7050ad989be306c1293ea27ce299a728746d74fa38b1d0819",
+  "subsystem_of_copies": "parent Human-GEM reaction",
+  "origin_counts": {
+    "inherited": 204,
+    "copy": 30
+  },
+  "subsystem_counts": {
+    "Transport reactions": 140,
+    "Bile acid biosynthesis": 15,
+    "Inositol phosphate metabolism": 10,
+    "Phenylalanine, tyrosine and tryptophan biosynthesis": 8,
+    "Drug metabolism": 7,
+    "Fatty acid oxidation": 5,
+    "Sphingolipid metabolism": 4,
+    "Galactose metabolism": 4,
+    "Phosphatidylinositol phosphate metabolism": 3,
+    "Retinol metabolism": 3,
+    "Tyrosine metabolism": 3,
+    "Isolated": 3,
+    "Arachidonic acid metabolism": 3,
+    "Glycerophospholipid metabolism": 2,
+    "Glycosphingolipid biosynthesis-ganglio series": 2,
+    "Glycosphingolipid metabolism": 2,
+    "Androgen metabolism": 2,
+    "Pyruvate metabolism": 2,
+    "Glycine, serine and threonine metabolism": 2,
+    "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism": 2,
+    "Purine metabolism": 2,
+    "Cholesterol metabolism": 1,
+    "Steroid metabolism": 1,
+    "Pyrimidine metabolism": 1,
+    "Heme degradation": 1,
+    "Eicosanoid metabolism": 1,
+    "Oxidative phosphorylation": 1,
+    "Acyl-CoA hydrolysis": 1,
+    "Arginine and proline metabolism": 1,
+    "Linoleate metabolism": 1,
+    "Protein modification": 1
+  },
+  "reactions": [
+    {
+      "id": "MAR00640",
+      "origin": "inherited",
+      "subsystem": "Glycerophospholipid metabolism"
+    },
+    {
+      "id": "MAR00786",
+      "origin": "inherited",
+      "subsystem": "Sphingolipid metabolism"
+    },
+    {
+      "id": "MAR00819",
+      "origin": "inherited",
+      "subsystem": "Glycosphingolipid biosynthesis-ganglio series"
+    },
+    {
+      "id": "MAR00830",
+      "origin": "inherited",
+      "subsystem": "Glycosphingolipid biosynthesis-ganglio series"
+    },
+    {
+      "id": "MAR00832",
+      "origin": "inherited",
+      "subsystem": "Glycosphingolipid metabolism"
+    },
+    {
+      "id": "MAR01497",
+      "origin": "inherited",
+      "subsystem": "Cholesterol metabolism"
+    },
+    {
+      "id": "MAR01581",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01595",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01598",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01673",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01678",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01740",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01741",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01742",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01743",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01768",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01769",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01770",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01771",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01830",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01831",
+      "origin": "inherited",
+      "subsystem": "Bile acid biosynthesis"
+    },
+    {
+      "id": "MAR01978",
+      "origin": "inherited",
+      "subsystem": "Androgen metabolism"
+    },
+    {
+      "id": "MAR02004",
+      "origin": "inherited",
+      "subsystem": "Steroid metabolism"
+    },
+    {
+      "id": "MAR02014",
+      "origin": "inherited",
+      "subsystem": "Androgen metabolism"
+    },
+    {
+      "id": "MAR02221",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR02396",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR02398",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR02400",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR03776",
+      "origin": "inherited",
+      "subsystem": "Phosphatidylinositol phosphate metabolism"
+    },
+    {
+      "id": "MAR03793",
+      "origin": "inherited",
+      "subsystem": "Pyrimidine metabolism"
+    },
+    {
+      "id": "MAR04093",
+      "origin": "inherited",
+      "subsystem": "Pyruvate metabolism"
+    },
+    {
+      "id": "MAR04095",
+      "origin": "inherited",
+      "subsystem": "Pyruvate metabolism"
+    },
+    {
+      "id": "MAR04415",
+      "origin": "inherited",
+      "subsystem": "Galactose metabolism"
+    },
+    {
+      "id": "MAR04832",
+      "origin": "inherited",
+      "subsystem": "Galactose metabolism"
+    },
+    {
+      "id": "MAR04983",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR05038",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR05039",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR05040",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR05341",
+      "origin": "inherited",
+      "subsystem": "Fatty acid oxidation"
+    },
+    {
+      "id": "MAR05425",
+      "origin": "inherited",
+      "subsystem": "Fatty acid oxidation"
+    },
+    {
+      "id": "MAR05427",
+      "origin": "inherited",
+      "subsystem": "Fatty acid oxidation"
+    },
+    {
+      "id": "MAR06057",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06103",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06104",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06105",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06106",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06107",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06123",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06124",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06125",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06126",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06127",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06128",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06130",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06131",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06132",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06133",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06134",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06135",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06136",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06137",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06138",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06139",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06140",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06141",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06145",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06146",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06147",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06148",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06149",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06150",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06151",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06152",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06153",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06154",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06155",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06156",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06157",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06158",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06159",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06160",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06161",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06162",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06163",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06164",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06165",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06166",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06167",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06168",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06169",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06170",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06171",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06172",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06173",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06174",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06175",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06176",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06177",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06178",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06179",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06180",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06181",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06182",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06183",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06184",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06185",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06186",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06187",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06188",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06189",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06190",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06191",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06192",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06193",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06194",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06195",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06196",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06197",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06198",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06199",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06200",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06201",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06202",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06203",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06204",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06205",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06206",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06207",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06208",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06209",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06210",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06211",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06212",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06213",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR06348",
+      "origin": "inherited",
+      "subsystem": "Fatty acid oxidation"
+    },
+    {
+      "id": "MAR06637",
+      "origin": "inherited",
+      "subsystem": "Retinol metabolism"
+    },
+    {
+      "id": "MAR06722",
+      "origin": "inherited",
+      "subsystem": "Phenylalanine, tyrosine and tryptophan biosynthesis"
+    },
+    {
+      "id": "MAR06727",
+      "origin": "inherited",
+      "subsystem": "Phenylalanine, tyrosine and tryptophan biosynthesis"
+    },
+    {
+      "id": "MAR06728",
+      "origin": "inherited",
+      "subsystem": "Phenylalanine, tyrosine and tryptophan biosynthesis"
+    },
+    {
+      "id": "MAR06771",
+      "origin": "inherited",
+      "subsystem": "Phenylalanine, tyrosine and tryptophan biosynthesis"
+    },
+    {
+      "id": "MAR07154",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR07681",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR07700",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR07703",
+      "origin": "inherited",
+      "subsystem": "Glycine, serine and threonine metabolism"
+    },
+    {
+      "id": "MAR07704",
+      "origin": "inherited",
+      "subsystem": "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism"
+    },
+    {
+      "id": "MAR07706",
+      "origin": "inherited",
+      "subsystem": "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism"
+    },
+    {
+      "id": "MAR07736",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR07737",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR07738",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR07813",
+      "origin": "inherited",
+      "subsystem": "Heme degradation"
+    },
+    {
+      "id": "MAR07904",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR08362",
+      "origin": "inherited",
+      "subsystem": "Glycerophospholipid metabolism"
+    },
+    {
+      "id": "MAR08537",
+      "origin": "inherited",
+      "subsystem": "Tyrosine metabolism"
+    },
+    {
+      "id": "MAR08555",
+      "origin": "inherited",
+      "subsystem": "Eicosanoid metabolism"
+    },
+    {
+      "id": "MAR08631",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR08635",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR08697",
+      "origin": "inherited",
+      "subsystem": "Retinol metabolism"
+    },
+    {
+      "id": "MAR08732",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR08764",
+      "origin": "inherited",
+      "subsystem": "Galactose metabolism"
+    },
+    {
+      "id": "MAR08853",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR08969",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09556",
+      "origin": "inherited",
+      "subsystem": "Isolated"
+    },
+    {
+      "id": "MAR09576",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09622",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09819",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09869",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09871",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09872",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09876",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09883",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09888",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09891",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09892",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09895",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09898",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09904",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09907",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09908",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR09909",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR10116",
+      "origin": "inherited",
+      "subsystem": "Purine metabolism"
+    },
+    {
+      "id": "MAR10464",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR11223",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR11518",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR11544",
+      "origin": "inherited",
+      "subsystem": "Fatty acid oxidation"
+    },
+    {
+      "id": "MAR11731",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR11734",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR11811",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR11812",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR11813",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR11814",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "MAR12066",
+      "origin": "inherited",
+      "subsystem": "Sphingolipid metabolism"
+    },
+    {
+      "id": "MAR12067",
+      "origin": "inherited",
+      "subsystem": "Sphingolipid metabolism"
+    },
+    {
+      "id": "MAR12068",
+      "origin": "inherited",
+      "subsystem": "Sphingolipid metabolism"
+    },
+    {
+      "id": "MAR12340",
+      "origin": "inherited",
+      "subsystem": "Drug metabolism"
+    },
+    {
+      "id": "MAR12347",
+      "origin": "inherited",
+      "subsystem": "Drug metabolism"
+    },
+    {
+      "id": "MAR12516",
+      "origin": "inherited",
+      "subsystem": "Drug metabolism"
+    },
+    {
+      "id": "MAR12551",
+      "origin": "inherited",
+      "subsystem": "Drug metabolism"
+    },
+    {
+      "id": "MAR12758",
+      "origin": "inherited",
+      "subsystem": "Drug metabolism"
+    },
+    {
+      "id": "MAR12847",
+      "origin": "inherited",
+      "subsystem": "Drug metabolism"
+    },
+    {
+      "id": "MAR12867",
+      "origin": "inherited",
+      "subsystem": "Drug metabolism"
+    },
+    {
+      "id": "MAR13081",
+      "origin": "inherited",
+      "subsystem": "Oxidative phosphorylation"
+    },
+    {
+      "id": "MAR20169",
+      "origin": "inherited",
+      "subsystem": "Acyl-CoA hydrolysis"
+    },
+    {
+      "id": "MAR20192",
+      "origin": "inherited",
+      "subsystem": "Arginine and proline metabolism"
+    },
+    {
+      "id": "MAR20208",
+      "origin": "inherited",
+      "subsystem": "Transport reactions"
+    },
+    {
+      "id": "THG_mar00663_v_625aa490d5dc",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar00834_c_67aa76876ffc",
+      "origin": "copy",
+      "subsystem": "Glycosphingolipid metabolism"
+    },
+    {
+      "id": "THG_mar00960_v_36ccb6541544",
+      "origin": "copy",
+      "subsystem": "Arachidonic acid metabolism"
+    },
+    {
+      "id": "THG_mar00988_v_83594a20ec51",
+      "origin": "copy",
+      "subsystem": "Arachidonic acid metabolism"
+    },
+    {
+      "id": "THG_mar01043_v_67d8186f0653",
+      "origin": "copy",
+      "subsystem": "Arachidonic acid metabolism"
+    },
+    {
+      "id": "THG_mar02441_v_d12c3a110058",
+      "origin": "copy",
+      "subsystem": "Linoleate metabolism"
+    },
+    {
+      "id": "THG_mar03776_a_e7298706a60c",
+      "origin": "copy",
+      "subsystem": "Phosphatidylinositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar03776_g_aa20cdd2af94",
+      "origin": "copy",
+      "subsystem": "Phosphatidylinositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06550_a_934734282fab",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06550_g_59b43a998e6f",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06550_r_07c5771e0d9d",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06556_a_7f5035432570",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06556_g_042916f15b7e",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06556_r_614039c4d42c",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06559_v_e731e98bf0f8",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06583_a_9784475131f7",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar06637_a_1534882ba193",
+      "origin": "copy",
+      "subsystem": "Retinol metabolism"
+    },
+    {
+      "id": "THG_mar06727_e_8cc24ccd1724",
+      "origin": "copy",
+      "subsystem": "Phenylalanine, tyrosine and tryptophan biosynthesis"
+    },
+    {
+      "id": "THG_mar06728_n_76b16d21a42d",
+      "origin": "copy",
+      "subsystem": "Phenylalanine, tyrosine and tryptophan biosynthesis"
+    },
+    {
+      "id": "THG_mar06728_v_62b0c9dc9da3",
+      "origin": "copy",
+      "subsystem": "Phenylalanine, tyrosine and tryptophan biosynthesis"
+    },
+    {
+      "id": "THG_mar06771_e_b603484307d8",
+      "origin": "copy",
+      "subsystem": "Phenylalanine, tyrosine and tryptophan biosynthesis"
+    },
+    {
+      "id": "THG_mar07622_v_b42d5ad28bcd",
+      "origin": "copy",
+      "subsystem": "Protein modification"
+    },
+    {
+      "id": "THG_mar07703_x_38b6597cfe76",
+      "origin": "copy",
+      "subsystem": "Glycine, serine and threonine metabolism"
+    },
+    {
+      "id": "THG_mar08537_n_a70b6f37971b",
+      "origin": "copy",
+      "subsystem": "Tyrosine metabolism"
+    },
+    {
+      "id": "THG_mar08537_v_69c4c4390ad2",
+      "origin": "copy",
+      "subsystem": "Tyrosine metabolism"
+    },
+    {
+      "id": "THG_mar08643_e_d6fe62823a37",
+      "origin": "copy",
+      "subsystem": "Isolated"
+    },
+    {
+      "id": "THG_mar08764_a_d45a23497ed5",
+      "origin": "copy",
+      "subsystem": "Galactose metabolism"
+    },
+    {
+      "id": "THG_mar08822_v_fad4ca064b25",
+      "origin": "copy",
+      "subsystem": "Inositol phosphate metabolism"
+    },
+    {
+      "id": "THG_mar09536_a_ab627de514d0",
+      "origin": "copy",
+      "subsystem": "Isolated"
+    },
+    {
+      "id": "THG_mar10116_x_d07c1406801c",
+      "origin": "copy",
+      "subsystem": "Purine metabolism"
+    }
+  ]
+}
