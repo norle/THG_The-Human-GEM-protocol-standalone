@@ -11,11 +11,11 @@ VerifyModel and Essential tasks, and 254 of 257 Full tasks.
 - [ ] **Read draft v3 once end to end.** Check the new sections (direction
   curation, Rhea first, endothelial module) against the rest. Check the
   figures at print size. [Draft v3](manuscript/draft-v3.md) · [Figures](figures/README.md)
-- [ ] **MEMOTE on v5.** The overnight pipeline ran it on rigs-server
-  (`memote-draft-v5`, 91 failed, 46 passed, 10 skipped). It was held back on
-  2026-12-07 and is not read or written up. The draft v2 tie (0.6490 against
-  0.6488) was on Build B and does not carry over.
-  [Plan Task 7 Step 6](../docs/plans/2026-12-04-reference-v5-rhea-first.md)
+- [ ] **Rhea annotations.** `add-rhea-transports` writes `RHEA:<n>`
+  instead of the bare number used by Human-GEM and MEMOTE. The 4 new genes get
+  no name, UniProt accession or other annotation. These cause v5's 3 extra
+  MEMOTE failures. Fix the stage and apply it in the next rebuild; the fix
+  changes the reference checksum. [MEMOTE](manuscript/draft-v5-results/memote/README.md)
 - [ ] **Compartment names.** `a` and `v` have empty names in the v5 export.
   Fill them in (cell membrane, vesicle) before release.
 - [ ] **Unexplained details to state or trace.** Why ATP synthase (MAR06916) is
@@ -42,6 +42,9 @@ VerifyModel and Essential tasks, and 254 of 257 Full tasks.
 - **Downstream results.** Tasks, quality, transport arms, Rhea first, lung with
   the bile acid trace, endothelial and proton origins.
   [v5 results](manuscript/draft-v5-results/README.md)
+- **MEMOTE on v5.** 0.6478 against 0.6490 for the input, with 91 tests
+  failed, 46 passed and 10 skipped. It is in draft v3 and Table 1.
+  [MEMOTE](manuscript/draft-v5-results/memote/README.md)
 - **Figures and Table 1.** `python publication/scripts/plot_draft_v3.py`.
   [Figure index](figures/README.md) · [Table 1](manuscript/table1-v3.csv)
 

@@ -1,0 +1,186 @@
+{
+ "patched-server": {
+  "result_sha256": "886f0c4ea2cc418a9f746fb462697c3e0a55363eddf117584343decbbf286f80",
+  "tests": 77,
+  "outcomes_per_parameter": {
+   "passed": 49,
+   "failed": 88,
+   "skipped": 9
+  },
+  "energy_cycle_checks": {
+   "passed": 4,
+   "failed": 7,
+   "skipped": 5
+  },
+  "total_score": 0.6490067739550075,
+  "sections": {
+   "consistency": 0.45229541782284455,
+   "annotation_met": 0.7766486537592712,
+   "annotation_rxn": 0.7638191611756093,
+   "annotation_gene": 0.46664343786295004,
+   "annotation_sbo": 0.8175618384528316
+  },
+  "metrics": {
+   "blocked_reactions": 0.09860370254157515,
+   "dead_end_metabolites": 0.044423214712204444,
+   "orphan_metabolites": 0.029615476474802963,
+   "not_consumed_open_bounds": 0.12276092667781227,
+   "not_produced_open_bounds": 0.09207069500835921,
+   "duplicate_metabolites": 0.0021495103893002148,
+   "duplicate_reactions": 0.0014119861939127707,
+   "unconserved_metabolites": 6487,
+   "inconsistent_min_stoichiometry": 10,
+   "conservation_relations": 0.028182469548602818
+  }
+ },
+ "build-b": {
+  "result_sha256": "7a988f9db402e6e51fa1f07d9d5b9b75d67b28293313a2d39bb1051115086206",
+  "tests": 77,
+  "outcomes_per_parameter": {
+   "passed": 45,
+   "failed": 85,
+   "skipped": 16
+  },
+  "energy_cycle_checks": {
+   "skipped": 12,
+   "failed": 4
+  },
+  "total_score": 0.6487606144114212,
+  "sections": {
+   "consistency": 0.45246628608529404,
+   "annotation_met": 0.788705441402427,
+   "annotation_rxn": 0.7715662197442364,
+   "annotation_gene": 0.46664343786295004,
+   "annotation_sbo": 0.8131938278295485
+  },
+  "metrics": {
+   "blocked_reactions": 0.2303863002787734,
+   "dead_end_metabolites": 0.15177535391042005,
+   "orphan_metabolites": 0.13042469250406127,
+   "not_consumed_open_bounds": 0.4238415719037673,
+   "not_produced_open_bounds": 0.4047342770944535,
+   "duplicate_metabolites": 0.23129883190222017,
+   "duplicate_reactions": 0.04148413646621532,
+   "unconserved_metabolites": 6661,
+   "inconsistent_min_stoichiometry": 10,
+   "conservation_relations": 0.03241277945385627
+  },
+  "differs_from_patched-server": {
+   "test_detect_energy_generating_cycles[MNXM10]": [
+    "passed",
+    "skipped"
+   ],
+   "test_detect_energy_generating_cycles[MNXM208]": [
+    "passed",
+    "failed"
+   ],
+   "test_detect_energy_generating_cycles[MNXM21]": [
+    "failed",
+    "skipped"
+   ],
+   "test_detect_energy_generating_cycles[MNXM38]": [
+    "passed",
+    "skipped"
+   ],
+   "test_detect_energy_generating_cycles[MNXM3]": [
+    "failed",
+    "skipped"
+   ],
+   "test_detect_energy_generating_cycles[MNXM51]": [
+    "failed",
+    "skipped"
+   ],
+   "test_detect_energy_generating_cycles[MNXM6]": [
+    "passed",
+    "skipped"
+   ],
+   "test_detect_energy_generating_cycles[MNXM89557]": [
+    "failed",
+    "skipped"
+   ]
+  }
+ },
+ "v4": {
+  "result_sha256": "dc5a6ecf3d1e0c809565a473f34a0eeebec16c6224c5b32347cfcc5bd7d4c386",
+  "tests": 77,
+  "outcomes_per_parameter": {
+   "passed": 49,
+   "failed": 88,
+   "skipped": 9
+  },
+  "energy_cycle_checks": {
+   "passed": 4,
+   "failed": 7,
+   "skipped": 5
+  },
+  "total_score": 0.6478770840007008,
+  "sections": {
+   "consistency": 0.4497385251983391,
+   "annotation_met": 0.7765924135771105,
+   "annotation_rxn": 0.770156023691289,
+   "annotation_gene": 0.46664343786295004,
+   "annotation_sbo": 0.8160877020095576
+  },
+  "metrics": {
+   "blocked_reactions": 0.25483007448789574,
+   "dead_end_metabolites": 0.15261103336525006,
+   "orphan_metabolites": 0.12889445385578552,
+   "not_consumed_open_bounds": 0.4166605288355307,
+   "not_produced_open_bounds": 0.3997201149001989,
+   "duplicate_metabolites": 0.0017676953671650585,
+   "duplicate_reactions": 0.0011638733705772813,
+   "unconserved_metabolites": 7457,
+   "inconsistent_min_stoichiometry": 10,
+   "conservation_relations": 0.030640053030861016
+  },
+  "differs_from_patched-server": {}
+ },
+ "v5": {
+  "result_sha256": "3880578afdc513d12695fcc2a4fc4251a870d0026b5e927d94a506465922b35f",
+  "tests": 77,
+  "outcomes_per_parameter": {
+   "passed": 46,
+   "failed": 91,
+   "skipped": 9
+  },
+  "energy_cycle_checks": {
+   "passed": 4,
+   "failed": 7,
+   "skipped": 5
+  },
+  "total_score": 0.647797899475889,
+  "sections": {
+   "consistency": 0.4498555682428974,
+   "annotation_met": 0.7765851416054527,
+   "annotation_rxn": 0.7701290351761392,
+   "annotation_gene": 0.46608675481326833,
+   "annotation_sbo": 0.8158637575923172
+  },
+  "metrics": {
+   "blocked_reactions": 0.2586648057687834,
+   "dead_end_metabolites": 0.15509242212239488,
+   "orphan_metabolites": 0.13115840636276604,
+   "not_consumed_open_bounds": 0.41777745047499815,
+   "not_produced_open_bounds": 0.4003240297518227,
+   "duplicate_metabolites": 0.001767435009941822,
+   "duplicate_reactions": 0.0011630611770179111,
+   "unconserved_metabolites": 7457,
+   "inconsistent_min_stoichiometry": 10,
+   "conservation_relations": 0.02511230576625672
+  },
+  "differs_from_patched-server": {
+   "test_gene_product_annotation_overview[uniprot]": [
+    "passed",
+    "failed"
+   ],
+   "test_gene_product_annotation_presence": [
+    "passed",
+    "failed"
+   ],
+   "test_reaction_annotation_wrong_ids[rhea]": [
+    "passed",
+    "failed"
+   ]
+  }
+ }
+}

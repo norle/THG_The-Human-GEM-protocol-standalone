@@ -18,7 +18,7 @@ manuscript text built on these results is [`../draft-v3.md`](../draft-v3.md).
 | [`transport-arms/`](transport-arms/README.md) | PTR-only (v4) against Rhea-first (v5) | Task 7 Step 3 |
 | [`lung-preserved/`](lung-preserved/README.md) | Lung GIMME, 604 samples; bile acid task trace | Task 7 Step 4 |
 | [`endothelial/`](endothelial/README.md) | Endothelial model with the glycocalyx module | Task 7 Step 5 |
-| `memote/` | Not yet written up (held back) | Task 7 Step 6 |
+| [`memote/`](memote/README.md) | MEMOTE paired with patched Human-GEM, v4 and Build B | Task 7 Step 6 |
 | [`protons/`](protons/README.md) | Origins of unusual-proton and fractional reactions | Task 7 Step 7 |
 
 ## v5 at a glance
@@ -33,6 +33,7 @@ manuscript text built on these results is [`../draft-v3.md`](../draft-v3.md).
 | Blocked reactions | 1,257 | 4,379 | 4,448 |
 | Energy assay | cytosol | cytosol | 90 pools in 11 compartments, no cycles |
 | Full tasks passed | 255 / 257 | 254 / 257 (GLPK) | 254 / 257 (GLPK) |
+| MEMOTE total (failed tests) | 0.6490 (88) | 0.6479 (88) | 0.6478 (91) |
 
 - **Directions.** 60 reactions were made one-way before β2. This removes the
   reversible phosphatase routes behind v4's cell-membrane flux and behind the
@@ -44,6 +45,9 @@ manuscript text built on these results is [`../draft-v3.md`](../draft-v3.md).
   failures need the liver enzymes AKR1D1 and AKR1C4.
 - **Endothelial.** The glycocalyx module adds 307 reactions, all carrying flux.
   Stoichiometric consistency now passes.
+- **MEMOTE.** The score ties the input. The 3 extra failed tests are missing
+  or malformed annotations on the 14 Rhea transports and their 4 new genes.
+  Fixing them waits for the next rebuild.
 
 ## Where the full outputs are
 
@@ -53,5 +57,5 @@ manuscript text built on these results is [`../draft-v3.md`](../draft-v3.md).
 - Lung and endothelial run directories (8–9 GB each):
   `~/thg-standalone/runs/draft-v5-lung-preserved` and `draft-v5-endothelial`
   on rigs-server.
-- MEMOTE output: `/data/rmui0001/thg-memote-20261125.lAPK5D/memote-draft-v5` on
-  rigs-server.
+- MEMOTE snapshot HTML and logs: `/data/rmui0001/thg-memote-20261125.lAPK5D/`
+  on rigs-server. The raw results are in `memote/`.

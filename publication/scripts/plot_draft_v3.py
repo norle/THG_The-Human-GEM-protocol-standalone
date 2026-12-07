@@ -1192,11 +1192,17 @@ def table1(path):
             f"{name}_error": counts["error"],
         }
 
+    scores = load(RESULTS / "memote/comparison.json")
+
+    def memote(label):
+        return f"{scores[label]['total_score']:.4f}"
+
     rows = [
         {"model": "THG-2023 (historical)", **size("thg-2023")},
         {
             "model": "Patched Human-GEM 2.1.1",
             **size("human211-patched"),
+            "memote_total_score": memote("patched-server"),
             **{
                 f"{name}_{k}": patched_tasks[f"{name}_{k}"]
                 for name in ("VerifyModel", "Essential", "Full")
@@ -1207,6 +1213,7 @@ def table1(path):
         {
             "model": "THG v5 reference",
             **size("v5"),
+            "memote_total_score": memote("v5"),
             **suite("VerifyModel", reports["VerifyModel"]),
             **suite("Essential", reports["Essential"]),
             **suite("Full", reports["Full"]),

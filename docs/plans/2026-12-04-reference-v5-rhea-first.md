@@ -262,9 +262,9 @@ Each item writes to `publication/manuscript/draft-v5-results/<name>/` with a REA
 - [x] **Step 3: `transport-arms/`.** Compare PTR-only (the v4 run) with Rhea-first (v5) on the same β2 export: transports added, of which Rhea, flux-capable copies, native reactions unblocked, and energy gate rejections. This replaces the three-arm Rhea table.
 - [x] **Step 4: `lung-preserved/`.** Run lung GIMME on 604 samples with the config re-pinned to the v5 checksum. Trace the bile-acid tasks 241–244 (v4 problem 5): list the reactions each task needs that GIMME removed.
 - [x] **Step 5: `endothelial/`.** Rerun the endothelial model with the Task 5 config. Expected: stoichiometric consistency passes.
-- [ ] **Step 6: `memote/`.** (Held back on 2026-12-07 at the user's request. The pipeline already ran it; results unread on rigs-server.) Run MEMOTE on v5 on rigs-server, paired with `ws4/matched-refresh/memote-patched-server/`.
+- [x] **Step 6: `memote/`.** (Written up on 2026-12-07 from the pipeline's run. 0.6478 against 0.6490; three Rhea annotation defects.) Run MEMOTE on v5 on rigs-server, paired with `ws4/matched-refresh/memote-patched-server/`.
 - [x] **Step 7: `protons/`.** Check v4 problem 3: are the unusual-proton and fractional-coefficient reactions copies that inherit their parent's stoichiometry? List those that aren't.
-- [ ] **Step 8:** Commit each result separately: `publication: <result> on the v5 reference`.
+- [x] **Step 8:** Commit each result separately: `publication: <result> on the v5 reference`.
 
 ### Task 8: Figures, Table 1 and draft v3 text
 

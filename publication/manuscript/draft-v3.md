@@ -2,8 +2,7 @@
 
 Draft v3, 7 December 2026. Every number is from the v5 reference
 (`thg-reference.json`, SHA-256 `ed14dbba…`) and its downstream runs unless a
-sentence says otherwise. Sources are linked after each paragraph. MEMOTE
-scores for v5 are not yet included.
+sentence says otherwise. Sources are linked after each paragraph.
 
 ## Abstract
 
@@ -21,7 +20,8 @@ reference keeps the input's chemistry and passes conservation and leak
 checks. It has no energy-generating cycle in any of 90 assayed carrier pools
 across all 11 compartments. It passes all 21 VerifyModel and 57 Essential
 tasks and 254 of 257 Full tasks. One task carries a numerical flag and two
-name a metabolite the model lacks. Placement is not flux capability: 1,073 of
+name a metabolite the model lacks. Its MEMOTE score, 0.648, matches the
+input's 0.649. Placement is not flux capability: 1,073 of
 the 4,380 copies can carry flux. Placing the Rhea transports first connects
 none of the blocked copies. Applied to 604 GTEx lung samples, expression-guided
 reduction keeps 16,962 reactions and passes 251 of 255 mapped tasks. The four
@@ -240,6 +240,22 @@ unusual-proton and 22 fractional-coefficient reactions. All are inherited:
 stoichiometry. [Tasks](draft-v5-results/tasks/README.md) ·
 [Proton and coefficient origins](draft-v5-results/protons/README.md)
 
+MEMOTE 0.17.0 was run with the same settings on the reference and the input.
+It scores the reference 0.6478 and the input 0.6490. The total combines one
+consistency section with four annotation sections, and it does not separate
+the two models. The test outcomes are more informative. The v4 reference
+matched the input on every test. v5 fails three more, and all three come from
+the new Rhea stage's annotations. The 14 transports store their Rhea
+identifiers with a `RHEA:` prefix that MEMOTE's pattern rejects. The 4 genes
+the stage adds carry no annotation, not even the UniProt accession they were
+selected by. The fix is small and waits for the next rebuild. MEMOTE's blocked
+fraction, 0.259, equals the validation's 4,448 of 17,196 reactions. Its
+duplicate-metabolite and duplicate-reaction fractions stay at the input's
+level, 0.002 and 0.001. MEMOTE fails stoichiometric consistency for both
+models (6,487 unconserved metabolites in the input and 7,457 in v5). Unlike
+the curated check, it keeps Human-GEM's pseudo-reactions other than biomass.
+[MEMOTE comparison](draft-v5-results/memote/README.md)
+
 ### Bulk lung transcriptomics guides tissue-level reaction selection
 
 ![A histogram of reactions retained in each of 604 lung sample solutions against the consensus and reference counts; bars of the 234 removed reactions by subsystem, led by transport and bile acid biosynthesis; and a grid of 255 mapped tasks with 251 passing and 4 bile acid tasks failing.](../figures/draft-v3-lung.svg)
@@ -403,7 +419,8 @@ such pairs belongs before any expression-based reduction.
 The energy assay tests the carriers that have pools in each compartment, 90
 of 176 possible carrier-compartment pairs. Copies remain blocked in large
 numbers, so the reference is not a fully connected network outside the
-native compartments. MEMOTE scores for v5 have not been reported yet. Bulk
+native compartments. The new Rhea transports and genes lack the annotations
+MEMOTE expects, so v5 fails three annotation tests that the input passes. Bulk
 lung mixes cell types, so no retained reaction can be attributed to a single
 cell type. The endothelial module's 102 lumped reactions are bookkeeping on
 placeholder formulas, not balanced chemistry. The reasons ATP synthase is
@@ -414,7 +431,7 @@ removed without preservation, and task 179's numerical flag, are unresolved.
 - **S1. Reference replay.** Gates, stage counts, copies per compartment,
   energy assay per compartment and checksums.
   [draft-v5-reference.md](../ws1/draft-v5-reference.md)
-- **S2. Downstream results.** Quality, tasks, transport arms, Rhea-first,
+- **S2. Downstream results.** Quality, MEMOTE, tasks, transport arms, Rhea-first,
   lung, endothelial and proton origins.
   [draft-v5-results](draft-v5-results/README.md)
 - **S3. Earlier versions.** [Draft v4 results](draft-v4-results/README.md) ·
