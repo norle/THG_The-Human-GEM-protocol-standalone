@@ -1,0 +1,744 @@
+{
+  "model": "runs/draft-v4-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "model_sha256": "3e4596b7c1fa43230786c56a59720ef9d5efc616f6d0303f825522168adeca36",
+  "unusual_protons": {
+    "flagged": 158,
+    "by_category": {
+      "native-inherited": 61,
+      "copy-inherits-parent": 97
+    },
+    "not_inherited": {},
+    "reactions": {
+      "MAR01471": {
+        "category": "native-inherited",
+        "parent": "MAR01471"
+      },
+      "MAR03053": {
+        "category": "native-inherited",
+        "parent": "MAR03053"
+      },
+      "MAR03054": {
+        "category": "native-inherited",
+        "parent": "MAR03054"
+      },
+      "MAR05151": {
+        "category": "native-inherited",
+        "parent": "MAR05151"
+      },
+      "MAR05152": {
+        "category": "native-inherited",
+        "parent": "MAR05152"
+      },
+      "MAR05153": {
+        "category": "native-inherited",
+        "parent": "MAR05153"
+      },
+      "MAR05154": {
+        "category": "native-inherited",
+        "parent": "MAR05154"
+      },
+      "MAR05155": {
+        "category": "native-inherited",
+        "parent": "MAR05155"
+      },
+      "MAR05156": {
+        "category": "native-inherited",
+        "parent": "MAR05156"
+      },
+      "MAR05157": {
+        "category": "native-inherited",
+        "parent": "MAR05157"
+      },
+      "MAR05158": {
+        "category": "native-inherited",
+        "parent": "MAR05158"
+      },
+      "MAR05159": {
+        "category": "native-inherited",
+        "parent": "MAR05159"
+      },
+      "MAR05160": {
+        "category": "native-inherited",
+        "parent": "MAR05160"
+      },
+      "MAR05161": {
+        "category": "native-inherited",
+        "parent": "MAR05161"
+      },
+      "MAR05162": {
+        "category": "native-inherited",
+        "parent": "MAR05162"
+      },
+      "MAR05163": {
+        "category": "native-inherited",
+        "parent": "MAR05163"
+      },
+      "MAR05164": {
+        "category": "native-inherited",
+        "parent": "MAR05164"
+      },
+      "MAR05165": {
+        "category": "native-inherited",
+        "parent": "MAR05165"
+      },
+      "MAR05166": {
+        "category": "native-inherited",
+        "parent": "MAR05166"
+      },
+      "MAR05167": {
+        "category": "native-inherited",
+        "parent": "MAR05167"
+      },
+      "MAR05168": {
+        "category": "native-inherited",
+        "parent": "MAR05168"
+      },
+      "MAR05169": {
+        "category": "native-inherited",
+        "parent": "MAR05169"
+      },
+      "MAR05170": {
+        "category": "native-inherited",
+        "parent": "MAR05170"
+      },
+      "MAR05171": {
+        "category": "native-inherited",
+        "parent": "MAR05171"
+      },
+      "MAR05172": {
+        "category": "native-inherited",
+        "parent": "MAR05172"
+      },
+      "MAR05174": {
+        "category": "native-inherited",
+        "parent": "MAR05174"
+      },
+      "MAR05258": {
+        "category": "native-inherited",
+        "parent": "MAR05258"
+      },
+      "MAR05259": {
+        "category": "native-inherited",
+        "parent": "MAR05259"
+      },
+      "MAR05260": {
+        "category": "native-inherited",
+        "parent": "MAR05260"
+      },
+      "MAR05261": {
+        "category": "native-inherited",
+        "parent": "MAR05261"
+      },
+      "MAR05262": {
+        "category": "native-inherited",
+        "parent": "MAR05262"
+      },
+      "MAR05263": {
+        "category": "native-inherited",
+        "parent": "MAR05263"
+      },
+      "MAR05264": {
+        "category": "native-inherited",
+        "parent": "MAR05264"
+      },
+      "MAR05265": {
+        "category": "native-inherited",
+        "parent": "MAR05265"
+      },
+      "MAR05266": {
+        "category": "native-inherited",
+        "parent": "MAR05266"
+      },
+      "MAR05267": {
+        "category": "native-inherited",
+        "parent": "MAR05267"
+      },
+      "MAR05268": {
+        "category": "native-inherited",
+        "parent": "MAR05268"
+      },
+      "MAR05269": {
+        "category": "native-inherited",
+        "parent": "MAR05269"
+      },
+      "MAR05270": {
+        "category": "native-inherited",
+        "parent": "MAR05270"
+      },
+      "MAR05271": {
+        "category": "native-inherited",
+        "parent": "MAR05271"
+      },
+      "MAR05272": {
+        "category": "native-inherited",
+        "parent": "MAR05272"
+      },
+      "MAR05273": {
+        "category": "native-inherited",
+        "parent": "MAR05273"
+      },
+      "MAR05274": {
+        "category": "native-inherited",
+        "parent": "MAR05274"
+      },
+      "MAR05275": {
+        "category": "native-inherited",
+        "parent": "MAR05275"
+      },
+      "MAR05276": {
+        "category": "native-inherited",
+        "parent": "MAR05276"
+      },
+      "MAR05277": {
+        "category": "native-inherited",
+        "parent": "MAR05277"
+      },
+      "MAR05278": {
+        "category": "native-inherited",
+        "parent": "MAR05278"
+      },
+      "MAR05279": {
+        "category": "native-inherited",
+        "parent": "MAR05279"
+      },
+      "MAR05280": {
+        "category": "native-inherited",
+        "parent": "MAR05280"
+      },
+      "MAR05281": {
+        "category": "native-inherited",
+        "parent": "MAR05281"
+      },
+      "MAR05282": {
+        "category": "native-inherited",
+        "parent": "MAR05282"
+      },
+      "MAR05283": {
+        "category": "native-inherited",
+        "parent": "MAR05283"
+      },
+      "MAR05284": {
+        "category": "native-inherited",
+        "parent": "MAR05284"
+      },
+      "MAR05285": {
+        "category": "native-inherited",
+        "parent": "MAR05285"
+      },
+      "MAR05286": {
+        "category": "native-inherited",
+        "parent": "MAR05286"
+      },
+      "MAR05287": {
+        "category": "native-inherited",
+        "parent": "MAR05287"
+      },
+      "MAR05288": {
+        "category": "native-inherited",
+        "parent": "MAR05288"
+      },
+      "MAR05290": {
+        "category": "native-inherited",
+        "parent": "MAR05290"
+      },
+      "MAR05291": {
+        "category": "native-inherited",
+        "parent": "MAR05291"
+      },
+      "MAR09817": {
+        "category": "native-inherited",
+        "parent": "MAR09817"
+      },
+      "MAR09818": {
+        "category": "native-inherited",
+        "parent": "MAR09818"
+      },
+      "THG_mar05151_e_a0cf35231f3c": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05151"
+      },
+      "THG_mar05152_e_3b1ebd6489e6": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05152"
+      },
+      "THG_mar05153_e_cc89e096d19f": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05153"
+      },
+      "THG_mar05153_r_768181ff261e": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05153"
+      },
+      "THG_mar05154_e_81143b956370": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05154"
+      },
+      "THG_mar05157_e_6fe7dd79ad15": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05157"
+      },
+      "THG_mar05158_e_5acceb0ae98e": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05158"
+      },
+      "THG_mar05159_e_71dff1797ef7": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05159"
+      },
+      "THG_mar05160_e_7f1d838a4ba6": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05160"
+      },
+      "THG_mar05162_e_c76103fa5d99": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05162"
+      },
+      "THG_mar05163_e_f620fa7c426c": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05163"
+      },
+      "THG_mar05164_a_f8da913fe90f": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05164"
+      },
+      "THG_mar05164_e_f1619f7ea5fa": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05164"
+      },
+      "THG_mar05164_v_96dc1a1d5e00": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05164"
+      },
+      "THG_mar05165_e_78d9f0140091": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05165"
+      },
+      "THG_mar05165_v_390709beae1b": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05165"
+      },
+      "THG_mar05166_e_2304aad88889": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05166"
+      },
+      "THG_mar05166_g_cff907cd3714": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05166"
+      },
+      "THG_mar05258_e_20f42b89ec23": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05258"
+      },
+      "THG_mar05259_a_1aa8c557ce62": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05259"
+      },
+      "THG_mar05259_n_74bd9d69b454": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05259"
+      },
+      "THG_mar05259_r_3f33fc143721": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05259"
+      },
+      "THG_mar05259_v_ca82df3314f7": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05259"
+      },
+      "THG_mar05261_a_a31e618f7eb3": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05261"
+      },
+      "THG_mar05261_e_c73f7d12cc64": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05261"
+      },
+      "THG_mar05261_n_bc1b6a8ce36e": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05261"
+      },
+      "THG_mar05261_r_adce20894567": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05261"
+      },
+      "THG_mar05261_v_1e4c7d920773": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05261"
+      },
+      "THG_mar05263_a_bb83ffa2f123": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05263"
+      },
+      "THG_mar05263_e_ec3dc18f440a": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05263"
+      },
+      "THG_mar05263_n_2250482d774f": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05263"
+      },
+      "THG_mar05263_r_2364d08a4f45": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05263"
+      },
+      "THG_mar05263_v_65c3ee973d1a": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05263"
+      },
+      "THG_mar05265_a_d4adaacf564e": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05265"
+      },
+      "THG_mar05265_e_8dc6f5dfbb59": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05265"
+      },
+      "THG_mar05265_n_c46c4f2557c0": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05265"
+      },
+      "THG_mar05265_r_13063511ae3c": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05265"
+      },
+      "THG_mar05265_v_8d8942b74dae": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05265"
+      },
+      "THG_mar05272_a_5794cade9623": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05272"
+      },
+      "THG_mar05272_e_7ac86bdb79a6": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05272"
+      },
+      "THG_mar05272_n_bae629474e13": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05272"
+      },
+      "THG_mar05272_r_0da80e9f5da9": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05272"
+      },
+      "THG_mar05272_v_ce5b9003b376": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05272"
+      },
+      "THG_mar05274_a_d34e061eb813": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05274"
+      },
+      "THG_mar05274_e_3a70674cc114": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05274"
+      },
+      "THG_mar05274_n_1701a0ec8c2e": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05274"
+      },
+      "THG_mar05274_r_64aefacbb7ce": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05274"
+      },
+      "THG_mar05274_v_a3a27208a9eb": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05274"
+      },
+      "THG_mar05276_a_0d666a98b859": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05276"
+      },
+      "THG_mar05276_e_ca2309e23642": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05276"
+      },
+      "THG_mar05276_n_c396fd0b23d7": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05276"
+      },
+      "THG_mar05276_r_c6ea987d8331": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05276"
+      },
+      "THG_mar05276_v_66cf1f70dd4c": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05276"
+      },
+      "THG_mar05278_a_f6f227701218": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05278"
+      },
+      "THG_mar05278_e_3bcc2b0cfe1a": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05278"
+      },
+      "THG_mar05278_n_762bd4f7eed5": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05278"
+      },
+      "THG_mar05278_r_b5a0234a6079": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05278"
+      },
+      "THG_mar05278_v_25067f957255": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05278"
+      },
+      "THG_mar05280_a_e4e27eb3c680": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05280"
+      },
+      "THG_mar05280_e_16c887ff2a28": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05280"
+      },
+      "THG_mar05280_n_269651fe455e": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05280"
+      },
+      "THG_mar05280_r_fff0f3b73eca": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05280"
+      },
+      "THG_mar05280_v_830d244263a4": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05280"
+      },
+      "THG_mar05282_a_2f16d915f35f": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05282"
+      },
+      "THG_mar05282_e_8b179ee42b07": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05282"
+      },
+      "THG_mar05282_n_a3e7728d8c6b": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05282"
+      },
+      "THG_mar05282_r_ab101f69e70b": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05282"
+      },
+      "THG_mar05282_v_d50b9939e40d": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05282"
+      },
+      "THG_mar05284_a_334a695129f5": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05284"
+      },
+      "THG_mar05284_e_4fb74c177a04": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05284"
+      },
+      "THG_mar05284_n_9d1614c21150": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05284"
+      },
+      "THG_mar05284_r_5bbf03b72412": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05284"
+      },
+      "THG_mar05284_v_0a1f3ba12fc2": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05284"
+      },
+      "THG_mar05285_a_81834acba6a2": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05285"
+      },
+      "THG_mar05285_c_d27c3d7e693e": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05285"
+      },
+      "THG_mar05285_e_204e0cb59cfd": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05285"
+      },
+      "THG_mar05285_n_befca95d786e": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05285"
+      },
+      "THG_mar05285_r_d4e78cbbec3c": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05285"
+      },
+      "THG_mar05285_v_675652b4f70b": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05285"
+      },
+      "THG_mar05286_a_ab0a4ece8f45": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05286"
+      },
+      "THG_mar05286_c_76f5e63bc757": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05286"
+      },
+      "THG_mar05286_e_d7a2615e4bb1": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05286"
+      },
+      "THG_mar05286_n_3704a3832f2a": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05286"
+      },
+      "THG_mar05286_r_7c6dca212b49": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05286"
+      },
+      "THG_mar05286_v_4a0930315c28": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05286"
+      },
+      "THG_mar05287_a_e976fde22282": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05287"
+      },
+      "THG_mar05287_c_acd5a9f20576": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05287"
+      },
+      "THG_mar05287_e_19e6f58f89f0": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05287"
+      },
+      "THG_mar05287_n_5ece82d74c4b": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05287"
+      },
+      "THG_mar05287_r_e8eaf1fb9508": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05287"
+      },
+      "THG_mar05287_v_1a100e6cd245": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05287"
+      },
+      "THG_mar05290_a_5a6547ca9e93": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05290"
+      },
+      "THG_mar05290_c_8d8d70be2e01": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05290"
+      },
+      "THG_mar05290_e_b228f1904d94": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05290"
+      },
+      "THG_mar05290_n_c477bdcbce9b": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05290"
+      },
+      "THG_mar05290_r_a402b2e97cd1": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05290"
+      },
+      "THG_mar05290_v_30d1508596b4": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR05290"
+      }
+    }
+  },
+  "fractional_coefficients": {
+    "flagged": 22,
+    "by_category": {
+      "native-inherited": 20,
+      "copy-inherits-parent": 2
+    },
+    "not_inherited": {},
+    "reactions": {
+      "MAR00015": {
+        "category": "native-inherited",
+        "parent": "MAR00015"
+      },
+      "MAR00016": {
+        "category": "native-inherited",
+        "parent": "MAR00016"
+      },
+      "MAR00017": {
+        "category": "native-inherited",
+        "parent": "MAR00017"
+      },
+      "MAR00069": {
+        "category": "native-inherited",
+        "parent": "MAR00069"
+      },
+      "MAR00070": {
+        "category": "native-inherited",
+        "parent": "MAR00070"
+      },
+      "MAR01575": {
+        "category": "native-inherited",
+        "parent": "MAR01575"
+      },
+      "MAR03537": {
+        "category": "native-inherited",
+        "parent": "MAR03537"
+      },
+      "MAR03622": {
+        "category": "native-inherited",
+        "parent": "MAR03622"
+      },
+      "MAR07160": {
+        "category": "native-inherited",
+        "parent": "MAR07160"
+      },
+      "MAR07161": {
+        "category": "native-inherited",
+        "parent": "MAR07161"
+      },
+      "MAR07162": {
+        "category": "native-inherited",
+        "parent": "MAR07162"
+      },
+      "MAR07163": {
+        "category": "native-inherited",
+        "parent": "MAR07163"
+      },
+      "MAR07164": {
+        "category": "native-inherited",
+        "parent": "MAR07164"
+      },
+      "MAR07936": {
+        "category": "native-inherited",
+        "parent": "MAR07936"
+      },
+      "MAR07938": {
+        "category": "native-inherited",
+        "parent": "MAR07938"
+      },
+      "MAR07970": {
+        "category": "native-inherited",
+        "parent": "MAR07970"
+      },
+      "MAR08043": {
+        "category": "native-inherited",
+        "parent": "MAR08043"
+      },
+      "MAR11316": {
+        "category": "native-inherited",
+        "parent": "MAR11316"
+      },
+      "MAR13078": {
+        "category": "native-inherited",
+        "parent": "MAR13078"
+      },
+      "MAR13081": {
+        "category": "native-inherited",
+        "parent": "MAR13081"
+      },
+      "THG_mar00069_m_3e9490d6aede": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR00069"
+      },
+      "THG_mar08043_r_ef3715083faf": {
+        "category": "copy-inherits-parent",
+        "parent": "MAR08043"
+      }
+    }
+  }
+}
