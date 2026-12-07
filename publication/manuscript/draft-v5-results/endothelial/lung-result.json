@@ -1,0 +1,120 @@
+{
+  "source_reaction_count": 17503,
+  "retained_reaction_count": 17269,
+  "removed_reaction_count": 234,
+  "successful_samples": 604,
+  "input_samples": 604,
+  "source_model_checksum": "ed14dbba57b575f7050ad989be306c1293ea27ce299a728746d74fa38b1d0819",
+  "validation_status": "failed",
+  "run": "/home/rmui0001/thg-standalone/runs/draft-v5-endothelial",
+  "artifacts": {
+    "model": {
+      "path": "artifacts/export-cell-specific/attempt-0001/cell-specific-model.json",
+      "role": "model",
+      "sha256": "77a85414f2a0ea3b18240af96e7af0f6e51358a20abfe1a4670f4c1e8f22e686",
+      "size": 19818520
+    },
+    "sbml": {
+      "path": "artifacts/export-cell-specific/attempt-0001/cell-specific-model.xml",
+      "role": "sbml",
+      "sha256": "d3c14d9a25748dace88d1f5278fc5717dd8a1c5f9186c622c055bd79103748fa",
+      "size": 71628252
+    },
+    "expression-evidence": {
+      "path": "artifacts/export-cell-specific/attempt-0001/expression-evidence.jsonl",
+      "role": "expression-evidence",
+      "sha256": "34e0e447440f548d3a83e8f4afcf9cbf413b2133f86eb95dcb055608905fa8a9",
+      "size": 573022560
+    },
+    "gene-mapping": {
+      "path": "artifacts/export-cell-specific/attempt-0001/gene-mapping.jsonl",
+      "role": "gene-mapping",
+      "sha256": "a650e8a0049fb790d8f6d1ea15a27907447f4870c6d40286bd7427f24e2c3c06",
+      "size": 177988532
+    },
+    "reaction-expression": {
+      "path": "artifacts/export-cell-specific/attempt-0001/reaction-expression.jsonl",
+      "role": "reaction-expression",
+      "sha256": "6c2f6fe1b0995366425d527b3199c3bbbd84d1fd24d560ceab0bf901f3ee7b29",
+      "size": 2189175783
+    },
+    "gimme-results": {
+      "path": "artifacts/export-cell-specific/attempt-0001/gimme-results.jsonl",
+      "role": "gimme-results",
+      "sha256": "46997a9d6dead037cd7c38a49f68964bbf46b590e1045a5652a36cd8b36902dd",
+      "size": 1233716478
+    },
+    "gimme-sample-status": {
+      "path": "artifacts/export-cell-specific/attempt-0001/gimme-sample-status.jsonl",
+      "role": "gimme-sample-status",
+      "sha256": "981643e46b2a4d51b2dcf4d2a75bc9ce4ea2879626de59da236ef452d08af87d",
+      "size": 46927
+    },
+    "gimme-activity-matrix": {
+      "path": "artifacts/export-cell-specific/attempt-0001/gimme-activity-matrix.csv",
+      "role": "gimme-activity-matrix",
+      "sha256": "b80b9f457dbc377f661dca6cc1f3c86326522833c4764a60121dae15d5bed3e3",
+      "size": 21423294
+    },
+    "consensus-reaction-activity": {
+      "path": "artifacts/export-cell-specific/attempt-0001/consensus-reaction-activity.jsonl",
+      "role": "consensus-reaction-activity",
+      "sha256": "420f0e12df20f657ea7aafdb970eb42bb6efc184cd7a3d55fee8fd3d4de04239",
+      "size": 2127664
+    },
+    "reaction-activity": {
+      "path": "artifacts/export-cell-specific/attempt-0001/reaction-activity.jsonl",
+      "role": "reaction-activity",
+      "sha256": "420f0e12df20f657ea7aafdb970eb42bb6efc184cd7a3d55fee8fd3d4de04239",
+      "size": 2127664
+    },
+    "reduction-plan": {
+      "path": "artifacts/export-cell-specific/attempt-0001/reduction-plan.jsonl",
+      "role": "reduction-plan",
+      "sha256": "420f0e12df20f657ea7aafdb970eb42bb6efc184cd7a3d55fee8fd3d4de04239",
+      "size": 2127664
+    },
+    "reduction-decisions": {
+      "path": "artifacts/export-cell-specific/attempt-0001/reduction-decisions.jsonl",
+      "role": "reduction-decisions",
+      "sha256": "420f0e12df20f657ea7aafdb970eb42bb6efc184cd7a3d55fee8fd3d4de04239",
+      "size": 2127664
+    },
+    "reduction-ledger": {
+      "path": "artifacts/export-cell-specific/attempt-0001/reduction-ledger.jsonl",
+      "role": "reduction-ledger",
+      "sha256": "bfda0b4593eec94cbea7252d2ca61dfdb02012de95c55bdc425e1cb977800b77",
+      "size": 1474178
+    },
+    "validation": {
+      "path": "artifacts/export-cell-specific/attempt-0001/validation-report.json",
+      "role": "validation",
+      "sha256": "ba89c85bd44b59a1830d3da5d8d7fca6ae3519c772694079af1a2ac58ae3ad93",
+      "size": 11335114
+    },
+    "model-diff": {
+      "path": "artifacts/export-cell-specific/attempt-0001/model-diff.json",
+      "role": "model-diff",
+      "sha256": "9ba88a2dcd52db1a1b47d7b77cca69eb54e543498bbf33769976596f17b4941d",
+      "size": 43360
+    },
+    "validation-html": {
+      "path": "artifacts/export-cell-specific/attempt-0001/validation-report.html",
+      "role": "validation-html",
+      "sha256": "2fd414367f38f4f538c7fef424ed845bf0a73014cf6636aa2c73eb520ea9c11b",
+      "size": 1085410
+    },
+    "uncertainty": {
+      "path": "artifacts/export-cell-specific/attempt-0001/uncertainty.tsv",
+      "role": "uncertainty",
+      "sha256": "61a7323cc924e1a21549c2c89acd71fdbc53199fa643f798ed06f7b638d02474",
+      "size": 24
+    },
+    "provenance": {
+      "path": "artifacts/export-cell-specific/attempt-0001/provenance.json",
+      "role": "provenance",
+      "sha256": "262282f6794ec7f25aa5e327db1622658af22a3d92f558d9f2af2c40b8f9cc44",
+      "size": 36721
+    }
+  }
+}
