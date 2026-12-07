@@ -1,0 +1,187 @@
+{
+  "ptr_only_v4": {
+    "model_sha256": "3e4596b7c1fa43230786c56a59720ef9d5efc616f6d0303f825522168adeca36",
+    "reactions": 17184,
+    "blocked": 4379,
+    "by_kind": {
+      "copy:a": {
+        "total": 549,
+        "flux_capable": 85
+      },
+      "copy:c": {
+        "total": 191,
+        "flux_capable": 84
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 132
+      },
+      "copy:g": {
+        "total": 183,
+        "flux_capable": 48
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 49
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 12
+      },
+      "copy:m": {
+        "total": 588,
+        "flux_capable": 180
+      },
+      "copy:n": {
+        "total": 469,
+        "flux_capable": 66
+      },
+      "copy:r": {
+        "total": 749,
+        "flux_capable": 294
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 12
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 167
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11621
+      },
+      "ptr": {
+        "total": 55,
+        "flux_capable": 55
+      }
+    },
+    "copies_flux_capable": 1129,
+    "ptrs_selected": 55,
+    "gapfill_energy_rejected": [
+      {
+        "energy_metabolite": "MAM01261c",
+        "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+      }
+    ],
+    "rhea": null,
+    "seconds": 1141.3
+  },
+  "rhea_first_v5": {
+    "model_sha256": "ed14dbba57b575f7050ad989be306c1293ea27ce299a728746d74fa38b1d0819",
+    "reactions": 17196,
+    "blocked": 4448,
+    "by_kind": {
+      "copy:a": {
+        "total": 546,
+        "flux_capable": 39
+      },
+      "copy:c": {
+        "total": 189,
+        "flux_capable": 81
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 132
+      },
+      "copy:g": {
+        "total": 182,
+        "flux_capable": 47
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 49
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 12
+      },
+      "copy:m": {
+        "total": 591,
+        "flux_capable": 181
+      },
+      "copy:n": {
+        "total": 468,
+        "flux_capable": 64
+      },
+      "copy:r": {
+        "total": 752,
+        "flux_capable": 289
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 12
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 167
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11608
+      },
+      "ptr": {
+        "total": 54,
+        "flux_capable": 54
+      },
+      "rhea": {
+        "total": 14,
+        "flux_capable": 13
+      }
+    },
+    "copies_flux_capable": 1073,
+    "ptrs_selected": 54,
+    "gapfill_energy_rejected": [
+      {
+        "energy_metabolite": "MAM01261c",
+        "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+      },
+      {
+        "energy_metabolite": "MAM01261g",
+        "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+      },
+      {
+        "energy_metabolite": "MAM01261m",
+        "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+      },
+      {
+        "energy_metabolite": "MAM01261x",
+        "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+      }
+    ],
+    "rhea": {
+      "counts": {
+        "added": 14,
+        "ambiguous": 1,
+        "missing_pool": 36,
+        "new_genes": 4,
+        "present": 49,
+        "records": 127,
+        "rejected_energy": 0,
+        "unbalanced": 0
+      },
+      "rejected_energy": {}
+    },
+    "seconds": 1135.3
+  },
+  "native_unblocked_in_v5": [
+    "MAR09586"
+  ],
+  "native_blocked_only_in_v5": [
+    "MAR01960",
+    "MAR01987",
+    "MAR02001",
+    "MAR02950",
+    "MAR03105",
+    "MAR03847",
+    "MAR03860",
+    "MAR03954",
+    "MAR04241",
+    "MAR04604",
+    "MAR07185",
+    "MAR07186",
+    "MAR07187",
+    "MAR09495"
+  ]
+}
