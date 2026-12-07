@@ -16,7 +16,7 @@ python publication/manuscript/draft-v5-results/rhea-first/measure.py \
   runs/draft-v4-reference configs/rhea-transports-v2.json OUT_JSON
 ```
 
-## Placement (per Rhea reaction and membrane)
+## Placement (per Rhea reaction and compartment pair; 100 groups from 127 records)
 
 | Outcome | Count |
 |---|---:|

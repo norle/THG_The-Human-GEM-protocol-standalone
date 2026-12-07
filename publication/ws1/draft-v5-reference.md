@@ -104,8 +104,10 @@ native reaction, MAR09586, is unblocked in v5.
 
 ## Rhea transports (new stage `add-rhea-transports`)
 
-127 catalogue records: 14 placed, 49 already present, 36 with a missing pool,
-1 ambiguous (RHEA:28747), 0 unbalanced, 0 rejected by the energy gate. Four
+The 127 catalogue records group into 100 Rhea reactions per compartment pair
+(proteins merged). Of these, 14 were placed, 49 were already present, 36 had a
+missing pool, 1 was ambiguous (RHEA:28747), 0 were unbalanced and 0 were
+rejected by the energy gate. Four
 new genes were created (ENSG00000151475, ENSG00000152128, ENSG00000161091,
 ENSG00000164073). 13 of the 14 placed reactions carry flux. The blocked one is
 the lysosomal chloride import `THG_RHEA_29823_lc`.
