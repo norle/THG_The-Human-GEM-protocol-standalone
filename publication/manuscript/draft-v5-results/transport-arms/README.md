@@ -66,4 +66,5 @@ Flux-capable / total β2 copies per compartment:
 
 Rhea-first replaces the three-arm Rhea table of draft v4. Placing human Rhea
 transports first gives 14 transports with experimental evidence and four new
-genes. It saves one PTR and connects nothing that was blocked.
+genes, and connects nothing that was blocked. Whether Rhea or direction
+curation explains the one PTR fewer was not measured separately.
