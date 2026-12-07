@@ -60,3 +60,6 @@ the 60 reactions that direction curation restricted, one at a time
 
 The higher optimum in Human-GEM and v4 depends on reversible phosphatases
 running backwards. v5's 107.09 is the optimum without that route.
+
+Decision (user, 2026-12-07): keep the phosphate-hydrolysis rule as it is and
+report the v5 optimum, 107.09, with this explanation.
