@@ -1,0 +1,336 @@
+model,table,task_id,description,expected,actual,status,solver_status,solver_interface,solver_threads,cause,max_bound_violation,max_constraint_violation,numerical_reliability
+draft-v5-glpk,VerifyModel,1,Oxygen from water,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,2,Rephosphorylation of ATP in cytoplasm,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,3,Rephosphorylation of ATP in mitochondria,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,4,Rephosphorylation of ATP in peroxisome,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,5,Rephosphorylation of ATP in Golgi,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,6,Rephosphorylation of ATP in endoplasmatic reticulum,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,7,Rephosphorylation of ATP in nucleus,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,8,Rephosphorylation of ATP in lysosome,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,9,Rephosphorylation of ATP from protons,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,10,Generation of reduction potential in cytoplasm,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,11,Generation of reduction potential in mitochondria,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,12,Generation of reduction potential in peroxisome,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,13,Generation of reduction potential in cytoplasm (FADH2),failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,14,Generation of reduction potential in mitochondria (FADH2),failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,15,Generation of reduction potential in peroxisome (FADH2),failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,16,Generation of CO2 from nothing,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,17,mol ATP phosphorylated per mol glucose consumed exceeds 40,failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,18,Free transport of phosphate from cytoplasm to mitochondria [#99],failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,19,Anaerobic production of propanoate from glucose [#100],failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,20,Anaerobic ATP phosphorylation per glucose consumed exceeds 2 [#101],failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,VerifyModel,21,ATP production from Pi and O2 [#102],failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Essential,ER-row4,Aerobic rephosphorylation of ATP from glucose,success,success,passed,optimal,optlang.glpk_interface,,,2.3146015333754485e-15,4.624652326503845e-15,reliable
+draft-v5-glpk,Essential,ER-row5,Aerobic rephosphorylation of GTP,success,success,passed,optimal,optlang.glpk_interface,,,2.9450924014222345e-16,3.961854868364599e-16,reliable
+draft-v5-glpk,Essential,ER-row6,Aerobic rephosphorylation of CTP,success,success,passed,optimal,optlang.glpk_interface,,,3.5738873279876535e-16,3.5738873279876535e-16,reliable
+draft-v5-glpk,Essential,ER-row7,Aerobic rephosphorylation of UTP,success,success,passed,optimal,optlang.glpk_interface,,,5.851468015721921e-16,5.851468015721921e-16,reliable
+draft-v5-glpk,Essential,BS-row10,ATP de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,3.011040098329966e-15,1.5377758860120066e-15,reliable
+draft-v5-glpk,Essential,BS-row12,CTP de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,1.1311047953792928e-16,8.544422295416051e-16,reliable
+draft-v5-glpk,Essential,BS-row14,GTP de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,3.803674089235023e-15,9.17576281405867e-16,reliable
+draft-v5-glpk,Essential,BS-row16,UTP de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,1.482845154623115e-14,1.0073128300895314e-14,reliable
+draft-v5-glpk,Essential,BS-row18,dATP de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.5932977362572752e-15,9.459934917571228e-16,reliable
+draft-v5-glpk,Essential,BS-row20,dCTP de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.074261128686316e-16,1.8232331414168254e-15,reliable
+draft-v5-glpk,Essential,BS-row22,dGTP de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.4502094315444184e-14,4.083682385907364e-15,reliable
+draft-v5-glpk,Essential,BS-row24,dTTP de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.765722196237601e-16,5.761338276046984e-15,reliable
+draft-v5-glpk,Essential,SU-row27,Histidine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,SU-row28,Isoleucine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,SU-row29,Leucine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,SU-row30,Lysine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,SU-row31,Methionine uptake,success,success,passed,optimal,optlang.glpk_interface,,,2.220446049250313e-16,0.0,reliable
+draft-v5-glpk,Essential,SU-row32,Phenylalanine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,SU-row33,Threonine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,SU-row34,Tryptophan uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,SU-row35,Valine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,IC-row38,Glycerate 3-phosphate  de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,0.0,2.1437537771337614e-16,reliable
+draft-v5-glpk,Essential,IC-row40,Mitochondrial acetyl-CoA de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,3.925491162574145e-15,8.863913908799583e-16,reliable
+draft-v5-glpk,Essential,IC-row41,Mitochondrial AKG de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,8.817252769981923e-16,5.388671487484387e-15,reliable
+draft-v5-glpk,Essential,IC-row43,Erythrose 4-phosphate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,1.325270431181772e-16,1.3252704311817719e-16,reliable
+draft-v5-glpk,Essential,IC-row45,Fructose 6-phosphate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.344925636459291e-16,5.977261872909664e-16,reliable
+draft-v5-glpk,Essential,IC-row47,Glyceraldehyde 3-phosphate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.2390387908621295e-16,2.23903879086213e-16,reliable
+draft-v5-glpk,Essential,IC-row49,Glucose 6-phosphate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,4.752360099058124e-15,3.090666524747838e-16,reliable
+draft-v5-glpk,Essential,IC-row51,Mitochondrial oxaloacetate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.2732574057457866e-15,3.514175297416907e-16,reliable
+draft-v5-glpk,Essential,IC-row53,Phosphoenolpyruvate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,1.9377058922057178e-16,3.122878510053923e-16,reliable
+draft-v5-glpk,Essential,IC-row55,Pyruvate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,1.5882452035246227e-16,1.9497053273391182e-16,reliable
+draft-v5-glpk,Essential,IC-row57,Ribose 5-phosphate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,1.7816938931520275e-15,1.7816938931520275e-15,reliable
+draft-v5-glpk,Essential,IC-row59,Mitochondrial succinyl-CoA de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,9.880479862305815e-16,5.512909775180587e-16,reliable
+draft-v5-glpk,Essential,BS-row62,Cholesterol de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,8.254514380650569e-14,1.182863038782538e-13,reliable
+draft-v5-glpk,Essential,BS-row66,Protein synthesis from AAs,success,success,passed,optimal,optlang.glpk_interface,,,2.6678453103026302e-17,2.765600617529757e-16,reliable
+draft-v5-glpk,Essential,ER-row70,Oxidative phosphorylation,success,success,passed,optimal,optlang.glpk_interface,,,9.84594172545595e-16,1.7224759613067863e-16,reliable
+draft-v5-glpk,Essential,ER-row72,Oxidative decarboxylation,success,success,passed,optimal,optlang.glpk_interface,,,1.2109340095907356e-16,7.408503035497437e-17,reliable
+draft-v5-glpk,Essential,ER-row74,Krebs cycle NADH,success,success,passed,optimal,optlang.glpk_interface,,,2.7603508338005194e-16,2.3390255078390513e-16,reliable
+draft-v5-glpk,Essential,ER-row77,Ubiquinol-to-proton,success,success,passed,optimal,optlang.glpk_interface,,,4.137183151811798e-16,4.137183151811798e-16,reliable
+draft-v5-glpk,Essential,ER-row80,Ubiquinol-to-ATP,success,success,passed,optimal,optlang.glpk_interface,,,3.247201876852247e-16,3.247201876852247e-16,reliable
+draft-v5-glpk,Essential,SU-row84,Beta oxidation of saturated FA,success,success,passed,optimal,optlang.glpk_interface,,,2.4838023282642098e-14,9.455107338156808e-15,reliable
+draft-v5-glpk,Essential,SU-row86,Beta oxidation of long-chain FA,success,success,passed,optimal,optlang.glpk_interface,,,1.1680660622449738e-14,2.8226314378557837e-14,reliable
+draft-v5-glpk,Essential,SU-row88,Beta oxidation of odd-chain FA,success,success,passed,optimal,optlang.glpk_interface,,,1.0446594564228859e-13,2.6116486410572126e-14,reliable
+draft-v5-glpk,Essential,SU-row90,Beta oxidation of unsaturated fatty acid (n-9),success,success,passed,optimal,optlang.glpk_interface,,,6.708295857447922e-15,1.568824382084829e-14,reliable
+draft-v5-glpk,Essential,SU-row92,Beta oxidation of unsaturated fatty acid (n-6),success,success,passed,optimal,optlang.glpk_interface,,,1.1932178925019027e-13,3.001255287987266e-14,reliable
+draft-v5-glpk,Essential,SU-row94,Uptake and beta oxidation of all NEFAs,success,success,passed,optimal,optlang.glpk_interface,,,1.0836518671167212e-13,1.5373650228041822e-14,reliable
+draft-v5-glpk,Essential,SU-row98,Choline uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,2.0244977108378164e-16,reliable
+draft-v5-glpk,Essential,SU-row99,Inositol uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Essential,BS-row100,Phosphatidylcholine de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,1.0240195971901159e-13,3.9858962348713407e-13,reliable
+draft-v5-glpk,Essential,BS-row102,Phosphatidylethanolamine de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,3.401921624555223e-13,3.220034686701176e-13,reliable
+draft-v5-glpk,Essential,BS-row104,Phosphatidylserine de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.8017078351304815e-14,8.363659924316065e-14,reliable
+draft-v5-glpk,Essential,BS-row106,Phosphatidylinositol de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,3.1199085791253963e-12,8.019135212164549e-12,reliable
+draft-v5-glpk,Essential,BS-row110,Thiamin phosphorylation to TPP,success,success,passed,optimal,optlang.glpk_interface,,,0.0,4.287507554267523e-16,reliable
+draft-v5-glpk,Essential,BS-row112,Coenzyme A synthesis from pantothenate,success,success,passed,optimal,optlang.glpk_interface,,,2.790258788581044e-15,6.495628509356446e-16,reliable
+draft-v5-glpk,Essential,BS-row114,FAD synthesis from riboflavin,success,success,passed,optimal,optlang.glpk_interface,,,4.777911876983096e-15,4.054578208234976e-15,reliable
+draft-v5-glpk,Essential,BS-row116,Heme biosynthesis,success,success,passed,optimal,optlang.glpk_interface,,,2.6064453530304195e-15,4.9918034646451575e-15,reliable
+draft-v5-glpk,Essential,GR,Growth on Ham's media (biomass production),success,success,passed,optimal,optlang.glpk_interface,,,1.098333430865766e-15,9.72141136303566e-17,reliable
+draft-v5-glpk,Full,1,Aerobic rephosphorylation of ATP from glucose,success,success,passed,optimal,optlang.glpk_interface,,,4.94057135600834e-16,4.940571356008341e-16,reliable
+draft-v5-glpk,Full,2,Aerobic rephosphorylation of ATP from a fatty acid,success,success,passed,optimal,optlang.glpk_interface,,,6.199163594917595e-16,1.7903693654343678e-15,reliable
+draft-v5-glpk,Full,3,Aerobic rephosphorylation of GTP,success,success,passed,optimal,optlang.glpk_interface,,,1.0824334367464745e-14,1.2406600648423259e-14,reliable
+draft-v5-glpk,Full,4,Aerobic rephosphorylation of CTP,success,success,passed,optimal,optlang.glpk_interface,,,6.3089037665854145e-15,6.940489173900359e-15,reliable
+draft-v5-glpk,Full,5,Aerobic rephosphorylation of UTP,success,success,passed,optimal,optlang.glpk_interface,,,1.7379214912676585e-16,2.1806011461086137e-16,reliable
+draft-v5-glpk,Full,6,Anaerobic rephosphorylation of ATP,success,success,passed,optimal,optlang.glpk_interface,,,1.0710539666831854e-15,1.0710539666831856e-15,reliable
+draft-v5-glpk,Full,7,Anaerobic rephosphorylation of GTP,success,success,passed,optimal,optlang.glpk_interface,,,7.832372025649855e-17,2.138193653593851e-16,reliable
+draft-v5-glpk,Full,8,Anaerobic rephosphorylation of CTP,success,success,passed,optimal,optlang.glpk_interface,,,7.23585630817811e-16,9.761830814151538e-16,reliable
+draft-v5-glpk,Full,9,Anaerobic rephosphorylation of UTP,success,success,passed,optimal,optlang.glpk_interface,,,2.0456766664668762e-16,3.6497539250423624e-16,reliable
+draft-v5-glpk,Full,10,"ATP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,8.297044514745264e-16,2.9304897597992365e-15,reliable
+draft-v5-glpk,Full,11,"CTP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.969045439153351e-15,6.897802841041974e-15,reliable
+draft-v5-glpk,Full,12,"GTP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.4985468401490754e-14,8.438316465178722e-16,reliable
+draft-v5-glpk,Full,13,"UTP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.058175926365629e-13,9.254230940318803e-15,reliable
+draft-v5-glpk,Full,14,"dATP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.5091216006855817e-14,1.8847211885648736e-15,reliable
+draft-v5-glpk,Full,15,"dCTP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.975891956704143e-14,1.7783112422135493e-15,reliable
+draft-v5-glpk,Full,16,"dGTP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.0611196958349576e-15,2.5700959630920433e-15,reliable
+draft-v5-glpk,Full,17,"dTTP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.552647535269186e-15,9.03610171387869e-15,reliable
+draft-v5-glpk,Full,18,ATP salvage from Adenosine,success,success,passed,optimal,optlang.glpk_interface,,,1.5632718832814445e-15,1.4184049405729071e-15,reliable
+draft-v5-glpk,Full,19,ATP salvage from Hypoxanthine,success,success,passed,optimal,optlang.glpk_interface,,,1.3674005904069258e-14,3.421109845750162e-15,reliable
+draft-v5-glpk,Full,20,dTTP salvage from Thymine,success,success,passed,optimal,optlang.glpk_interface,,,0.0,2.1437537771337614e-16,reliable
+draft-v5-glpk,Full,21,Aerobic reduction of NAD+,success,success,passed,optimal,optlang.glpk_interface,,,3.429821819739961e-16,3.474564687090007e-16,reliable
+draft-v5-glpk,Full,22,Aerobic reduction of NADP+,success,success,passed,optimal,optlang.glpk_interface,,,3.737788491243024e-15,1.7272003174289405e-15,reliable
+draft-v5-glpk,Full,23,Gluconeogenesis from Lactate,success,success,passed,optimal,optlang.glpk_interface,,,1.0980699303282227e-15,1.013010962634354e-15,reliable
+draft-v5-glpk,Full,24,Gluconeogenesis from Glycerol,success,success,passed,optimal,optlang.glpk_interface,,,3.512521709958097e-15,1.184956859003801e-15,reliable
+draft-v5-glpk,Full,25,Gluconeogenesis from Alanine,success,success,passed,optimal,optlang.glpk_interface,,,3.822438153590696e-15,8.917418769046304e-15,reliable
+draft-v5-glpk,Full,26,Gluconeogenesis from Lactate and optionally fatty acid,success,success,passed,optimal,optlang.glpk_interface,,,1.1434706260638599e-14,1.0023275266852391e-15,reliable
+draft-v5-glpk,Full,27,Gluconeogenesis from Glycerol and optionally fatty acid,success,success,passed,optimal,optlang.glpk_interface,,,1.0476045584893746e-15,1.1230278390822308e-15,reliable
+draft-v5-glpk,Full,28,Gluconeogenesis from Alanine and fatty acid,success,success,passed,optimal,optlang.glpk_interface,,,1.8024452173354097e-15,9.74708013676421e-15,reliable
+draft-v5-glpk,Full,29,Storage of glucose in Glycogen,success,success,passed,optimal,optlang.glpk_interface,,,8.76044120781083e-16,6.248740494063144e-15,reliable
+draft-v5-glpk,Full,30,Release of glucose from Glycogen,success,success,passed,optimal,optlang.glpk_interface,,,1.301820936263155e-16,1.301820936263155e-16,reliable
+draft-v5-glpk,Full,31,Fructose degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,32,Galactose degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,33,"UDP-glucose de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.2740756640704964e-15,9.043433001760927e-16,reliable
+draft-v5-glpk,Full,34,"UDP-galactose de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.757767097299328e-15,1.4983675929397168e-15,reliable
+draft-v5-glpk,Full,35,"UDP-glucuronate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.2520130761108107e-15,5.043755824519781e-15,reliable
+draft-v5-glpk,Full,36,"GDP-L-fucose de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.5014917013200713e-15,1.824874642281349e-15,reliable
+draft-v5-glpk,Full,37,"GDP-mannose de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.6873662812555868e-14,8.43677722443525e-15,reliable
+draft-v5-glpk,Full,38,"UDP-N-acetyl D-galactosamine de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.2201684632134554e-14,1.2201684632134546e-15,reliable
+draft-v5-glpk,Full,39,"CMP-N-acetylneuraminate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.576215945022723e-15,5.835367194842251e-15,reliable
+draft-v5-glpk,Full,40,"N-Acetylglucosamine de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.958428066101882e-15,6.40467112442442e-15,reliable
+draft-v5-glpk,Full,41,"Glucuronate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.255270530033286e-15,8.373907985156109e-16,reliable
+draft-v5-glpk,Full,42,"Alanine de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.7882429652850441e-16,1.9576804810071288e-16,reliable
+draft-v5-glpk,Full,43,"Arginine de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,8.662949903148772e-15,7.415565533989176e-14,reliable
+draft-v5-glpk,Full,44,"Asparagine de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,9.830679415156105e-15,6.787210467021954e-14,reliable
+draft-v5-glpk,Full,45,"Aspartate de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.0599305467457595e-16,2.52996527337288e-16,reliable
+draft-v5-glpk,Full,46,"Glutamate de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,7.495561792161035e-16,3.2501318557281887e-16,reliable
+draft-v5-glpk,Full,47,"Glycine de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.974841563863983e-16,3.9747384169185157e-16,reliable
+draft-v5-glpk,Full,48,"Glutamine de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,7.470241564691968e-16,7.453780697200923e-16,reliable
+draft-v5-glpk,Full,49,"Proline de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.1275353934591562e-15,8.944923757486377e-16,reliable
+draft-v5-glpk,Full,50,"Serine de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,6.626696060787417e-15,7.630088828196684e-16,reliable
+draft-v5-glpk,Full,51,"Histidine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,52,Histidine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,53,"Isoleucine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,54,Isoleucine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,55,"Leucine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,56,Leucine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,57,"Lysine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,58,Lysine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,59,"Methionine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,60,Methionine uptake,success,success,passed,optimal,optlang.glpk_interface,,,2.220446049250313e-16,0.0,reliable
+draft-v5-glpk,Full,61,"Phenylalanine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,62,Phenylalanine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,63,"Threonine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,64,Threonine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,65,"Tryptophan de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,66,Tryptophan uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,67,"Valine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,68,Valine uptake,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,69,"Cysteine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,70,"Cysteine de novo synthesis (minimal substrates and AA, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.0906090222067913e-14,7.153863918210814e-15,reliable
+draft-v5-glpk,Full,71,"Cystine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,72,"Tyrosine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,73,"Tyrosine de novo synthesis (minimal substrates with AA, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.7690265174209753e-15,7.084083052478309e-16,reliable
+draft-v5-glpk,Full,74,"Homocysteine de novo synthesis (minimal substrates, minimal excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,75,"Homocysteine de novo synthesis (minimal substrates with AA, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.288878536505883e-15,2.288878536505883e-15,reliable
+draft-v5-glpk,Full,76,"beta-Alanine de novo synthesis (minimal substrates, minimal excretion)",success,success,passed,optimal,optlang.glpk_interface,,,9.836501694442279e-16,9.83650169444228e-16,reliable
+draft-v5-glpk,Full,77,Alanine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,78,Arginine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,79,Asparagine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,80,Aspartate degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,81,Cysteine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,82,Glutamate degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,83,Glycine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,84,Histidine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,85,Isoleucine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,86,Glutamine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,87,Leucine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,88,Lysine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,89,Methionine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,90,Phenylalanine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,91,Proline degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,92,Serine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,93,Threonine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,94,Tryptophan degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,95,Tyrosine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,96,Valine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,97,Homocysteine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,98,Ornithine degradation,success,success,passed,optimal,optlang.glpk_interface,,,2.122708153853248e-14,1.895682601500888e-14,reliable
+draft-v5-glpk,Full,99,beta-Alanine degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,100,Urea from alanine,success,success,passed,optimal,optlang.glpk_interface,,,2.0973931197651516e-15,2.2723790037617873e-14,reliable
+draft-v5-glpk,Full,101,Urea from glutamine,success,success,passed,optimal,optlang.glpk_interface,,,9.722384422867588e-15,9.217121775770673e-16,reliable
+draft-v5-glpk,Full,102,"Creatine de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.705251969911646e-15,1.595057017150613e-14,reliable
+draft-v5-glpk,Full,103,"Heme de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.3869072662733296e-14,3.421151609082639e-14,reliable
+draft-v5-glpk,Full,104,"PC de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,6.08966924994276e-15,3.949592108097732e-15,reliable
+draft-v5-glpk,Full,105,"PE de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.599816017699498e-11,3.2469949353962665e-12,reliable
+draft-v5-glpk,Full,106,"PS de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.561503903619146e-15,1.3416378082728607e-14,reliable
+draft-v5-glpk,Full,107,"PI de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.0554996692817718e-14,4.154571011568466e-14,reliable
+draft-v5-glpk,Full,108,"Cardiolipin de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.239813532622115e-13,3.3962731522664184e-15,reliable
+draft-v5-glpk,Full,109,"SM de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.8221800445502823e-15,1.0235143164764519e-14,reliable
+draft-v5-glpk,Full,110,"Ceramide de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.1618458623721251e-14,2.243240895569892e-14,reliable
+draft-v5-glpk,Full,111,"Lactosylceramide de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.045596566116554e-14,3.296574755381667e-14,reliable
+draft-v5-glpk,Full,112,"CoA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,9.554532665041637e-15,9.554532665041637e-15,reliable
+draft-v5-glpk,Full,113,"NAD de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,8.185516756711392e-15,1.394011160174028e-15,reliable
+draft-v5-glpk,Full,114,"NADP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,6.1198062576147404e-15,1.6678676653769367e-15,reliable
+draft-v5-glpk,Full,115,"FAD de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.8319463340204416e-15,5.952602739493887e-16,reliable
+draft-v5-glpk,Full,116,"Thioredoxin de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.721616572462862e-13,4.546234211963686e-13,reliable
+draft-v5-glpk,Full,117,"THF de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.716369699566598e-17,6.023662413496976e-17,reliable
+draft-v5-glpk,Full,118,"Pyridoxal-P de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.8286761400805966e-15,1.0491231650720058e-15,reliable
+draft-v5-glpk,Full,119,Acetoacetate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,4.71886754500528e-15,4.7188675450052796e-15,reliable
+draft-v5-glpk,Full,120,(R)-3-Hydroxybutanoate de novo synthesis,success,success,passed,optimal,optlang.glpk_interface,,,9.25305367825958e-16,5.536427750203045e-16,reliable
+draft-v5-glpk,Full,121,"Farnesyl-PP de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,7.950020851235973e-15,6.046500146853984e-15,reliable
+draft-v5-glpk,Full,122,"Lauric acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.837105802729791e-15,8.928445019853704e-15,reliable
+draft-v5-glpk,Full,123,"Tridecylic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.7146439251114578e-15,6.752824397971349e-15,reliable
+draft-v5-glpk,Full,124,"Myristic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.01995314497426e-14,4.1401381036710977e-14,reliable
+draft-v5-glpk,Full,125,"9E-tetradecenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.472263662874675e-14,1.1711929815231558e-14,reliable
+draft-v5-glpk,Full,126,"7Z-tetradecenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.374210099871731e-14,3.3188178058981057e-15,reliable
+draft-v5-glpk,Full,127,"Physeteric acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,6.635466202286793e-15,1.2459750710487345e-14,reliable
+draft-v5-glpk,Full,128,"Pentadecylic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.3032935574410924e-14,1.3724564098553713e-14,reliable
+draft-v5-glpk,Full,129,"Palmitate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,6.602677021006009e-15,7.657406021932976e-15,reliable
+draft-v5-glpk,Full,130,"Palmitolate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,9.970115623735574e-15,7.550370585092578e-15,reliable
+draft-v5-glpk,Full,131,"7-palmitoleic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.246575214902249e-14,4.062567941828316e-15,reliable
+draft-v5-glpk,Full,132,"Margaric acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.013154711262903e-14,1.0290093783678536e-14,reliable
+draft-v5-glpk,Full,133,"10Z-heptadecenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.1752047353807542e-14,6.097834186998128e-15,reliable
+draft-v5-glpk,Full,134,"9-heptadecylenic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.2904539335774595e-14,1.8349393612181872e-14,reliable
+draft-v5-glpk,Full,135,"Stearate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.6767374372691754e-14,2.0543865580992537e-14,reliable
+draft-v5-glpk,Full,136,"13Z-octadecenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.0374272498568053e-14,1.2415432639612866e-13,reliable
+draft-v5-glpk,Full,137,"cis-vaccenic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.5670419826758362e-14,9.1899454548519e-15,reliable
+draft-v5-glpk,Full,138,"Oleate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.1873439314823714e-14,5.059258914035677e-14,reliable
+draft-v5-glpk,Full,139,"Elaidate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.6633103573821427e-14,1.663310357382142e-14,reliable
+draft-v5-glpk,Full,140,"7Z-octadecenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.493386686102537e-15,1.877223082555224e-14,reliable
+draft-v5-glpk,Full,141,"6Z,9Z-octadecadienoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.8063287051316e-14,2.3677920456384428e-14,reliable
+draft-v5-glpk,Full,142,"Nonadecylic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.086673257838278e-15,4.950258959943005e-15,reliable
+draft-v5-glpk,Full,143,"Eicosanoate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.285369683903463e-12,1.7036057935009003e-13,reliable
+draft-v5-glpk,Full,144,"13Z-Eicosenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.3377078510489155e-14,4.134470987948603e-14,reliable
+draft-v5-glpk,Full,145,"cis-Gondoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.672416750901292e-14,2.8651794958157595e-14,reliable
+draft-v5-glpk,Full,146,"9-Eicosenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.9301646798177423e-13,6.850659946886499e-14,reliable
+draft-v5-glpk,Full,147,"8,11-Eicosadienoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.219227692646949e-10,4.0710000425819384e-11,reliable
+draft-v5-glpk,Full,148,"Mead acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.8614111506333894e-14,9.841404838652345e-15,reliable
+draft-v5-glpk,Full,149,"Heneicosanoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,8.814896090958912e-15,8.219955889197266e-15,reliable
+draft-v5-glpk,Full,150,"Behenic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.2618845372335852e-14,2.1541846676406752e-14,reliable
+draft-v5-glpk,Full,151,"cis-Erucic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.6208269146295346e-13,1.375164521335443e-13,reliable
+draft-v5-glpk,Full,152,"cis-Cetoleic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.460046909300025e-13,2.547589752117787e-13,reliable
+draft-v5-glpk,Full,153,"Tricosanoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.501185476607979e-15,2.4792064421996575e-13,reliable
+draft-v5-glpk,Full,154,"Lignocerate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.1131842068844586e-14,1.4019813944906807e-14,reliable
+draft-v5-glpk,Full,155,"Nervonic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,8.74438130286868e-15,9.648598861842249e-15,reliable
+draft-v5-glpk,Full,156,"Cerotic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.086741790176902e-14,3.545721235784017e-14,reliable
+draft-v5-glpk,Full,157,"Ximenic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.5710354645416358e-14,1.6060225118819448e-14,reliable
+draft-v5-glpk,Full,158,"Linolenate de novo synthesis (minimal substrates, physiological excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,159,"Stearidonic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.808509958730894e-15,5.714160680156068e-15,reliable
+draft-v5-glpk,Full,160,"omega-3-Arachidonic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.738408813616218e-15,1.738408813616218e-15,reliable
+draft-v5-glpk,Full,161,"EPA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,9.821786021259383e-08,2.5675850174795476e-08,reliable
+draft-v5-glpk,Full,162,"DPA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.346483714449192e-14,4.346483714449192e-14,reliable
+draft-v5-glpk,Full,163,"9Z,12Z,15Z,18Z,21Z-TPA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.2395548229139675e-15,2.5725045325605138e-15,reliable
+draft-v5-glpk,Full,164,"6Z,9Z,12Z,15Z,18Z,21Z-THA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,6.78325808183567e-14,4.743082758371681e-15,reliable
+draft-v5-glpk,Full,165,"DHA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.000664238963486e-15,2.0327546878114637e-15,reliable
+draft-v5-glpk,Full,166,"11Z,14Z,17Z-eicosatrienoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.3987158967019898e-13,2.1892965483237597e-14,reliable
+draft-v5-glpk,Full,167,"13,16,19-docosatrienoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.8213578796654935e-16,1.488536846749213e-15,reliable
+draft-v5-glpk,Full,168,"10,13,16,19-docosatetraenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.812497912518529e-15,8.234862263834342e-15,reliable
+draft-v5-glpk,Full,169,"12,15,18,21-tetracosatetraenoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.0982272022061625e-14,3.4029332020019815e-15,reliable
+draft-v5-glpk,Full,170,"Linoleate de novo synthesis (minimal substrates, physiological excretion)",failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
+draft-v5-glpk,Full,171,"gamma-Linolenate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,5.85449422642537e-16,7.079893396074593e-16,reliable
+draft-v5-glpk,Full,172,"Dihomo-gamma-linolenate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.9880190831602104e-15,1.6527045284778935e-15,reliable
+draft-v5-glpk,Full,173,"Arachidonate de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.5376173638961426e-15,6.699790099976054e-15,reliable
+draft-v5-glpk,Full,174,"Adrenic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,6.218212493426393e-15,1.4713684040080831e-15,reliable
+draft-v5-glpk,Full,175,"9Z,12Z,15Z,18Z-TTA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.2897805488973744e-14,2.2912476783282077e-14,reliable
+draft-v5-glpk,Full,176,"6Z,9Z,12Z,15Z,18Z-TPA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.940820176408411e-14,6.078562361485265e-15,reliable
+draft-v5-glpk,Full,177,"4Z,7Z,10Z,13Z,16Z-DPA de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,9.219099164549634e-11,1.536516527424939e-11,reliable
+draft-v5-glpk,Full,178,"11Z,14Z-eicosadienoic acid de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,2.3227262835744933e-15,2.2253068477249623e-15,reliable
+draft-v5-glpk,Full,179,"13Z,16Z-docosadienoic acid de novo synthesis (minimal substrates, physiological excretion)",success,,error,optimal,optlang.glpk_interface,,"{'solver_interface': 'optlang.glpk_interface', 'solver_threads': None, 'solver_tolerances': {'feasibility': 1e-07, 'integrality': 1e-05}, 'residual_reliability_threshold': 1e-07, 'max_bound_violation': 2.216602314428783e-07, 'max_constraint_violation': 9.851565943614081e-08, 'numerical_reliability':",2.216602314428783e-07,9.851565943614081e-08,unreliable
+draft-v5-glpk,Full,180,"10,13,16-docosatriynoic acid de novo synthesis (minimal substrates, physiological excretion)",success,,invalid,,,,"metabolicTasks_Full.txt row 320 OUT '10,13,16-docosatriynoic acid[c]': no model metabolite matches",,,unavailable
+draft-v5-glpk,Full,181,Lauric acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,1.2638560891818032e-14,3.930332142480563e-14,reliable
+draft-v5-glpk,Full,182,Tridecylic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,3.1236114242889815e-15,6.270479798116252e-15,reliable
+draft-v5-glpk,Full,183,Myristic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,3.081026618279585e-14,1.6394241807896993e-14,reliable
+draft-v5-glpk,Full,184,9E-tetradecenoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,5.11188228655431e-15,2.3908889398879923e-15,reliable
+draft-v5-glpk,Full,185,7Z-tetradecenoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.4189509911164198e-14,1.4701127214912982e-14,reliable
+draft-v5-glpk,Full,186,Physeteric acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,4.1284256202537645e-14,3.8059847033970534e-14,reliable
+draft-v5-glpk,Full,187,Pentadecylic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,1.1373670342836084e-14,2.7375193216510335e-14,reliable
+draft-v5-glpk,Full,188,Palmitate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,6.551955293740898e-15,8.125135883656631e-15,reliable
+draft-v5-glpk,Full,189,Palmitolate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,9.2592767194121e-16,6.7408193847456735e-15,reliable
+draft-v5-glpk,Full,190,7-palmitoleic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.966002227979805e-14,5.4489839765366236e-14,reliable
+draft-v5-glpk,Full,191,Margaric acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,7.84942267271294e-15,3.6541904339804744e-14,reliable
+draft-v5-glpk,Full,192,10Z-heptadecenoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,7.86199854616442e-15,7.86199854616442e-15,reliable
+draft-v5-glpk,Full,193,9-heptadecylenic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.8643181877960933e-14,2.898136349062184e-14,reliable
+draft-v5-glpk,Full,194,Stearate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,7.175900290777273e-15,3.3796488609461765e-15,reliable
+draft-v5-glpk,Full,195,13Z-octadecenoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.433226710299501e-14,1.4362141015605948e-14,reliable
+draft-v5-glpk,Full,196,cis-Vaccenic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,5.682028466747417e-15,2.2171075520392636e-14,reliable
+draft-v5-glpk,Full,197,Oleate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,8.402610412218522e-15,8.402610412218524e-15,reliable
+draft-v5-glpk,Full,198,Elaidate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,1.8011082280932678e-14,8.579226289664602e-14,reliable
+draft-v5-glpk,Full,199,7Z-octadecenoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.811724654475914e-14,5.302720260912749e-14,reliable
+draft-v5-glpk,Full,200,"6Z,9Z-octadecadienoic acid (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,1.683431077130331e-15,1.3895844038468532e-15,reliable
+draft-v5-glpk,Full,201,Nonadecylic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,1.2470413236291648e-13,1.0695056717969787e-14,reliable
+draft-v5-glpk,Full,202,Eicosanoate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,6.225787050982843e-14,8.502484258121553e-15,reliable
+draft-v5-glpk,Full,203,13Z-Eicosenoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,6.251769084205439e-13,3.6608418010276454e-13,reliable
+draft-v5-glpk,Full,204,cis-Gondoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,7.225530187888328e-15,9.025929034296193e-15,reliable
+draft-v5-glpk,Full,205,9-Eicosenoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.29627598115928e-14,4.018985138538242e-14,reliable
+draft-v5-glpk,Full,206,"8,11-Eicosadienoic acid (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,2.876932511372103e-14,3.889595172354736e-14,reliable
+draft-v5-glpk,Full,207,Mead acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,6.78895132069616e-15,9.00572676386112e-15,reliable
+draft-v5-glpk,Full,208,heneicosanoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.2286670555596738e-13,1.1439785450833754e-13,reliable
+draft-v5-glpk,Full,209,Behenic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,7.974625614489904e-14,2.2237213997376045e-14,reliable
+draft-v5-glpk,Full,210,cis-Erucic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.316576438244845e-14,3.0455895853377406e-14,reliable
+draft-v5-glpk,Full,211,cis-Cetoleic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,5.936956690817048e-14,2.7336805861197376e-13,reliable
+draft-v5-glpk,Full,212,Tricosanoic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,3.2629466770527863e-14,3.5066375918939145e-14,reliable
+draft-v5-glpk,Full,213,Lignocerate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,4.296175844053901e-14,3.1645266073188984e-14,reliable
+draft-v5-glpk,Full,214,Nervonic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,1.3902603108876076e-12,5.417659156405246e-12,reliable
+draft-v5-glpk,Full,215,Cerotic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.0015578076441518e-14,4.91540961778146e-14,reliable
+draft-v5-glpk,Full,216,Ximenic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.1598854222061112e-14,1.4351800581554546e-14,reliable
+draft-v5-glpk,Full,217,Linolenate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,4.590703652693161e-14,1.6501319678367107e-14,reliable
+draft-v5-glpk,Full,218,Stearidonic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,6.907974420420056e-14,1.1109873619978682e-14,reliable
+draft-v5-glpk,Full,219,omega-3-Arachidonic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,7.796375912804182e-12,3.0715578103806827e-12,reliable
+draft-v5-glpk,Full,220,EPA (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,7.688576511312632e-15,4.6122380025383446e-14,reliable
+draft-v5-glpk,Full,221,DPA (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,3.780855461728061e-15,3.249261833366613e-14,reliable
+draft-v5-glpk,Full,222,"9Z,12Z,15Z,18Z,21Z-TPA (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,1.0281357479631335e-14,1.3720024173656073e-14,reliable
+draft-v5-glpk,Full,223,"6Z,9Z,12Z,15Z,18Z,21Z-THA (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,1.1207762257340547e-14,9.236996583525433e-14,reliable
+draft-v5-glpk,Full,224,DHA (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,9.499156502781894e-15,1.011532205892271e-14,reliable
+draft-v5-glpk,Full,225,"11Z,14Z,17Z-eicosatrienoic acid (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,4.9136494204324327e-14,1.6256388648921565e-13,reliable
+draft-v5-glpk,Full,226,"13,16,19-docosatrienoic acid (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,8.898048904404681e-14,2.4926408485001117e-14,reliable
+draft-v5-glpk,Full,227,"10,13,16,19-docosatetraenoic acid (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,2.4152057166023507e-14,1.3067845110723789e-14,reliable
+draft-v5-glpk,Full,228,"12,15,18,21-tetracosatetraenoic acid (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,3.649082997484388e-12,3.2276237231086964e-13,reliable
+draft-v5-glpk,Full,229,Linoleate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,1.3293816966236503e-13,7.910451437623579e-14,reliable
+draft-v5-glpk,Full,230,gamma-Linolenate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,9.032646520529654e-14,4.072241732310199e-13,reliable
+draft-v5-glpk,Full,231,Dihomo-gamma-linolenate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,1.3125371121289114e-14,3.518206932871652e-14,reliable
+draft-v5-glpk,Full,232,Arachidonate (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,7.689287609647782e-15,6.344823175809046e-15,reliable
+draft-v5-glpk,Full,233,Adrenic acid (complete oxidation),success,success,passed,optimal,optlang.glpk_interface,,,2.867333838520503e-15,2.5165926708072265e-14,reliable
+draft-v5-glpk,Full,234,"9Z,12Z,15Z,18Z-TTA (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,1.2643587047687074e-14,1.2643587047687072e-14,reliable
+draft-v5-glpk,Full,235,"6Z,9Z,12Z,15Z,18Z-TPA (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,1.307536201540999e-14,3.2636853368860156e-14,reliable
+draft-v5-glpk,Full,236,"4Z,7Z,10Z,13Z,16Z-DPA (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,5.848413076172659e-15,3.4743755145605957e-15,reliable
+draft-v5-glpk,Full,237,"11Z,14Z-eicosadienoic acid (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,1.1934865081505396e-13,5.729839994242208e-14,reliable
+draft-v5-glpk,Full,238,"13Z,16Z-docosadienoic acid (complete oxidation)",success,success,passed,optimal,optlang.glpk_interface,,,9.502436348854614e-15,6.688697039237537e-15,reliable
+draft-v5-glpk,Full,239,"10,13,16-docosatriynoic acid (complete oxidation)",success,,invalid,,,,"metabolicTasks_Full.txt row 437 IN '10,13,16-docosatriynoic acid[e]': no model metabolite matches",,,unavailable
+draft-v5-glpk,Full,240,"Triacylglycerol de novo synthesis (physiological substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.729107729624988e-14,3.729107729624987e-14,reliable
+draft-v5-glpk,Full,241,"Glycocholate de novo synthesis and excretion (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,7.423292282774914e-14,3.8169351989071386e-14,reliable
+draft-v5-glpk,Full,242,Glycochenodeoxycholate de novo synthesis and excretion,success,success,passed,optimal,optlang.glpk_interface,,,2.583526816413654e-13,4.837101088854787e-15,reliable
+draft-v5-glpk,Full,243,"Taurocholate de novo synthesis and excretion (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,9.682262942884991e-15,6.896749252101075e-15,reliable
+draft-v5-glpk,Full,244,"Taurochenodeoxycholate de novo synthesis and excretion (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,7.835157927790996e-14,6.689549540607777e-15,reliable
+draft-v5-glpk,Full,245,"PAPS de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,3.8259368020392865e-15,1.4216779763108859e-15,reliable
+draft-v5-glpk,Full,246,PAP degradation,success,success,passed,optimal,optlang.glpk_interface,,,0.0,0.0,reliable
+draft-v5-glpk,Full,247,"SAM de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,4.178201754609609e-15,1.1417797985440533e-14,reliable
+draft-v5-glpk,Full,248,"GSH de novo synthesis (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,9.652034447545904e-15,2.595969541605854e-15,reliable
+draft-v5-glpk,Full,249,"Bilirubin conjugation (minimal substrates, physiological excretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.5228018122301203e-15,2.4835348986833953e-15,reliable
+draft-v5-glpk,Full,250,NH3 import and degradation,success,success,passed,optimal,optlang.glpk_interface,,,4.0384103589345306e-15,6.427561611667283e-16,reliable
+draft-v5-glpk,Full,251,"Ethanol import and degradation (minimal substrates, minimalexcretion)",success,success,passed,optimal,optlang.glpk_interface,,,1.7697107614150317e-15,2.314447624728813e-15,reliable
+draft-v5-glpk,Full,252,Oxidative phosphorylation,success,success,passed,optimal,optlang.glpk_interface,,,1.7625398373159626e-15,6.701517196377354e-16,reliable
+draft-v5-glpk,Full,253,Oxidative decarboxylation,success,success,passed,optimal,optlang.glpk_interface,,,9.909115743810057e-17,9.909115743810056e-17,reliable
+draft-v5-glpk,Full,254,Krebs cycle NADH,success,success,passed,optimal,optlang.glpk_interface,,,6.534943979378968e-15,1.9983787322148718e-14,reliable
+draft-v5-glpk,Full,255,Ubiquinol-to-proton,success,success,passed,optimal,optlang.glpk_interface,,,2.068591575905899e-16,2.068591575905899e-16,reliable
+draft-v5-glpk,Full,256,Ubiquinol-to-ATP,success,success,passed,optimal,optlang.glpk_interface,,,1.9422151862929997e-15,1.6548732607247192e-15,reliable
+draft-v5-glpk,Full,257,Biosynthesis of Vitamin C (ascorbate),failure,failure,passed,infeasible,optlang.glpk_interface,,,,,unavailable
