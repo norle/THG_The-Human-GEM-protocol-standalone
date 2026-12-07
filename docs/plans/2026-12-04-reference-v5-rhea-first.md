@@ -268,10 +268,10 @@ Each item writes to `publication/manuscript/draft-v5-results/<name>/` with a REA
 
 ### Task 8: Figures, Table 1 and draft v3 text
 
-- [ ] **Step 1: Blocked copies decision.** Default: keep the copies and report flux capability by class, as the PTR ceiling shows 2,282 copies no transfer can unblock. Confirm with the user before writing Results.
-- [ ] **Step 2:** Finish `publication/scripts/plot_draft_v3.py` on v5 numbers from `draft-v5-results/quality/version-comparison.json`. Rework Figure 3 around the Rhea-first vs PTR-only comparison (Task 7 Step 3). Regenerate Figures 1–4 and Table 1.
-- [ ] **Step 3:** Write `publication/manuscript/draft-v3.md` in paragraphs, following the review in `draft-v2-review.md`. State the energy-assay scope with its per-compartment denominator. Update `evidence-audit.md` and tick `remaining-work.md`.
-- [ ] **Step 4:** Commit `publication: draft v3 text, figures and Table 1 on the v5 reference`.
+- [x] **Step 1: Blocked copies decision.** Default: keep the copies and report flux capability by class, as the PTR ceiling shows 2,282 copies no transfer can unblock. Confirm with the user before writing Results. (Confirmed 2026-12-07: keep them.)
+- [x] **Step 2:** Finish `publication/scripts/plot_draft_v3.py` on v5 numbers from `draft-v5-results/quality/version-comparison.json`. Rework Figure 3 around the Rhea-first vs PTR-only comparison (Task 7 Step 3). Regenerate Figures 1–4 and Table 1.
+- [x] **Step 3:** Write `publication/manuscript/draft-v3.md` in paragraphs, following the review in `draft-v2-review.md`. State the energy-assay scope with its per-compartment denominator. Update `evidence-audit.md` and tick `remaining-work.md`.
+- [x] **Step 4:** Commit `publication: draft v3 text, figures and Table 1 on the v5 reference`.
 
 ## Order and dependencies
 
