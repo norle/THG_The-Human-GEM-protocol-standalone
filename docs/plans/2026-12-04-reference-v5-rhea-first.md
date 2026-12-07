@@ -230,21 +230,21 @@ v4 problem 4. With the contractile config applied, H⁺ is unconserved in all 11
 
 **Files:** Create: `publication/ws1/draft-v5-reference-rigs.json`, `publication/ws1/draft-v5-reference.md`.
 
-- [ ] **Step 1:** Copy `draft-v4-reference-rigs.json` and change:
+- [x] **Step 1:** Copy `draft-v4-reference-rigs.json` and change:
   - `run.name` `draft-v5-reference` and the matching `run.output_dir`;
   - `gapfill.rhea_before_ptr` true and `gapfill.rhea_catalogue` `configs/rhea-transports-v2.json`;
   - `gapfill.transport_mode` `ptr-only`;
   - `gapfill.energy_assay_compartments` `"all"`;
   - `beta2.energy_assay_compartments` `"all"` and `reference.direction_curation` (Task 1b).
   Validate it with `load_config`.
-- [ ] **Step 2:** Sync to rigs-server and run `pytest -q tests/unit` there. Expected: PASS.
-- [ ] **Step 3:** Run `thg-run reference publication/ws1/draft-v5-reference-rigs.json` in the background, logging to `runs/draft-v5-reference.log`.
-- [ ] **Step 4:** Check the gates.
+- [x] **Step 2:** Sync to rigs-server and run `pytest -q tests/unit` there. Expected: PASS.
+- [x] **Step 3:** Run `thg-run reference publication/ws1/draft-v5-reference-rigs.json` in the background, logging to `runs/draft-v5-reference.log`.
+- [x] **Step 4:** Check the gates.
   - `gate-beta2` and `gate-gapfill`: `passed` or `warning`.
   - Energy validation on JSON and XML: passed, in all compartments.
   - Essential tasks: pass.
   - The `add-rhea-transports` counts equal Task 3's. If any check fails, stop and report.
-- [ ] **Step 5:** Copy the run back to `runs/draft-v5-reference` and write `draft-v5-reference.md`:
+- [x] **Step 5:** Copy the run back to `runs/draft-v5-reference` and write `draft-v5-reference.md`:
   - checksums;
   - stage table;
   - Rhea added, rejected and present;

@@ -1,0 +1,1508 @@
+[
+ {
+  "blocked_reactions_after_gapfill": 4379,
+  "blocked_reactions_before_gapfill": 4456,
+  "copies_flux_capable_after_gapfill": 1129,
+  "copies_flux_capable_after_gapfill_by_compartment": {
+   "a": 85,
+   "c": 84,
+   "e": 132,
+   "g": 48,
+   "i": 49,
+   "l": 12,
+   "m": 180,
+   "n": 66,
+   "r": 294,
+   "v": 12,
+   "x": 167
+  },
+  "copies_flux_capable_before_gapfill": 1075,
+  "copies_proposed": 4395,
+  "copies_proposed_by_compartment": {
+   "a": 549,
+   "c": 192,
+   "e": 366,
+   "g": 183,
+   "i": 491,
+   "l": 100,
+   "m": 593,
+   "n": 469,
+   "r": 756,
+   "v": 386,
+   "x": 310
+  },
+  "copies_retained": 4381,
+  "copies_retained_by_compartment": {
+   "a": 549,
+   "c": 191,
+   "e": 366,
+   "g": 183,
+   "i": 491,
+   "l": 100,
+   "m": 588,
+   "n": 469,
+   "r": 749,
+   "v": 386,
+   "x": 309
+  },
+  "counts_after": {
+   "genes": 2870,
+   "metabolites": 13577,
+   "reactions": 17184
+  },
+  "direction_curation": null,
+  "energy_by_compartment": {},
+  "energy_export": {
+   "json": {
+    "cycles": {},
+    "passed": true,
+    "status": "evaluated",
+    "tested": [
+     "MAM01371c",
+     "MAM01623c",
+     "MAM02034c",
+     "MAM03130c",
+     "MAM02193c",
+     "MAM02555c",
+     "MAM02553c",
+     "MAM01803c",
+     "MAM20019c",
+     "MAM01261c",
+     "MAM01974c"
+    ]
+   },
+   "xml": {
+    "cycles": {},
+    "passed": true,
+    "status": "evaluated",
+    "tested": [
+     "MAM01371c",
+     "MAM01623c",
+     "MAM02034c",
+     "MAM03130c",
+     "MAM02193c",
+     "MAM02555c",
+     "MAM02553c",
+     "MAM01803c",
+     "MAM20019c",
+     "MAM01261c",
+     "MAM01974c"
+    ]
+   }
+  },
+  "energy_section": {
+   "ambiguous": {},
+   "cycles": {},
+   "expansion_rejected": {
+    "count": 14,
+    "ids": [
+     "THG_mar01684_m_219e9b93e07f",
+     "THG_mar01692_m_07dfa4752236",
+     "THG_mar02950_c_94639e0f3b18",
+     "THG_mar02950_x_ec46f10bf4d7",
+     "THG_mar04332_m_19b2f97306c4",
+     "THG_mar04654_m_2cb03b8ee770",
+     "THG_mar04655_m_9bfe0e508fe2",
+     "THG_mar05338_r_b23f594b080e",
+     "THG_mar05339_r_ebe184d007ae",
+     "THG_mar07611_r_316b9ed03255",
+     "THG_mar07613_r_266068ed53b7",
+     "THG_mar08357_r_805aeb178cbc",
+     "THG_mar08518_r_fa2e59ca56d8",
+     "THG_mar08521_r_9edfb7d94eb9"
+    ]
+   },
+   "export_passed": {
+    "json": true,
+    "xml": true
+   },
+   "gapfill_rejected": [
+    {
+     "energy_metabolite": "MAM01261c",
+     "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+    }
+   ],
+   "missing_pools": {},
+   "not_found": {
+    "MNXM12233": [
+     "MNXM12233"
+    ],
+    "MNXM191": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM223": [
+     "MNXM223"
+    ],
+    "MNXM558": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM7517": [
+     "MNXM7517",
+     "MNXM12235"
+    ]
+   },
+   "requested": [
+    "MNXM3",
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM6",
+    "MNXM10",
+    "MNXM38",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558",
+    "MNXM21",
+    "MNXM89557"
+   ],
+   "tested": [
+    "MAM01371c",
+    "MAM01623c",
+    "MAM02034c",
+    "MAM03130c",
+    "MAM02193c",
+    "MAM02555c",
+    "MAM02553c",
+    "MAM01803c",
+    "MAM20019c",
+    "MAM01261c",
+    "MAM01974c"
+   ],
+   "unassayed_pools": {
+    "MNXM10": [
+     "MAM02553e",
+     "MAM02553m",
+     "MAM02553n",
+     "MAM02553r",
+     "MAM02553x",
+     "THG_mam02553_a_5d2326e7618b",
+     "THG_mam02553_g_4f6d667f8ad6",
+     "THG_mam02553_i_2c3d7eb6b3e4",
+     "THG_mam02553_l_f1b0f9d3f0d5",
+     "THG_mam02553_v_f65843eee1bf"
+    ],
+    "MNXM121": [
+     "MAM03130e",
+     "MAM03130m",
+     "MAM03130n",
+     "THG_mam03130_a_c4400c85191d",
+     "THG_mam03130_i_30529b012961"
+    ],
+    "MNXM208": [
+     "THG_mam20019_i_8a041a08e299"
+    ],
+    "MNXM21": [
+     "MAM01261g",
+     "MAM01261m",
+     "MAM01261n",
+     "MAM01261r",
+     "MAM01261x",
+     "THG_mam01261_a_b00f2132aad8",
+     "THG_mam01261_e_ded5515064ec",
+     "THG_mam01261_i_21535f4510c6",
+     "THG_mam01261_l_c851515bc710",
+     "THG_mam01261_v_98adec2a4b33"
+    ],
+    "MNXM3": [
+     "MAM01371e",
+     "MAM01371g",
+     "MAM01371l",
+     "MAM01371m",
+     "MAM01371n",
+     "MAM01371r",
+     "MAM01371x",
+     "THG_mam01371_a_f7ecb0edc31c",
+     "THG_mam01371_i_31f281171690",
+     "THG_mam01371_v_56eb60afdc55"
+    ],
+    "MNXM38": [
+     "MAM01803m",
+     "MAM01803r",
+     "MAM01803x",
+     "THG_mam01803_a_96f5f76f4da6",
+     "THG_mam01803_e_a6e16469d055",
+     "THG_mam01803_g_69aa00f91e12",
+     "THG_mam01803_i_8c511526bc10",
+     "THG_mam01803_n_2b9fcfa4f904"
+    ],
+    "MNXM423": [
+     "MAM02193e",
+     "MAM02193m",
+     "MAM02193n",
+     "THG_mam02193_a_04a0225d6f77",
+     "THG_mam02193_i_34f25c62d0fb"
+    ],
+    "MNXM51": [
+     "MAM02034e",
+     "MAM02034m",
+     "MAM02034n",
+     "THG_mam02034_a_9ea3d727ce66",
+     "THG_mam02034_g_2a742cfbd9d0",
+     "THG_mam02034_i_a84b1a5b6444",
+     "THG_mam02034_l_07973cfb59cd",
+     "THG_mam02034_r_3b18793e200b",
+     "THG_mam02034_v_731f23781aea",
+     "THG_mam02034_x_ff19b467b482"
+    ],
+    "MNXM6": [
+     "MAM02555g",
+     "MAM02555l",
+     "MAM02555m",
+     "MAM02555n",
+     "MAM02555r",
+     "MAM02555x",
+     "THG_mam02555_a_98ddbe47304f",
+     "THG_mam02555_e_8a8cd8dd1840",
+     "THG_mam02555_i_fba6d3e1dd05",
+     "THG_mam02555_v_6d776e3eec35"
+    ],
+    "MNXM63": [
+     "MAM01623e",
+     "MAM01623m",
+     "MAM01623n",
+     "THG_mam01623_a_93cf2c05e40d",
+     "THG_mam01623_i_4d9a0efbfb94",
+     "THG_mam01623_r_e3ce4eb0105b"
+    ],
+    "MNXM89557": [
+     "MAM01974e",
+     "MAM01974l",
+     "MAM01974m",
+     "MAM01974r",
+     "THG_mam01974_a_8be60f64aa08",
+     "THG_mam01974_g_abce13dc6ddb",
+     "THG_mam01974_i_d3bfb249ee50",
+     "THG_mam01974_n_fef5c9ca2abc",
+     "THG_mam01974_v_23a4b6dbf868"
+    ]
+   }
+  },
+  "expansion_gate_rejected": 14,
+  "gapfill_candidates": 4225,
+  "gapfill_energy_rejected": [
+   {
+    "energy_metabolite": "MAM01261c",
+    "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+   }
+  ],
+  "gapfill_gate_status": "warning",
+  "gapfill_inactive_dropped": 0,
+  "gapfill_selected": 55,
+  "gapfill_selected_blocked": 0,
+  "reactions_unblocked_by_gapfill": 77,
+  "reference_sha256": {
+   "thg-reference.json": "3e4596b7c1fa43230786c56a59720ef9d5efc616f6d0303f825522168adeca36",
+   "thg-reference.xml": "c67a510926e0de5ede3eb788287ab1bb0742d4aab87c9c4fbe0d475578c722ed"
+  },
+  "rhea_placement": null,
+  "run": "draft-v4-reference",
+  "tasks": {
+   "n_tasks": 57,
+   "passed": true,
+   "schema_version": 2,
+   "status": "passed",
+   "suite": "metabolicTasks_Essential",
+   "suite_version": "d0c58503fc44d1eb",
+   "task_schema_version": 2,
+   "tolerance": 1e-06
+  }
+ },
+ {
+  "blocked_reactions_after_gapfill": 4448,
+  "blocked_reactions_before_gapfill": 4521,
+  "copies_flux_capable_after_gapfill": 1073,
+  "copies_flux_capable_after_gapfill_by_compartment": {
+   "a": 39,
+   "c": 81,
+   "e": 132,
+   "g": 47,
+   "i": 49,
+   "l": 12,
+   "m": 181,
+   "n": 64,
+   "r": 289,
+   "v": 12,
+   "x": 167
+  },
+  "copies_flux_capable_before_gapfill": 1021,
+  "copies_proposed": 4380,
+  "copies_proposed_by_compartment": {
+   "a": 546,
+   "c": 189,
+   "e": 366,
+   "g": 182,
+   "i": 491,
+   "l": 100,
+   "m": 591,
+   "n": 468,
+   "r": 752,
+   "v": 386,
+   "x": 309
+  },
+  "copies_retained": 4380,
+  "copies_retained_by_compartment": {
+   "a": 546,
+   "c": 189,
+   "e": 366,
+   "g": 182,
+   "i": 491,
+   "l": 100,
+   "m": 591,
+   "n": 468,
+   "r": 752,
+   "v": 386,
+   "x": 309
+  },
+  "counts_after": {
+   "genes": 2874,
+   "metabolites": 13579,
+   "reactions": 17196
+  },
+  "direction_curation": {
+   "checks": {
+    "baseline_failures": [],
+    "final_failures": []
+   },
+   "counts": {
+    "applied": 60,
+    "reverted": 0,
+    "rule:oxygenation": 12,
+    "rule:phosphate-hydrolysis": 13,
+    "skipped": 10,
+    "uniprot": 35
+   },
+   "reoriented": 20,
+   "skipped": [
+    {
+     "reaction": "MAR03239",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR03355",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR03775",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR03929",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR04458",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR04589",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR04693",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR04814",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR07133",
+     "reason": "orientation-unresolved"
+    },
+    {
+     "reaction": "MAR09541",
+     "reason": "orientation-unresolved"
+    }
+   ]
+  },
+  "energy_by_compartment": {
+   "a": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 6,
+    "tested": 10
+   },
+   "c": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 5,
+    "tested": 11
+   },
+   "e": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 6,
+    "tested": 10
+   },
+   "g": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 10,
+    "tested": 6
+   },
+   "i": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 6,
+    "tested": 10
+   },
+   "l": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 11,
+    "tested": 5
+   },
+   "m": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 6,
+    "tested": 10
+   },
+   "n": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 6,
+    "tested": 10
+   },
+   "r": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 8,
+    "tested": 8
+   },
+   "v": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 12,
+    "tested": 4
+   },
+   "x": {
+    "cycles": [],
+    "missing_pools": 0,
+    "not_found": 10,
+    "tested": 6
+   }
+  },
+  "energy_export": {
+   "json": {
+    "cycles": {},
+    "passed": true,
+    "status": "evaluated",
+    "tested": [
+     "MNXM3@c",
+     "MNXM63@c",
+     "MNXM51@c",
+     "MNXM121@c",
+     "MNXM423@c",
+     "MNXM6@c",
+     "MNXM10@c",
+     "MNXM38@c",
+     "MNXM208@c",
+     "MNXM21@c",
+     "MNXM89557@c",
+     "MNXM3@a",
+     "MNXM63@a",
+     "MNXM51@a",
+     "MNXM121@a",
+     "MNXM423@a",
+     "MNXM6@a",
+     "MNXM10@a",
+     "MNXM38@a",
+     "MNXM21@a",
+     "MNXM89557@a",
+     "MNXM3@e",
+     "MNXM63@e",
+     "MNXM51@e",
+     "MNXM121@e",
+     "MNXM423@e",
+     "MNXM6@e",
+     "MNXM10@e",
+     "MNXM38@e",
+     "MNXM21@e",
+     "MNXM89557@e",
+     "MNXM3@g",
+     "MNXM51@g",
+     "MNXM6@g",
+     "MNXM10@g",
+     "MNXM38@g",
+     "MNXM21@g",
+     "MNXM3@i",
+     "MNXM63@i",
+     "MNXM51@i",
+     "MNXM121@i",
+     "MNXM423@i",
+     "MNXM6@i",
+     "MNXM10@i",
+     "MNXM38@i",
+     "MNXM208@i",
+     "MNXM21@i",
+     "MNXM3@l",
+     "MNXM51@l",
+     "MNXM6@l",
+     "MNXM10@l",
+     "MNXM21@l",
+     "MNXM3@m",
+     "MNXM63@m",
+     "MNXM51@m",
+     "MNXM121@m",
+     "MNXM423@m",
+     "MNXM6@m",
+     "MNXM10@m",
+     "MNXM38@m",
+     "MNXM21@m",
+     "MNXM89557@m",
+     "MNXM3@n",
+     "MNXM63@n",
+     "MNXM51@n",
+     "MNXM121@n",
+     "MNXM423@n",
+     "MNXM6@n",
+     "MNXM10@n",
+     "MNXM38@n",
+     "MNXM21@n",
+     "MNXM89557@n",
+     "MNXM3@r",
+     "MNXM63@r",
+     "MNXM51@r",
+     "MNXM6@r",
+     "MNXM10@r",
+     "MNXM38@r",
+     "MNXM21@r",
+     "MNXM89557@r",
+     "MNXM3@v",
+     "MNXM51@v",
+     "MNXM6@v",
+     "MNXM10@v",
+     "MNXM3@x",
+     "MNXM51@x",
+     "MNXM6@x",
+     "MNXM10@x",
+     "MNXM38@x",
+     "MNXM21@x"
+    ]
+   },
+   "xml": {
+    "cycles": {},
+    "passed": true,
+    "status": "evaluated",
+    "tested": [
+     "MNXM3@c",
+     "MNXM63@c",
+     "MNXM51@c",
+     "MNXM121@c",
+     "MNXM423@c",
+     "MNXM6@c",
+     "MNXM10@c",
+     "MNXM38@c",
+     "MNXM208@c",
+     "MNXM21@c",
+     "MNXM89557@c",
+     "MNXM3@a",
+     "MNXM63@a",
+     "MNXM51@a",
+     "MNXM121@a",
+     "MNXM423@a",
+     "MNXM6@a",
+     "MNXM10@a",
+     "MNXM38@a",
+     "MNXM21@a",
+     "MNXM89557@a",
+     "MNXM3@e",
+     "MNXM63@e",
+     "MNXM51@e",
+     "MNXM121@e",
+     "MNXM423@e",
+     "MNXM6@e",
+     "MNXM10@e",
+     "MNXM38@e",
+     "MNXM21@e",
+     "MNXM89557@e",
+     "MNXM3@g",
+     "MNXM51@g",
+     "MNXM6@g",
+     "MNXM10@g",
+     "MNXM38@g",
+     "MNXM21@g",
+     "MNXM3@i",
+     "MNXM63@i",
+     "MNXM51@i",
+     "MNXM121@i",
+     "MNXM423@i",
+     "MNXM6@i",
+     "MNXM10@i",
+     "MNXM38@i",
+     "MNXM208@i",
+     "MNXM21@i",
+     "MNXM3@l",
+     "MNXM51@l",
+     "MNXM6@l",
+     "MNXM10@l",
+     "MNXM21@l",
+     "MNXM3@m",
+     "MNXM63@m",
+     "MNXM51@m",
+     "MNXM121@m",
+     "MNXM423@m",
+     "MNXM6@m",
+     "MNXM10@m",
+     "MNXM38@m",
+     "MNXM21@m",
+     "MNXM89557@m",
+     "MNXM3@n",
+     "MNXM63@n",
+     "MNXM51@n",
+     "MNXM121@n",
+     "MNXM423@n",
+     "MNXM6@n",
+     "MNXM10@n",
+     "MNXM38@n",
+     "MNXM21@n",
+     "MNXM89557@n",
+     "MNXM3@r",
+     "MNXM63@r",
+     "MNXM51@r",
+     "MNXM6@r",
+     "MNXM10@r",
+     "MNXM38@r",
+     "MNXM21@r",
+     "MNXM89557@r",
+     "MNXM3@v",
+     "MNXM51@v",
+     "MNXM6@v",
+     "MNXM10@v",
+     "MNXM3@x",
+     "MNXM51@x",
+     "MNXM6@x",
+     "MNXM10@x",
+     "MNXM38@x",
+     "MNXM21@x"
+    ]
+   }
+  },
+  "energy_section": {
+   "ambiguous": {},
+   "by_compartment": {
+    "a": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM121",
+      "MNXM423",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM21",
+      "MNXM89557"
+     ]
+    },
+    "c": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM121",
+      "MNXM423",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM208",
+      "MNXM21",
+      "MNXM89557"
+     ]
+    },
+    "e": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM121",
+      "MNXM423",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM21",
+      "MNXM89557"
+     ]
+    },
+    "g": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM63",
+      "MNXM121",
+      "MNXM423",
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558",
+      "MNXM89557"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM51",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM21"
+     ]
+    },
+    "i": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558",
+      "MNXM89557"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM121",
+      "MNXM423",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM208",
+      "MNXM21"
+     ]
+    },
+    "l": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM63",
+      "MNXM121",
+      "MNXM423",
+      "MNXM38",
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558",
+      "MNXM89557"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM51",
+      "MNXM6",
+      "MNXM10",
+      "MNXM21"
+     ]
+    },
+    "m": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM121",
+      "MNXM423",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM21",
+      "MNXM89557"
+     ]
+    },
+    "n": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM121",
+      "MNXM423",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM21",
+      "MNXM89557"
+     ]
+    },
+    "r": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM121",
+      "MNXM423",
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM63",
+      "MNXM51",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM21",
+      "MNXM89557"
+     ]
+    },
+    "v": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM63",
+      "MNXM121",
+      "MNXM423",
+      "MNXM38",
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558",
+      "MNXM21",
+      "MNXM89557"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM51",
+      "MNXM6",
+      "MNXM10"
+     ]
+    },
+    "x": {
+     "cycles": [],
+     "missing_pools": [],
+     "not_found": [
+      "MNXM63",
+      "MNXM121",
+      "MNXM423",
+      "MNXM208",
+      "MNXM191",
+      "MNXM223",
+      "MNXM7517",
+      "MNXM12233",
+      "MNXM558",
+      "MNXM89557"
+     ],
+     "tested": [
+      "MNXM3",
+      "MNXM51",
+      "MNXM6",
+      "MNXM10",
+      "MNXM38",
+      "MNXM21"
+     ]
+    }
+   },
+   "compartments": [
+    "c",
+    "a",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "v",
+    "x"
+   ],
+   "cycles": {},
+   "expansion_rejected": {
+    "count": 0,
+    "ids": []
+   },
+   "export_passed": {
+    "json": true,
+    "xml": true
+   },
+   "gapfill_rejected": [
+    {
+     "energy_metabolite": "MAM01261c",
+     "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+    },
+    {
+     "energy_metabolite": "MAM01261g",
+     "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+    },
+    {
+     "energy_metabolite": "MAM01261m",
+     "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+    },
+    {
+     "energy_metabolite": "MAM01261x",
+     "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+    }
+   ],
+   "missing_pools": {},
+   "not_found": {
+    "MNXM121@g": [
+     "MNXM121"
+    ],
+    "MNXM121@l": [
+     "MNXM121"
+    ],
+    "MNXM121@r": [
+     "MNXM121"
+    ],
+    "MNXM121@v": [
+     "MNXM121"
+    ],
+    "MNXM121@x": [
+     "MNXM121",
+     "MNXM17"
+    ],
+    "MNXM12233@a": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM12233@c": [
+     "MNXM12233"
+    ],
+    "MNXM12233@e": [
+     "MNXM12233"
+    ],
+    "MNXM12233@g": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM12233@i": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM12233@l": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM12233@m": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM12233@n": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM12233@r": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM12233@v": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM12233@x": [
+     "MNXM12233",
+     "MNXM12236"
+    ],
+    "MNXM191@a": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@c": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@e": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@g": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@i": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@l": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@m": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@n": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@r": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@v": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM191@x": [
+     "MNXM191",
+     "MNXM232"
+    ],
+    "MNXM208@a": [
+     "MNXM208"
+    ],
+    "MNXM208@e": [
+     "MNXM208"
+    ],
+    "MNXM208@g": [
+     "MNXM208",
+     "MNXM119"
+    ],
+    "MNXM208@l": [
+     "MNXM208"
+    ],
+    "MNXM208@m": [
+     "MNXM208"
+    ],
+    "MNXM208@n": [
+     "MNXM208"
+    ],
+    "MNXM208@r": [
+     "MNXM208",
+     "MNXM119"
+    ],
+    "MNXM208@v": [
+     "MNXM208",
+     "MNXM119"
+    ],
+    "MNXM208@x": [
+     "MNXM208"
+    ],
+    "MNXM21@v": [
+     "MNXM26"
+    ],
+    "MNXM223@a": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM223@c": [
+     "MNXM223"
+    ],
+    "MNXM223@e": [
+     "MNXM223"
+    ],
+    "MNXM223@g": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM223@i": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM223@l": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM223@m": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM223@n": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM223@r": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM223@v": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM223@x": [
+     "MNXM223",
+     "MNXM509"
+    ],
+    "MNXM38@l": [
+     "MNXM38",
+     "MNXM33"
+    ],
+    "MNXM38@v": [
+     "MNXM38",
+     "MNXM33"
+    ],
+    "MNXM423@g": [
+     "MNXM423"
+    ],
+    "MNXM423@l": [
+     "MNXM423"
+    ],
+    "MNXM423@r": [
+     "MNXM423"
+    ],
+    "MNXM423@v": [
+     "MNXM423"
+    ],
+    "MNXM423@x": [
+     "MNXM423",
+     "MNXM495"
+    ],
+    "MNXM558@a": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@c": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@e": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@g": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@i": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@l": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@m": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@n": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@r": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@v": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM558@x": [
+     "MNXM558",
+     "MNXM2178"
+    ],
+    "MNXM63@g": [
+     "MNXM63",
+     "MNXM220"
+    ],
+    "MNXM63@l": [
+     "MNXM63",
+     "MNXM220"
+    ],
+    "MNXM63@v": [
+     "MNXM63",
+     "MNXM220"
+    ],
+    "MNXM63@x": [
+     "MNXM63",
+     "MNXM220"
+    ],
+    "MNXM7517@a": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@c": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@e": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@g": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@i": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@l": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@m": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@n": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@r": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@v": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM7517@x": [
+     "MNXM7517",
+     "MNXM12235"
+    ],
+    "MNXM89557@g": [
+     "MNXM20"
+    ],
+    "MNXM89557@i": [
+     "MNXM20",
+     "MNXM15"
+    ],
+    "MNXM89557@l": [
+     "MNXM20"
+    ],
+    "MNXM89557@v": [
+     "MNXM20"
+    ],
+    "MNXM89557@x": [
+     "MNXM89557"
+    ]
+   },
+   "requested": [
+    "MNXM3",
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM6",
+    "MNXM10",
+    "MNXM38",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558",
+    "MNXM21",
+    "MNXM89557"
+   ],
+   "tested": [
+    "MNXM3@c",
+    "MNXM63@c",
+    "MNXM51@c",
+    "MNXM121@c",
+    "MNXM423@c",
+    "MNXM6@c",
+    "MNXM10@c",
+    "MNXM38@c",
+    "MNXM208@c",
+    "MNXM21@c",
+    "MNXM89557@c",
+    "MNXM3@a",
+    "MNXM63@a",
+    "MNXM51@a",
+    "MNXM121@a",
+    "MNXM423@a",
+    "MNXM6@a",
+    "MNXM10@a",
+    "MNXM38@a",
+    "MNXM21@a",
+    "MNXM89557@a",
+    "MNXM3@e",
+    "MNXM63@e",
+    "MNXM51@e",
+    "MNXM121@e",
+    "MNXM423@e",
+    "MNXM6@e",
+    "MNXM10@e",
+    "MNXM38@e",
+    "MNXM21@e",
+    "MNXM89557@e",
+    "MNXM3@g",
+    "MNXM51@g",
+    "MNXM6@g",
+    "MNXM10@g",
+    "MNXM38@g",
+    "MNXM21@g",
+    "MNXM3@i",
+    "MNXM63@i",
+    "MNXM51@i",
+    "MNXM121@i",
+    "MNXM423@i",
+    "MNXM6@i",
+    "MNXM10@i",
+    "MNXM38@i",
+    "MNXM208@i",
+    "MNXM21@i",
+    "MNXM3@l",
+    "MNXM51@l",
+    "MNXM6@l",
+    "MNXM10@l",
+    "MNXM21@l",
+    "MNXM3@m",
+    "MNXM63@m",
+    "MNXM51@m",
+    "MNXM121@m",
+    "MNXM423@m",
+    "MNXM6@m",
+    "MNXM10@m",
+    "MNXM38@m",
+    "MNXM21@m",
+    "MNXM89557@m",
+    "MNXM3@n",
+    "MNXM63@n",
+    "MNXM51@n",
+    "MNXM121@n",
+    "MNXM423@n",
+    "MNXM6@n",
+    "MNXM10@n",
+    "MNXM38@n",
+    "MNXM21@n",
+    "MNXM89557@n",
+    "MNXM3@r",
+    "MNXM63@r",
+    "MNXM51@r",
+    "MNXM6@r",
+    "MNXM10@r",
+    "MNXM38@r",
+    "MNXM21@r",
+    "MNXM89557@r",
+    "MNXM3@v",
+    "MNXM51@v",
+    "MNXM6@v",
+    "MNXM10@v",
+    "MNXM3@x",
+    "MNXM51@x",
+    "MNXM6@x",
+    "MNXM10@x",
+    "MNXM38@x",
+    "MNXM21@x"
+   ],
+   "unassayed_pools": {}
+  },
+  "expansion_gate_rejected": 0,
+  "gapfill_candidates": 4221,
+  "gapfill_energy_rejected": [
+   {
+    "energy_metabolite": "MAM01261c",
+    "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+   },
+   {
+    "energy_metabolite": "MAM01261g",
+    "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+   },
+   {
+    "energy_metabolite": "MAM01261m",
+    "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+   },
+   {
+    "energy_metabolite": "MAM01261x",
+    "reaction": "GAPFILL_PTR_MAM02530c_MAM02530m"
+   }
+  ],
+  "gapfill_gate_status": "warning",
+  "gapfill_inactive_dropped": 0,
+  "gapfill_selected": 54,
+  "gapfill_selected_blocked": 0,
+  "reactions_unblocked_by_gapfill": 73,
+  "reference_sha256": {
+   "thg-reference.json": "ed14dbba57b575f7050ad989be306c1293ea27ce299a728746d74fa38b1d0819",
+   "thg-reference.xml": "827df9828816e2ad6b40a111279bfdbb3f019321be85985e18215b06e3c57400"
+  },
+  "rhea_placement": {
+   "added": [
+    "THG_RHEA_29351_ec",
+    "THG_RHEA_29655_lc",
+    "THG_RHEA_29823_lc",
+    "THG_RHEA_60368_ec",
+    "THG_RHEA_66324_ec",
+    "THG_RHEA_66616_ec",
+    "THG_RHEA_71059_ec",
+    "THG_RHEA_71067_ec",
+    "THG_RHEA_71071_ec",
+    "THG_RHEA_71075_ec",
+    "THG_RHEA_72855_mc",
+    "THG_RHEA_73699_mc",
+    "THG_RHEA_73703_rc",
+    "THG_RHEA_76339_ec"
+   ],
+   "counts": {
+    "added": 14,
+    "ambiguous": 1,
+    "missing_pool": 36,
+    "new_genes": 4,
+    "present": 49,
+    "records": 127,
+    "rejected_energy": 0,
+    "unbalanced": 0
+   },
+   "new_genes": [
+    "ENSG00000151475",
+    "ENSG00000152128",
+    "ENSG00000161091",
+    "ENSG00000164073"
+   ],
+   "rejected_energy": {}
+  },
+  "run": "draft-v5-reference",
+  "tasks": {
+   "n_tasks": 57,
+   "passed": true,
+   "schema_version": 2,
+   "status": "passed",
+   "suite": "metabolicTasks_Essential",
+   "suite_version": "d0c58503fc44d1eb",
+   "task_schema_version": 2,
+   "tolerance": 1e-06
+  }
+ }
+]
