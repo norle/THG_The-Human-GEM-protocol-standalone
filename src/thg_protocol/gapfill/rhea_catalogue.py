@@ -185,7 +185,10 @@ def _oriented(
 
 
 def _activities(
-    entry: dict[str, Any], transports: set[str], *, experimental_directions: bool = False
+    entry: dict[str, Any],
+    transports: set[str],
+    *,
+    experimental_directions: bool = False,
 ):
     """``(rhea id, references, directions, molecule)`` per experimental activity.
 
