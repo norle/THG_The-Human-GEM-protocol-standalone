@@ -1,6 +1,20 @@
 # Draft publication figures
 
-## Draft v3 (v5 reference)
+## Draft v4 (v5 reference, 5-figure redesign)
+
+Regenerate all five figures (SVG and PDF) and `../manuscript/table1-v4.csv`
+with `/home/reinism/miniconda3/envs/thg_standalone/bin/python publication/scripts/plot_draft_v4.py`.
+Every number is read from `../ws1/draft-v5-reference/`,
+`../manuscript/draft-v5-results/`, `../manuscript/draft-v4-results/ptr-ceiling/`,
+and `../../configs/rhea-transports-v2.json`, and verified by assertions.
+
+- **Figure 1.** [Workflow](draft-v4-fig1-workflow.svg) ([PDF](draft-v4-fig1-workflow.pdf)): compact two-track reference reconstruction and downstream specialization (lung GIMME + endothelial pathway extension).
+- **Figure 2.** [Energy & directions](draft-v4-fig2-energy-directions.svg) ([PDF](draft-v4-fig2-energy-directions.pdf)): all-compartment 11×11 energy-cycle assay (90 pools), pre-expansion direction curation (60 changes), and default-bounds biomass optimum shift.
+- **Figure 3.** [Compartments & ceiling](draft-v4-fig3-compartments-ceiling.svg) ([PDF](draft-v4-fig3-compartments-ceiling.pdf)): *CES1* GO placement (including unmodelled lipid droplet), per-compartment flux capability (marking `a: 85→39`), and PTR connectivity ceiling vs. energy barrier.
+- **Figure 4.** [Rhea transports](draft-v4-fig4-rhea-transports.svg) ([PDF](draft-v4-fig4-rhea-transports.pdf)): single-solute PTR vs. SLC41A1 antiporter, membrane-stratified outcomes for 105 reaction–membrane pairs, and structured table of all 14 placed human transports.
+- **Figure 5.** [Tissue & endothelial](draft-v4-fig5-tissue-endothelial.svg) ([PDF](draft-v4-fig5-tissue-endothelial.pdf)): 604-sample GTEx lung retention, AKR1D1/AKR1C4 bile-acid bottleneck, split-scale removed subsystems, and 307-reaction endothelial glycocalyx extension.
+
+## Draft v3 (v5 reference, superseded 4-figure layout)
 
 Regenerate all four figures (SVG and PDF) and `../manuscript/table1-v3.csv`
 with `python publication/scripts/plot_draft_v3.py` in `thg_standalone`. Every
