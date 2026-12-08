@@ -529,3 +529,68 @@ def test_schema_2_missing_pool_reported_before_ambiguity():
     report = place_rhea_transports(model, catalogue(rec), energy_compartments=None)
     assert report["missing_pool"] == ["RHEA:4"]
     assert report["ambiguous"] == []
+
+
+def additions(*pairs):
+    return {
+        "schema_version": 1,
+        "additions": [
+            {"model_chebi": a, "add_chebi": b, "reason": "test"} for a, b in pairs
+        ],
+    }
+
+
+def test_chebi_additions_extend_every_compartment():
+    from thg_protocol.gapfill.rhea import add_chebi_crossrefs
+
+    model = toy()
+    for met in model.metabolites:
+        if met.annotation["chebi"] == "CHEBI:15378":
+            met.annotation["chebi"] = "CHEBI:24636"
+    report = add_chebi_crossrefs(model, additions(("CHEBI:24636", "CHEBI:15378")))
+    assert report == {
+        "CHEBI:24636 -> CHEBI:15378": ["m15378_c", "m15378_e", "m15378_l"]
+    }
+    assert model.metabolites.m15378_l.annotation["chebi"] == [
+        "CHEBI:24636",
+        "CHEBI:15378",
+    ]
+    placed = place_rhea_transports(
+        model, catalogue3(record()), energy_compartments=None
+    )
+    assert placed["added"] == ["THG_RHEA_66172_lc"]
+    assert placed["created_pools"] == {}
+
+
+def test_chebi_addition_is_idempotent_and_keeps_lists():
+    from thg_protocol.gapfill.rhea import add_chebi_crossrefs
+
+    model = toy()
+    model.metabolites.m3_c.annotation["chebi"] = ["CHEBI:3", "CHEBI:4"]
+    add_chebi_crossrefs(model, additions(("CHEBI:3", "CHEBI:4")))
+    assert model.metabolites.m3_c.annotation["chebi"] == ["CHEBI:3", "CHEBI:4"]
+    assert model.metabolites.m3_l.annotation["chebi"] == ["CHEBI:3", "CHEBI:4"]
+
+
+def test_chebi_addition_matching_nothing_is_an_error():
+    from thg_protocol.gapfill.rhea import add_chebi_crossrefs
+
+    with pytest.raises(ValueError, match="CHEBI:999"):
+        add_chebi_crossrefs(toy(), additions(("CHEBI:999", "CHEBI:3")))
+
+
+def test_chebi_additions_file_in_fingerprint_only_when_configured(tmp_path):
+    from thg_protocol.workflow.rhea_transports import RheaTransportStage
+
+    path = tmp_path / "catalogue.json"
+    path.write_text(json.dumps(catalogue(record())))
+    stage = RheaTransportStage()
+    context = _stage_context(tmp_path, path)
+    assert "chebi_additions_sha256" not in stage.fingerprint_data(context)
+    extra = tmp_path / "additions.json"
+    extra.write_text(json.dumps(additions(("CHEBI:3", "CHEBI:4"))))
+    context.config.sections["gapfill"]["rhea_chebi_additions"] = str(extra)
+    before = stage.fingerprint_data(context)
+    assert before["chebi_additions_sha256"]
+    extra.write_text(json.dumps(additions(("CHEBI:3", "CHEBI:35491"))))
+    assert stage.fingerprint_data(context) != before

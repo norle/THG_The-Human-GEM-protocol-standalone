@@ -325,6 +325,36 @@ def _new_pool(model, chemical, side, by_chemical, chemicals, registry):
     return made, info, None
 
 
+def add_chebi_crossrefs(model, additions):
+    """Add curated ChEBI cross-references before Rhea placement.
+
+    ``additions`` (schema 1) lists ``{"model_chebi", "add_chebi", "reason"}``:
+    every metabolite annotated ``model_chebi`` also gets ``add_chebi``; the
+    original IDs are kept. This links model species to the (often more
+    specific or differently charged) ChEBI entity a Rhea transport names.
+    Returns ``"<model> -> <added>"`` -> sorted metabolite IDs. An entry that
+    matches no metabolite is an error, so a stale file cannot pass silently.
+    """
+    if additions.get("schema_version") != 1:
+        raise ValueError("expected ChEBI additions schema version 1")
+    report = {}
+    for entry in additions["additions"]:
+        source, target = entry["model_chebi"], entry["add_chebi"]
+        changed = []
+        for met in model.metabolites:
+            ids = [str(item) for item in _listed(met.annotation.get("chebi"))]
+            if source not in ids:
+                continue
+            if target not in ids:
+                ids.append(target)
+            met.annotation["chebi"] = ids
+            changed.append(met.id)
+        if not changed:
+            raise ValueError(f"ChEBI addition {source} -> {target} matches nothing")
+        report[f"{source} -> {target}"] = sorted(changed)
+    return report
+
+
 def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
     """Add catalogue transports to ``model`` in place, before PTR gapfill.
 

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "description": "Curated ChEBI cross-references added to model metabolites before Rhea transport placement (reference v7). Each model metabolite annotated model_chebi also gets add_chebi; original IDs are kept. Found from the Task 7 dry run: Rhea chemicals that would otherwise have been created as new metabolites duplicating an existing species.",
+  "additions": [
+    {
+      "model_chebi": "CHEBI:45744",
+      "add_chebi": "CHEBI:35418",
+      "reason": "N-acetylneuraminate (MAM02543): model names N-acetyl-beta-neuraminic acid, Rhea the anomer-unspecified N-acetylneuraminate; same formula and charge (C11H18NO9, -1)."
+    },
+    {
+      "model_chebi": "CHEBI:18066",
+      "add_chebi": "CHEBI:58885",
+      "reason": "UDP-glucose (MAM03108): Rhea names UDP-alpha-D-glucose(2-); MetaNetX 4.4 gives both ChEBI IDs MNXM1104702; model carries the older MNXM52."
+    },
+    {
+      "model_chebi": "CHEBI:16650",
+      "add_chebi": "CHEBI:67138",
+      "reason": "UDP-N-acetyl-D-galactosamine (MAM03110): Rhea names the alpha anomer (2-); MetaNetX 4.4 gives both MNXM1100890; model carries the older MNXM162233."
+    },
+    {
+      "model_chebi": "CHEBI:28867",
+      "add_chebi": "CHEBI:53210",
+      "reason": "O-propanoylcarnitine (MAM02657): Rhea names the (R) enantiomer; MetaNetX 4.4 gives both MNXM1105887; model carries older MNXM3074/MNXM6397."
+    },
+    {
+      "model_chebi": "CHEBI:28645",
+      "add_chebi": "CHEBI:37721",
+      "reason": "fructose (MAM01840): model names beta-D-fructofuranose, Rhea D-fructose (anomer-unspecified); same formula and charge."
+    },
+    {
+      "model_chebi": "CHEBI:28061",
+      "add_chebi": "CHEBI:4139",
+      "reason": "galactose (MAM01910): model names alpha-D-galactose, Rhea D-galactose (anomer-unspecified); same formula and charge."
+    },
+    {
+      "model_chebi": "CHEBI:7916",
+      "add_chebi": "CHEBI:29032",
+      "reason": "pantothenate (MAM02680, C9H16NO5, -1): model names pantothenic acid without stereo; Rhea names (R)-pantothenate, the natural form."
+    },
+    {
+      "model_chebi": "CHEBI:17242",
+      "add_chebi": "CHEBI:58539",
+      "reason": "dehydroascorbic acid (MAM01655, C6H5O6, -1): Rhea names L-dehydroascorbate, the pH 7.3 microspecies the model's formula already describes."
+    },
+    {
+      "model_chebi": "CHEBI:28774",
+      "add_chebi": "CHEBI:57261",
+      "reason": "reverse triiodothyronine (MAM02839): Rhea names the 3,3',5'-triiodo-L-thyronine zwitterion; same formula and charge."
+    },
+    {
+      "model_chebi": "CHEBI:181839",
+      "add_chebi": "CHEBI:155847",
+      "reason": "Leucyl-Proline (MAM03717): Rhea names L-leucyl-L-proline zwitterion; same formula and charge."
+    },
+    {
+      "model_chebi": "CHEBI:30797",
+      "add_chebi": "CHEBI:15595",
+      "reason": "malate (MAM02439, C4H4O5, -2): Rhea RHEA:72295 names stereo-unspecified malate(2-); without this link a neutral malic acid (MetaNetX MNXM1107193 formula) would be created."
+    }
+  ]
+}

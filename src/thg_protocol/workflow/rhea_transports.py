@@ -2,7 +2,8 @@
 
 Off unless ``gapfill.rhea_before_ptr`` is true. Takes the gapfill source model
 (Human Database integration if it ran, else the β2 export) after the β2 gate,
-places ``gapfill.rhea_catalogue`` with ``place_rhea_transports`` and gates the
+adds the curated ChEBI cross-references in ``gapfill.rhea_chebi_additions``
+(if set), places ``gapfill.rhea_catalogue`` with ``place_rhea_transports`` and gates the
 additions over ``gapfill.energy_assay_compartments`` (``"all"`` if unset).
 ``load-gapfill-source`` then starts from this model.
 """
@@ -42,6 +43,7 @@ class RheaTransportStage:
     def fingerprint_data(self, context: StageContext) -> Mapping[str, object]:
         section = _section(context.config)
         catalogue = section.get("rhea_catalogue")
+        additions = section.get("rhea_chebi_additions")
         return {
             "stage": self.id,
             "version": self.implementation_version,
@@ -53,10 +55,18 @@ class RheaTransportStage:
             ),
             "solver": section.get("solver"),
             "dependencies": dependency_hashes(context, self.dependencies),
+            **(
+                {"chebi_additions_sha256": sha256_file(Path(additions))}
+                if isinstance(additions, str)
+                else {}
+            ),
         }
 
     def run(self, context: StageContext, work_dir: Path) -> StageResult:
-        from thg_protocol.gapfill.rhea import place_rhea_transports
+        from thg_protocol.gapfill.rhea import (
+            add_chebi_crossrefs,
+            place_rhea_transports,
+        )
         from thg_protocol.gapfill.solvers import default_solver, resolve_solver
 
         section = _section(context.config)
@@ -78,11 +88,26 @@ class RheaTransportStage:
         catalogue = json.loads(catalogue_path.read_text(encoding="utf-8"))
         with default_solver(resolve_solver(section.get("solver"))):
             model = load_model(source)
+            additions_path = section.get("rhea_chebi_additions")
+            chebi_added = (
+                add_chebi_crossrefs(
+                    model,
+                    json.loads(Path(str(additions_path)).read_text(encoding="utf-8")),
+                )
+                if additions_path
+                else None
+            )
             report = place_rhea_transports(
                 model,
                 catalogue,
                 energy_compartments=section.get("energy_assay_compartments", "all"),
             )
+        if chebi_added is not None:
+            report["chebi_additions"] = {
+                "path": str(additions_path),
+                "sha256": sha256_file(Path(str(additions_path))),
+                "metabolites": chebi_added,
+            }
         report["source"] = {
             "stage": source_stage,
             "sha256": sha256_file(source),

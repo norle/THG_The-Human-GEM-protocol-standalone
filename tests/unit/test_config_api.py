@@ -467,3 +467,23 @@ def test_rhea_before_ptr_needs_a_catalogue(tmp_path):
     assert config.sections["gapfill"]["rhea_catalogue"] == str(catalogue.resolve())
     with pytest.raises(ConfigError, match="rhea_before_ptr"):
         load_workflow_config(_sink_milp_config(tmp_path, rhea_before_ptr="yes"))
+
+
+def test_rhea_chebi_additions_is_a_resolved_workflow_only_path(tmp_path):
+    from thg_protocol.workflow.gapfill import _parameters
+
+    catalogue = tmp_path / "rhea.json"
+    catalogue.write_text("{}")
+    extra = tmp_path / "additions.json"
+    extra.write_text("{}")
+    config = load_workflow_config(
+        _sink_milp_config(
+            tmp_path,
+            rhea_before_ptr=True,
+            rhea_catalogue=str(catalogue),
+            rhea_chebi_additions=str(extra),
+        )
+    )
+    section = config.sections["gapfill"]
+    assert section["rhea_chebi_additions"] == str(extra.resolve())
+    assert "rhea_chebi_additions" not in _parameters(section)

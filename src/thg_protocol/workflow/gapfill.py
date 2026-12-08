@@ -332,6 +332,7 @@ def _parameters(section: Mapping[str, object]) -> dict[str, Any]:
             "solver",
             "rhea_before_ptr",
             "rhea_catalogue",
+            "rhea_chebi_additions",
         }
     }
 
