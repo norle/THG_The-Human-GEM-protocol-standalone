@@ -1,4 +1,4 @@
-"""Freeze reviewed human Rhea transports (catalogue schema 2).
+"""Freeze reviewed human Rhea transports (catalogue schemas 2 and 3).
 
 A record is kept when its Rhea reaction is approved, chemically balanced and a
 transport; a reviewed human protein has experimental (``ECO:0000269``, PubMed)
@@ -12,6 +12,14 @@ written in their physiological direction; ``direction`` names how the first
 transported chemical moves (``in-to-out`` or ``out-to-in``), or ``both``.
 Lipid flips between leaflets (equations naming a ``phospho`` chemical) are
 excluded.
+
+Schema 3 (reference v7) changes three rules. An activity no longer needs a
+physiological direction: a record is one-way only when its UniProt
+physiological reaction carries experimental (``ECO:0000269``, PubMed)
+evidence, otherwise ``both``; ``EFFLUX`` is not used. Membrane subtypes in
+``MEMBRANES_V3`` are mapped. Terms with a non-numeric coefficient (``n H(+)``)
+mark the record ``"stoichiometry": "undefined"`` instead of being read as 1.
+A ``funnel`` counts what each rule kept.
 """
 
 from __future__ import annotations
@@ -39,6 +47,16 @@ MEMBRANES = {
     "Mitochondrion inner membrane": ("c", "m"),
     "Cytoplasmic vesicle membrane": ("c", "v"),
 }
+#: Schema 3: ``MEMBRANES`` plus subtypes whose compartments are unambiguous.
+MEMBRANES_V3 = {
+    **MEMBRANES,
+    "Apical cell membrane": ("c", "e"),
+    "Basolateral cell membrane": ("c", "e"),
+    "Basal cell membrane": ("c", "e"),
+    "Golgi apparatus, Golgi stack membrane": ("c", "g"),
+    "Golgi apparatus, trans-Golgi network membrane": ("c", "g"),
+    "Sarcoplasmic reticulum membrane": ("c", "r"),
+}
 #: Experimentally characterized lysosomal efflux without a UniProt direction.
 EFFLUX = {
     ("O60931", "66172"),
@@ -47,6 +65,7 @@ EFFLUX = {
     ("Q8NBW4", "73419"),
 }
 _TERM = re.compile(r"(?:(\d+) )?(.+)\((in|out)\)")
+_UNDEFINED = re.compile(r"\d*n ")
 
 
 def _payload(path: Path) -> bytes:
@@ -81,9 +100,13 @@ def _transports(tar: tarfile.TarFile, release: str) -> set[str]:
 
 
 def _equations(
-    tar: tarfile.TarFile, release: str, wanted: set[str]
+    tar: tarfile.TarFile, release: str, wanted: set[str], *, undefined: bool = False
 ) -> dict[str, dict[str, Any]]:
-    """Rhea ID -> definition and ``(chebi, side, coefficient)`` terms."""
+    """Rhea ID -> definition and ``(chebi, side, coefficient)`` terms.
+
+    With ``undefined``, a term named with a non-numeric coefficient (``n``,
+    ``2n``) flags the equation ``undefined``; schema 2 reads it as 1.
+    """
     text = gzip.decompress(
         tar.extractfile(f"{release}/txt/rhea-reactions.txt.gz").read()  # type: ignore[union-attr]
     ).decode()
@@ -103,21 +126,33 @@ def _equations(
         if len(names) != 2 or [len(s) for s in names] != [len(s) for s in chemicals]:
             continue
         terms = []
+        flagged = False
+        chemical_pattern = (
+            r"(?:(\d+|\d*n) )?(CHEBI:\d+)" if undefined else r"(?:(\d+) )?(CHEBI:\d+)"
+        )
         for sign, side_names, side_chemicals in zip(
             (-1, 1), names, chemicals, strict=True
         ):
             for name, chemical in zip(side_names, side_chemicals, strict=True):
                 match = _TERM.fullmatch(name)
-                chebi = re.fullmatch(r"(?:(\d+) )?(CHEBI:\d+)", chemical)
+                chebi = re.fullmatch(chemical_pattern, chemical)
                 if not match or not chebi:
                     terms = []
                     break
+                if undefined and (
+                    _UNDEFINED.match(match[2]) or (chebi[1] or "").endswith("n")
+                ):
+                    flagged = True
                 terms.append((chebi[2], match[3], sign * int(match[1] or 1)))
             else:
                 continue
             break
         if terms:
-            result[rid] = {"definition": definition, "terms": terms}
+            result[rid] = {
+                "definition": definition,
+                "terms": terms,
+                "undefined": flagged,
+            }
     return result
 
 
@@ -149,8 +184,14 @@ def _oriented(
     return terms, f"{cargo[1]}-to-{'out' if cargo[1] == 'in' else 'in'}"
 
 
-def _activities(entry: dict[str, Any], transports: set[str]):
-    """``(rhea id, references, directions, molecule)`` per experimental activity."""
+def _activities(
+    entry: dict[str, Any], transports: set[str], *, experimental_directions: bool = False
+):
+    """``(rhea id, references, directions, molecule)`` per experimental activity.
+
+    With ``experimental_directions``, only physiological directions with
+    experimental evidence are returned.
+    """
     for comment in entry.get("comments", []):
         if comment.get("commentType") != "CATALYTIC ACTIVITY":
             continue
@@ -164,6 +205,8 @@ def _activities(entry: dict[str, Any], transports: set[str]):
                 directions = {
                     x["directionType"]
                     for x in comment.get("physiologicalReactions", [])
+                    if not experimental_directions
+                    or _experimental(x.get("evidences", []))
                 }
                 yield rid, references, directions, comment.get("molecule")
 
@@ -189,20 +232,33 @@ def freeze(
     ph_mapping: Path | None = None,
     *,
     release: str = "141",
+    schema: int = 2,
 ) -> dict[str, Any]:
-    """Build the schema 2 catalogue from a Rhea release and UniProt JSON."""
+    """Build the schema 2 or 3 catalogue from a Rhea release and UniProt JSON."""
+    if schema not in (2, 3):
+        raise ValueError(f"unsupported catalogue schema {schema}")
+    v3 = schema == 3
+    membranes = MEMBRANES_V3 if v3 else MEMBRANES
     entries = json.loads(_payload(proteins))["results"]
     with tarfile.open(archive) as tar:
         transports = _transports(tar, release)
-        equations = _equations(tar, release, transports)
+        equations = _equations(tar, release, transports, undefined=v3)
     genes = _ensembl_genes(ensembl)
     records = []
+    funnel: dict[str, Any] = {
+        "experimental_activities": 0,
+        "lipid_flips": 0,
+        "with_mapped_location": 0,
+        "skipped_locations": defaultdict(int),
+    }
     for entry in entries:
         if entry.get("entryType") != "UniProtKB reviewed (Swiss-Prot)":
             continue
         accession = entry["primaryAccession"]
         grouped: dict[str, dict[str, Any]] = {}
-        for rid, references, directions, molecule in _activities(entry, set(equations)):
+        for rid, references, directions, molecule in _activities(
+            entry, set(equations), experimental_directions=v3
+        ):
             group = grouped.setdefault(
                 rid, {"references": set(), "directions": set(), "molecules": set()}
             )
@@ -211,13 +267,17 @@ def freeze(
             group["molecules"].add(molecule)
         for rid, group in sorted(grouped.items()):
             equation = equations[rid]
+            funnel["experimental_activities"] += 1
             if "phospho" in equation["definition"]:
+                funnel["lipid_flips"] += 1
                 continue
             directions = group["directions"]
             if directions == {"left-to-right", "right-to-left"}:
                 physiological = "both"
             elif len(directions) == 1:
                 physiological = next(iter(directions))
+            elif v3:
+                physiological = "both"
             elif (accession, rid) in EFFLUX:
                 left_cargo = equation["terms"][0][1]
                 physiological = (
@@ -226,14 +286,34 @@ def freeze(
             else:
                 continue
             terms, direction = _oriented(list(equation["terms"]), physiological)
-            locations = _locations(entry, group["molecules"]) & MEMBRANES.keys()
+            found = _locations(entry, group["molecules"])
+            locations = found & membranes.keys()
+            if locations:
+                funnel["with_mapped_location"] += 1
+            else:
+                for location in sorted(found) or ["(no experimental location)"]:
+                    funnel["skipped_locations"][location] += 1
             for membrane in sorted(locations):
-                if (accession, rid) in EFFLUX and membrane != "Lysosome membrane":
+                if (
+                    not v3
+                    and (accession, rid) in EFFLUX
+                    and membrane != "Lysosome membrane"
+                ):
                     continue
-                inside, outside = MEMBRANES[membrane]
+                inside, outside = membranes[membrane]
                 placement = {"in": inside, "out": outside}
+                extra = (
+                    {
+                        "stoichiometry": "undefined"
+                        if equation["undefined"]
+                        else "defined"
+                    }
+                    if v3
+                    else {}
+                )
                 records.append(
                     {
+                        **extra,
                         "rhea": f"RHEA:{rid}",
                         "uniprot": accession,
                         "genes": genes.get(accession, []),
@@ -252,8 +332,12 @@ def freeze(
                 source, target = f"CHEBI:{row['CHEBI']}", f"CHEBI:{row['CHEBI_PH7_3']}"
                 if source != target and target in chemicals:
                     aliases[source] = target
-    return {
-        "schema_version": 2,
+    records = sorted(
+        {json.dumps(r, sort_keys=True): r for r in records}.values(),
+        key=lambda r: (r["rhea"], r["uniprot"], r["membrane"]),
+    )
+    catalogue: dict[str, Any] = {
+        "schema_version": schema,
         "taxon": 9606,
         "rhea_release": int(release),
         "archive_sha256": hashlib.sha256(Path(archive).read_bytes()).hexdigest(),
@@ -265,11 +349,16 @@ def freeze(
         if ph_mapping
         else None,
         "aliases": dict(sorted(aliases.items())),
-        "records": sorted(
-            {json.dumps(r, sort_keys=True): r for r in records}.values(),
-            key=lambda r: (r["rhea"], r["uniprot"], r["membrane"]),
-        ),
+        "records": records,
     }
+    if v3:
+        funnel["skipped_locations"] = dict(sorted(funnel["skipped_locations"].items()))
+        funnel["records"] = len(records)
+        funnel["undefined_stoichiometry"] = sum(
+            r["stoichiometry"] == "undefined" for r in records
+        )
+        catalogue["funnel"] = funnel
+    return catalogue
 
 
-__all__ = ["EFFLUX", "MEMBRANES", "freeze"]
+__all__ = ["EFFLUX", "MEMBRANES", "MEMBRANES_V3", "freeze"]

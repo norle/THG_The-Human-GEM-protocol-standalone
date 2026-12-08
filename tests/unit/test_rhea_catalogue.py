@@ -1,4 +1,4 @@
-"""Schema 2 human Rhea transport catalogue."""
+"""Schema 2 and 3 human Rhea transport catalogues."""
 
 import gzip
 import io
@@ -52,6 +52,10 @@ REACTIONS = {
         "a 1,2-diacyl-sn-glycero-3-phosphocholine(out)",
         "CHEBI:57643 = CHEBI:57643",
     ),
+    "70016": (
+        "L-histidine(out) + n H(+)(out) = L-histidine(in) + n H(+)(in)",
+        "CHEBI:57595 + CHEBI:15378 = CHEBI:57595 + CHEBI:15378",
+    ),
 }
 
 
@@ -82,7 +86,12 @@ def _archive(path):
 EXPERIMENTAL = [{"evidenceCode": "ECO:0000269", "source": "PubMed", "id": "111"}]
 
 
-def _activity(rid, directions, *, evidences=EXPERIMENTAL):
+INFERRED = [{"evidenceCode": "ECO:0000305"}]
+
+
+def _activity(
+    rid, directions, *, evidences=EXPERIMENTAL, physiological_evidences=EXPERIMENTAL
+):
     name = REACTIONS[rid][0]
     master = int(rid)
     return {
@@ -99,7 +108,7 @@ def _activity(rid, directions, *, evidences=EXPERIMENTAL):
                     "database": "Rhea",
                     "id": f"RHEA:{master + (1 if direction == 'left-to-right' else 2)}",
                 },
-                "evidences": EXPERIMENTAL,
+                "evidences": physiological_evidences,
             }
             for direction in directions
         ],
@@ -142,6 +151,19 @@ PROTEINS = [
         [_activity("70012", ["left-to-right", "right-to-left"])],
         ["Cell membrane"],
     ),
+    _protein(
+        "P00006",
+        [_activity("70004", ["left-to-right"], physiological_evidences=INFERRED)],
+        ["Apical cell membrane"],
+    ),
+    _protein("P00007", [_activity("70004", [])], ["Basolateral cell membrane"]),
+    _protein("P00008", [_activity("70016", ["left-to-right"])], ["Lysosome membrane"]),
+    _protein("P00009", [_activity("70000", ["left-to-right"])], ["Endosome membrane"]),
+    _protein(
+        "P00010",
+        [_activity("66172", ["left-to-right"], physiological_evidences=INFERRED)],
+        ["Lysosome membrane"],
+    ),
 ]
 ENSEMBL = [
     {
@@ -157,8 +179,7 @@ ENSEMBL = [
 ]
 
 
-@pytest.fixture
-def frozen(tmp_path):
+def _inputs(tmp_path):
     archive = _archive(tmp_path / "141.tar.bz2")
     proteins = tmp_path / "proteins.json.gz"
     proteins.write_bytes(gzip.compress(json.dumps({"results": PROTEINS}).encode()))
@@ -166,7 +187,17 @@ def frozen(tmp_path):
     ensembl.write_bytes(gzip.compress(json.dumps({"results": ENSEMBL}).encode()))
     mapping = tmp_path / "chebi_pH7_3_mapping.tsv"
     mapping.write_text("CHEBI\tCHEBI_PH7_3\tORIGIN\n16947\t16947\tcomputation\n")
-    return freeze(archive, proteins, ensembl, mapping)
+    return archive, proteins, ensembl, mapping
+
+
+@pytest.fixture
+def frozen(tmp_path):
+    return freeze(*_inputs(tmp_path))
+
+
+@pytest.fixture
+def frozen3(tmp_path):
+    return freeze(*_inputs(tmp_path), schema=3)
 
 
 def _records(frozen, rhea, uniprot=None):
@@ -241,3 +272,61 @@ def test_lipid_flip_excluded(frozen):
 def test_aliases_point_to_catalogue_chemicals(frozen):
     assert "aliases" in frozen
     assert all(value.startswith("CHEBI:") for value in frozen["aliases"].values())
+
+
+def test_schema_3_header(frozen3):
+    assert frozen3["schema_version"] == 3
+
+
+def test_schema_3_keeps_activity_without_direction_as_reversible(frozen3):
+    (record,) = _records(frozen3, "RHEA:70004", "P00003")
+    assert record["direction"] == "both"
+
+
+def test_schema_3_inferred_direction_is_reversible(frozen3):
+    (record,) = _records(frozen3, "RHEA:70004", "P00006")
+    assert record["direction"] == "both"
+    assert record["membrane"] == "Apical cell membrane"
+    assert {t[1] for t in record["terms"]} == {"c", "e"}
+
+
+def test_schema_3_experimental_direction_kept(frozen3):
+    (record,) = _records(frozen3, "RHEA:70004", "P00002")
+    assert record["direction"] == "in-to-out"
+    assert record["stoichiometry"] == "defined"
+
+
+def test_schema_3_basolateral_maps_to_cell_membrane_pools(frozen3):
+    (record,) = _records(frozen3, "RHEA:70004", "P00007")
+    assert {t[1] for t in record["terms"]} == {"c", "e"}
+
+
+def test_schema_3_no_efflux_exception(frozen3):
+    (record,) = _records(frozen3, "RHEA:66172", "O60931")
+    assert record["direction"] == "out-to-in"
+    (inferred,) = _records(frozen3, "RHEA:66172", "P00010")
+    assert inferred["direction"] == "both"
+
+
+def test_schema_3_n_protons_flagged_undefined(frozen3):
+    (record,) = _records(frozen3, "RHEA:70016", "P00008")
+    assert record["stoichiometry"] == "undefined"
+
+
+def test_schema_3_endosome_skipped_and_counted(frozen3):
+    assert _records(frozen3, "RHEA:70000", "P00009") == []
+    assert frozen3["funnel"]["skipped_locations"]["Endosome membrane"] == 1
+
+
+def test_schema_3_funnel_counts(frozen3):
+    funnel = frozen3["funnel"]
+    assert funnel["records"] == len(frozen3["records"])
+    assert funnel["undefined_stoichiometry"] == 1
+    assert funnel["experimental_activities"] >= funnel["with_mapped_location"]
+
+
+def test_schema_2_unchanged(frozen):
+    assert frozen["schema_version"] == 2
+    assert _records(frozen, "RHEA:70004", "P00003") == []
+    assert "stoichiometry" not in frozen["records"][0]
+    assert "funnel" not in frozen
