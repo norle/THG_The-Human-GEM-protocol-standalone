@@ -163,11 +163,14 @@ def _same_equation(existing, equation, reversible):
     )
 
 
-def _balanced(model, equation):
-    """Check the model microspecies after resolving Rhea's pH 7.3 aliases."""
+def _balanced(model, equation, extra=None):
+    """Check the model microspecies after resolving Rhea's pH 7.3 aliases.
+
+    ``extra`` maps IDs of metabolites not yet in the model to their objects.
+    """
     balance = defaultdict(float)
     for mid, coefficient in equation.items():
-        met = model.metabolites.get_by_id(mid)
+        met = (extra or {}).get(mid) or model.metabolites.get_by_id(mid)
         if not met.elements or met.charge is None:
             return False
         for element, count in {**met.elements, "charge": met.charge}.items():
@@ -228,6 +231,100 @@ def _grouped(records):
     return list(groups.values())
 
 
+_ELEMENTS = frozenset(
+    "H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni "
+    "Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe "
+    "Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg "
+    "Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf Db Sg "
+    "Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og".split()
+)
+
+
+def _specific(formula, charge):
+    """A defined microspecies: element symbols with counts, and a charge.
+
+    Generic formulas (``R``, ``*``, polymer indices such as ``(C6H10O5)n``)
+    and a missing charge are rejected.
+    """
+    if not formula or charge is None:
+        return False
+    if not re.fullmatch(r"(?:[A-Z][a-z]?\d*)+", formula):
+        return False
+    return all(symbol in _ELEMENTS for symbol in re.findall(r"[A-Z][a-z]?", formula))
+
+
+def _new_pool(model, chemical, side, by_chemical, chemicals, registry):
+    """A metabolite (not yet added) for ``chemical`` in compartment ``side``.
+
+    Returns ``(metabolite, info, None)`` or ``(None, None, outcome)``. A
+    chemical with pools in other compartments is copied from them (all must
+    share formula and charge; the source is the first ID); otherwise it is made
+    from the catalogue's MetaNetX formula and charge.
+    """
+    from cobra import Metabolite
+
+    from thg_protocol.workflow.ids import DeterministicIdRegistry
+
+    registry = registry if registry is not None else DeterministicIdRegistry()
+    sources = sorted(
+        mid
+        for mid in by_chemical.get(chemical, ())
+        if model.metabolites.get_by_id(mid).compartment != side
+    )
+    if sources:
+        species = {
+            (
+                model.metabolites.get_by_id(mid).formula,
+                model.metabolites.get_by_id(mid).charge,
+            )
+            for mid in sources
+        }
+        if len(species) != 1:
+            return None, None, "ambiguous"
+        source = model.metabolites.get_by_id(sources[0])
+        if not _specific(source.formula, source.charge):
+            return None, None, "generic-chemical"
+        identifier = registry.generate(
+            object_type="metabolite",
+            source_id=source.id,
+            compartment=side,
+            prefix="THG",
+        )
+        made = Metabolite(
+            identifier,
+            formula=source.formula,
+            name=source.name,
+            charge=source.charge,
+            compartment=side,
+        )
+        made.annotation = {
+            key: list(value) if isinstance(value, list) else value
+            for key, value in source.annotation.items()
+            if key != RHEA_POOL
+        }
+        made.annotation["thg_source_metabolite"] = source.id
+        info = {"chebi": chemical, "compartment": side, "kind": "copy"}
+        return made, {**info, "source": source.id}, None
+    entry = chemicals.get(chemical) or {}
+    if not _specific(entry.get("formula"), entry.get("charge")):
+        return None, None, "generic-chemical"
+    identifier = registry.generate(
+        object_type="metabolite", source_id=chemical, compartment=side, prefix="THG"
+    )
+    made = Metabolite(
+        identifier,
+        formula=entry["formula"],
+        name=entry.get("name") or chemical,
+        charge=entry["charge"],
+        compartment=side,
+    )
+    made.annotation = {"chebi": chemical}
+    if entry.get("mnx"):
+        made.annotation["metanetx.chemical"] = entry["mnx"]
+    info = {"chebi": chemical, "compartment": side, "kind": "new", "source": None}
+    return made, info, None
+
+
 def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
     """Add catalogue transports to ``model`` in place, before PTR gapfill.
 
@@ -238,28 +335,43 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
     covers it. Additions that create an energy-generating cycle in the assayed
     compartments are removed again (``energy_compartments``; ``None`` skips
     the gate).
+
+    Schema 3 catalogues also match pools by MetaNetX identity, never place
+    records with undefined stoichiometry, and create a missing pool (a
+    compartment copy of an existing metabolite, or a new metabolite from the
+    catalogue's ``chemicals`` table). Created pools carry ``RHEA_POOL``; they
+    get no other reaction, and are removed again if the energy gate rejects
+    every transport that used them.
     """
+    from thg_protocol.workflow.ids import DeterministicIdRegistry
+
     schema = catalogue.get("schema_version")
     if schema not in (2, 3) or catalogue.get("taxon") != 9606:
         raise ValueError("expected human Rhea transport catalogue version 2 or 3")
     v3 = schema == 3
-    pools = _pools(
-        model,
-        catalogue.get("aliases", {}),
-        catalogue.get("chemicals", {}) if v3 else None,
-    )
+    chemicals = catalogue.get("chemicals", {}) if v3 else {}
+    pools = _pools(model, catalogue.get("aliases", {}), chemicals if v3 else None)
+    by_chemical = defaultdict(set)
+    for (chemical, _), identifiers in pools.items():
+        by_chemical[chemical] |= identifiers
+    registry = DeterministicIdRegistry()
+    created = {}  # (chemical, side) -> metabolite ID created in this call
     genes_before = {gene.id for gene in model.genes}
     report = {
         "added": [],
+        "added_new_pool": [],
         "rejected_energy": {},
         "present": [],
         "ambiguous": [],
         "missing_pool": [],
         "unbalanced": [],
         "undefined_stoichiometry": [],
+        "generic_chemical": [],
+        "created_pools": {},
         "new_genes": [],
         "per_record": [],
     }
+    new_pool_reactions = {}  # reaction ID -> Rhea ID
     for group in _grouped(catalogue["records"]):
         rid = group["rhea"]
         reaction_id = f"THG_RHEA_{rid.split(':')[1]}_{group['outside']}c"
@@ -267,31 +379,60 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
             pools.get((chemical, side), set()) for chemical, side, _ in group["terms"]
         ]
         equation = {}
+        pending = {}  # (chemical, side) -> (metabolite, info) to add on placement
+        outcome = None
         if v3 and any(r.get("stoichiometry") == "undefined" for r in group["records"]):
             outcome = "undefined-stoichiometry"
-        elif any(not match for match in matches):
+        elif not v3 and any(not match for match in matches):
             outcome = "missing-pool"
         elif any(len(match) > 1 for match in matches):
             outcome = "ambiguous"
         else:
-            for (_, _, coefficient), match in zip(group["terms"], matches, strict=True):
-                identifier = next(iter(match))
+            identifiers = []
+            for (chemical, side, _), match in zip(group["terms"], matches, strict=True):
+                key = (chemical, side)
+                if match:
+                    identifiers.append(next(iter(match)))
+                elif key in created:
+                    identifiers.append(created[key])
+                elif key in pending:
+                    identifiers.append(pending[key][0].id)
+                else:
+                    made, info, problem = _new_pool(
+                        model, chemical, side, by_chemical, chemicals, registry
+                    )
+                    if problem:
+                        outcome = problem
+                        break
+                    pending[key] = (made, info)
+                    identifiers.append(made.id)
+        if outcome is None:
+            for (_, _, coefficient), identifier in zip(
+                group["terms"], identifiers, strict=True
+            ):
                 equation[identifier] = equation.get(identifier, 0) + coefficient
             reversible = group["direction"] == "both"
+            extra = {made.id: made for made, _ in pending.values()}
+            uses_created = bool(extra) or bool(set(equation) & set(created.values()))
             if any(value == 0 for value in equation.values()) or not _balanced(
-                model, equation
+                model, equation, extra
             ):
                 outcome = "unbalanced"
             elif any(
                 _covers(reaction, equation, reversible)
                 for identifier in equation
+                if identifier not in extra
                 for reaction in model.metabolites.get_by_id(identifier).reactions
             ):
                 outcome = "present"
             elif model.reactions.has_id(reaction_id):
                 outcome = "present"
             else:
-                outcome = "added"
+                outcome = "added-new-pool" if uses_created else "added"
+                for key, (made, info) in pending.items():
+                    model.add_metabolites([made])
+                    created[key] = made.id
+                    report["created_pools"][made.id] = {**info, "rhea": []}
                 genes = sorted(
                     {g for r in group["records"] for g in r.get("genes", [])}
                 )
@@ -319,7 +460,9 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
                     }
                 )
                 report["added"].append(reaction_id)
-        if outcome != "added":
+                if uses_created:
+                    new_pool_reactions[reaction_id] = rid
+        if outcome not in ("added", "added-new-pool"):
             key = outcome.replace("-", "_")
             if rid not in report[key]:
                 report[key].append(rid)
@@ -330,7 +473,9 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
                     "uniprot": record["uniprot"],
                     "membrane": record["membrane"],
                     "outcome": outcome,
-                    "reaction": reaction_id if outcome == "added" else None,
+                    "reaction": reaction_id
+                    if outcome in ("added", "added-new-pool")
+                    else None,
                 }
             )
     if energy_compartments is not None and report["added"]:
@@ -348,6 +493,29 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
         for row in report["per_record"]:
             if row["reaction"] in rejected:
                 row["outcome"] = "rejected-energy"
+    # Created pools carry only Rhea transports; drop those left without one.
+    for identifier in sorted(report["created_pools"]):
+        met = model.metabolites.get_by_id(identifier)
+        users = sorted(
+            {
+                rhea
+                for reaction in met.reactions
+                for rhea in reaction.annotation.get("rhea", [])
+            }
+        )
+        if not met.reactions:
+            model.remove_metabolites([met])
+            del report["created_pools"][identifier]
+            continue
+        report["created_pools"][identifier]["rhea"] = users
+        met.annotation[RHEA_POOL] = users
+    report["added_new_pool"] = sorted(
+        {
+            rid
+            for reaction_id, rid in new_pool_reactions.items()
+            if reaction_id in report["added"]
+        }
+    )
     unused = [
         gene
         for gene in model.genes
@@ -363,12 +531,15 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
         key: len(report[key])
         for key in (
             "added",
+            "added_new_pool",
             "rejected_energy",
             "present",
             "ambiguous",
             "missing_pool",
             "unbalanced",
             "undefined_stoichiometry",
+            "generic_chemical",
+            "created_pools",
             "new_genes",
         )
     }

@@ -125,6 +125,207 @@ def test_undefined_stoichiometry_not_placed():
     assert report["counts"]["undefined_stoichiometry"] == 1
 
 
+def test_compartment_copy_created_for_missing_side():
+    model = toy()
+    model.metabolites.m35491_l.remove_from_model()
+    report = place_rhea_transports(
+        model, catalogue3(record()), energy_compartments=None
+    )
+    (created,) = report["created_pools"]
+    info = report["created_pools"][created]
+    assert info["kind"] == "copy"
+    assert info["compartment"] == "l"
+    assert info["source"] == "m35491_c"
+    assert info["chebi"] == "CHEBI:35491"
+    met = model.metabolites.get_by_id(created)
+    assert (met.formula, met.charge, met.compartment) == ("C6H12N2O4S2", 0, "l")
+    assert met.annotation["thg_rhea_pool"] == ["RHEA:66172"]
+    assert met.annotation["thg_source_metabolite"] == "m35491_c"
+    assert met.annotation["chebi"] == "CHEBI:35491"
+    assert report["added"] == ["THG_RHEA_66172_lc"]
+    assert report["added_new_pool"] == ["RHEA:66172"]
+    assert report["per_record"][0]["outcome"] == "added-new-pool"
+    assert report["per_record"][0]["reaction"] == "THG_RHEA_66172_lc"
+    assert report["counts"]["created_pools"] == 1
+
+
+def test_created_pool_ids_are_deterministic():
+    ids = []
+    for _ in range(2):
+        model = toy()
+        model.metabolites.m35491_l.remove_from_model()
+        report = place_rhea_transports(
+            model, catalogue3(record()), energy_compartments=None
+        )
+        ids.append(sorted(report["created_pools"]))
+    assert ids[0] == ids[1]
+    assert ids[0][0].startswith("THG_")
+
+
+def test_new_metabolite_created_from_catalogue_chemical():
+    model = toy()
+    chem = {
+        "CHEBI:9": {"mnx": "MNXM9", "name": "fluoride", "formula": "F", "charge": -1}
+    }
+    rec = record(
+        rhea="RHEA:9",
+        terms=[["CHEBI:9", "l", -1], ["CHEBI:9", "c", 1]],
+        direction="both",
+    )
+    report = place_rhea_transports(
+        model, catalogue3(rec, chemicals=chem), energy_compartments=None
+    )
+    kinds = sorted(v["kind"] for v in report["created_pools"].values())
+    assert kinds == ["new", "new"]
+    assert model.reactions.THG_RHEA_9_lc.bounds == (-1000, 1000)
+    for identifier in report["created_pools"]:
+        met = model.metabolites.get_by_id(identifier)
+        assert (met.name, met.formula, met.charge) == ("fluoride", "F", -1)
+        assert met.annotation["chebi"] == "CHEBI:9"
+        assert met.annotation["metanetx.chemical"] == "MNXM9"
+        assert met.annotation["thg_rhea_pool"] == ["RHEA:9"]
+
+
+def test_generic_formula_not_created():
+    model = toy()
+    chem = {
+        "CHEBI:9": {
+            "mnx": "MNXM9",
+            "name": "a dipeptide",
+            "formula": "C4H7N2O3R2",
+            "charge": 0,
+        }
+    }
+    rec = record(rhea="RHEA:9", terms=[["CHEBI:9", "l", -1], ["CHEBI:9", "c", 1]])
+    n_before = len(model.metabolites)
+    report = place_rhea_transports(
+        model, catalogue3(rec, chemicals=chem), energy_compartments=None
+    )
+    assert report["generic_chemical"] == ["RHEA:9"]
+    assert report["created_pools"] == {}
+    assert report["per_record"][0]["outcome"] == "generic-chemical"
+    assert len(model.metabolites) == n_before
+
+
+@pytest.mark.parametrize(
+    ("formula", "charge"),
+    [(None, 0), ("C6H10O5", None), ("(C6H10O5)n", 0), ("C2H4*", 0), ("CHR", 0)],
+)
+def test_unusable_chemicals_are_generic(formula, charge):
+    model = toy()
+    chem = {"CHEBI:9": {"mnx": None, "name": "x", "formula": formula, "charge": charge}}
+    rec = record(rhea="RHEA:9", terms=[["CHEBI:9", "l", -1], ["CHEBI:9", "c", 1]])
+    report = place_rhea_transports(
+        model, catalogue3(rec, chemicals=chem), energy_compartments=None
+    )
+    assert report["generic_chemical"] == ["RHEA:9"]
+
+
+def test_element_symbols_with_n_or_r_are_not_generic():
+    model = toy()
+    chem = {"CHEBI:9": {"mnx": None, "name": "zinc", "formula": "Zn", "charge": 2}}
+    rec = record(rhea="RHEA:9", terms=[["CHEBI:9", "l", -1], ["CHEBI:9", "c", 1]])
+    report = place_rhea_transports(
+        model, catalogue3(rec, chemicals=chem), energy_compartments=None
+    )
+    assert report["added"] == ["THG_RHEA_9_lc"]
+
+
+def test_copy_sources_disagreeing_is_ambiguous():
+    model = toy()
+    model.metabolites.m35491_l.remove_from_model()
+    model.metabolites.m35491_e.charge = -2
+    report = place_rhea_transports(
+        model, catalogue3(record()), energy_compartments=None
+    )
+    assert report["ambiguous"] == ["RHEA:66172"]
+    assert report["created_pools"] == {}
+
+
+def test_unbalanced_with_created_pool_creates_nothing():
+    model = toy()
+    chem = {"CHEBI:9": {"mnx": None, "name": "x", "formula": "F", "charge": -1}}
+    rec = record(rhea="RHEA:9", terms=[["CHEBI:9", "l", -1], ["CHEBI:3", "c", 1]])
+    n_before = len(model.metabolites)
+    report = place_rhea_transports(
+        model, catalogue3(rec, chemicals=chem), energy_compartments=None
+    )
+    assert report["unbalanced"] == ["RHEA:9"]
+    assert report["created_pools"] == {}
+    assert len(model.metabolites) == n_before
+
+
+def test_two_records_share_one_created_pool():
+    model = toy()
+    model.metabolites.m35491_l.remove_from_model()
+    second = record(
+        rhea="RHEA:77",
+        terms=[["CHEBI:35491", "l", -1], ["CHEBI:35491", "c", 1]],
+        direction="both",
+    )
+    report = place_rhea_transports(
+        model, catalogue3(record(), second), energy_compartments=None
+    )
+    (created,) = report["created_pools"]
+    assert report["created_pools"][created]["rhea"] == ["RHEA:66172", "RHEA:77"]
+    assert len(report["added"]) == 2
+    assert sorted(report["added_new_pool"]) == ["RHEA:66172", "RHEA:77"]
+    met = model.metabolites.get_by_id(created)
+    assert len(met.reactions) == 2
+    assert met.annotation["thg_rhea_pool"] == ["RHEA:66172", "RHEA:77"]
+
+
+def test_schema_2_never_creates_pools():
+    model = toy()
+    model.metabolites.m35491_l.remove_from_model()
+    report = place_rhea_transports(model, catalogue(record()), energy_compartments=None)
+    assert report["missing_pool"] == ["RHEA:66172"]
+    assert report["created_pools"] == {}
+
+
+def test_pools_removed_when_energy_gate_rejects():
+    pytest.importorskip("memote")
+    from test_gapfill_energy_gate import egc_model
+
+    model = egc_model(with_transport=False)
+    # y_e can return to x_c only through an antiport with z, whose
+    # extracellular pool does not exist and must be created.
+    model.remove_reactions(["R_t2"])
+    model.metabolites.x_e.remove_from_model()
+    model.add_metabolites([cobra.Metabolite("z_c", compartment="c")])
+    for metabolite in model.metabolites:
+        metabolite.formula, metabolite.charge = "C", 0
+    model.metabolites.x_c.annotation["chebi"] = "CHEBI:3"
+    model.metabolites.y_e.annotation["chebi"] = "CHEBI:4"
+    model.metabolites.z_c.annotation["chebi"] = "CHEBI:5"
+    antiport = record(
+        rhea="RHEA:12",
+        membrane="Cell membrane",
+        direction="out-to-in",
+        terms=[
+            ["CHEBI:4", "e", -1],
+            ["CHEBI:5", "c", -1],
+            ["CHEBI:3", "c", 1],
+            ["CHEBI:5", "e", 1],
+        ],
+    )
+    uniport = record(
+        rhea="RHEA:13",
+        membrane="Cell membrane",
+        direction="both",
+        terms=[["CHEBI:5", "e", -1], ["CHEBI:5", "c", 1]],
+    )
+    report = place_rhea_transports(
+        model, catalogue3(antiport, uniport), energy_compartments="all"
+    )
+    assert report["added"] == []
+    assert set(report["rejected_energy"]) == {"THG_RHEA_12_ec", "THG_RHEA_13_ec"}
+    assert report["created_pools"] == {}
+    assert report["added_new_pool"] == []
+    assert not [m for m in model.metabolites if "thg_rhea_pool" in m.annotation]
+    assert {row["outcome"] for row in report["per_record"]} == {"rejected-energy"}
+
+
 def test_places_balanced_symport_with_gene_rule():
     model = toy()
     report = place_rhea_transports(model, catalogue(record()), energy_compartments=None)
@@ -317,3 +518,14 @@ def test_reference_workflow_places_rhea_before_the_gapfill_source():
         stage for stage in REFERENCE_STAGES if stage.id == "load-gapfill-source"
     )
     assert "add-rhea-transports" in load.dependencies
+
+
+def test_schema_2_missing_pool_reported_before_ambiguity():
+    model = toy(pool("CHEBI:35491", "l", suffix="b"))
+    rec = record(
+        rhea="RHEA:4",
+        terms=[["CHEBI:35491", "l", -1], ["CHEBI:4", "c", 1]],
+    )
+    report = place_rhea_transports(model, catalogue(rec), energy_compartments=None)
+    assert report["missing_pool"] == ["RHEA:4"]
+    assert report["ambiguous"] == []
