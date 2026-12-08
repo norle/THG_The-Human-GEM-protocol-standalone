@@ -1,0 +1,856 @@
+[
+ {
+  "label": "v5",
+  "path": "runs/draft-v5-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "sha256": "ed14dbba57b575f7050ad989be306c1293ea27ce299a728746d74fa38b1d0819",
+  "seconds": 45.5,
+  "requested": 16,
+  "assays": 90,
+  "all_assays_solved": true,
+  "ambiguous": [],
+  "cycles": {},
+  "by_compartment": {
+   "c": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "a": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "e": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "g": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "i": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "l": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "m": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "n": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "r": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "v": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "x": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   }
+  }
+ },
+ {
+  "label": "lung",
+  "path": "runs/v5-rigs/lung-model/cell-specific-model.json",
+  "sha256": "6cc68e02e1ff8e3ea3da22a6846604d1d408daaf40e55355ab9ad2cbf97d25cc",
+  "seconds": 45.4,
+  "requested": 16,
+  "assays": 90,
+  "all_assays_solved": true,
+  "ambiguous": [],
+  "cycles": {},
+  "by_compartment": {
+   "c": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "a": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "e": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "g": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "i": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "l": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "m": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "n": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "r": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "v": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "x": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   }
+  }
+ },
+ {
+  "label": "endothelial",
+  "path": "runs/v5-rigs/endothelial-model/cell-specific-model.json",
+  "sha256": "77a85414f2a0ea3b18240af96e7af0f6e51358a20abfe1a4670f4c1e8f22e686",
+  "seconds": 45.6,
+  "requested": 16,
+  "assays": 90,
+  "all_assays_solved": true,
+  "ambiguous": [],
+  "cycles": {},
+  "by_compartment": {
+   "c": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "a": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "e": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "g": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "gl": {
+    "tested": [],
+    "not_found": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "i": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM208",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "l": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "m": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "n": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM121",
+     "MNXM423",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "r": {
+    "tested": [
+     "MNXM3",
+     "MNXM63",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "not_found": [
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "v": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM38",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM21",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   },
+   "x": {
+    "tested": [
+     "MNXM3",
+     "MNXM51",
+     "MNXM6",
+     "MNXM10",
+     "MNXM38",
+     "MNXM21"
+    ],
+    "not_found": [
+     "MNXM63",
+     "MNXM121",
+     "MNXM423",
+     "MNXM208",
+     "MNXM191",
+     "MNXM223",
+     "MNXM7517",
+     "MNXM12233",
+     "MNXM558",
+     "MNXM89557"
+    ],
+    "missing_pools": [],
+    "cycles": []
+   }
+  }
+ }
+]

@@ -1,0 +1,86 @@
+model,cycle,dissipation_maximum,reaction,flux,reversible,gene_rule,name,equation
+patched,MNXM21@r,0.5,MAR00057,0.2,True,ENSG00000169359,acetyl-CoA transport,acetyl-CoA <=> acetyl-CoA
+patched,MNXM21@r,0.5,MAR00060,-0.3,True,ENSG00000178537,O-Acetylcarnintine Transport into Mitochondria via Diffusion,O-acetylcarnitine <=> O-acetylcarnitine
+patched,MNXM21@r,0.5,MAR01960,-0.5,True,ENSG00000148795,cytochrome P450 (17alpha-hydroxypregnenolone),17alpha-hydroxypregnenolone + NADPH + O2 <=> acetate + dehydroepiandrosterone + H2O + NADP+
+patched,MNXM21@r,0.5,MAR02590,0.3,False,ENSG00000178537,transport of L-carnitine (cytosol to mitochondria),L-carnitine --> L-carnitine
+patched,MNXM21@r,0.5,MAR02593,-0.3,True,ENSG00000095321 or ENSG00000157184,Acetyl-CoA:carnitine O-acetyltransferase,CoA + O-acetylcarnitine <=> acetyl-CoA + L-carnitine
+patched,MNXM21@r,0.5,MAR02778,-0.3,True,ENSG00000197375,solute carrier (L-carnitine),L-carnitine + O-acetylcarnitine <=> L-carnitine + O-acetylcarnitine
+patched,MNXM21@r,0.5,MAR02780,0.3,True,ENSG00000095321,Acetyl-CoA:carnitine O-acetyltransferase,CoA + O-acetylcarnitine <=> acetyl-CoA + L-carnitine
+patched,MNXM21@r,0.5,MAR03119,-0.0045,True,,tryptase (melatonin),H2O + melatonin <=> 6-hydroxymelatonin + 2.0 H+
+patched,MNXM21@r,0.5,MAR03982,0.00075,False,ENSG00000121691,hydrogen-peroxide:hydrogen-peroxide oxidoreductase,2.0 H2O2 --> 2.0 H2O + O2
+patched,MNXM21@r,0.5,MAR04002,-0.2,True,ENSG00000004455 or ENSG00000085231 or ENSG00000106992 or ENSG00000140057 or ENSG00000147853 or ENSG00000154027 or ENSG00000155085 or ENSG00000162433 or ENSG00000165695 or ENSG00000273841,ATP:AMP phosphotransferase,2.0 ADP <=> AMP + ATP
+patched,MNXM21@r,0.5,MAR04004,-0.3,True,ENSG00000004455 or ENSG00000085231 or ENSG00000106992 or ENSG00000140057 or ENSG00000147853 or ENSG00000154027 or ENSG00000155085 or ENSG00000162433 or ENSG00000165695 or ENSG00000273841,ATP:AMP phosphotransferase,2.0 ADP <=> AMP + ATP
+patched,MNXM21@r,0.5,MAR04097,0.2,False,ENSG00000131069,Acetate:CoA ligase (AMP-forming),acetate + ATP + CoA --> acetyl-CoA + AMP + PPi
+patched,MNXM21@r,0.5,MAR04099,0.3,False,ENSG00000111058 or ENSG00000154930,Acetate:CoA ligase (AMP-forming),acetate + ATP + CoA --> acetyl-CoA + AMP + PPi
+patched,MNXM21@r,0.5,MAR04283,0.2,False,ENSG00000006534 or ENSG00000108602 or ENSG00000132746,Acetaldehyde:NADP+ oxidoreductase,acetaldehyde + H2O + NADP+ --> acetate + 2.0 H+ + NADPH
+patched,MNXM21@r,0.5,MAR04883,0.5,True,,transport of H2O (cytosol to endoplasmic reticulum),H2O <=> H2O
+patched,MNXM21@r,0.5,MAR04888,-0.4955,True,ENSG00000103375,transport of H2O (cytosol to mitochondria),H2O <=> H2O
+patched,MNXM21@r,0.5,MAR04894,-0.25,True,,transport of O2 (cytosol to endoplasmic reticulum),O2 <=> O2
+patched,MNXM21@r,0.5,MAR04898,0.14775,True,,transport of O2 (cytosol to mitochondria),O2 <=> O2
+patched,MNXM21@r,0.5,MAR04913,-0.2,True,,transport of CoA (cytosol to endoplasmic reticulum),CoA <=> CoA
+patched,MNXM21@r,0.5,MAR06328,0.4,True,ENSG00000005022 or ENSG00000151729 or ENSG00000169100,ATP:ADP phosphatransferase,ADP + ATP <=> ADP + ATP
+patched,MNXM21@r,0.5,MAR06912,0.5,False,ENSG00000107902 or ENSG00000138777 or ENSG00000143363 or ENSG00000180817,diphosphate phosphohydrolase,H2O + PPi --> H+ + 2.0 Pi
+patched,MNXM21@r,0.5,MAR06916,1.0,False,ENSG00000099624 and ENSG00000110955 and ENSG00000116459 and ENSG00000124172 and ENSG00000135390 and ENSG00000152234 and ENSG00000154518 and ENSG00000154723 and ENSG00000156411 and ENSG00000159199 and ENSG00000165629 and ENSG00000167283 and ENSG00000167863 and ENSG00000169020 and ENSG00000173915 and ENSG00000198899 and ENSG00000228253 and ENSG00000241468 and ENSG00000241837 and ENSG00000249222 and ENSG00000180389,ATP phosphohydrolase,ADP + 3.0 H+ + Pi --> ATP + 2.0 H+ + H2O
+patched,MNXM21@r,0.5,MAR06918,0.3,False,ENSG00000010256 and ENSG00000127540 and ENSG00000140740 and ENSG00000156467 and ENSG00000164405 and ENSG00000169021 and ENSG00000173660 and ENSG00000179091 and ENSG00000184076 and ENSG00000198727,ubiquinol:ferricytochrome-c oxidoreductase,2.0 ferricytochrome C + 2.0 H+ + ubiquinol --> 2.0 ferrocytochrome C + 4.0 H+ + ubiquinone
+patched,MNXM21@r,0.5,MAR06921,0.3,False,ENSG00000004779 and ENSG00000023228 and ENSG00000065518 and ENSG00000090266 and ENSG00000099795 and ENSG00000109390 and ENSG00000110717 and ENSG00000115286 and ENSG00000119013 and ENSG00000119421 and ENSG00000125356 and ENSG00000128609 and ENSG00000130414 and ENSG00000131495 and ENSG00000136521 and ENSG00000139180 and ENSG00000140990 and ENSG00000145494 and ENSG00000147123 and ENSG00000147684 and ENSG00000151366 and ENSG00000158864 and ENSG00000160194 and ENSG00000164258 and ENSG00000165264 and ENSG00000166136 and ENSG00000167792 and ENSG00000168653 and ENSG00000170906 and ENSG00000174886 and ENSG00000178127 and ENSG00000183648 and ENSG00000184752 and ENSG00000184983 and ENSG00000186010 and ENSG00000189043 and ENSG00000198695 and ENSG00000198763 and ENSG00000198786 and ENSG00000198840 and ENSG00000198886 and ENSG00000198888 and ENSG00000212907 and ENSG00000213619 and ENSG00000267855,NADH:ubiquinone oxidoreductase,5.0 H+ + NADH + ubiquinone --> 4.0 H+ + NAD+ + ubiquinol
+patched,MNXM21@r,0.5,MAR07638,0.191,False,ENSG00000102078 or ENSG00000109424 or ENSG00000153291 or ENSG00000175564 or ENSG00000175567,transport of H+ (cytosol to mitochondria),H+ --> H+
+patched,MNXM21@r,0.5,MAR07936,0.5,False,ENSG00000148795,cytochrome P450 (17alpha-hydroxypregnenolone),17alpha-hydroxypregnenolone + H+ + NADPH + 0.5 O2 --> acetaldehyde + dehydroepiandrosterone + H2O + NADP+
+patched,MNXM21@r,0.5,MAR08356,0.3,True,,transport of acetaldehyde (cytosol to mitochondria),acetaldehyde <=> acetaldehyde
+patched,MNXM21@r,0.5,MAR08357,0.3,False,ENSG00000072210 or ENSG00000111275 or ENSG00000137124 or ENSG00000143149 or ENSG00000164904,Acetaldehyde:NAD+ oxidoreductase,acetaldehyde + H2O + NAD+ --> acetate + 2.0 H+ + NADH
+patched,MNXM21@r,0.5,MAR08358,-0.5,True,,transport of acetaldehyde (cytosol to endoplasmic reticulum),acetaldehyde <=> acetaldehyde
+patched,MNXM21@r,0.5,MAR08410,0.0015,False,ENSG00000112096,superoxide:superoxide oxidoreductase,2.0 H+ + 2.0 O2- --> H2O2 + O2
+patched,MNXM21@r,0.5,MAR08497,0.09775,False,ENSG00000053371 or ENSG00000085662 or ENSG00000117448,aldose reductase (methylglyoxal),H+ + methylglyoxal + NADPH --> hydroxyacetone + NADP+
+patched,MNXM21@r,0.5,MAR08499,0.09775,False,ENSG00000130649,cytochrome P450 (hydroxyacetone),H+ + hydroxyacetone + NADPH + O2 --> 2.0 H2O + methylglyoxal + NADP+
+patched,MNXM21@r,0.5,MAR08566,0.0045,False,ENSG00000138061 or ENSG00000140465 or ENSG00000140505 or ENSG00000165841,unspecific monooxygenase (melatonin),H+ + melatonin + NADPH + O2 --> 6-hydroxymelatonin + H2O + NADP+
+patched,MNXM21@r,0.5,MAR08987,0.2,True,,"Diphopshate Transporter, Mitochondrial",PPi <=> PPi
+patched,MNXM21@r,0.5,MAR13081,0.15,False,ENSG00000198804 and ENSG00000198712 and ENSG00000198938 and (ENSG00000131143 or ENSG00000131055) and ENSG00000178741 and ENSG00000135940 and (ENSG00000111775 or ENSG00000156885) and (ENSG00000126267 or ENSG00000160471) and ENSG00000164919 and (ENSG00000161281 or ENSG00000112695) and ENSG00000131174 and ENSG00000170516 and ENSG00000127184 and ENSG00000176340 and ENSG00000189043,CYOOm3i,4.0 ferrocytochrome C + 7.92 H+ + O2 --> 4.0 ferricytochrome C + 4.0 H+ + 1.96 H2O + 0.02 O2-
+v4,MNXM3@a,1.0,THG_mar02125_a_3c0b92b481e2,-1.0,True,ENSG00000138185 or ENSG00000168032 or ENSG00000188833,DTTP Nucleotidohydrolase,dTTP + H2O <=> dTDP + H+ + Pi
+v4,MNXM3@a,1.0,THG_mar04635_a_688b6ada734f,1.0,True,ENSG00000239672,ATP:dTDP phosphotransferase,ADP + dTTP <=> ATP + dTDP
+v4,MNXM63@a,1.0,THG_mar02125_a_3c0b92b481e2,-1.0,True,ENSG00000138185 or ENSG00000168032 or ENSG00000188833,DTTP Nucleotidohydrolase,dTTP + H2O <=> dTDP + H+ + Pi
+v4,MNXM63@a,1.0,THG_mar04028_a_d1410e3ab967,-1.0,True,ENSG00000239672,ATP:CDP phosphotransferase,ADP + CTP <=> ATP + CDP
+v4,MNXM63@a,1.0,THG_mar04635_a_688b6ada734f,1.0,True,ENSG00000239672,ATP:dTDP phosphotransferase,ADP + dTTP <=> ATP + dTDP
+v4,MNXM51@a,1.0,THG_mar02125_a_3c0b92b481e2,-1.0,True,ENSG00000138185 or ENSG00000168032 or ENSG00000188833,DTTP Nucleotidohydrolase,dTTP + H2O <=> dTDP + H+ + Pi
+v4,MNXM51@a,1.0,THG_mar04016_a_34af70233c22,-1.0,True,ENSG00000239672,ATP:GDP phosphotransferase,ADP + GTP <=> ATP + GDP
+v4,MNXM51@a,1.0,THG_mar04635_a_688b6ada734f,1.0,True,ENSG00000239672,ATP:dTDP phosphotransferase,ADP + dTTP <=> ATP + dTDP
+v4,MNXM121@a,1.0,THG_mar02125_a_3c0b92b481e2,-1.0,True,ENSG00000138185 or ENSG00000168032 or ENSG00000188833,DTTP Nucleotidohydrolase,dTTP + H2O <=> dTDP + H+ + Pi
+v4,MNXM121@a,1.0,THG_mar04006_a_66e6a1a14ed5,-1.0,True,ENSG00000239672,ATP:UDP phosphotransferase,ADP + UTP <=> ATP + UDP
+v4,MNXM121@a,1.0,THG_mar04635_a_688b6ada734f,1.0,True,ENSG00000239672,ATP:dTDP phosphotransferase,ADP + dTTP <=> ATP + dTDP
+v4,MNXM423@a,1.0,THG_mar02125_a_3c0b92b481e2,-1.0,True,ENSG00000138185 or ENSG00000168032 or ENSG00000188833,DTTP Nucleotidohydrolase,dTTP + H2O <=> dTDP + H+ + Pi
+v4,MNXM423@a,1.0,THG_mar04291_a_87e712873bd0,-1.0,True,ENSG00000239672,ATP:IDP phosphotransferase,ADP + ITP <=> ATP + IDP
+v4,MNXM423@a,1.0,THG_mar04635_a_688b6ada734f,1.0,True,ENSG00000239672,ATP:dTDP phosphotransferase,ADP + dTTP <=> ATP + dTDP
+v4,MNXM21@r,0.5,MAR00057,0.2,True,ENSG00000169359,acetyl-CoA transport,acetyl-CoA <=> acetyl-CoA
+v4,MNXM21@r,0.5,MAR00060,-0.3,True,ENSG00000178537,O-Acetylcarnintine Transport into Mitochondria via Diffusion,O-acetylcarnitine <=> O-acetylcarnitine
+v4,MNXM21@r,0.5,MAR01568,0.1955,False,ENSG00000006534 or ENSG00000108602 or ENSG00000132746 or ENSG00000184254,Acetaldehyde:NAD+ oxidoreductase,acetaldehyde + H2O + NAD+ --> acetate + 2.0 H+ + NADH
+v4,MNXM21@r,0.5,MAR01987,-0.5,True,ENSG00000148795,cytochrome P450 (17alpha-hydroxyprogesterone),"17alpha-hydroxyprogesterone + NADPH + O2 <=> 4-androstene-3,17-dione + acetate + H2O + NADP+"
+v4,MNXM21@r,0.5,MAR02590,0.3,False,ENSG00000178537,transport of L-carnitine (cytosol to mitochondria),L-carnitine --> L-carnitine
+v4,MNXM21@r,0.5,MAR02593,-0.3,True,ENSG00000095321 or ENSG00000157184,Acetyl-CoA:carnitine O-acetyltransferase,CoA + O-acetylcarnitine <=> acetyl-CoA + L-carnitine
+v4,MNXM21@r,0.5,MAR02778,-0.3,True,ENSG00000197375,solute carrier (L-carnitine),L-carnitine + O-acetylcarnitine <=> L-carnitine + O-acetylcarnitine
+v4,MNXM21@r,0.5,MAR02780,0.3,True,ENSG00000095321,Acetyl-CoA:carnitine O-acetyltransferase,CoA + O-acetylcarnitine <=> acetyl-CoA + L-carnitine
+v4,MNXM21@r,0.5,MAR03119,-0.0045,True,,tryptase (melatonin),H2O + melatonin <=> 6-hydroxymelatonin + 2.0 H+
+v4,MNXM21@r,0.5,MAR03911,0.09775,False,,hypotaurine:NAD+ oxidoreductase,H+ + NADH + taurine --> H2O + hypotaurine + NAD+
+v4,MNXM21@r,0.5,MAR03982,0.00075,False,ENSG00000121691,hydrogen-peroxide:hydrogen-peroxide oxidoreductase,2.0 H2O2 --> 2.0 H2O + O2
+v4,MNXM21@r,0.5,MAR04002,-0.2,True,ENSG00000004455 or ENSG00000085231 or ENSG00000106992 or ENSG00000140057 or ENSG00000147853 or ENSG00000154027 or ENSG00000155085 or ENSG00000162433 or ENSG00000165695 or ENSG00000273841,ATP:AMP phosphotransferase,2.0 ADP <=> AMP + ATP
+v4,MNXM21@r,0.5,MAR04004,-0.3,True,ENSG00000004455 or ENSG00000085231 or ENSG00000106992 or ENSG00000140057 or ENSG00000147853 or ENSG00000154027 or ENSG00000155085 or ENSG00000162433 or ENSG00000165695 or ENSG00000273841,ATP:AMP phosphotransferase,2.0 ADP <=> AMP + ATP
+v4,MNXM21@r,0.5,MAR04097,0.2,False,ENSG00000131069,Acetate:CoA ligase (AMP-forming),acetate + ATP + CoA --> acetyl-CoA + AMP + PPi
+v4,MNXM21@r,0.5,MAR04099,0.3,False,ENSG00000111058 or ENSG00000154930,Acetate:CoA ligase (AMP-forming),acetate + ATP + CoA --> acetyl-CoA + AMP + PPi
+v4,MNXM21@r,0.5,MAR04283,0.0045,False,ENSG00000006534 or ENSG00000108602 or ENSG00000132746,Acetaldehyde:NADP+ oxidoreductase,acetaldehyde + H2O + NADP+ --> acetate + 2.0 H+ + NADPH
+v4,MNXM21@r,0.5,MAR04883,0.5,True,,transport of H2O (cytosol to endoplasmic reticulum),H2O <=> H2O
+v4,MNXM21@r,0.5,MAR04888,-0.4955,True,ENSG00000103375,transport of H2O (cytosol to mitochondria),H2O <=> H2O
+v4,MNXM21@r,0.5,MAR04894,-0.25,True,,transport of O2 (cytosol to endoplasmic reticulum),O2 <=> O2
+v4,MNXM21@r,0.5,MAR04898,0.14775,True,,transport of O2 (cytosol to mitochondria),O2 <=> O2
+v4,MNXM21@r,0.5,MAR04913,-0.2,True,,transport of CoA (cytosol to endoplasmic reticulum),CoA <=> CoA
+v4,MNXM21@r,0.5,MAR06328,0.4,True,ENSG00000005022 or ENSG00000151729 or ENSG00000169100,ATP:ADP phosphatransferase,ADP + ATP <=> ADP + ATP
+v4,MNXM21@r,0.5,MAR06912,0.5,False,ENSG00000107902 or ENSG00000138777 or ENSG00000143363 or ENSG00000180817,diphosphate phosphohydrolase,H2O + PPi --> H+ + 2.0 Pi
+v4,MNXM21@r,0.5,MAR06916,1.0,False,ENSG00000099624 and ENSG00000110955 and ENSG00000116459 and ENSG00000124172 and ENSG00000135390 and ENSG00000152234 and ENSG00000154518 and ENSG00000154723 and ENSG00000156411 and ENSG00000159199 and ENSG00000165629 and ENSG00000167283 and ENSG00000167863 and ENSG00000169020 and ENSG00000173915 and ENSG00000180389 and ENSG00000198899 and ENSG00000228253 and ENSG00000241468 and ENSG00000241837 and ENSG00000249222,ATP phosphohydrolase,ADP + 3.0 H+ + Pi --> ATP + 2.0 H+ + H2O
+v4,MNXM21@r,0.5,MAR06918,0.3,False,ENSG00000010256 and ENSG00000127540 and ENSG00000140740 and ENSG00000156467 and ENSG00000164405 and ENSG00000169021 and ENSG00000173660 and ENSG00000179091 and ENSG00000184076 and ENSG00000198727,ubiquinol:ferricytochrome-c oxidoreductase,2.0 ferricytochrome C + 2.0 H+ + ubiquinol --> 2.0 ferrocytochrome C + 4.0 H+ + ubiquinone
+v4,MNXM21@r,0.5,MAR06921,0.3,False,ENSG00000004779 and ENSG00000023228 and ENSG00000065518 and ENSG00000090266 and ENSG00000099795 and ENSG00000109390 and ENSG00000110717 and ENSG00000115286 and ENSG00000119013 and ENSG00000119421 and ENSG00000125356 and ENSG00000128609 and ENSG00000130414 and ENSG00000131495 and ENSG00000136521 and ENSG00000139180 and ENSG00000140990 and ENSG00000145494 and ENSG00000147123 and ENSG00000147684 and ENSG00000151366 and ENSG00000158864 and ENSG00000160194 and ENSG00000164258 and ENSG00000165264 and ENSG00000166136 and ENSG00000167792 and ENSG00000168653 and ENSG00000170906 and ENSG00000174886 and ENSG00000178127 and ENSG00000183648 and ENSG00000184752 and ENSG00000184983 and ENSG00000186010 and ENSG00000189043 and ENSG00000198695 and ENSG00000198763 and ENSG00000198786 and ENSG00000198840 and ENSG00000198886 and ENSG00000198888 and ENSG00000212907 and ENSG00000213619 and ENSG00000267855,NADH:ubiquinone oxidoreductase,5.0 H+ + NADH + ubiquinone --> 4.0 H+ + NAD+ + ubiquinol
+v4,MNXM21@r,0.5,MAR07638,0.191,False,ENSG00000102078 or ENSG00000109424 or ENSG00000153291 or ENSG00000175564 or ENSG00000175567,transport of H+ (cytosol to mitochondria),H+ --> H+
+v4,MNXM21@r,0.5,MAR07938,0.5,False,ENSG00000148795,cytochrome P450 (17alpha-hydroxyprogesterone),"17alpha-hydroxyprogesterone + H+ + NADPH + 0.5 O2 --> 4-androstene-3,17-dione + acetaldehyde + H2O + NADP+"
+v4,MNXM21@r,0.5,MAR08356,0.3,True,,transport of acetaldehyde (cytosol to mitochondria),acetaldehyde <=> acetaldehyde
+v4,MNXM21@r,0.5,MAR08357,0.3,False,ENSG00000072210 or ENSG00000111275 or ENSG00000137124 or ENSG00000143149 or ENSG00000164904,Acetaldehyde:NAD+ oxidoreductase,acetaldehyde + H2O + NAD+ --> acetate + 2.0 H+ + NADH
+v4,MNXM21@r,0.5,MAR08358,-0.5,True,,transport of acetaldehyde (cytosol to endoplasmic reticulum),acetaldehyde <=> acetaldehyde
+v4,MNXM21@r,0.5,MAR08410,0.0015,False,ENSG00000112096,superoxide:superoxide oxidoreductase,2.0 H+ + 2.0 O2- --> H2O2 + O2
+v4,MNXM21@r,0.5,MAR08566,0.0045,False,ENSG00000138061 or ENSG00000140465 or ENSG00000140505 or ENSG00000165841,unspecific monooxygenase (melatonin),H+ + melatonin + NADPH + O2 --> 6-hydroxymelatonin + H2O + NADP+
+v4,MNXM21@r,0.5,MAR08987,0.2,True,,"Diphopshate Transporter, Mitochondrial",PPi <=> PPi
+v4,MNXM21@r,0.5,MAR13081,0.15,False,ENSG00000127184 and ENSG00000131174 and ENSG00000135940 and ENSG00000164919 and ENSG00000170516 and ENSG00000176340 and ENSG00000178741 and ENSG00000189043 and ENSG00000198712 and ENSG00000198804 and ENSG00000198938 and (ENSG00000111775 or ENSG00000156885) and (ENSG00000112695 or ENSG00000161281) and (ENSG00000126267 or ENSG00000160471) and (ENSG00000131055 or ENSG00000131143),CYOOm3i,4.0 ferrocytochrome C + 7.92 H+ + O2 --> 4.0 ferricytochrome C + 4.0 H+ + 1.96 H2O + 0.02 O2-
+v4,MNXM21@r,0.5,MAR13083,0.09775,False,ENSG00000010932,flavin containing dimethylaniline monoxygenase (hypotaurine),H+ + hypotaurine + NADH + O2 --> H2O + NAD+ + taurine

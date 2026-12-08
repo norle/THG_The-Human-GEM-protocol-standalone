@@ -1,0 +1,1897 @@
+{
+ "ambiguous": {},
+ "assays": [
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM01371c",
+   "equation": {
+    "MAM01285c": 1,
+    "MAM01371c": -1,
+    "MAM02039c": 1,
+    "MAM02040c": -1,
+    "MAM02751c": 1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM2": "MAM02040c",
+    "MNXM3": "MAM01371c",
+    "MNXM7": "MAM01285c",
+    "MNXM9": "MAM02751c"
+   },
+   "status": "optimal",
+   "target": "MNXM3",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM01623c",
+   "equation": {
+    "MAM01424c": 1,
+    "MAM01623c": -1,
+    "MAM02039c": 1,
+    "MAM02040c": -1,
+    "MAM02751c": 1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM2": "MAM02040c",
+    "MNXM220": "MAM01424c",
+    "MNXM63": "MAM01623c",
+    "MNXM9": "MAM02751c"
+   },
+   "status": "optimal",
+   "target": "MNXM63",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM02034c",
+   "equation": {
+    "MAM01948c": 1,
+    "MAM02034c": -1,
+    "MAM02039c": 1,
+    "MAM02040c": -1,
+    "MAM02751c": 1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM2": "MAM02040c",
+    "MNXM30": "MAM01948c",
+    "MNXM51": "MAM02034c",
+    "MNXM9": "MAM02751c"
+   },
+   "status": "optimal",
+   "target": "MNXM51",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM03130c",
+   "equation": {
+    "MAM02039c": 1,
+    "MAM02040c": -1,
+    "MAM02751c": 1,
+    "MAM03106c": 1,
+    "MAM03130c": -1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM121": "MAM03130c",
+    "MNXM17": "MAM03106c",
+    "MNXM2": "MAM02040c",
+    "MNXM9": "MAM02751c"
+   },
+   "status": "optimal",
+   "target": "MNXM121",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM02193c",
+   "equation": {
+    "MAM02039c": 1,
+    "MAM02040c": -1,
+    "MAM02161c": 1,
+    "MAM02193c": -1,
+    "MAM02751c": 1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM2": "MAM02040c",
+    "MNXM423": "MAM02193c",
+    "MNXM495": "MAM02161c",
+    "MNXM9": "MAM02751c"
+   },
+   "status": "optimal",
+   "target": "MNXM423",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM02555c",
+   "equation": {
+    "MAM02039c": 1,
+    "MAM02554c": 1,
+    "MAM02555c": -1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM5": "MAM02554c",
+    "MNXM6": "MAM02555c"
+   },
+   "status": "optimal",
+   "target": "MNXM6",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM02553c",
+   "equation": {
+    "MAM02039c": 1,
+    "MAM02552c": 1,
+    "MAM02553c": -1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM10": "MAM02553c",
+    "MNXM8": "MAM02552c"
+   },
+   "status": "optimal",
+   "target": "MNXM10",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM01803c",
+   "equation": {
+    "MAM01802c": 1,
+    "MAM01803c": -1,
+    "MAM02039c": 2
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM33": "MAM01802c",
+    "MNXM38": "MAM01803c"
+   },
+   "status": "optimal",
+   "target": "MNXM38",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM20019c",
+   "equation": {
+    "MAM01828c": 1,
+    "MAM02039c": 2,
+    "MAM20019c": -1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM119": "MAM01828c",
+    "MNXM208": "MAM20019c"
+   },
+   "status": "optimal",
+   "target": "MNXM208",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM01261c",
+   "equation": {
+    "MAM01252c": 1,
+    "MAM01261c": -1,
+    "MAM01597c": 1,
+    "MAM02039c": 1,
+    "MAM02040c": -1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM12": "MAM01597c",
+    "MNXM2": "MAM02040c",
+    "MNXM21": "MAM01261c",
+    "MNXM26": "MAM01252c"
+   },
+   "status": "optimal",
+   "target": "MNXM21",
+   "witness": {}
+  },
+  {
+   "compartment": "c",
+   "energy_metabolite": "MAM01974c",
+   "equation": {
+    "MAM01306c": 1,
+    "MAM01974c": -1,
+    "MAM02039c": 2,
+    "MAM02040c": -1,
+    "MAM02579c": 1
+   },
+   "maximum": 0.0,
+   "origin": "c",
+   "partners": {
+    "MNXM1": "MAM02039c",
+    "MNXM15": "MAM02579c",
+    "MNXM2": "MAM02040c",
+    "MNXM20": "MAM01306c",
+    "MNXM89557": "MAM01974c"
+   },
+   "status": "optimal",
+   "target": "MNXM89557",
+   "witness": {}
+  },
+  {
+   "compartment": "e",
+   "energy_metabolite": "MAM01371e",
+   "equation": {
+    "MAM01285e": 1,
+    "MAM01371e": -1,
+    "MAM02039e": 1,
+    "MAM02040e": -1,
+    "MAM02751e": 1
+   },
+   "maximum": 0.0,
+   "origin": "e",
+   "partners": {
+    "MNXM1": "MAM02039e",
+    "MNXM2": "MAM02040e",
+    "MNXM3": "MAM01371e",
+    "MNXM7": "MAM01285e",
+    "MNXM9": "MAM02751e"
+   },
+   "status": "optimal",
+   "target": "MNXM3",
+   "witness": {}
+  },
+  {
+   "compartment": "e",
+   "energy_metabolite": "MAM01623e",
+   "equation": {
+    "MAM01424e": 1,
+    "MAM01623e": -1,
+    "MAM02039e": 1,
+    "MAM02040e": -1,
+    "MAM02751e": 1
+   },
+   "maximum": 0.0,
+   "origin": "e",
+   "partners": {
+    "MNXM1": "MAM02039e",
+    "MNXM2": "MAM02040e",
+    "MNXM220": "MAM01424e",
+    "MNXM63": "MAM01623e",
+    "MNXM9": "MAM02751e"
+   },
+   "status": "optimal",
+   "target": "MNXM63",
+   "witness": {}
+  },
+  {
+   "compartment": "e",
+   "energy_metabolite": "MAM02034e",
+   "equation": {
+    "MAM01948e": 1,
+    "MAM02034e": -1,
+    "MAM02039e": 1,
+    "MAM02040e": -1,
+    "MAM02751e": 1
+   },
+   "maximum": 0.0,
+   "origin": "e",
+   "partners": {
+    "MNXM1": "MAM02039e",
+    "MNXM2": "MAM02040e",
+    "MNXM30": "MAM01948e",
+    "MNXM51": "MAM02034e",
+    "MNXM9": "MAM02751e"
+   },
+   "status": "optimal",
+   "target": "MNXM51",
+   "witness": {}
+  },
+  {
+   "compartment": "e",
+   "energy_metabolite": "MAM03130e",
+   "equation": {
+    "MAM02039e": 1,
+    "MAM02040e": -1,
+    "MAM02751e": 1,
+    "MAM03106e": 1,
+    "MAM03130e": -1
+   },
+   "maximum": 0.0,
+   "origin": "e",
+   "partners": {
+    "MNXM1": "MAM02039e",
+    "MNXM121": "MAM03130e",
+    "MNXM17": "MAM03106e",
+    "MNXM2": "MAM02040e",
+    "MNXM9": "MAM02751e"
+   },
+   "status": "optimal",
+   "target": "MNXM121",
+   "witness": {}
+  },
+  {
+   "compartment": "e",
+   "energy_metabolite": "MAM02193e",
+   "equation": {
+    "MAM02039e": 1,
+    "MAM02040e": -1,
+    "MAM02161e": 1,
+    "MAM02193e": -1,
+    "MAM02751e": 1
+   },
+   "maximum": 0.0,
+   "origin": "e",
+   "partners": {
+    "MNXM1": "MAM02039e",
+    "MNXM2": "MAM02040e",
+    "MNXM423": "MAM02193e",
+    "MNXM495": "MAM02161e",
+    "MNXM9": "MAM02751e"
+   },
+   "status": "optimal",
+   "target": "MNXM423",
+   "witness": {}
+  },
+  {
+   "compartment": "e",
+   "energy_metabolite": "MAM02553e",
+   "equation": {
+    "MAM02039e": 1,
+    "MAM02552e": 1,
+    "MAM02553e": -1
+   },
+   "maximum": 0.0,
+   "origin": "e",
+   "partners": {
+    "MNXM1": "MAM02039e",
+    "MNXM10": "MAM02553e",
+    "MNXM8": "MAM02552e"
+   },
+   "status": "optimal",
+   "target": "MNXM10",
+   "witness": {}
+  },
+  {
+   "compartment": "e",
+   "energy_metabolite": "MAM01673e",
+   "equation": {
+    "MAM01252e": 1,
+    "MAM01597e": 1,
+    "MAM01673e": -1,
+    "MAM02039e": 1,
+    "MAM02040e": -1
+   },
+   "maximum": 0.0,
+   "origin": "e",
+   "partners": {
+    "MNXM1": "MAM02039e",
+    "MNXM12": "MAM01597e",
+    "MNXM2": "MAM02040e",
+    "MNXM21": "MAM01673e",
+    "MNXM26": "MAM01252e"
+   },
+   "status": "optimal",
+   "target": "MNXM21",
+   "witness": {}
+  },
+  {
+   "compartment": "e",
+   "energy_metabolite": "MAM01974e",
+   "equation": {
+    "MAM01306e": 1,
+    "MAM01974e": -1,
+    "MAM02039e": 2,
+    "MAM02040e": -1,
+    "MAM02579e": 1
+   },
+   "maximum": 0.0,
+   "origin": "e",
+   "partners": {
+    "MNXM1": "MAM02039e",
+    "MNXM15": "MAM02579e",
+    "MNXM2": "MAM02040e",
+    "MNXM20": "MAM01306e",
+    "MNXM89557": "MAM01974e"
+   },
+   "status": "optimal",
+   "target": "MNXM89557",
+   "witness": {}
+  },
+  {
+   "compartment": "g",
+   "energy_metabolite": "MAM01371g",
+   "equation": {
+    "MAM01285g": 1,
+    "MAM01371g": -1,
+    "MAM02039g": 1,
+    "MAM02040g": -1,
+    "MAM02751g": 1
+   },
+   "maximum": 0.0,
+   "origin": "g",
+   "partners": {
+    "MNXM1": "MAM02039g",
+    "MNXM2": "MAM02040g",
+    "MNXM3": "MAM01371g",
+    "MNXM7": "MAM01285g",
+    "MNXM9": "MAM02751g"
+   },
+   "status": "optimal",
+   "target": "MNXM3",
+   "witness": {}
+  },
+  {
+   "compartment": "g",
+   "energy_metabolite": "MAM02555g",
+   "equation": {
+    "MAM02039g": 1,
+    "MAM02554g": 1,
+    "MAM02555g": -1
+   },
+   "maximum": 0.0,
+   "origin": "g",
+   "partners": {
+    "MNXM1": "MAM02039g",
+    "MNXM5": "MAM02554g",
+    "MNXM6": "MAM02555g"
+   },
+   "status": "optimal",
+   "target": "MNXM6",
+   "witness": {}
+  },
+  {
+   "compartment": "g",
+   "energy_metabolite": "MAM01261g",
+   "equation": {
+    "MAM01252g": 1,
+    "MAM01261g": -1,
+    "MAM01597g": 1,
+    "MAM02039g": 1,
+    "MAM02040g": -1
+   },
+   "maximum": 0.0,
+   "origin": "g",
+   "partners": {
+    "MNXM1": "MAM02039g",
+    "MNXM12": "MAM01597g",
+    "MNXM2": "MAM02040g",
+    "MNXM21": "MAM01261g",
+    "MNXM26": "MAM01252g"
+   },
+   "status": "optimal",
+   "target": "MNXM21",
+   "witness": {}
+  },
+  {
+   "compartment": "l",
+   "energy_metabolite": "MAM01371l",
+   "equation": {
+    "MAM01285l": 1,
+    "MAM01371l": -1,
+    "MAM02039l": 1,
+    "MAM02040l": -1,
+    "MAM02751l": 1
+   },
+   "maximum": 0.0,
+   "origin": "l",
+   "partners": {
+    "MNXM1": "MAM02039l",
+    "MNXM2": "MAM02040l",
+    "MNXM3": "MAM01371l",
+    "MNXM7": "MAM01285l",
+    "MNXM9": "MAM02751l"
+   },
+   "status": "optimal",
+   "target": "MNXM3",
+   "witness": {}
+  },
+  {
+   "compartment": "l",
+   "energy_metabolite": "MAM02555l",
+   "equation": {
+    "MAM02039l": 1,
+    "MAM02554l": 1,
+    "MAM02555l": -1
+   },
+   "maximum": 0.0,
+   "origin": "l",
+   "partners": {
+    "MNXM1": "MAM02039l",
+    "MNXM5": "MAM02554l",
+    "MNXM6": "MAM02555l"
+   },
+   "status": "optimal",
+   "target": "MNXM6",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM01371m",
+   "equation": {
+    "MAM01285m": 1,
+    "MAM01371m": -1,
+    "MAM02039m": 1,
+    "MAM02040m": -1,
+    "MAM02751m": 1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM2": "MAM02040m",
+    "MNXM3": "MAM01371m",
+    "MNXM7": "MAM01285m",
+    "MNXM9": "MAM02751m"
+   },
+   "status": "optimal",
+   "target": "MNXM3",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM01623m",
+   "equation": {
+    "MAM01424m": 1,
+    "MAM01623m": -1,
+    "MAM02039m": 1,
+    "MAM02040m": -1,
+    "MAM02751m": 1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM2": "MAM02040m",
+    "MNXM220": "MAM01424m",
+    "MNXM63": "MAM01623m",
+    "MNXM9": "MAM02751m"
+   },
+   "status": "optimal",
+   "target": "MNXM63",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM02034m",
+   "equation": {
+    "MAM01948m": 1,
+    "MAM02034m": -1,
+    "MAM02039m": 1,
+    "MAM02040m": -1,
+    "MAM02751m": 1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM2": "MAM02040m",
+    "MNXM30": "MAM01948m",
+    "MNXM51": "MAM02034m",
+    "MNXM9": "MAM02751m"
+   },
+   "status": "optimal",
+   "target": "MNXM51",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM03130m",
+   "equation": {
+    "MAM02039m": 1,
+    "MAM02040m": -1,
+    "MAM02751m": 1,
+    "MAM03106m": 1,
+    "MAM03130m": -1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM121": "MAM03130m",
+    "MNXM17": "MAM03106m",
+    "MNXM2": "MAM02040m",
+    "MNXM9": "MAM02751m"
+   },
+   "status": "optimal",
+   "target": "MNXM121",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM02193m",
+   "equation": {
+    "MAM02039m": 1,
+    "MAM02040m": -1,
+    "MAM02161m": 1,
+    "MAM02193m": -1,
+    "MAM02751m": 1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM2": "MAM02040m",
+    "MNXM423": "MAM02193m",
+    "MNXM495": "MAM02161m",
+    "MNXM9": "MAM02751m"
+   },
+   "status": "optimal",
+   "target": "MNXM423",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM02555m",
+   "equation": {
+    "MAM02039m": 1,
+    "MAM02554m": 1,
+    "MAM02555m": -1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM5": "MAM02554m",
+    "MNXM6": "MAM02555m"
+   },
+   "status": "optimal",
+   "target": "MNXM6",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM02553m",
+   "equation": {
+    "MAM02039m": 1,
+    "MAM02552m": 1,
+    "MAM02553m": -1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM10": "MAM02553m",
+    "MNXM8": "MAM02552m"
+   },
+   "status": "optimal",
+   "target": "MNXM10",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM01803m",
+   "equation": {
+    "MAM01802m": 1,
+    "MAM01803m": -1,
+    "MAM02039m": 2
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM33": "MAM01802m",
+    "MNXM38": "MAM01803m"
+   },
+   "status": "optimal",
+   "target": "MNXM38",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM01261m",
+   "equation": {
+    "MAM01252m": 1,
+    "MAM01261m": -1,
+    "MAM01597m": 1,
+    "MAM02039m": 1,
+    "MAM02040m": -1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM12": "MAM01597m",
+    "MNXM2": "MAM02040m",
+    "MNXM21": "MAM01261m",
+    "MNXM26": "MAM01252m"
+   },
+   "status": "optimal",
+   "target": "MNXM21",
+   "witness": {}
+  },
+  {
+   "compartment": "m",
+   "energy_metabolite": "MAM01974m",
+   "equation": {
+    "MAM01306m": 1,
+    "MAM01974m": -1,
+    "MAM02039m": 2,
+    "MAM02040m": -1,
+    "MAM02579m": 1
+   },
+   "maximum": 0.0,
+   "origin": "m",
+   "partners": {
+    "MNXM1": "MAM02039m",
+    "MNXM15": "MAM02579m",
+    "MNXM2": "MAM02040m",
+    "MNXM20": "MAM01306m",
+    "MNXM89557": "MAM01974m"
+   },
+   "status": "optimal",
+   "target": "MNXM89557",
+   "witness": {}
+  },
+  {
+   "compartment": "n",
+   "energy_metabolite": "MAM01371n",
+   "equation": {
+    "MAM01285n": 1,
+    "MAM01371n": -1,
+    "MAM02039n": 1,
+    "MAM02040n": -1,
+    "MAM02751n": 1
+   },
+   "maximum": 0.0,
+   "origin": "n",
+   "partners": {
+    "MNXM1": "MAM02039n",
+    "MNXM2": "MAM02040n",
+    "MNXM3": "MAM01371n",
+    "MNXM7": "MAM01285n",
+    "MNXM9": "MAM02751n"
+   },
+   "status": "optimal",
+   "target": "MNXM3",
+   "witness": {}
+  },
+  {
+   "compartment": "n",
+   "energy_metabolite": "MAM01623n",
+   "equation": {
+    "MAM01424n": 1,
+    "MAM01623n": -1,
+    "MAM02039n": 1,
+    "MAM02040n": -1,
+    "MAM02751n": 1
+   },
+   "maximum": 0.0,
+   "origin": "n",
+   "partners": {
+    "MNXM1": "MAM02039n",
+    "MNXM2": "MAM02040n",
+    "MNXM220": "MAM01424n",
+    "MNXM63": "MAM01623n",
+    "MNXM9": "MAM02751n"
+   },
+   "status": "optimal",
+   "target": "MNXM63",
+   "witness": {}
+  },
+  {
+   "compartment": "n",
+   "energy_metabolite": "MAM02034n",
+   "equation": {
+    "MAM01948n": 1,
+    "MAM02034n": -1,
+    "MAM02039n": 1,
+    "MAM02040n": -1,
+    "MAM02751n": 1
+   },
+   "maximum": 0.0,
+   "origin": "n",
+   "partners": {
+    "MNXM1": "MAM02039n",
+    "MNXM2": "MAM02040n",
+    "MNXM30": "MAM01948n",
+    "MNXM51": "MAM02034n",
+    "MNXM9": "MAM02751n"
+   },
+   "status": "optimal",
+   "target": "MNXM51",
+   "witness": {}
+  },
+  {
+   "compartment": "n",
+   "energy_metabolite": "MAM03130n",
+   "equation": {
+    "MAM02039n": 1,
+    "MAM02040n": -1,
+    "MAM02751n": 1,
+    "MAM03106n": 1,
+    "MAM03130n": -1
+   },
+   "maximum": 0.0,
+   "origin": "n",
+   "partners": {
+    "MNXM1": "MAM02039n",
+    "MNXM121": "MAM03130n",
+    "MNXM17": "MAM03106n",
+    "MNXM2": "MAM02040n",
+    "MNXM9": "MAM02751n"
+   },
+   "status": "optimal",
+   "target": "MNXM121",
+   "witness": {}
+  },
+  {
+   "compartment": "n",
+   "energy_metabolite": "MAM02193n",
+   "equation": {
+    "MAM02039n": 1,
+    "MAM02040n": -1,
+    "MAM02161n": 1,
+    "MAM02193n": -1,
+    "MAM02751n": 1
+   },
+   "maximum": 0.0,
+   "origin": "n",
+   "partners": {
+    "MNXM1": "MAM02039n",
+    "MNXM2": "MAM02040n",
+    "MNXM423": "MAM02193n",
+    "MNXM495": "MAM02161n",
+    "MNXM9": "MAM02751n"
+   },
+   "status": "optimal",
+   "target": "MNXM423",
+   "witness": {}
+  },
+  {
+   "compartment": "n",
+   "energy_metabolite": "MAM02555n",
+   "equation": {
+    "MAM02039n": 1,
+    "MAM02554n": 1,
+    "MAM02555n": -1
+   },
+   "maximum": 0.0,
+   "origin": "n",
+   "partners": {
+    "MNXM1": "MAM02039n",
+    "MNXM5": "MAM02554n",
+    "MNXM6": "MAM02555n"
+   },
+   "status": "optimal",
+   "target": "MNXM6",
+   "witness": {}
+  },
+  {
+   "compartment": "n",
+   "energy_metabolite": "MAM02553n",
+   "equation": {
+    "MAM02039n": 1,
+    "MAM02552n": 1,
+    "MAM02553n": -1
+   },
+   "maximum": 0.0,
+   "origin": "n",
+   "partners": {
+    "MNXM1": "MAM02039n",
+    "MNXM10": "MAM02553n",
+    "MNXM8": "MAM02552n"
+   },
+   "status": "optimal",
+   "target": "MNXM10",
+   "witness": {}
+  },
+  {
+   "compartment": "n",
+   "energy_metabolite": "MAM01261n",
+   "equation": {
+    "MAM01252n": 1,
+    "MAM01261n": -1,
+    "MAM01597n": 1,
+    "MAM02039n": 1,
+    "MAM02040n": -1
+   },
+   "maximum": 0.0,
+   "origin": "n",
+   "partners": {
+    "MNXM1": "MAM02039n",
+    "MNXM12": "MAM01597n",
+    "MNXM2": "MAM02040n",
+    "MNXM21": "MAM01261n",
+    "MNXM26": "MAM01252n"
+   },
+   "status": "optimal",
+   "target": "MNXM21",
+   "witness": {}
+  },
+  {
+   "compartment": "r",
+   "energy_metabolite": "MAM01371r",
+   "equation": {
+    "MAM01285r": 1,
+    "MAM01371r": -1,
+    "MAM02039r": 1,
+    "MAM02040r": -1,
+    "MAM02751r": 1
+   },
+   "maximum": 0.0,
+   "origin": "r",
+   "partners": {
+    "MNXM1": "MAM02039r",
+    "MNXM2": "MAM02040r",
+    "MNXM3": "MAM01371r",
+    "MNXM7": "MAM01285r",
+    "MNXM9": "MAM02751r"
+   },
+   "status": "optimal",
+   "target": "MNXM3",
+   "witness": {}
+  },
+  {
+   "compartment": "r",
+   "energy_metabolite": "MAM02555r",
+   "equation": {
+    "MAM02039r": 1,
+    "MAM02554r": 1,
+    "MAM02555r": -1
+   },
+   "maximum": 0.0,
+   "origin": "r",
+   "partners": {
+    "MNXM1": "MAM02039r",
+    "MNXM5": "MAM02554r",
+    "MNXM6": "MAM02555r"
+   },
+   "status": "optimal",
+   "target": "MNXM6",
+   "witness": {}
+  },
+  {
+   "compartment": "r",
+   "energy_metabolite": "MAM02553r",
+   "equation": {
+    "MAM02039r": 1,
+    "MAM02552r": 1,
+    "MAM02553r": -1
+   },
+   "maximum": 0.0,
+   "origin": "r",
+   "partners": {
+    "MNXM1": "MAM02039r",
+    "MNXM10": "MAM02553r",
+    "MNXM8": "MAM02552r"
+   },
+   "status": "optimal",
+   "target": "MNXM10",
+   "witness": {}
+  },
+  {
+   "compartment": "r",
+   "energy_metabolite": "MAM01803r",
+   "equation": {
+    "MAM01802r": 1,
+    "MAM01803r": -1,
+    "MAM02039r": 2
+   },
+   "maximum": 0.0,
+   "origin": "r",
+   "partners": {
+    "MNXM1": "MAM02039r",
+    "MNXM33": "MAM01802r",
+    "MNXM38": "MAM01803r"
+   },
+   "status": "optimal",
+   "target": "MNXM38",
+   "witness": {}
+  },
+  {
+   "compartment": "r",
+   "energy_metabolite": "MAM01261r",
+   "equation": {
+    "MAM01252r": 1,
+    "MAM01261r": -1,
+    "MAM01597r": 1,
+    "MAM02039r": 1,
+    "MAM02040r": -1
+   },
+   "maximum": 0.5,
+   "origin": "r",
+   "partners": {
+    "MNXM1": "MAM02039r",
+    "MNXM12": "MAM01597r",
+    "MNXM2": "MAM02040r",
+    "MNXM21": "MAM01261r",
+    "MNXM26": "MAM01252r"
+   },
+   "status": "optimal",
+   "target": "MNXM21",
+   "witness": {
+    "MAR00057": 0.2,
+    "MAR00060": -0.3,
+    "MAR01960": -0.5,
+    "MAR02590": 0.3,
+    "MAR02593": -0.3,
+    "MAR02778": -0.3,
+    "MAR02780": 0.3,
+    "MAR03119": -0.004500000000000004,
+    "MAR03982": 0.00075,
+    "MAR04002": -0.2,
+    "MAR04004": -0.3,
+    "MAR04097": 0.2,
+    "MAR04099": 0.3,
+    "MAR04283": 0.2,
+    "MAR04883": 0.5,
+    "MAR04888": -0.4955,
+    "MAR04894": -0.25,
+    "MAR04898": 0.14775,
+    "MAR04913": -0.2,
+    "MAR06328": 0.4,
+    "MAR06912": 0.5,
+    "MAR06916": 1.0,
+    "MAR06918": 0.3,
+    "MAR06921": 0.3,
+    "MAR07638": 0.19099999999999961,
+    "MAR07936": 0.5,
+    "MAR08356": 0.3,
+    "MAR08357": 0.3,
+    "MAR08358": -0.5,
+    "MAR08410": 0.0015,
+    "MAR08497": 0.09775,
+    "MAR08499": 0.09775,
+    "MAR08566": 0.004500000000000004,
+    "MAR08987": 0.2,
+    "MAR13081": 0.15
+   }
+  },
+  {
+   "compartment": "r",
+   "energy_metabolite": "MAM01974r",
+   "equation": {
+    "MAM01306r": 1,
+    "MAM01974r": -1,
+    "MAM02039r": 2,
+    "MAM02040r": -1,
+    "MAM02579r": 1
+   },
+   "maximum": 0.0,
+   "origin": "r",
+   "partners": {
+    "MNXM1": "MAM02039r",
+    "MNXM15": "MAM02579r",
+    "MNXM2": "MAM02040r",
+    "MNXM20": "MAM01306r",
+    "MNXM89557": "MAM01974r"
+   },
+   "status": "optimal",
+   "target": "MNXM89557",
+   "witness": {}
+  },
+  {
+   "compartment": "x",
+   "energy_metabolite": "MAM01371x",
+   "equation": {
+    "MAM01285x": 1,
+    "MAM01371x": -1,
+    "MAM02039x": 1,
+    "MAM02040x": -1,
+    "MAM02751x": 1
+   },
+   "maximum": 0.0,
+   "origin": "x",
+   "partners": {
+    "MNXM1": "MAM02039x",
+    "MNXM2": "MAM02040x",
+    "MNXM3": "MAM01371x",
+    "MNXM7": "MAM01285x",
+    "MNXM9": "MAM02751x"
+   },
+   "status": "optimal",
+   "target": "MNXM3",
+   "witness": {}
+  },
+  {
+   "compartment": "x",
+   "energy_metabolite": "MAM02555x",
+   "equation": {
+    "MAM02039x": 1,
+    "MAM02554x": 1,
+    "MAM02555x": -1
+   },
+   "maximum": 0.0,
+   "origin": "x",
+   "partners": {
+    "MNXM1": "MAM02039x",
+    "MNXM5": "MAM02554x",
+    "MNXM6": "MAM02555x"
+   },
+   "status": "optimal",
+   "target": "MNXM6",
+   "witness": {}
+  },
+  {
+   "compartment": "x",
+   "energy_metabolite": "MAM02553x",
+   "equation": {
+    "MAM02039x": 1,
+    "MAM02552x": 1,
+    "MAM02553x": -1
+   },
+   "maximum": 0.0,
+   "origin": "x",
+   "partners": {
+    "MNXM1": "MAM02039x",
+    "MNXM10": "MAM02553x",
+    "MNXM8": "MAM02552x"
+   },
+   "status": "optimal",
+   "target": "MNXM10",
+   "witness": {}
+  },
+  {
+   "compartment": "x",
+   "energy_metabolite": "MAM01803x",
+   "equation": {
+    "MAM01802x": 1,
+    "MAM01803x": -1,
+    "MAM02039x": 2
+   },
+   "maximum": 0.0,
+   "origin": "x",
+   "partners": {
+    "MNXM1": "MAM02039x",
+    "MNXM33": "MAM01802x",
+    "MNXM38": "MAM01803x"
+   },
+   "status": "optimal",
+   "target": "MNXM38",
+   "witness": {}
+  },
+  {
+   "compartment": "x",
+   "energy_metabolite": "MAM01261x",
+   "equation": {
+    "MAM01252x": 1,
+    "MAM01261x": -1,
+    "MAM01597x": 1,
+    "MAM02039x": 1,
+    "MAM02040x": -1
+   },
+   "maximum": 0.0,
+   "origin": "x",
+   "partners": {
+    "MNXM1": "MAM02039x",
+    "MNXM12": "MAM01597x",
+    "MNXM2": "MAM02040x",
+    "MNXM21": "MAM01261x",
+    "MNXM26": "MAM01252x"
+   },
+   "status": "optimal",
+   "target": "MNXM21",
+   "witness": {}
+  }
+ ],
+ "by_compartment": {
+  "c": {
+   "cycles": [],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558"
+   ],
+   "tested": [
+    "MNXM3",
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM6",
+    "MNXM10",
+    "MNXM38",
+    "MNXM208",
+    "MNXM21",
+    "MNXM89557"
+   ]
+  },
+  "e": {
+   "cycles": [],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM6",
+    "MNXM38",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558"
+   ],
+   "tested": [
+    "MNXM3",
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM10",
+    "MNXM21",
+    "MNXM89557"
+   ]
+  },
+  "g": {
+   "cycles": [],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM10",
+    "MNXM38",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558",
+    "MNXM89557"
+   ],
+   "tested": [
+    "MNXM3",
+    "MNXM6",
+    "MNXM21"
+   ]
+  },
+  "i": {
+   "cycles": [],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM3",
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM6",
+    "MNXM10",
+    "MNXM38",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558",
+    "MNXM21",
+    "MNXM89557"
+   ],
+   "tested": []
+  },
+  "l": {
+   "cycles": [],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM10",
+    "MNXM38",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558",
+    "MNXM21",
+    "MNXM89557"
+   ],
+   "tested": [
+    "MNXM3",
+    "MNXM6"
+   ]
+  },
+  "m": {
+   "cycles": [],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558"
+   ],
+   "tested": [
+    "MNXM3",
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM6",
+    "MNXM10",
+    "MNXM38",
+    "MNXM21",
+    "MNXM89557"
+   ]
+  },
+  "n": {
+   "cycles": [],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM38",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558",
+    "MNXM89557"
+   ],
+   "tested": [
+    "MNXM3",
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM6",
+    "MNXM10",
+    "MNXM21"
+   ]
+  },
+  "r": {
+   "cycles": [
+    "MNXM21"
+   ],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558"
+   ],
+   "tested": [
+    "MNXM3",
+    "MNXM6",
+    "MNXM10",
+    "MNXM38",
+    "MNXM21",
+    "MNXM89557"
+   ]
+  },
+  "x": {
+   "cycles": [],
+   "missing_pools": [],
+   "not_found": [
+    "MNXM63",
+    "MNXM51",
+    "MNXM121",
+    "MNXM423",
+    "MNXM208",
+    "MNXM191",
+    "MNXM223",
+    "MNXM7517",
+    "MNXM12233",
+    "MNXM558",
+    "MNXM89557"
+   ],
+   "tested": [
+    "MNXM3",
+    "MNXM6",
+    "MNXM10",
+    "MNXM38",
+    "MNXM21"
+   ]
+  }
+ },
+ "compartments": [
+  "c",
+  "e",
+  "g",
+  "i",
+  "l",
+  "m",
+  "n",
+  "r",
+  "x"
+ ],
+ "cycles": {
+  "MNXM21@r": [
+   "MAR00057",
+   "MAR00060",
+   "MAR01960",
+   "MAR02590",
+   "MAR02593",
+   "MAR02778",
+   "MAR02780",
+   "MAR03119",
+   "MAR03982",
+   "MAR04002",
+   "MAR04004",
+   "MAR04097",
+   "MAR04099",
+   "MAR04283",
+   "MAR04883",
+   "MAR04888",
+   "MAR04894",
+   "MAR04898",
+   "MAR04913",
+   "MAR06328",
+   "MAR06912",
+   "MAR06916",
+   "MAR06918",
+   "MAR06921",
+   "MAR07638",
+   "MAR07936",
+   "MAR08356",
+   "MAR08357",
+   "MAR08358",
+   "MAR08410",
+   "MAR08497",
+   "MAR08499",
+   "MAR08566",
+   "MAR08987",
+   "MAR13081"
+  ]
+ },
+ "missing_pools": {},
+ "not_found": {
+  "MNXM10@g": [
+   "MNXM10",
+   "MNXM8"
+  ],
+  "MNXM10@i": [
+   "MNXM10",
+   "MNXM8"
+  ],
+  "MNXM10@l": [
+   "MNXM10",
+   "MNXM8"
+  ],
+  "MNXM121@g": [
+   "MNXM121"
+  ],
+  "MNXM121@i": [
+   "MNXM121",
+   "MNXM17",
+   "MNXM2"
+  ],
+  "MNXM121@l": [
+   "MNXM121"
+  ],
+  "MNXM121@r": [
+   "MNXM121"
+  ],
+  "MNXM121@x": [
+   "MNXM121",
+   "MNXM17"
+  ],
+  "MNXM12233@c": [
+   "MNXM12233"
+  ],
+  "MNXM12233@e": [
+   "MNXM12233"
+  ],
+  "MNXM12233@g": [
+   "MNXM12233",
+   "MNXM12236"
+  ],
+  "MNXM12233@i": [
+   "MNXM12233",
+   "MNXM12236"
+  ],
+  "MNXM12233@l": [
+   "MNXM12233",
+   "MNXM12236"
+  ],
+  "MNXM12233@m": [
+   "MNXM12233",
+   "MNXM12236"
+  ],
+  "MNXM12233@n": [
+   "MNXM12233",
+   "MNXM12236"
+  ],
+  "MNXM12233@r": [
+   "MNXM12233",
+   "MNXM12236"
+  ],
+  "MNXM12233@x": [
+   "MNXM12233",
+   "MNXM12236"
+  ],
+  "MNXM191@c": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM191@e": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM191@g": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM191@i": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM191@l": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM191@m": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM191@n": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM191@r": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM191@x": [
+   "MNXM191",
+   "MNXM232"
+  ],
+  "MNXM208@e": [
+   "MNXM208"
+  ],
+  "MNXM208@g": [
+   "MNXM208",
+   "MNXM119"
+  ],
+  "MNXM208@i": [
+   "MNXM208",
+   "MNXM119"
+  ],
+  "MNXM208@l": [
+   "MNXM208",
+   "MNXM119"
+  ],
+  "MNXM208@m": [
+   "MNXM208",
+   "MNXM119"
+  ],
+  "MNXM208@n": [
+   "MNXM208",
+   "MNXM119"
+  ],
+  "MNXM208@r": [
+   "MNXM208",
+   "MNXM119"
+  ],
+  "MNXM208@x": [
+   "MNXM208"
+  ],
+  "MNXM21@i": [
+   "MNXM21",
+   "MNXM12",
+   "MNXM2",
+   "MNXM26"
+  ],
+  "MNXM21@l": [
+   "MNXM21",
+   "MNXM26"
+  ],
+  "MNXM223@c": [
+   "MNXM223"
+  ],
+  "MNXM223@e": [
+   "MNXM223"
+  ],
+  "MNXM223@g": [
+   "MNXM223",
+   "MNXM509"
+  ],
+  "MNXM223@i": [
+   "MNXM223",
+   "MNXM509"
+  ],
+  "MNXM223@l": [
+   "MNXM223",
+   "MNXM509"
+  ],
+  "MNXM223@m": [
+   "MNXM223",
+   "MNXM509"
+  ],
+  "MNXM223@n": [
+   "MNXM223",
+   "MNXM509"
+  ],
+  "MNXM223@r": [
+   "MNXM223",
+   "MNXM509"
+  ],
+  "MNXM223@x": [
+   "MNXM223",
+   "MNXM509"
+  ],
+  "MNXM38@e": [
+   "MNXM38"
+  ],
+  "MNXM38@g": [
+   "MNXM38",
+   "MNXM33"
+  ],
+  "MNXM38@i": [
+   "MNXM38",
+   "MNXM33"
+  ],
+  "MNXM38@l": [
+   "MNXM38",
+   "MNXM33"
+  ],
+  "MNXM38@n": [
+   "MNXM38",
+   "MNXM33"
+  ],
+  "MNXM3@i": [
+   "MNXM3",
+   "MNXM7",
+   "MNXM2"
+  ],
+  "MNXM423@g": [
+   "MNXM423",
+   "MNXM495"
+  ],
+  "MNXM423@i": [
+   "MNXM423",
+   "MNXM495",
+   "MNXM2"
+  ],
+  "MNXM423@l": [
+   "MNXM423",
+   "MNXM495"
+  ],
+  "MNXM423@r": [
+   "MNXM423",
+   "MNXM495"
+  ],
+  "MNXM423@x": [
+   "MNXM423",
+   "MNXM495"
+  ],
+  "MNXM51@g": [
+   "MNXM51"
+  ],
+  "MNXM51@i": [
+   "MNXM51",
+   "MNXM30",
+   "MNXM2"
+  ],
+  "MNXM51@l": [
+   "MNXM51",
+   "MNXM30"
+  ],
+  "MNXM51@r": [
+   "MNXM51",
+   "MNXM30"
+  ],
+  "MNXM51@x": [
+   "MNXM51",
+   "MNXM30"
+  ],
+  "MNXM558@c": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM558@e": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM558@g": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM558@i": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM558@l": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM558@m": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM558@n": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM558@r": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM558@x": [
+   "MNXM558",
+   "MNXM2178"
+  ],
+  "MNXM63@g": [
+   "MNXM63",
+   "MNXM220"
+  ],
+  "MNXM63@i": [
+   "MNXM63",
+   "MNXM220",
+   "MNXM2"
+  ],
+  "MNXM63@l": [
+   "MNXM63",
+   "MNXM220"
+  ],
+  "MNXM63@r": [
+   "MNXM63",
+   "MNXM220"
+  ],
+  "MNXM63@x": [
+   "MNXM63",
+   "MNXM220"
+  ],
+  "MNXM6@e": [
+   "MNXM6"
+  ],
+  "MNXM6@i": [
+   "MNXM6",
+   "MNXM5"
+  ],
+  "MNXM7517@c": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM7517@e": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM7517@g": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM7517@i": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM7517@l": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM7517@m": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM7517@n": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM7517@r": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM7517@x": [
+   "MNXM7517",
+   "MNXM12235"
+  ],
+  "MNXM89557@g": [
+   "MNXM89557",
+   "MNXM20",
+   "MNXM15"
+  ],
+  "MNXM89557@i": [
+   "MNXM89557",
+   "MNXM20",
+   "MNXM2",
+   "MNXM15"
+  ],
+  "MNXM89557@l": [
+   "MNXM20",
+   "MNXM15"
+  ],
+  "MNXM89557@n": [
+   "MNXM89557",
+   "MNXM20"
+  ],
+  "MNXM89557@x": [
+   "MNXM89557"
+  ]
+ },
+ "requested": [
+  "MNXM3",
+  "MNXM63",
+  "MNXM51",
+  "MNXM121",
+  "MNXM423",
+  "MNXM6",
+  "MNXM10",
+  "MNXM38",
+  "MNXM208",
+  "MNXM191",
+  "MNXM223",
+  "MNXM7517",
+  "MNXM12233",
+  "MNXM558",
+  "MNXM21",
+  "MNXM89557"
+ ],
+ "solver": "optlang.gurobi_interface",
+ "tested": [
+  "MNXM3@c",
+  "MNXM63@c",
+  "MNXM51@c",
+  "MNXM121@c",
+  "MNXM423@c",
+  "MNXM6@c",
+  "MNXM10@c",
+  "MNXM38@c",
+  "MNXM208@c",
+  "MNXM21@c",
+  "MNXM89557@c",
+  "MNXM3@e",
+  "MNXM63@e",
+  "MNXM51@e",
+  "MNXM121@e",
+  "MNXM423@e",
+  "MNXM10@e",
+  "MNXM21@e",
+  "MNXM89557@e",
+  "MNXM3@g",
+  "MNXM6@g",
+  "MNXM21@g",
+  "MNXM3@l",
+  "MNXM6@l",
+  "MNXM3@m",
+  "MNXM63@m",
+  "MNXM51@m",
+  "MNXM121@m",
+  "MNXM423@m",
+  "MNXM6@m",
+  "MNXM10@m",
+  "MNXM38@m",
+  "MNXM21@m",
+  "MNXM89557@m",
+  "MNXM3@n",
+  "MNXM63@n",
+  "MNXM51@n",
+  "MNXM121@n",
+  "MNXM423@n",
+  "MNXM6@n",
+  "MNXM10@n",
+  "MNXM21@n",
+  "MNXM3@r",
+  "MNXM6@r",
+  "MNXM10@r",
+  "MNXM38@r",
+  "MNXM21@r",
+  "MNXM89557@r",
+  "MNXM3@x",
+  "MNXM6@x",
+  "MNXM10@x",
+  "MNXM38@x",
+  "MNXM21@x"
+ ],
+ "tolerance": 1e-07,
+ "unassayed_pools": {}
+}

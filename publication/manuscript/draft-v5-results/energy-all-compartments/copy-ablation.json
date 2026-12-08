@@ -1,0 +1,17 @@
+{
+ "copy": "THG_mar02125_a_3c0b92b481e2",
+ "baseline": [
+  "MNXM121@a",
+  "MNXM21@r",
+  "MNXM3@a",
+  "MNXM423@a",
+  "MNXM51@a",
+  "MNXM63@a"
+ ],
+ "removed": [
+  "MNXM21@r"
+ ],
+ "irreversible": [
+  "MNXM21@r"
+ ]
+}
