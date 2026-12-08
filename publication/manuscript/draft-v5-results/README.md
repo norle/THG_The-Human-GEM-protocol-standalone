@@ -9,8 +9,8 @@ manuscript text built on these results is [`../draft-v3.md`](../draft-v3.md).
 
 | Directory | What it holds | Plan step |
 |---|---|---|
-| [`energy-all-compartments/`](energy-all-compartments/) | Energy assay in every compartment, baseline on v4 and Human-GEM | Task 1 |
-| [`directions/`](directions/) | Direction curation measured on the v4 β1 export | Task 1b |
+| [`energy-all-compartments/`](energy-all-compartments/) | Energy assay in every compartment: baseline on v4 and Human-GEM, cycle witnesses, copy ablation, and v5, lung and endothelial (2026-12-08) | Task 1 |
+| [`directions/`](directions/) | Direction curation measured on the v4 β1 export; eQuilibrator ΔrG′ of the 60 curated directions (2026-12-08) | Task 1b |
 | [`rhea-first/`](rhea-first/README.md) | Rhea placement on the v4 gapfill source, with and without | Task 3 |
 | [`endothelial-balance/`](endothelial-balance/) | Moving the endothelial module's `ck` terms to `c` | Task 5 |
 | [`quality/`](quality/README.md) | One validation pass, eight models; the biomass drop | Task 7 Step 1 |
@@ -20,6 +20,8 @@ manuscript text built on these results is [`../draft-v3.md`](../draft-v3.md).
 | [`endothelial/`](endothelial/README.md) | Endothelial model with the glycocalyx module | Task 7 Step 5 |
 | [`memote/`](memote/README.md) | MEMOTE paired with patched Human-GEM, v4 and Build B | Task 7 Step 6 |
 | [`protons/`](protons/README.md) | Origins of unusual-proton and fractional reactions | Task 7 Step 7 |
+
+**Superseded in part by [`../draft-v6-results/`](../draft-v6-results/README.md):** on 2026-12-08 UniProt directions were dropped and the reference rebuilt as v6 (rules-only direction curation).
 
 ## v5 at a glance
 
