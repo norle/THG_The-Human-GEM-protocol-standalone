@@ -128,6 +128,13 @@ def test_main_component_pair_needs_a_dead_end():
     assert candidates[0].components == (1, 1)
 
 
+def test_rhea_created_pool_never_paired():
+    model = two_islands()
+    assert candidates_of(model)
+    model.metabolites.Xe.annotation["thg_rhea_pool"] = ["RHEA:1"]
+    assert candidates_of(model) == []
+
+
 def test_pairs_outside_allowed_connections_are_dropped():
     assert candidates_of(two_islands(), connections=[("c", "m")]) == []
 

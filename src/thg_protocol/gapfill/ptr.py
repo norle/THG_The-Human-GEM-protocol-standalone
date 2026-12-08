@@ -48,6 +48,7 @@ from .core import (
 )
 from .exclusions import is_excluded, pair_excluded
 from .gate import apply_energy_cycle_gate
+from .rhea import RHEA_POOL
 
 _RANK = {"A": 0, "B": 1, "C": 2}
 # Flux a reaction must reach to count as unblocked, shared with validation.
@@ -191,7 +192,8 @@ def generate_ptr_candidates(
     Candidates sorted by ``reaction_id``. Metabolites matching
     ``excluded_metabolites`` (by ID, base ID or cross-reference, see
     :mod:`thg_protocol.gapfill.exclusions`) are paired only when one side of
-    the pair lies in ``carrier_compartments``.
+    the pair lies in ``carrier_compartments``. Pools created for Rhea
+    transports (annotation ``thg_rhea_pool``) are never paired.
 
     Dead ends here are sign-only, as in legacy typing (agreed spec); the
     temporary sinks of :func:`compute_coverage` are bounds-aware instead.
@@ -203,7 +205,7 @@ def generate_ptr_candidates(
     bases = metabolite_base_ids({met["id"]: met for met in mapped["metabolites"]})
     excluded: set[str] = set()
     for metabolite in model.metabolites:
-        if metabolite.id not in components.of:
+        if metabolite.id not in components.of or RHEA_POOL in metabolite.annotation:
             continue
         if is_excluded(
             metabolite.id,
