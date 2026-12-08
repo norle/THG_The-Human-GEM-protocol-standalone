@@ -228,6 +228,47 @@ def _locations(entry: dict[str, Any], molecules: set[Any]) -> set[str]:
     return found
 
 
+def _metanetx(
+    chem_xref: Path, chem_prop: Path, wanted: set[str]
+) -> tuple[dict[str, dict[str, Any]], list[str]]:
+    """ChEBI ID -> MetaNetX identity, name, formula and charge.
+
+    A ChEBI ID cross-referenced to several MetaNetX chemicals takes the
+    lexicographically smallest; those ChEBI IDs are returned as the second
+    item. Chemicals without a MetaNetX entry get ``None`` throughout.
+    """
+    found: dict[str, set[str]] = defaultdict(set)
+    for line in _payload(chem_xref).decode().splitlines():
+        if not line or line.startswith("#"):
+            continue
+        source, mnx = line.split("\t")[:2]
+        prefix, _, number = source.partition(":")
+        chebi = f"CHEBI:{number}"
+        if prefix.lower() == "chebi" and chebi in wanted:
+            found[chebi].add(mnx)
+    chosen = {chebi: min(ids) for chebi, ids in found.items()}
+    needed = set(chosen.values())
+    properties: dict[str, dict[str, Any]] = {}
+    for line in _payload(chem_prop).decode().splitlines():
+        if not line or line.startswith("#"):
+            continue
+        fields = line.split("\t")
+        if fields[0] not in needed:
+            continue
+        name, formula, charge = fields[1], fields[3], fields[4]
+        properties[fields[0]] = {
+            "name": name or None,
+            "formula": formula or None,
+            "charge": int(charge) if charge else None,
+        }
+    empty = {"name": None, "formula": None, "charge": None}
+    table = {
+        chebi: {"mnx": chosen.get(chebi), **properties.get(chosen.get(chebi), empty)}
+        for chebi in sorted(wanted)
+    }
+    return table, sorted(chebi for chebi, ids in found.items() if len(ids) > 1)
+
+
 def freeze(
     archive: Path,
     proteins: Path,
@@ -236,8 +277,13 @@ def freeze(
     *,
     release: str = "141",
     schema: int = 2,
+    metanetx: tuple[Path, Path] | None = None,
 ) -> dict[str, Any]:
-    """Build the schema 2 or 3 catalogue from a Rhea release and UniProt JSON."""
+    """Build the schema 2 or 3 catalogue from a Rhea release and UniProt JSON.
+
+    ``metanetx`` (schema 3): MetaNetX 4.4 ``chem_xref.tsv`` and
+    ``chem_prop.tsv``, plain or gzipped, frozen into a ``chemicals`` table.
+    """
     if schema not in (2, 3):
         raise ValueError(f"unsupported catalogue schema {schema}")
     v3 = schema == 3
@@ -360,6 +406,18 @@ def freeze(
         funnel["undefined_stoichiometry"] = sum(
             r["stoichiometry"] == "undefined" for r in records
         )
+        if metanetx is not None:
+            chem_xref, chem_prop = metanetx
+            table, multiple = _metanetx(chem_xref, chem_prop, chemicals)
+            funnel["metanetx_multiple"] = multiple
+            catalogue["metanetx_release"] = "4.4"
+            catalogue["chem_xref_sha256"] = hashlib.sha256(
+                Path(chem_xref).read_bytes()
+            ).hexdigest()
+            catalogue["chem_prop_sha256"] = hashlib.sha256(
+                Path(chem_prop).read_bytes()
+            ).hexdigest()
+            catalogue["chemicals"] = table
         catalogue["funnel"] = funnel
     return catalogue
 

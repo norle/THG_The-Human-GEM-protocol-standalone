@@ -195,9 +195,30 @@ def frozen(tmp_path):
     return freeze(*_inputs(tmp_path))
 
 
+CHEM_XREF = (
+    "### MetaNetX/MNXref reconciliation ###\n"
+    "#source\tID\tdescription\n"
+    "chebi:15378\tMNXM1\thydron\n"
+    "CHEBI:35491\tMNXM1234\tL-cystine\n"
+    "chebi:57595\tMNXM99\tL-histidine\n"
+    "chebi:57595\tMNXM100\tL-histidine zwitterion\n"
+    "kegg.compound:C00001\tMNXM2\twater\n"
+)
+CHEM_PROP = (
+    "#ID\tname\treference\tformula\tcharge\tmass\tInChI\tInChIKey\tSMILES\n"
+    "MNXM1\tH(+)\tchebi:15378\tH\t1\t1.007\t\t\t\n"
+    "MNXM1234\tL-cystine\tchebi:35491\tC6H12N2O4S2\t0\t240.3\t\t\t\n"
+    "MNXM100\tL-histidine\tchebi:57595\tC6H9N3O2\t\t155.1\t\t\t\n"
+)
+
+
 @pytest.fixture
 def frozen3(tmp_path):
-    return freeze(*_inputs(tmp_path), schema=3)
+    xref = tmp_path / "chem_xref.tsv.gz"
+    xref.write_bytes(gzip.compress(CHEM_XREF.encode()))
+    prop = tmp_path / "chem_prop.tsv"
+    prop.write_text(CHEM_PROP)
+    return freeze(*_inputs(tmp_path), schema=3, metanetx=(xref, prop))
 
 
 def _records(frozen, rhea, uniprot=None):
@@ -330,3 +351,43 @@ def test_schema_2_unchanged(frozen):
     assert _records(frozen, "RHEA:70004", "P00003") == []
     assert "stoichiometry" not in frozen["records"][0]
     assert "funnel" not in frozen
+
+
+def test_chemicals_table_from_metanetx(frozen3):
+    assert frozen3["chemicals"]["CHEBI:15378"] == {
+        "mnx": "MNXM1",
+        "name": "H(+)",
+        "formula": "H",
+        "charge": 1,
+    }
+    assert frozen3["chemicals"]["CHEBI:35491"]["mnx"] == "MNXM1234"
+
+
+def test_chemical_without_metanetx_entry_has_nulls(frozen3):
+    assert frozen3["chemicals"]["CHEBI:17775"] == {
+        "mnx": None,
+        "name": None,
+        "formula": None,
+        "charge": None,
+    }
+
+
+def test_metanetx_multiple_ids_take_smallest_and_are_listed(frozen3):
+    assert frozen3["chemicals"]["CHEBI:57595"] == {
+        "mnx": "MNXM100",
+        "name": "L-histidine",
+        "formula": "C6H9N3O2",
+        "charge": None,
+    }
+    assert frozen3["funnel"]["metanetx_multiple"] == ["CHEBI:57595"]
+
+
+def test_chemicals_cover_exactly_record_terms(frozen3):
+    terms = {t[0] for r in frozen3["records"] for t in r["terms"]}
+    assert set(frozen3["chemicals"]) == terms
+
+
+def test_metanetx_checksums_recorded(frozen3):
+    assert frozen3["metanetx_release"] == "4.4"
+    assert len(frozen3["chem_xref_sha256"]) == 64
+    assert len(frozen3["chem_prop_sha256"]) == 64
