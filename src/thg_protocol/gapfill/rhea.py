@@ -9,6 +9,9 @@ from pathlib import Path
 
 from cobra import Reaction
 
+#: Annotation on metabolites created for Rhea transports (list of Rhea IDs).
+RHEA_POOL = "thg_rhea_pool"
+
 
 def merge_transport_evidence(model, candidates, path, mode):
     if mode not in {"ptr-only", "rhea-only", "hybrid"}:
@@ -172,16 +175,32 @@ def _balanced(model, equation):
     return all(abs(value) < 1e-9 for value in balance.values())
 
 
-def _pools(model, aliases):
-    """(ChEBI at pH 7.3, compartment) -> model metabolite IDs."""
+def _listed(value):
+    return [value] if isinstance(value, str) else list(value or [])
+
+
+def _pools(model, aliases, chemicals=None):
+    """(ChEBI at pH 7.3, compartment) -> model metabolite IDs.
+
+    With ``chemicals`` (schema 3), a metabolite is also indexed under every
+    catalogue ChEBI ID whose MetaNetX chemical equals one of the metabolite's
+    ``metanetx.chemical`` IDs. Matches are unions, so a ChEBI hit and a
+    MetaNetX hit on two different pools make the term ambiguous.
+    """
+    by_mnx = defaultdict(set)
+    for chebi, info in (chemicals or {}).items():
+        if info.get("mnx"):
+            by_mnx[info["mnx"]].add(chebi)
     pools = defaultdict(set)
     for met in model.metabolites:
-        ids = met.annotation.get("chebi") or []
-        for chemical in [ids] if isinstance(ids, str) else ids:
+        for chemical in _listed(met.annotation.get("chebi")):
             chemical = str(chemical)
             if not chemical.upper().startswith("CHEBI:"):
                 chemical = f"CHEBI:{chemical}"
             pools[aliases.get(chemical, chemical), met.compartment].add(met.id)
+        for mnx in _listed(met.annotation.get("metanetx.chemical")):
+            for chebi in by_mnx.get(str(mnx), ()):
+                pools[chebi, met.compartment].add(met.id)
     return pools
 
 
@@ -220,9 +239,15 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
     compartments are removed again (``energy_compartments``; ``None`` skips
     the gate).
     """
-    if catalogue.get("schema_version") != 2 or catalogue.get("taxon") != 9606:
-        raise ValueError("expected human Rhea transport catalogue version 2")
-    pools = _pools(model, catalogue.get("aliases", {}))
+    schema = catalogue.get("schema_version")
+    if schema not in (2, 3) or catalogue.get("taxon") != 9606:
+        raise ValueError("expected human Rhea transport catalogue version 2 or 3")
+    v3 = schema == 3
+    pools = _pools(
+        model,
+        catalogue.get("aliases", {}),
+        catalogue.get("chemicals", {}) if v3 else None,
+    )
     genes_before = {gene.id for gene in model.genes}
     report = {
         "added": [],
@@ -231,6 +256,7 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
         "ambiguous": [],
         "missing_pool": [],
         "unbalanced": [],
+        "undefined_stoichiometry": [],
         "new_genes": [],
         "per_record": [],
     }
@@ -241,7 +267,9 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
             pools.get((chemical, side), set()) for chemical, side, _ in group["terms"]
         ]
         equation = {}
-        if any(not match for match in matches):
+        if v3 and any(r.get("stoichiometry") == "undefined" for r in group["records"]):
+            outcome = "undefined-stoichiometry"
+        elif any(not match for match in matches):
             outcome = "missing-pool"
         elif any(len(match) > 1 for match in matches):
             outcome = "ambiguous"
@@ -340,6 +368,7 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
             "ambiguous",
             "missing_pool",
             "unbalanced",
+            "undefined_stoichiometry",
             "new_genes",
         )
     }

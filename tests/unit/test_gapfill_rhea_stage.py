@@ -66,6 +66,65 @@ def catalogue(*records):
     return {"schema_version": 2, "taxon": 9606, "aliases": {}, "records": list(records)}
 
 
+def catalogue3(*records, chemicals=None):
+    return {
+        "schema_version": 3,
+        "taxon": 9606,
+        "aliases": {},
+        "chemicals": chemicals or {},
+        "records": list(records),
+    }
+
+
+PROTON = {"mnx": "MNXM1", "name": "H(+)", "formula": "H", "charge": 1}
+
+
+def _relabel_protons(model):
+    for met in model.metabolites:
+        if met.annotation["chebi"] == "CHEBI:15378":
+            met.annotation = {"chebi": "CHEBI:24636", "metanetx.chemical": "MNXM1"}
+
+
+def test_metanetx_matches_pool_with_other_chebi():
+    model = toy()
+    _relabel_protons(model)
+    cat = catalogue3(record(), chemicals={"CHEBI:15378": PROTON})
+    report = place_rhea_transports(model, cat, energy_compartments=None)
+    assert report["added"] == ["THG_RHEA_66172_lc"]
+
+
+def test_schema_2_ignores_metanetx():
+    model = toy()
+    _relabel_protons(model)
+    cat = {**catalogue(record()), "chemicals": {"CHEBI:15378": PROTON}}
+    report = place_rhea_transports(model, cat, energy_compartments=None)
+    assert report["missing_pool"] == ["RHEA:66172"]
+    assert report["added"] == []
+
+
+def test_chebi_and_metanetx_hitting_two_pools_is_ambiguous():
+    extra = pool("CHEBI:15378", "l", suffix="b")
+    extra.annotation = {"chebi": "CHEBI:24636", "metanetx.chemical": ["MNXM1"]}
+    model = toy(extra)
+    cat = catalogue3(record(), chemicals={"CHEBI:15378": PROTON})
+    report = place_rhea_transports(model, cat, energy_compartments=None)
+    assert report["ambiguous"] == ["RHEA:66172"]
+    assert report["added"] == []
+
+
+def test_undefined_stoichiometry_not_placed():
+    model = toy()
+    report = place_rhea_transports(
+        model,
+        catalogue3(record(stoichiometry="undefined")),
+        energy_compartments=None,
+    )
+    assert report["added"] == []
+    assert report["undefined_stoichiometry"] == ["RHEA:66172"]
+    assert report["per_record"][0]["outcome"] == "undefined-stoichiometry"
+    assert report["counts"]["undefined_stoichiometry"] == 1
+
+
 def test_places_balanced_symport_with_gene_rule():
     model = toy()
     report = place_rhea_transports(model, catalogue(record()), energy_compartments=None)
