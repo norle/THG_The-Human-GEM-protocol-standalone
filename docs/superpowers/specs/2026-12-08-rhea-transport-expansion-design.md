@@ -1,0 +1,206 @@
+# Rhea transport expansion (reference v7): design
+
+Status: draft for approval, 8 December 2026.
+
+## Intent
+
+The THG paper is framed as a workflow paper whose headline lists what the
+reference does better than Human-GEM 2.1.1. One of those improvements is
+experimentally supported human transport. The v5/v6 reference places only 14
+Rhea transports, because the catalogue and placement rules discard most of the
+evidence. v7 widens those rules so that more transport is backed by experimental
+evidence instead of putative single-solute transports from gap filling.
+
+The rule for reaction direction must match v6's direction curation: a direction
+comes only from a chemistry rule or from experimental evidence. UniProt
+directions that rest on curator inference (`ECO:0000305`, `ECO:0000250`) are not
+used.
+
+## Current state (v5/v6)
+
+Counts from the frozen inputs (UniProt human transport query 2026_04, Rhea 141).
+Activity counts are per protein activity, not unique Rhea reactions.
+
+| Step | Count |
+|---|---:|
+| Transport activities with experimental evidence (`ECO:0000269`, PubMed) | 1,967 |
+| ... with any UniProt physiological direction | 434 (77 experimental, 357 inferred) |
+| ... with an experimental location on one of 7 mapped membranes | 260 |
+| Catalogue records (schema 2) | 127 |
+| Rhea reaction–membrane pairs | 105 |
+| Present 49 · missing pool 36 · ambiguous 1 · added **14** | |
+
+Why the 40 missing-pool groups fail (v5 pre-gapfill model):
+
+- ~12: identifier mismatch. The model annotates H⁺ as `CHEBI:24636`, Rhea uses
+  `CHEBI:15378`; sialate (`CHEBI:45744` vs `CHEBI:35418`) and probably
+  UDP-GalNAc likewise. Only 8,386 of 13,579 model metabolites carry a ChEBI ID;
+  12,192 carry a MetaNetX ID.
+- 6: the chemical exists, but not in that compartment (lysosomal Ca²⁺, Zn²⁺,
+  Na⁺, iodide, cystine; mitochondrial Mg²⁺ and Na⁺).
+- ~10: the chemical is absent from the model (2′,3′-cGAMP, ergothioneine, NAAG,
+  nitrate, fluoride, borate, muramyl peptides, ...).
+- ~9: undefined stoichiometry (`n H(+)`).
+
+## Decisions (made with the user, 8 December 2026)
+
+1. **Direction is no longer required.** Experimentally supported activities with
+   no UniProt direction are kept and placed reversible.
+2. **Only experimental directions are used (option A).** A record is one-way
+   only if its UniProt physiological reaction carries `ECO:0000269` evidence;
+   otherwise it is reversible. The all-compartment energy-cycle gate decides
+   whether a reversible transport is acceptable.
+3. **Membrane subtypes are mapped.** Previously unmapped UniProt locations are
+   added where the compartment is unambiguous.
+4. **Missing pools are created, and left blocked (option A).** If a documented
+   transport needs a pool the model lacks, the pool is added: a compartment
+   copy of an existing metabolite, or a new metabolite if the chemical is
+   absent from the model. No exchange, sink, pathway or extra transport is added
+   to make these pools carry flux. Their transports are reported as blocked,
+   with the reason.
+
+## Goals
+
+- Catalogue schema 3, built from the same frozen inputs plus any new pinned
+  input (see Identity matching), with decisions 1–3.
+- Placement that matches pools by ChEBI and MetaNetX identity (decision below),
+  creates missing pools (decision 4), and keeps every existing check: exact mass
+  and charge balance, one pool per term, no duplicate of an existing reaction,
+  and the all-compartment energy-cycle gate.
+- A placement report that accounts for every catalogue record, with outcomes:
+  `added`, `added-new-pool` (naming the pools created), `present`, `ambiguous`,
+  `unbalanced`, `undefined-stoichiometry`, `generic-chemical`,
+  `rejected-energy`. It also reports the catalogue funnel above and, after the
+  build, flux status per added transport.
+- A v7 reference build: the v6 config with the schema 3 catalogue; same pipeline
+  (gates, tasks, quality, lung, endothelial, energy assay, MEMOTE). v6 is the
+  baseline: v6→v7 differ only in transports.
+
+## Non-goals
+
+- Activities with inferred evidence (`ECO:0000250`, `ECO:0000305`): 816 more,
+  excluded for the same reason as in v6.
+- Gap filling the new pools (exchanges for dietary chemicals such as
+  ergothioneine, pathways such as cGAS for cGAMP, lysosomal proteolysis for
+  cystine). Later, case by case.
+- An endosome compartment, and unspecified "Mitochondrion membrane" (inner vs
+  outer unknown).
+- Resolving `n H(+)` stoichiometry.
+- Adding genes or Rhea annotations to native reactions that already cover a
+  catalogue record (`present`).
+
+## Anti-goals
+
+- Any energy-generating cycle in any compartment.
+- Any unbalanced reaction.
+- New pools changing putative transport gap filling behind our back. New pools
+  are excluded from PTR candidate generation, so gap filling sees the same pools
+  as v6 plus only the Rhea reactions.
+- Anything non-deterministic: every input frozen with SHA-256, catalogue
+  regenerated byte-for-byte by the freeze script.
+- Breaking v5/v6 replay: schema 1 and 2 catalogues and their code paths stay.
+
+## Approaches considered
+
+- **Directions.** (A) experimental directions only, else reversible — chosen,
+  consistent with v6. (B) all UniProt directions — rejected: reviewers would ask
+  why inferred directions are acceptable for transports but not enzymes.
+- **New pools.** (A) add and leave blocked — chosen: records the evidence-backed
+  mechanism and gene, and fits the paper's "placement is not capability" result.
+  (B) add only if another reaction would use the pool — rejected: adds almost
+  nothing, since organelles rarely use these ions. (C) gap-fill them —
+  deferred: manual curation per case and changes the medium.
+- **Chemicals absent from the model.** Initially proposed to limit pool creation
+  to compartment copies of existing metabolites; the user chose to add the
+  absent chemicals too, also left blocked.
+
+## Specification
+
+### Membrane mapping (schema 3)
+
+Existing seven membranes unchanged. Added, by UniProt location name:
+
+| UniProt location | Maps to |
+|---|---|
+| Apical cell membrane; Basolateral cell membrane; Basal cell membrane | `c` / `e` (as Cell membrane) |
+| Golgi apparatus, Golgi stack membrane; Golgi apparatus, trans-Golgi network membrane | `c` / `g` |
+| Sarcoplasmic reticulum membrane | `c` / `r` |
+
+Skipped, and counted in the report: endosome membranes (GO placement does not
+treat endosomes as vesicles, `GO:0031982`), "Mitochondrion membrane", generic
+"Membrane", and non-membrane locations. Records with the same Rhea reaction on
+two subtypes of one membrane merge into one reaction–membrane pair, as today.
+
+### Directions (schema 3)
+
+- `ECO:0000269` on the physiological reaction(s): one-way in that direction, or
+  `both` if both directions are experimental.
+- Otherwise `both`. The four manual `EFFLUX` orientations (CTNS, SLC38A9) are
+  removed, because a manual orientation is not experimental evidence; those
+  records become reversible.
+- Proteins disagreeing on direction for one pair: `both` (unchanged rule).
+
+### Identity matching
+
+A catalogue chemical matches a model pool if, after Rhea's pH 7.3 mapping, its
+ChEBI ID equals the pool's ChEBI ID **or** both resolve to the same MetaNetX
+chemical. This resolves H⁺ (`MNXM1`) and the other protonation-state
+mismatches. The ChEBI→MetaNetX table comes from a pinned MetaNetX release
+(4.4: `chem_xref.tsv`, `chem_prop.tsv`), frozen into a `chemicals` table in
+the catalogue so placement needs no extra input. The same table supplies the
+formula, charge and name of new metabolites (MetaNetX's pH 7.3 major
+microspecies). The "exactly one pool per term" rule stays; a chemical that now
+matches two pools in one compartment is `ambiguous`, not guessed.
+
+### Pool creation
+
+For each term with no pool on its side:
+
+- **Compartment copy.** The chemical exists in another compartment: copy the
+  metabolite (formula, charge, name, annotations) into the needed compartment.
+  If copies in different compartments disagree on formula or charge, the record
+  is `ambiguous`.
+- **New metabolite.** The chemical is absent: create it from the frozen
+  catalogue's formula and charge for that ChEBI ID (pH 7.3 microspecies),
+  annotated with ChEBI and, if available, MetaNetX.
+- A formula with `R`, `*` or a polymer index, or a term with non-numeric
+  stoichiometry, is never created. (Schema 2 reads `n H(+)` as 1 H⁺; schema 3
+  flags it as undefined instead. Schema 2 is left as is for v5/v6 replay.): the record is `generic-chemical` or
+  `undefined-stoichiometry`.
+- New metabolite IDs follow the existing `THG_` style and are deterministic
+  from (ChEBI ID, compartment). Every created pool is listed in the report.
+- Balance is checked after creation, on the created microspecies.
+
+### Gap filling
+
+Unchanged, except that pools created here are excluded from PTR candidate
+generation (anti-goal above). Rhea transports that touch a created pool may
+count as blocked gap-fill targets, but no candidate can involve a created pool,
+so gap filling cannot connect them.
+
+### Validation
+
+- Unit tests (written first) for: direction rule, membrane mapping, MetaNetX
+  identity match, compartment copy, new metabolite, generic and `n` exclusions,
+  ambiguity, report outcomes, and PTR exclusion of new pools.
+- Freeze script reproduces the schema 3 catalogue byte-for-byte from pinned
+  inputs.
+- v7 build passes the existing release gates (0/90 energy cycles, balance,
+  Essential tasks). `v5_gates.py` runs unchanged with `/nonexistent` as the
+  old measurement, as for v6.
+- Compare v6 and v7: transports added, PTR transfers selected, blocked
+  reactions, biomass, tasks, MEMOTE.
+
+## Constraints
+
+- The v6 pipeline was stopped on 8 December 2026 at 15:22, after its quality
+  step; its reference, tasks and quality comparison are the v7 baseline. The
+  interrupted `runs/draft-v6-lung-preserved` on rigs is incomplete.
+- Use conda env `thg_standalone`; Gurobi for model-scale LPs.
+- The Rhea 141 archive is not on the local machine; fetch the checksum-pinned
+  release (or use rigs' copy).
+
+## Left to the builder
+
+- Exact metabolite ID scheme for new pools.
+- How PTR candidate generation is told to skip the new pools.
