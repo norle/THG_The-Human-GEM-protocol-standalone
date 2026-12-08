@@ -1,0 +1,13 @@
+reaction,compartment,name,curated_equation,dGm_prime_kJ_mol,dG_prime_cellular_kJ_mol,sigma_kJ_mol,rhea,uniprot
+MAR01329,c,aldo-keto reductase (prostaglandin D2),1 NADPH + 1 prostaglandin D2 --> 1 NADP+ + 1 prostaglandin F2alpha,4.1,-13.0,1.6,RHEA:10140,P42330:ECO:0000305
+MAR01978,c,3beta-Hydroxysteroid:NADP+ oxidoreductase,"1 5-alpha-dihydrotestosterone + 1 NADPH --> 1 5alpha-androstane-3alpha,17beta-diol + 1 NADP+",4.1,-13.0,1.6,RHEA:42116,P17516:ECO:0000305
+MAR02002,c,"5alpha-pregnane-3,20-dione:NADP+ delta4-oxidoreductase","1 NADPH + 1 progesterone --> 1 5alpha-pregnane-3,20-dione + 1 NADP+",-14.3,-31.4,8.0,RHEA:21952,P18405:ECO:0000305;P31213:ECO:0000305
+MAR02593,m,Acetyl-CoA:carnitine O-acetyltransferase,1 acetyl-CoA + 1 L-carnitine --> 1 CoA + 1 O-acetylcarnitine,-0.8,-0.8,1.5,RHEA:21136,P43155:ECO:0000305
+MAR02780,r,Acetyl-CoA:carnitine O-acetyltransferase,1 acetyl-CoA + 1 L-carnitine --> 1 CoA + 1 O-acetylcarnitine,-0.8,-0.8,1.5,RHEA:21136,P43155:ECO:0000305
+MAR03030,x,Acetyl-CoA:carnitine O-acetyltransferase,1 acetyl-CoA + 1 L-carnitine --> 1 CoA + 1 O-acetylcarnitine,-0.8,-0.8,1.5,RHEA:21136,P43155:ECO:0000305
+MAR04442,c,"5,10-methylenetetrahydrofolate:NADP+ oxidoreductase","1 5,10-methylene-THF + 1 NADP+ --> 1 5,10-methenyl-THF + 1 NADPH",6.5,23.7,1.1,RHEA:22812,P11586:ECO:0000305
+MAR04444,m,"5,10-methylenetetrahydrofolate:NADP+ oxidoreductase","1 5,10-methylene-THF + 1 NADP+ --> 1 5,10-methenyl-THF + 1 NADPH",6.5,23.7,1.1,RHEA:22812,P11586:ECO:0000305
+MAR04579,c,uridine:phosphate alpha-D-ribosyltransferase,1 Pi + 1 uridine --> 1 ribose-1-phosphate + 1 uracil,1.2,1.2,1.3,RHEA:24388,O95045:ECO:0000305;Q16831:ECO:0000305
+MAR04680,c,deoxyuridine:orthophosphate 2-deoxy-D-ribosyltransferase,1 deoxyuridine + 1 Pi --> 1 2-deoxy-D-ribose-1-phosphate + 1 uracil,4.8,4.8,2.0,RHEA:22824,O95045:ECO:0000305;Q16831:ECO:0000305
+MAR04804,c,1-(5-phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate carboxy-lyase,1 AIR + 1 CO2 --> 1 5-phosphoribosyl-4-carboxy-5-aminoimidazole,13.1,12.6,3.4,RHEA:10792,P22234:ECO:0000269
+MAR08546,c,"(13E)-(15S)-11alpha,15-dihydroxy-9-oxoprost-13-enoate:NADP+ 15-oxidoreductase","1 NADP+ + 1 prostaglandin E1 --> 1 (13E)-11alpha-hydroxy-9,15-dioxoprost-13-enoate + 1 NADPH",-2.4,14.7,1.7,RHEA:11636,P16152:ECO:0000305

@@ -1,0 +1,23 @@
+{
+ "uniprot": 35,
+ "experimental": [
+  "MAR01347",
+  "MAR02529",
+  "MAR02531",
+  "MAR04804",
+  "MAR06523",
+  "MAR07943",
+  "MAR09495"
+ ],
+ "baseline_biomass": 107.09142419157291,
+ "reopen_all_uniprot": {
+  "reactions_reopened": 51,
+  "biomass": 107.0914241915729,
+  "cycles": []
+ },
+ "reopen_non_experimental": {
+  "reactions_reopened": 40,
+  "biomass": 107.0914241915729,
+  "cycles": []
+ }
+}
