@@ -73,6 +73,17 @@ def _payload(path: Path) -> bytes:
     return gzip.decompress(data) if data[:2] == b"\x1f\x8b" else data
 
 
+def _lines(path: Path):
+    """Stream the data lines of a plain or gzipped TSV, skipping ``#`` lines."""
+    with open(path, "rb") as probe:
+        gzipped = probe.read(2) == b"\x1f\x8b"
+    opener = gzip.open if gzipped else open
+    with opener(path, "rt", encoding="utf-8") as handle:
+        for line in handle:
+            if line.strip() and not line.startswith("#"):
+                yield line.rstrip("\n").split("\t")
+
+
 def _experimental(evidences: list[dict[str, Any]]) -> set[str]:
     return {
         str(item["id"])
@@ -238,10 +249,8 @@ def _metanetx(
     item. Chemicals without a MetaNetX entry get ``None`` throughout.
     """
     found: dict[str, set[str]] = defaultdict(set)
-    for line in _payload(chem_xref).decode().splitlines():
-        if not line or line.startswith("#"):
-            continue
-        source, mnx = line.split("\t")[:2]
+    for fields in _lines(chem_xref):
+        source, mnx = fields[:2]
         prefix, _, number = source.partition(":")
         chebi = f"CHEBI:{number}"
         if prefix.lower() == "chebi" and chebi in wanted:
@@ -249,10 +258,7 @@ def _metanetx(
     chosen = {chebi: min(ids) for chebi, ids in found.items()}
     needed = set(chosen.values())
     properties: dict[str, dict[str, Any]] = {}
-    for line in _payload(chem_prop).decode().splitlines():
-        if not line or line.startswith("#"):
-            continue
-        fields = line.split("\t")
+    for fields in _lines(chem_prop):
         if fields[0] not in needed:
             continue
         name, formula, charge = fields[1], fields[3], fields[4]

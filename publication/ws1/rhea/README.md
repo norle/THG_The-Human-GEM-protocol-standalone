@@ -124,3 +124,65 @@ python publication/scripts/freeze_rhea_transports.py 141.tar.bz2 \
   publication/ws1/rhea/chebi_pH7_3_mapping-rhea143.tsv.gz /tmp/catalog.json
 cmp /tmp/catalog.json configs/rhea-transports-v2.json
 ```
+
+## Schema 3 catalogue (reference v7)
+
+[`configs/rhea-transports-v3.json`](../../../configs/rhea-transports-v3.json)
+is the catalogue for the v7 reference (spec:
+[`2026-12-08-rhea-transport-expansion-design.md`](../../../docs/superpowers/specs/2026-12-08-rhea-transport-expansion-design.md)).
+Same Rhea, UniProt, Ensembl and pH 7.3 inputs as schema 2, plus MetaNetX 4.4.
+Rules changed from schema 2:
+
+- Direction no longer required. A record is one-way only if its UniProt
+  physiological reaction has `ECO:0000269` PubMed evidence; otherwise `both`.
+  The four `EFFLUX` exceptions are not used.
+- Membrane subtypes mapped: apical, basolateral and basal cell membrane
+  (`c`/`e`), Golgi stack and trans-Golgi network membrane (`c`/`g`),
+  sarcoplasmic reticulum membrane (`c`/`r`).
+- Terms with a non-numeric coefficient (`n H(+)`) mark the record
+  `"stoichiometry": "undefined"`; it is never placed.
+- A `chemicals` table gives, for every ChEBI ID in a record, the MetaNetX 4.4
+  chemical, name, formula and charge (`null` when MetaNetX has no entry).
+
+Funnel (`funnel` in the catalogue; counts per protein × Rhea activity after the
+transport, approval and balance filters):
+
+| Step | Count |
+|---|---:|
+| Experimental activities (`ECO:0000269`, PubMed) | 1,642 |
+| ... lipid flips excluded | 75 |
+| ... with an experimental location on a mapped membrane | 1,092 |
+| ... no experimental location at all | 372 |
+| ... only unmapped locations (Membrane 25, Mitochondrion membrane 20, Cytoplasm 17, ...) | see `skipped_locations` |
+| Records (Rhea × protein × membrane) | 1,653 |
+| Rhea reactions / proteins | 475 / 372 |
+| Rhea reaction × membrane pairs / Rhea reaction × compartment pairs | 976 / 644 |
+| Both directions / out-to-in / in-to-out | 1,629 / 19 / 5 |
+| Uniport / symport / antiport | 1,051 / 242 / 360 |
+| Undefined stoichiometry | 26 |
+| Records without an Ensembl gene | 0 |
+| Chemicals / without a MetaNetX 4.4 entry | 281 / 27 |
+
+The spec's 1,967 counts UniProt catalytic-activity comments; the funnel counts
+protein × Rhea activities after Rhea's approval and balance filters.
+
+MetaNetX inputs (retrieved 2026-12-08 from `https://www.metanetx.org/ftp/4.4/`,
+compressed with `gzip -9n` so the archive bytes do not depend on file times;
+the catalogue records the SHA-256 of the gzipped files):
+
+| File | SHA-256 (plain) | SHA-256 (`gzip -9n`) |
+|---|---|---|
+| `chem_xref.tsv` | `161412f9b23b64179eccafb77b052acdb7d8a7a6da1885d276d57bdb00a1462c` | `6cdd1ac1f36c60370ed98077ac93eacff31bc816ff033471db5777cf48c85efa` |
+| `chem_prop.tsv` | `08fe10affdf3219d2d2b6ab5244e18f098bc5e5c71c25ed634c8aa95f42b5af8` | `19d269c686d3b2a81b2c4854001969b9fc4eba143f1e29b7d2da2e49cf313aa8` |
+
+```bash
+python publication/scripts/freeze_rhea_transports.py 141.tar.bz2 \
+  publication/ws1/rhea/uniprot-human-transport-2026_04.json.gz \
+  publication/ws1/rhea/uniprot-human-transport-ensembl-2026-12-04.json.gz \
+  publication/ws1/rhea/chebi_pH7_3_mapping-rhea143.tsv.gz /tmp/catalog.json \
+  --schema 3 --chem-xref chem_xref.tsv.gz --chem-prop chem_prop.tsv.gz
+cmp /tmp/catalog.json configs/rhea-transports-v3.json
+```
+
+Two runs give identical bytes; the schema 2 command above still reproduces
+`configs/rhea-transports-v2.json` byte-for-byte.
