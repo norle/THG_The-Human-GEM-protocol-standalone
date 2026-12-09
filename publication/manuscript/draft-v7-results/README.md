@@ -1,6 +1,10 @@
 # Draft v7 results: v6 with the schema 3 Rhea transport catalogue
 
-Status as of 2026-12-08: build running on rigs-server (`~/v7`).
+Status as of 2026-12-09 13:45: **second v7 build running** on rigs-server
+(`~/v7`, started 11:31, code `0bcd87b`; `pipeline.log` says `a238589` because
+code is synced by `git archive`). Expected: reference about 14:15, quality step
+about 15:10, then lung, endothelial, energy assay and MEMOTE. The first build is
+superseded (see [First build: duplicates](#first-build-duplicates)).
 
 ## Decision
 
@@ -44,6 +48,34 @@ model (the stage's source), energy gate over all compartments:
 | New genes | 4 | 161 | 161 |
 
 All 14 v6 transports are among the v7 additions.
+
+## First build: duplicates
+
+The first build (2026-12-08 16:04–19:27) passed gates and tasks, but its
+downstream steps failed on a temporarily full `/home`. Rerunning them showed
+a defect, so it was stopped:
+
+- 146 of its 418 Rhea transports repeated the stoichiometry of an existing
+  Human-GEM reaction. The presence check required the existing bounds to
+  cover the Rhea direction. Most v7 transports are reversible (no
+  experimental direction), so every one-way original got a reversible copy.
+- One copy (`RHEA:29303`) reopened MAR20193, the succinate/H⁺ efflux closed
+  in the patched Human-GEM. With `RHEA:71919` (a reversible copy of the
+  uptake-only MAR04938), the model could export succinate and the biomass
+  optimum rose from 107.09 to 118.78. Either copy alone restores 118.78; with
+  all Rhea transports off it is 107.09
+  ([`quality/rhea-biomass-first-v7-build.json`](quality/rhea-biomass-first-v7-build.json)).
+- Fix (`36f3b85`, user-approved 2026-12-09): an existing reaction with the
+  same stoichiometry, whatever its bounds, makes the transport present. The
+  model's reaction and bounds win, and the Rhea ID is added to its annotation
+  (report key `annotated`). Dry run on the same `export-beta2` input: 272
+  added, 63 existing reactions annotated, 87 new genes, no duplicate
+  stoichiometries.
+
+The first build is kept as `runs/draft-v7-reference.first-duplicates` (local
+and rigs) with state in `~/v7-first-duplicates` (local copy:
+`runs/v7-rigs-first-duplicates`). Its quality rows are in
+[`quality/rows-first-v7-build.json`](quality/rows-first-v7-build.json).
 
 ## Build
 
