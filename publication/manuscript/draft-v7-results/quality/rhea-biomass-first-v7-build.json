@@ -1,0 +1,54 @@
+{
+ "base": 118.78020262568269,
+ "all_rhea_off": 107.09142419157288,
+ "single_restores": {
+  "THG_RHEA_71919_ec": {
+   "value": 118.7802026256827,
+   "reaction": "3 Na+ + succinate --> 3 Na+ + succinate",
+   "ids": "3 MAM02519e + MAM02943e --> 3 MAM02519c + MAM02943c",
+   "bounds": [
+    -1000.0,
+    1000.0
+   ],
+   "gpr": "ENSG00000007216 or ENSG00000158296",
+   "annotation": {
+    "pubmed": [
+     "10794676",
+     "8967342"
+    ],
+    "rhea": [
+     "RHEA:71919"
+    ],
+    "sbo": "SBO:0000185",
+    "uniprot": [
+     "Q13183",
+     "Q8WWT9"
+    ]
+   },
+   "name": "succinate(out) + 3 Na(+)(out) = succinate(in) + 3 Na(+)(in)"
+  },
+  "THG_RHEA_29303_ec": {
+   "value": 118.7802026256827,
+   "reaction": "2 H+ + succinate --> 2 H+ + succinate",
+   "ids": "2 MAM02039c + MAM02943c --> 2 MAM02039e + MAM02943e",
+   "bounds": [
+    -1000.0,
+    1000.0
+   ],
+   "gpr": "ENSG00000155380 or ENSG00000281917",
+   "annotation": {
+    "pubmed": [
+     "32946811"
+    ],
+    "rhea": [
+     "RHEA:29303"
+    ],
+    "sbo": "SBO:0000185",
+    "uniprot": [
+     "P53985"
+    ]
+   },
+   "name": "succinate(in) + 2 H(+)(in) = succinate(out) + 2 H(+)(out)"
+  }
+ }
+}

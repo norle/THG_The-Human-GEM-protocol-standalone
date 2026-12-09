@@ -1,0 +1,80 @@
+{
+  "v5": {
+    "reactions": 17196,
+    "metabolites": 13579,
+    "genes": 2874,
+    "mass_imbalanced": 21,
+    "charge_imbalanced": 156,
+    "unconserved_metabolites": 0,
+    "energy_cycles_cytosol": 0,
+    "leaking_metabolites": 0,
+    "fractional_coefficients": 22,
+    "unusual_protons": 158,
+    "dead_end_metabolites": 3890,
+    "blocked_reactions": 4448,
+    "thg_copies": {
+      "total": 4380,
+      "flux_capable": 1073
+    },
+    "gapfill_transfers": {
+      "total": 54,
+      "flux_capable": 54
+    },
+    "rhea_transports": {
+      "total": 14,
+      "flux_capable": 13
+    }
+  },
+  "v6": {
+    "reactions": 17196,
+    "metabolites": 13579,
+    "genes": 2874,
+    "mass_imbalanced": 21,
+    "charge_imbalanced": 156,
+    "unconserved_metabolites": 0,
+    "energy_cycles_cytosol": 0,
+    "leaking_metabolites": 0,
+    "fractional_coefficients": 22,
+    "unusual_protons": 158,
+    "dead_end_metabolites": 3863,
+    "blocked_reactions": 4439,
+    "thg_copies": {
+      "total": 4379,
+      "flux_capable": 1074
+    },
+    "gapfill_transfers": {
+      "total": 55,
+      "flux_capable": 55
+    },
+    "rhea_transports": {
+      "total": 14,
+      "flux_capable": 13
+    }
+  },
+  "v7": {
+    "reactions": 17600,
+    "metabolites": 13727,
+    "genes": 3031,
+    "mass_imbalanced": 21,
+    "charge_imbalanced": 156,
+    "unconserved_metabolites": 0,
+    "energy_cycles_cytosol": 0,
+    "leaking_metabolites": 0,
+    "fractional_coefficients": 22,
+    "unusual_protons": 158,
+    "dead_end_metabolites": 3846,
+    "blocked_reactions": 4513,
+    "thg_copies": {
+      "total": 4379,
+      "flux_capable": 1090
+    },
+    "gapfill_transfers": {
+      "total": 55,
+      "flux_capable": 55
+    },
+    "rhea_transports": {
+      "total": 418,
+      "flux_capable": 313
+    }
+  }
+}
