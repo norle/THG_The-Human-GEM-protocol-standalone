@@ -371,6 +371,66 @@ def test_skips_equation_already_present():
     assert report["present"] == ["RHEA:66172"]
 
 
+def _cystine_transport(model, reaction_id, bounds, sign=1):
+    existing = cobra.Reaction(reaction_id, lower_bound=bounds[0], upper_bound=bounds[1])
+    model.add_reactions([existing])
+    existing.add_metabolites(
+        {
+            model.metabolites.m35491_l: -sign,
+            model.metabolites.m15378_l: -sign,
+            model.metabolites.m35491_c: sign,
+            model.metabolites.m15378_c: sign,
+        }
+    )
+    return existing
+
+
+@pytest.mark.parametrize(
+    ("bounds", "sign"),
+    [((0, 1000), 1), ((0, 0), 1), ((-1000, 0), 1), ((0, 1000), -1)],
+    ids=["one-way", "closed", "backward-only", "written-reversed"],
+)
+def test_existing_stoichiometry_is_present_whatever_its_bounds(bounds, sign):
+    """A reversible Rhea record never duplicates a reaction the model has."""
+    model = toy()
+    existing = _cystine_transport(model, "CYSt", bounds, sign)
+    report = place_rhea_transports(
+        model, catalogue(record(direction="both")), energy_compartments=None
+    )
+    assert report["added"] == []
+    assert report["present"] == ["RHEA:66172"]
+    assert not [r for r in model.reactions if r.id.startswith("THG_RHEA_")]
+    assert existing.bounds == bounds
+    assert existing.annotation["rhea"] == ["66172"]
+    assert report["annotated"] == {"CYSt": ["66172"]}
+
+
+def test_present_rhea_annotation_appended_once():
+    model = toy()
+    existing = _cystine_transport(model, "CYSt", (0, 1000))
+    existing.annotation["rhea"] = "12345"
+    place_rhea_transports(model, catalogue(record()), energy_compartments=None)
+    assert existing.annotation["rhea"] == ["12345", "66172"]
+    existing.annotation["rhea"] = ["66172"]
+    report = place_rhea_transports(model, catalogue(record()), energy_compartments=None)
+    assert existing.annotation["rhea"] == ["66172"]
+    assert report["annotated"] == {}
+
+
+def test_second_rhea_id_with_same_equation_annotates_the_first():
+    model = toy()
+    report = place_rhea_transports(
+        model,
+        catalogue(record(), record(rhea="RHEA:99999", direction="both")),
+        energy_compartments=None,
+    )
+    assert report["added"] == ["THG_RHEA_66172_lc"]
+    assert report["present"] == ["RHEA:99999"]
+    reaction = model.reactions.THG_RHEA_66172_lc
+    assert reaction.annotation["rhea"] == ["RHEA:66172", "RHEA:99999"]
+    assert reaction.bounds == (0, 1000)
+
+
 def test_ambiguous_pool_is_reported_not_placed():
     model = toy(pool("CHEBI:35491", "l", suffix="b"))
     report = place_rhea_transports(model, catalogue(record()), energy_compartments=None)

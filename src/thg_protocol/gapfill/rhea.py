@@ -153,6 +153,31 @@ def _covers(reaction, equation, reversible):
     )
 
 
+def _same_stoichiometry(reaction, equation):
+    """True when ``reaction`` is ``equation`` up to scale and sign, any bounds."""
+    coefficients = {m.id: v for m, v in reaction.metabolites.items()}
+    if coefficients.keys() != equation.keys():
+        return False
+    first = next(iter(equation))
+    ratio = coefficients[first] / equation[first]
+    return all(math.isclose(coefficients[k], ratio * v) for k, v in equation.items())
+
+
+def _annotate_rhea(reaction, rid):
+    """Add ``rid`` to the reaction's ``rhea`` annotation; return the value added.
+
+    Placed ``THG_RHEA_*`` reactions keep the ``RHEA:<n>`` form; other reactions
+    get the bare number Human-GEM uses. Returns ``None`` if already listed.
+    """
+    number = rid.split(":")[1]
+    listed = _listed(reaction.annotation.get("rhea"))
+    if rid in listed or number in listed:
+        return None
+    value = rid if reaction.id.startswith("THG_RHEA_") else number
+    reaction.annotation["rhea"] = [*listed, value]
+    return value
+
+
 def _same_equation(existing, equation, reversible):
     if reversible != existing.reversible or existing.equation.keys() != equation.keys():
         return False
@@ -392,6 +417,7 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
         "added_new_pool": [],
         "rejected_energy": {},
         "present": [],
+        "annotated": {},  # existing reaction ID -> Rhea IDs written onto it
         "ambiguous": [],
         "missing_pool": [],
         "unbalanced": [],
@@ -444,17 +470,35 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
             reversible = group["direction"] == "both"
             extra = {made.id: made for made, _ in pending.values()}
             uses_created = bool(extra) or bool(set(equation) & set(created.values()))
-            if any(value == 0 for value in equation.values()) or not _balanced(
-                model, equation, extra
-            ):
+            unbalanced = any(value == 0 for value in equation.values()) or not (
+                _balanced(model, equation, extra)
+            )
+            # The model's reaction and its bounds win over the catalogue: an
+            # existing reaction with this stoichiometry (one-way, closed or
+            # reversible) gets the Rhea ID instead of a duplicate.
+            existing = (
+                []
+                if unbalanced
+                else sorted(
+                    {
+                        reaction
+                        for identifier in equation
+                        if identifier not in extra
+                        for reaction in model.metabolites.get_by_id(
+                            identifier
+                        ).reactions
+                        if _same_stoichiometry(reaction, equation)
+                    },
+                    key=lambda reaction: reaction.id,
+                )
+            )
+            if unbalanced:
                 outcome = "unbalanced"
-            elif any(
-                _covers(reaction, equation, reversible)
-                for identifier in equation
-                if identifier not in extra
-                for reaction in model.metabolites.get_by_id(identifier).reactions
-            ):
+            elif existing:
                 outcome = "present"
+                for reaction in existing:
+                    if value := _annotate_rhea(reaction, rid):
+                        report["annotated"].setdefault(reaction.id, []).append(value)
             elif model.reactions.has_id(reaction_id):
                 outcome = "present"
             else:
@@ -564,6 +608,7 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
             "added_new_pool",
             "rejected_energy",
             "present",
+            "annotated",
             "ambiguous",
             "missing_pool",
             "unbalanced",
