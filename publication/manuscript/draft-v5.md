@@ -592,11 +592,10 @@ The lung-informed model passed 251 of 255 mapped Full tasks (98.4%; Figure 5B)
 with zero energy cycles across all 11 compartments (`0/90`). All four failures
 (tasks 241–244) are *de novo* synthesis and excretion of the conjugated bile
 acids glycocholate, glycochenodeoxycholate, taurocholate, and
-taurochenodeoxycholate. [PENDING: verify Task 6 `lung-trace` on v7] Systematic
-reopening of the removed reactions traces each failing task to two sequential
-A-ring reduction steps: 5β-reduction of a 3-oxo-Δ⁴ sterol by *AKR1D1*
-(`MAR01768` or `MAR01769`) followed by 3α-reduction by *AKR1C4* (`MAR01770` or
-`MAR01771`; Figure 5B). Because both reductases are liver-specific and
+taurochenodeoxycholate. Systematic reopening of the 243 removed reactions on
+the v7 reference traces each failing task to two sequential A-ring reduction
+steps: 5β-reduction of a 3-oxo-Δ⁴ sterol by *AKR1D1* (`MAR01768` or `MAR01769`)
+followed by 3α-reduction by *AKR1C4* (`MAR01770` or `MAR01771`; Figure 5B). Because both reductases are liver-specific and
 unexpressed in lung, these four failures reflect expected tissue specificity
 rather than reconstruction error (though the strict release gate marks the run
 as `failed` whenever any Full task fails).
