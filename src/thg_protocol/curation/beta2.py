@@ -209,6 +209,25 @@ def normalize_compartment_registry(
     }
 
 
+def fill_compartment_names(
+    compartments: dict[str, str], names: Mapping[str, str]
+) -> list[str]:
+    """Fill missing or empty compartment names in place from ``names``.
+
+    The configured name gets an upper-case first letter ("cell membrane" ->
+    "Cell membrane"), as the Human-GEM names do. Names already present are
+    kept. Returns the compartment IDs filled, sorted.
+    """
+    filled = []
+    for identifier in sorted(compartments):
+        configured = names.get(identifier)
+        if compartments[identifier] or not configured:
+            continue
+        compartments[identifier] = configured[:1].upper() + configured[1:]
+        filled.append(identifier)
+    return filled
+
+
 def _parse(rule: str) -> ast.AST:
     from cobra.core.gene import GPR
 

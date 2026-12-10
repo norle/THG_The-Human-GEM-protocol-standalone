@@ -2171,13 +2171,13 @@ class Beta2Stage:
                 context, "consolidate-expanded-model", "model"
             )
             json_path = work_dir / "thg-beta2-candidate.json"
-            shutil.copy2(model_source, json_path)
-            from thg_protocol.io.models import load_model, save_sbml
-
-            model = load_model(model_source)
             xml_path = work_dir / "thg-beta2-candidate.xml"
-            save_sbml(model, xml_path)
-            _load_cobra_model(json_path)
+            _write_beta2_export(
+                model_source, json_path, xml_path, section.get("compartments") or {}
+            )
+            from thg_protocol.io.models import load_model
+
+            model = _load_cobra_model(json_path)
             load_model(xml_path)
             for role, stage, name in (
                 (
@@ -2533,6 +2533,31 @@ class Beta2Stage:
     def validate(self, result: StageResult) -> None:
         if not result.outputs or any(not path.is_file() for _, path in result.outputs):
             raise ValueError(f"stage '{self.id}' did not produce complete artifacts")
+
+
+def _write_beta2_export(
+    source: Path, json_path: Path, xml_path: Path, names: dict[str, str]
+) -> list[str]:
+    """Write the β2 export JSON and SBML; fill empty compartment names.
+
+    Without an empty name the JSON is a byte copy of ``source``. Otherwise the
+    JSON is rewritten with COBRApy's compact settings, so only the compartment
+    names change. Returns the compartment IDs filled.
+    """
+    from thg_protocol.curation.beta2 import fill_compartment_names
+    from thg_protocol.io.models import load_model, save_sbml
+
+    data = json.loads(Path(source).read_text(encoding="utf-8"))
+    filled = fill_compartment_names(data.setdefault("compartments", {}), names)
+    if filled:
+        json_path.write_text(
+            json.dumps(data, indent=0, separators=(",", ":"), allow_nan=False),
+            encoding="utf-8",
+        )
+    else:
+        shutil.copy2(source, json_path)
+    save_sbml(load_model(json_path), xml_path)
+    return filled
 
 
 def beta2_stages(*, reference: bool = False) -> tuple[Beta2Stage, ...]:

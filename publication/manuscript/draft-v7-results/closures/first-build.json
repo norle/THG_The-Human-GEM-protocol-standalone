@@ -1,0 +1,1339 @@
+{
+  "passed": false,
+  "checks": {
+    "gate-beta2": true,
+    "gate-gapfill": true,
+    "energy-json-xml": true,
+    "energy-all-compartments": true,
+    "essential-tasks": true,
+    "no-reopened-closures": false
+  },
+  "gate_beta2_status": "passed",
+  "gate_gapfill_status": "warning",
+  "gapfill_warnings": [
+    "energy-cycle gate removed 1 of 56 additions; the rest are retained",
+    "charge-balance",
+    "dead-end-topology",
+    "flux-consistency",
+    "formula-disagreement",
+    "fractional-coefficients",
+    "mass-balance",
+    "obligatory-loops",
+    "unusual-protons"
+  ],
+  "energy_cycles": {
+    "json": {},
+    "xml": {}
+  },
+  "energy_compartments": [
+    "a",
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "v",
+    "x"
+  ],
+  "essential_tasks": {
+    "error": 0,
+    "failed": 0,
+    "invalid": 0,
+    "passed": 57
+  },
+  "rhea_placement": {
+    "added": 418,
+    "added_new_pool": 95,
+    "ambiguous": 3,
+    "created_pools": 148,
+    "generic_chemical": 45,
+    "missing_pool": 0,
+    "new_genes": 161,
+    "present": 129,
+    "records": 1653,
+    "rejected_energy": 0,
+    "unbalanced": 0,
+    "undefined_stoichiometry": 18
+  },
+  "closure_inputs": {
+    "baseline": "runs/draft-v7-reference.first-duplicates/artifacts/curate-directions/attempt-0001/direction-curated-beta1.json",
+    "model": "runs/draft-v7-reference.first-duplicates/artifacts/export-reference/attempt-0001/thg-reference.json"
+  },
+  "reopened_closures_count": 212,
+  "reopened_baseline_reactions": {
+    "MAR00195": 1,
+    "MAR00216": 1,
+    "MAR00227": 1,
+    "MAR00250": 1,
+    "MAR00262": 1,
+    "MAR00284": 1,
+    "MAR00314": 1,
+    "MAR00330": 1,
+    "MAR00332": 1,
+    "MAR00396": 1,
+    "MAR00408": 1,
+    "MAR00604": 1,
+    "MAR01082": 1,
+    "MAR01165": 1,
+    "MAR01171": 1,
+    "MAR01208": 1,
+    "MAR01213": 1,
+    "MAR01257": 1,
+    "MAR01262": 1,
+    "MAR01274": 1,
+    "MAR01279": 1,
+    "MAR01312": 1,
+    "MAR01330": 1,
+    "MAR01435": 1,
+    "MAR01611": 2,
+    "MAR01718": 1,
+    "MAR01865": 1,
+    "MAR01926": 1,
+    "MAR02122": 2,
+    "MAR02123": 1,
+    "MAR02194": 1,
+    "MAR02351": 1,
+    "MAR02462": 1,
+    "MAR02464": 1,
+    "MAR02468": 1,
+    "MAR02470": 1,
+    "MAR02745": 1,
+    "MAR02830": 1,
+    "MAR02834": 1,
+    "MAR03108": 1,
+    "MAR03112": 1,
+    "MAR03116": 1,
+    "MAR03171": 1,
+    "MAR03175": 1,
+    "MAR03219": 1,
+    "MAR03223": 1,
+    "MAR03241": 1,
+    "MAR03251": 1,
+    "MAR03253": 1,
+    "MAR04126": 1,
+    "MAR04420": 1,
+    "MAR04572": 1,
+    "MAR04612": 1,
+    "MAR04615": 1,
+    "MAR04618": 1,
+    "MAR04656": 1,
+    "MAR04675": 1,
+    "MAR04772": 1,
+    "MAR04845": 1,
+    "MAR04881": 1,
+    "MAR04910": 1,
+    "MAR04912": 1,
+    "MAR04926": 1,
+    "MAR04928": 1,
+    "MAR04931": 1,
+    "MAR04932": 1,
+    "MAR04935": 1,
+    "MAR04938": 1,
+    "MAR04946": 1,
+    "MAR04983": 1,
+    "MAR05038": 1,
+    "MAR05049": 1,
+    "MAR05050": 1,
+    "MAR05051": 1,
+    "MAR05052": 1,
+    "MAR05055": 1,
+    "MAR05062": 1,
+    "MAR05067": 1,
+    "MAR05068": 1,
+    "MAR05073": 1,
+    "MAR05076": 1,
+    "MAR05114": 1,
+    "MAR05305": 1,
+    "MAR05308": 1,
+    "MAR05311": 1,
+    "MAR05314": 1,
+    "MAR05315": 1,
+    "MAR05316": 1,
+    "MAR05317": 1,
+    "MAR05318": 1,
+    "MAR05319": 1,
+    "MAR05320": 1,
+    "MAR05324": 1,
+    "MAR05326": 1,
+    "MAR05333": 1,
+    "MAR05430": 1,
+    "MAR05432": 1,
+    "MAR05433": 1,
+    "MAR05447": 1,
+    "MAR05454": 1,
+    "MAR05457": 1,
+    "MAR05603": 1,
+    "MAR05619": 1,
+    "MAR05627": 1,
+    "MAR05629": 1,
+    "MAR05633": 1,
+    "MAR05634": 1,
+    "MAR05641": 1,
+    "MAR05642": 1,
+    "MAR05649": 1,
+    "MAR05708": 1,
+    "MAR05753": 1,
+    "MAR05754": 1,
+    "MAR05783": 1,
+    "MAR05784": 1,
+    "MAR05838": 1,
+    "MAR05848": 1,
+    "MAR05868": 1,
+    "MAR05873": 1,
+    "MAR05929": 1,
+    "MAR05931": 1,
+    "MAR05932": 1,
+    "MAR05960": 1,
+    "MAR05961": 1,
+    "MAR05987": 1,
+    "MAR05989": 1,
+    "MAR05990": 1,
+    "MAR05992": 1,
+    "MAR05996": 1,
+    "MAR05997": 1,
+    "MAR06058": 1,
+    "MAR06129": 1,
+    "MAR06246": 1,
+    "MAR06247": 1,
+    "MAR06248": 1,
+    "MAR06249": 1,
+    "MAR06268": 1,
+    "MAR06275": 1,
+    "MAR06351": 1,
+    "MAR06358": 1,
+    "MAR06370": 1,
+    "MAR06371": 1,
+    "MAR06372": 1,
+    "MAR06373": 1,
+    "MAR06375": 1,
+    "MAR06377": 1,
+    "MAR06385": 1,
+    "MAR06386": 1,
+    "MAR06524": 1,
+    "MAR06525": 1,
+    "MAR06531": 1,
+    "MAR06532": 1,
+    "MAR06534": 1,
+    "MAR06669": 1,
+    "MAR06748": 1,
+    "MAR06753": 1,
+    "MAR06766": 1,
+    "MAR06799": 1,
+    "MAR06801": 1,
+    "MAR06837": 1,
+    "MAR06843": 1,
+    "MAR06859": 1,
+    "MAR06913": 1,
+    "MAR06917": 1,
+    "MAR07102": 1,
+    "MAR07630": 1,
+    "MAR07631": 1,
+    "MAR07638": 1,
+    "MAR07639": 1,
+    "MAR07739": 1,
+    "MAR07946": 1,
+    "MAR08076": 1,
+    "MAR08077": 1,
+    "MAR08237": 1,
+    "MAR08660": 1,
+    "MAR08671": 1,
+    "MAR08677": 1,
+    "MAR08771": 1,
+    "MAR08877": 1,
+    "MAR08884": 1,
+    "MAR08924": 1,
+    "MAR08995": 1,
+    "MAR09196": 1,
+    "MAR09197": 1,
+    "MAR09198": 1,
+    "MAR09199": 1,
+    "MAR09468": 1,
+    "MAR09477": 1,
+    "MAR09478": 1,
+    "MAR09479": 1,
+    "MAR09480": 1,
+    "MAR09586": 1,
+    "MAR09587": 1,
+    "MAR09601": 1,
+    "MAR09607": 1,
+    "MAR09608": 1,
+    "MAR09609": 1,
+    "MAR09611": 1,
+    "MAR09613": 1,
+    "MAR09622": 1,
+    "MAR09624": 1,
+    "MAR09737": 1,
+    "MAR09913": 1,
+    "MAR11308": 1,
+    "MAR20003": 1,
+    "MAR20051": 1,
+    "MAR20193": 2,
+    "MAR20215": 1,
+    "MAR20216": 1
+  },
+  "reopened_closures": [
+    {
+      "baseline_reaction": "MAR00195",
+      "reaction": "THG_RHEA_45252_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00216",
+      "reaction": "THG_RHEA_45256_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00227",
+      "reaction": "THG_mar03061_r_14ab6bcc6d4c",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00250",
+      "reaction": "THG_mar02487_c_7b890f3089d5",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00262",
+      "reaction": "THG_RHEA_33655_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00284",
+      "reaction": "THG_mar02500_c_4dcfe7cfa8b9",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00314",
+      "reaction": "THG_mar02504_c_2cf4efcd7ae0",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00330",
+      "reaction": "THG_RHEA_45260_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00332",
+      "reaction": "THG_mar02507_c_5c01e7dc8a09",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00396",
+      "reaction": "THG_RHEA_45264_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00408",
+      "reaction": "THG_RHEA_71395_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00604",
+      "reaction": "THG_mar00141_c_5b6641357115",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01082",
+      "reaction": "THG_RHEA_72743_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01165",
+      "reaction": "THG_mar03808_m_4aceb96faf3e",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01171",
+      "reaction": "THG_mar03810_x_52df709b9d4c",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01208",
+      "reaction": "THG_mar03812_m_d1f3b6def24d",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01213",
+      "reaction": "THG_mar03814_x_e0cc3d6a0315",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01257",
+      "reaction": "THG_mar03983_m_b8eef566b463",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01262",
+      "reaction": "THG_mar03981_x_538b16a95f66",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01274",
+      "reaction": "THG_mar03876_m_a77c438248a7",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01279",
+      "reaction": "THG_mar03844_x_f31d30ce74a7",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01312",
+      "reaction": "THG_mar08560_c_5a5b3c452a73",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01330",
+      "reaction": "THG_mar08559_c_a069794cca2b",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01435",
+      "reaction": "THG_RHEA_45256_rc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01611",
+      "reaction": "THG_mar03817_c_1349419a7598",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01611",
+      "reaction": "THG_mar03821_c_eb7df68cd979",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01718",
+      "reaction": "THG_mar02940_c_72011c5fb38a",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01865",
+      "reaction": "THG_RHEA_71875_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01926",
+      "reaction": "THG_mar01924_m_c1cdbd4d8b4d",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02122",
+      "reaction": "THG_mar02745_x_6c34a489a880",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02122",
+      "reaction": "THG_mar02882_x_59f9ba388275",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02123",
+      "reaction": "THG_mar02758_x_3c7ce7602742",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02194",
+      "reaction": "THG_mar02525_c_80349062d187",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02351",
+      "reaction": "THG_RHEA_32823_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02462",
+      "reaction": "THG_mar02461_r_0514ccbb53de",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02464",
+      "reaction": "THG_mar02463_r_5fc705858060",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02468",
+      "reaction": "THG_mar02467_r_e5dcdaa132bf",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02470",
+      "reaction": "THG_mar02469_r_6db363922d3a",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02745",
+      "reaction": "THG_mar02742_m_f4165cd27f68",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02830",
+      "reaction": "THG_mar02666_r_5f0ad64033d5",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02834",
+      "reaction": "THG_mar02672_r_479bb45c41a0",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03108",
+      "reaction": "THG_mar02209_m_eddc15a8fb52",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03112",
+      "reaction": "THG_mar02203_m_d41a423f7833",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03116",
+      "reaction": "THG_mar02193_m_bc0c06f37881",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03171",
+      "reaction": "THG_mar02265_m_cd311eab84f5",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03175",
+      "reaction": "THG_mar02261_m_920851be82ce",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03219",
+      "reaction": "THG_mar02319_m_98e973777efd",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03223",
+      "reaction": "THG_mar02309_m_fe46212b53b3",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03241",
+      "reaction": "THG_mar02344_m_d7aff90dad38",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03251",
+      "reaction": "THG_mar00915_g_b692570ca099",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03253",
+      "reaction": "THG_mar00928_g_37f9bd52963b",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04126",
+      "reaction": "THG_RHEA_72723_rc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04420",
+      "reaction": "THG_mar04044_m_ad11ffd6b518",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04572",
+      "reaction": "THG_mar04570_m_6893d29a88dc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04612",
+      "reaction": "THG_mar02352_c_ed3ba7e86734",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04615",
+      "reaction": "THG_mar02357_c_5104afed2742",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04618",
+      "reaction": "THG_mar06621_c_6ef8ea5a23bf",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04656",
+      "reaction": "THG_mar04655_m_9bfe0e508fe2",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04675",
+      "reaction": "THG_mar04673_m_15268ccbf1cf",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04772",
+      "reaction": "THG_mar02198_c_612bc28d527e",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04845",
+      "reaction": "THG_RHEA_69927_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04881",
+      "reaction": "THG_RHEA_72695_rc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04910",
+      "reaction": "THG_RHEA_71255_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04912",
+      "reaction": "THG_RHEA_71259_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04926",
+      "reaction": "THG_RHEA_64720_mc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04928",
+      "reaction": "THG_RHEA_64720_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04931",
+      "reaction": "THG_RHEA_70995_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04932",
+      "reaction": "THG_RHEA_70699_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04935",
+      "reaction": "THG_RHEA_71803_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04938",
+      "reaction": "THG_RHEA_71919_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04946",
+      "reaction": "THG_RHEA_72387_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04983",
+      "reaction": "THG_RHEA_69891_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05038",
+      "reaction": "THG_RHEA_69895_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05049",
+      "reaction": "THG_RHEA_73423_lc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05050",
+      "reaction": "THG_RHEA_66332_lc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05051",
+      "reaction": "THG_RHEA_29655_lc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05052",
+      "reaction": "THG_RHEA_73419_lc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05055",
+      "reaction": "THG_RHEA_73011_lc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05062",
+      "reaction": "THG_RHEA_68572_lc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05067",
+      "reaction": "THG_RHEA_66336_lc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05068",
+      "reaction": "THG_RHEA_32143_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05073",
+      "reaction": "THG_RHEA_70939_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05076",
+      "reaction": "THG_RHEA_70715_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05114",
+      "reaction": "THG_RHEA_35031_mc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05305",
+      "reaction": "THG_RHEA_29283_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05308",
+      "reaction": "THG_RHEA_68236_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05311",
+      "reaction": "THG_RHEA_71383_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05314",
+      "reaction": "THG_RHEA_29267_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05315",
+      "reaction": "THG_RHEA_29263_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05316",
+      "reaction": "THG_RHEA_29275_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05317",
+      "reaction": "THG_RHEA_68252_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05318",
+      "reaction": "THG_RHEA_68248_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05319",
+      "reaction": "THG_RHEA_68244_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05320",
+      "reaction": "THG_RHEA_68228_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05324",
+      "reaction": "THG_RHEA_68240_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05326",
+      "reaction": "THG_RHEA_69999_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05333",
+      "reaction": "THG_RHEA_71583_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05430",
+      "reaction": "THG_RHEA_29419_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05432",
+      "reaction": "THG_RHEA_70267_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05433",
+      "reaction": "THG_RHEA_29463_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05447",
+      "reaction": "THG_RHEA_70851_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05454",
+      "reaction": "THG_RHEA_71223_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05457",
+      "reaction": "THG_RHEA_70695_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05603",
+      "reaction": "THG_RHEA_70867_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05619",
+      "reaction": "THG_RHEA_70855_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05627",
+      "reaction": "THG_RHEA_70859_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05629",
+      "reaction": "THG_RHEA_70863_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05633",
+      "reaction": "THG_RHEA_84359_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05634",
+      "reaction": "THG_RHEA_70887_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05641",
+      "reaction": "THG_RHEA_84371_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05642",
+      "reaction": "THG_RHEA_84367_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05649",
+      "reaction": "THG_RHEA_70875_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05708",
+      "reaction": "THG_RHEA_84347_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05753",
+      "reaction": "THG_RHEA_84355_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05754",
+      "reaction": "THG_RHEA_70891_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05783",
+      "reaction": "THG_RHEA_84343_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05784",
+      "reaction": "THG_RHEA_70879_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05838",
+      "reaction": "THG_RHEA_70835_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05848",
+      "reaction": "THG_RHEA_70843_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05868",
+      "reaction": "THG_RHEA_70847_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05873",
+      "reaction": "THG_RHEA_70831_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05929",
+      "reaction": "THG_RHEA_71067_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05931",
+      "reaction": "THG_RHEA_71071_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05932",
+      "reaction": "THG_RHEA_71059_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05960",
+      "reaction": "THG_RHEA_71179_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05961",
+      "reaction": "THG_RHEA_71003_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05987",
+      "reaction": "THG_RHEA_29579_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05989",
+      "reaction": "THG_RHEA_71195_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05990",
+      "reaction": "THG_RHEA_72427_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05992",
+      "reaction": "THG_RHEA_71939_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05996",
+      "reaction": "THG_RHEA_72195_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR05997",
+      "reaction": "THG_RHEA_65664_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06058",
+      "reaction": "THG_RHEA_29823_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06129",
+      "reaction": "THG_RHEA_73055_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06246",
+      "reaction": "THG_RHEA_50984_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06247",
+      "reaction": "THG_RHEA_50988_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06248",
+      "reaction": "THG_RHEA_71835_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06249",
+      "reaction": "THG_RHEA_71839_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06268",
+      "reaction": "THG_RHEA_50980_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06275",
+      "reaction": "THG_RHEA_69883_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06351",
+      "reaction": "THG_RHEA_69887_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06358",
+      "reaction": "THG_RHEA_69907_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06370",
+      "reaction": "THG_RHEA_29351_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06371",
+      "reaction": "THG_RHEA_28899_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06372",
+      "reaction": "THG_RHEA_29443_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06373",
+      "reaction": "THG_RHEA_28963_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06375",
+      "reaction": "THG_RHEA_29575_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06377",
+      "reaction": "THG_RHEA_68232_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06385",
+      "reaction": "THG_RHEA_72703_rc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06386",
+      "reaction": "THG_RHEA_71535_rc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06524",
+      "reaction": "THG_RHEA_73887_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06525",
+      "reaction": "THG_RHEA_72363_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06531",
+      "reaction": "THG_RHEA_75095_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06532",
+      "reaction": "THG_RHEA_72203_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06534",
+      "reaction": "THG_RHEA_72207_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06669",
+      "reaction": "THG_mar06668_r_ab684525fb73",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06748",
+      "reaction": "THG_mar02196_c_2e9563afd89c",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06753",
+      "reaction": "THG_mar02188_c_62ca9422c981",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06766",
+      "reaction": "THG_mar02192_c_387560b555eb",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06799",
+      "reaction": "THG_mar06798_r_f9ee00b184b9",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06801",
+      "reaction": "THG_mar06800_r_ffdce237400c",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06837",
+      "reaction": "THG_mar06836_r_1f5b1e4082ad",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06843",
+      "reaction": "THG_mar06842_r_d530f2cd8424",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06859",
+      "reaction": "THG_RHEA_86727_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06913",
+      "reaction": "THG_RHEA_64428_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06917",
+      "reaction": "THG_RHEA_64396_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR07102",
+      "reaction": "THG_RHEA_70839_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR07630",
+      "reaction": "THG_RHEA_69955_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR07631",
+      "reaction": "THG_RHEA_69967_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR07638",
+      "reaction": "THG_RHEA_34979_mc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR07639",
+      "reaction": "THG_RHEA_71379_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR07739",
+      "reaction": "THG_RHEA_66324_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR07946",
+      "reaction": "THG_RHEA_71083_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08076",
+      "reaction": "THG_RHEA_72215_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08077",
+      "reaction": "THG_RHEA_72219_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08237",
+      "reaction": "THG_mar00748_r_bce2fadf1727",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08660",
+      "reaction": "THG_RHEA_71911_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08671",
+      "reaction": "THG_RHEA_72379_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08677",
+      "reaction": "THG_RHEA_72091_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08771",
+      "reaction": "THG_RHEA_74819_mc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08877",
+      "reaction": "THG_RHEA_70499_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08884",
+      "reaction": "THG_RHEA_70495_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08924",
+      "reaction": "THG_RHEA_71207_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08995",
+      "reaction": "THG_RHEA_66328_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09196",
+      "reaction": "THG_RHEA_79311_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09197",
+      "reaction": "THG_RHEA_28486_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09198",
+      "reaction": "THG_RHEA_60368_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09199",
+      "reaction": "THG_RHEA_29351_gc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09468",
+      "reaction": "THG_mar02698_c_549f980969ad",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09477",
+      "reaction": "THG_mar03127_c_e57c77cd231f",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09478",
+      "reaction": "THG_mar02639_c_3faa61bd7283",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09479",
+      "reaction": "THG_mar02641_c_0c342ee03071",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09480",
+      "reaction": "THG_mar02643_c_4e13673a1dd0",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09586",
+      "reaction": "THG_RHEA_29827_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09587",
+      "reaction": "THG_RHEA_28703_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09601",
+      "reaction": "THG_RHEA_71247_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09607",
+      "reaction": "THG_RHEA_73371_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09608",
+      "reaction": "THG_RHEA_73379_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09609",
+      "reaction": "THG_RHEA_73375_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09611",
+      "reaction": "THG_RHEA_60364_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09613",
+      "reaction": "THG_RHEA_70687_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09622",
+      "reaction": "THG_RHEA_72003_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09624",
+      "reaction": "THG_RHEA_72399_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09737",
+      "reaction": "THG_RHEA_66332_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09913",
+      "reaction": "THG_RHEA_72103_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR11308",
+      "reaction": "THG_RHEA_28987_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR20003",
+      "reaction": "THG_mar06644_n_8c02ed9785ed",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR20051",
+      "reaction": "THG_mar03386_r_7bf9207d32e4",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR20193",
+      "reaction": "THG_RHEA_29303_ec",
+      "direction": "forward"
+    },
+    {
+      "baseline_reaction": "MAR20193",
+      "reaction": "THG_RHEA_29303_ec",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR20215",
+      "reaction": "THG_RHEA_29671_rc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR20216",
+      "reaction": "THG_RHEA_29671_gc",
+      "direction": "reverse"
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "passed": false,
+  "checks": {
+    "gate-beta2": true,
+    "gate-gapfill": true,
+    "energy-json-xml": true,
+    "energy-all-compartments": true,
+    "essential-tasks": true,
+    "no-reopened-closures": false
+  },
+  "gate_beta2_status": "passed",
+  "gate_gapfill_status": "warning",
+  "gapfill_warnings": [
+    "energy-cycle gate removed 1 of 56 additions; the rest are retained",
+    "charge-balance",
+    "dead-end-topology",
+    "flux-consistency",
+    "formula-disagreement",
+    "fractional-coefficients",
+    "mass-balance",
+    "obligatory-loops",
+    "unusual-protons"
+  ],
+  "energy_cycles": {
+    "json": {},
+    "xml": {}
+  },
+  "energy_compartments": [
+    "a",
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "v",
+    "x"
+  ],
+  "essential_tasks": {
+    "error": 0,
+    "failed": 0,
+    "invalid": 0,
+    "passed": 57
+  },
+  "rhea_placement": {
+    "added": 272,
+    "added_new_pool": 95,
+    "ambiguous": 3,
+    "annotated": 63,
+    "created_pools": 148,
+    "generic_chemical": 45,
+    "missing_pool": 0,
+    "new_genes": 87,
+    "present": 254,
+    "records": 1653,
+    "rejected_energy": 0,
+    "unbalanced": 0,
+    "undefined_stoichiometry": 18
+  },
+  "closure_inputs": {
+    "baseline": "runs/draft-v7-reference/artifacts/curate-directions/attempt-0001/direction-curated-beta1.json",
+    "model": "runs/draft-v7-reference/artifacts/export-reference/attempt-0001/thg-reference.json"
+  },
+  "reopened_closures_count": 65,
+  "reopened_baseline_reactions": {
+    "MAR00227": 1,
+    "MAR00250": 1,
+    "MAR00284": 1,
+    "MAR00314": 1,
+    "MAR00332": 1,
+    "MAR00604": 1,
+    "MAR01165": 1,
+    "MAR01171": 1,
+    "MAR01208": 1,
+    "MAR01213": 1,
+    "MAR01257": 1,
+    "MAR01262": 1,
+    "MAR01274": 1,
+    "MAR01279": 1,
+    "MAR01312": 1,
+    "MAR01330": 1,
+    "MAR01611": 2,
+    "MAR01718": 1,
+    "MAR01926": 1,
+    "MAR02122": 2,
+    "MAR02123": 1,
+    "MAR02194": 1,
+    "MAR02462": 1,
+    "MAR02464": 1,
+    "MAR02468": 1,
+    "MAR02470": 1,
+    "MAR02745": 1,
+    "MAR02830": 1,
+    "MAR02834": 1,
+    "MAR03108": 1,
+    "MAR03112": 1,
+    "MAR03116": 1,
+    "MAR03171": 1,
+    "MAR03175": 1,
+    "MAR03219": 1,
+    "MAR03223": 1,
+    "MAR03241": 1,
+    "MAR03251": 1,
+    "MAR03253": 1,
+    "MAR04420": 1,
+    "MAR04572": 1,
+    "MAR04612": 1,
+    "MAR04615": 1,
+    "MAR04618": 1,
+    "MAR04656": 1,
+    "MAR04675": 1,
+    "MAR04772": 1,
+    "MAR06669": 1,
+    "MAR06748": 1,
+    "MAR06753": 1,
+    "MAR06766": 1,
+    "MAR06799": 1,
+    "MAR06801": 1,
+    "MAR06837": 1,
+    "MAR06843": 1,
+    "MAR08237": 1,
+    "MAR09468": 1,
+    "MAR09477": 1,
+    "MAR09478": 1,
+    "MAR09479": 1,
+    "MAR09480": 1,
+    "MAR20003": 1,
+    "MAR20051": 1
+  },
+  "reopened_closures": [
+    {
+      "baseline_reaction": "MAR00227",
+      "reaction": "THG_mar03061_r_14ab6bcc6d4c",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00250",
+      "reaction": "THG_mar02487_c_7b890f3089d5",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00284",
+      "reaction": "THG_mar02500_c_4dcfe7cfa8b9",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00314",
+      "reaction": "THG_mar02504_c_2cf4efcd7ae0",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00332",
+      "reaction": "THG_mar02507_c_5c01e7dc8a09",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR00604",
+      "reaction": "THG_mar00141_c_5b6641357115",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01165",
+      "reaction": "THG_mar03808_m_4aceb96faf3e",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01171",
+      "reaction": "THG_mar03810_x_52df709b9d4c",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01208",
+      "reaction": "THG_mar03812_m_d1f3b6def24d",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01213",
+      "reaction": "THG_mar03814_x_e0cc3d6a0315",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01257",
+      "reaction": "THG_mar03983_m_b8eef566b463",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01262",
+      "reaction": "THG_mar03981_x_538b16a95f66",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01274",
+      "reaction": "THG_mar03876_m_a77c438248a7",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01279",
+      "reaction": "THG_mar03844_x_f31d30ce74a7",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01312",
+      "reaction": "THG_mar08560_c_5a5b3c452a73",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01330",
+      "reaction": "THG_mar08559_c_a069794cca2b",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01611",
+      "reaction": "THG_mar03817_c_1349419a7598",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01611",
+      "reaction": "THG_mar03821_c_eb7df68cd979",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01718",
+      "reaction": "THG_mar02940_c_72011c5fb38a",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR01926",
+      "reaction": "THG_mar01924_m_c1cdbd4d8b4d",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02122",
+      "reaction": "THG_mar02745_x_6c34a489a880",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02122",
+      "reaction": "THG_mar02882_x_59f9ba388275",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02123",
+      "reaction": "THG_mar02758_x_3c7ce7602742",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02194",
+      "reaction": "THG_mar02525_c_80349062d187",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02462",
+      "reaction": "THG_mar02461_r_0514ccbb53de",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02464",
+      "reaction": "THG_mar02463_r_5fc705858060",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02468",
+      "reaction": "THG_mar02467_r_e5dcdaa132bf",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02470",
+      "reaction": "THG_mar02469_r_6db363922d3a",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02745",
+      "reaction": "THG_mar02742_m_f4165cd27f68",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02830",
+      "reaction": "THG_mar02666_r_5f0ad64033d5",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR02834",
+      "reaction": "THG_mar02672_r_479bb45c41a0",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03108",
+      "reaction": "THG_mar02209_m_eddc15a8fb52",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03112",
+      "reaction": "THG_mar02203_m_d41a423f7833",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03116",
+      "reaction": "THG_mar02193_m_bc0c06f37881",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03171",
+      "reaction": "THG_mar02265_m_cd311eab84f5",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03175",
+      "reaction": "THG_mar02261_m_920851be82ce",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03219",
+      "reaction": "THG_mar02319_m_98e973777efd",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03223",
+      "reaction": "THG_mar02309_m_fe46212b53b3",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03241",
+      "reaction": "THG_mar02344_m_d7aff90dad38",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03251",
+      "reaction": "THG_mar00915_g_b692570ca099",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR03253",
+      "reaction": "THG_mar00928_g_37f9bd52963b",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04420",
+      "reaction": "THG_mar04044_m_ad11ffd6b518",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04572",
+      "reaction": "THG_mar04570_m_6893d29a88dc",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04612",
+      "reaction": "THG_mar02352_c_ed3ba7e86734",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04615",
+      "reaction": "THG_mar02357_c_5104afed2742",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04618",
+      "reaction": "THG_mar06621_c_6ef8ea5a23bf",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04656",
+      "reaction": "THG_mar04655_m_9bfe0e508fe2",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04675",
+      "reaction": "THG_mar04673_m_15268ccbf1cf",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR04772",
+      "reaction": "THG_mar02198_c_612bc28d527e",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06669",
+      "reaction": "THG_mar06668_r_ab684525fb73",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06748",
+      "reaction": "THG_mar02196_c_2e9563afd89c",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06753",
+      "reaction": "THG_mar02188_c_62ca9422c981",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06766",
+      "reaction": "THG_mar02192_c_387560b555eb",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06799",
+      "reaction": "THG_mar06798_r_f9ee00b184b9",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06801",
+      "reaction": "THG_mar06800_r_ffdce237400c",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06837",
+      "reaction": "THG_mar06836_r_1f5b1e4082ad",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR06843",
+      "reaction": "THG_mar06842_r_d530f2cd8424",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR08237",
+      "reaction": "THG_mar00748_r_bce2fadf1727",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09468",
+      "reaction": "THG_mar02698_c_549f980969ad",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09477",
+      "reaction": "THG_mar03127_c_e57c77cd231f",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09478",
+      "reaction": "THG_mar02639_c_3faa61bd7283",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09479",
+      "reaction": "THG_mar02641_c_0c342ee03071",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR09480",
+      "reaction": "THG_mar02643_c_4e13673a1dd0",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR20003",
+      "reaction": "THG_mar06644_n_8c02ed9785ed",
+      "direction": "reverse"
+    },
+    {
+      "baseline_reaction": "MAR20051",
+      "reaction": "THG_mar03386_r_7bf9207d32e4",
+      "direction": "reverse"
+    }
+  ]
+}

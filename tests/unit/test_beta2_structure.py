@@ -94,3 +94,78 @@ def test_reference_fingerprint_tracks_artifacts_not_its_own_manifest(tmp_path):
     assert sha256_json(stage.fingerprint_data(context)) != before
     source.write_text("tampered")
     assert "upstream_error" in stage.fingerprint_data(context)
+
+
+def test_fill_compartment_names_fills_only_empty():
+    from thg_protocol.curation.beta2 import fill_compartment_names
+
+    names = {"a": "", "c": "Cytosol"}
+    assert fill_compartment_names(names, {"a": "cell membrane", "c": "cytosol"}) == [
+        "a"
+    ]
+    assert names == {"a": "Cell membrane", "c": "Cytosol"}
+
+
+def test_fill_compartment_names_skips_ids_without_config_name():
+    from thg_protocol.curation.beta2 import fill_compartment_names
+
+    names = {"v": "", "z": None}
+    assert fill_compartment_names(names, {"v": "vesicle"}) == ["v"]
+    assert names == {"v": "Vesicle", "z": None}
+
+
+def test_export_beta2_writes_compartment_names_to_json_and_sbml(tmp_path):
+    import json
+
+    import cobra
+
+    from thg_protocol.io.models import load_model, save_json
+    from thg_protocol.workflow.beta2._stages import _write_beta2_export
+
+    model = cobra.Model("toy")
+    model.add_metabolites(
+        [
+            cobra.Metabolite("x_a", compartment="a", formula="C", charge=0),
+            cobra.Metabolite("x_c", compartment="c", formula="C", charge=0),
+        ]
+    )
+    reaction = cobra.Reaction("R1", lower_bound=-1000, upper_bound=1000)
+    model.add_reactions([reaction])
+    reaction.add_metabolites({"x_a": -1, "x_c": 1})
+    model.compartments = {"a": "", "c": "Cytosol"}
+    source = save_json(model, tmp_path / "consolidated.json")
+    before = json.loads(source.read_text())
+
+    filled = _write_beta2_export(
+        source,
+        tmp_path / "out.json",
+        tmp_path / "out.xml",
+        {"a": "cell membrane", "c": "cytosol"},
+    )
+
+    assert filled == ["a"]
+    written = json.loads((tmp_path / "out.json").read_text())
+    assert written["compartments"] == {"a": "Cell membrane", "c": "Cytosol"}
+    assert {k: v for k, v in written.items() if k != "compartments"} == {
+        k: v for k, v in before.items() if k != "compartments"
+    }
+    assert load_model(tmp_path / "out.xml").compartments["a"] == "Cell membrane"
+
+
+def test_export_beta2_with_names_present_copies_bytes(tmp_path):
+    import cobra
+
+    from thg_protocol.io.models import save_json
+    from thg_protocol.workflow.beta2._stages import _write_beta2_export
+
+    model = cobra.Model("toy")
+    model.add_metabolites([cobra.Metabolite("x_c", compartment="c")])
+    model.compartments = {"c": "Cytosol"}
+    source = save_json(model, tmp_path / "consolidated.json")
+    assert (
+        _write_beta2_export(
+            source, tmp_path / "out.json", tmp_path / "out.xml", {"c": "cytosol"}
+        )
+        == []
+    )
+    assert (tmp_path / "out.json").read_bytes() == source.read_bytes()
