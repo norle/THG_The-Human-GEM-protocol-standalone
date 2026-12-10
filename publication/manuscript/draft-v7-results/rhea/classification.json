@@ -1,0 +1,6631 @@
+{
+ "outcome": {
+  "flux-capable": 167,
+  "compartment copy": 42,
+  "new chemical": 53,
+  "native pools": 10
+ },
+ "by_membrane": {
+  "ce": {
+   "flux-capable": 99,
+   "new chemical": 27,
+   "compartment copy": 5,
+   "native pools": 1
+  },
+  "cg": {
+   "compartment copy": 5,
+   "new chemical": 7,
+   "flux-capable": 2
+  },
+  "cl": {
+   "flux-capable": 30,
+   "new chemical": 8,
+   "compartment copy": 17,
+   "native pools": 3
+  },
+  "cm": {
+   "flux-capable": 17,
+   "compartment copy": 3,
+   "new chemical": 3,
+   "native pools": 3
+  },
+  "cr": {
+   "compartment copy": 7,
+   "new chemical": 8,
+   "flux-capable": 10,
+   "native pools": 1
+  },
+  "cv": {
+   "compartment copy": 5,
+   "flux-capable": 3,
+   "native pools": 2
+  },
+  "cx": {
+   "flux-capable": 6
+  }
+ },
+ "by_mechanism": {
+  "antiport": {
+   "flux-capable": 82,
+   "compartment copy": 10,
+   "new chemical": 6,
+   "native pools": 1
+  },
+  "symport": {
+   "flux-capable": 41,
+   "new chemical": 15,
+   "compartment copy": 2
+  },
+  "uniport": {
+   "flux-capable": 44,
+   "compartment copy": 30,
+   "new chemical": 32,
+   "native pools": 9
+  }
+ },
+ "largest_blocked_groups": [
+  {
+   "cargo": "2',3'-cGAMP",
+   "reason": "new chemical",
+   "reactions": [
+    "THG_RHEA_66320_ec",
+    "THG_RHEA_66320_lc",
+    "THG_RHEA_66320_rc"
+   ]
+  },
+  {
+   "cargo": "Cu2+",
+   "reason": "compartment copy",
+   "reactions": [
+    "THG_RHEA_28703_gc",
+    "THG_RHEA_28703_rc",
+    "THG_RHEA_28703_vc"
+   ]
+  },
+  {
+   "cargo": "K+",
+   "reason": "compartment copy",
+   "reactions": [
+    "THG_RHEA_29463_lc",
+    "THG_RHEA_29463_rc",
+    "THG_RHEA_29463_vc"
+   ]
+  },
+  {
+   "cargo": "fluoride",
+   "reason": "new chemical",
+   "reactions": [
+    "THG_RHEA_76159_ec",
+    "THG_RHEA_76159_gc",
+    "THG_RHEA_76159_lc"
+   ]
+  },
+  {
+   "cargo": "17beta-estradiol 17-O-(beta-D-glucuronate)",
+   "reason": "new chemical",
+   "reactions": [
+    "THG_RHEA_72691_ec",
+    "THG_RHEA_72691_rc"
+   ]
+  },
+  {
+   "cargo": "Co(2+)",
+   "reason": "new chemical",
+   "reactions": [
+    "THG_RHEA_73035_ec",
+    "THG_RHEA_73035_lc"
+   ]
+  },
+  {
+   "cargo": "Cs(+)",
+   "reason": "new chemical",
+   "reactions": [
+    "THG_RHEA_78555_ec",
+    "THG_RHEA_78555_rc"
+   ]
+  },
+  {
+   "cargo": "Mg2+",
+   "reason": "compartment copy",
+   "reactions": [
+    "THG_RHEA_29827_rc",
+    "THG_RHEA_66616_mc"
+   ]
+  },
+  {
+   "cargo": "Mn(2+)",
+   "reason": "new chemical",
+   "reactions": [
+    "THG_RHEA_28699_rc",
+    "THG_RHEA_29007_lc"
+   ]
+  },
+  {
+   "cargo": "N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate",
+   "reason": "new chemical",
+   "reactions": [
+    "THG_RHEA_45688_ec",
+    "THG_RHEA_45688_gc"
+   ]
+  }
+ ],
+ "created_pools_by_compartment": {
+  "c": {
+   "new": 38
+  },
+  "e": {
+   "new": 33,
+   "copy": 5
+  },
+  "g": {
+   "new": 7,
+   "copy": 6
+  },
+  "l": {
+   "new": 8,
+   "copy": 20
+  },
+  "m": {
+   "new": 3,
+   "copy": 6
+  },
+  "r": {
+   "new": 8,
+   "copy": 7
+  },
+  "v": {
+   "copy": 6
+  },
+  "x": {
+   "copy": 1
+  }
+ },
+ "transports": [
+  {
+   "reaction": "THG_RHEA_28486_lc",
+   "rhea": [
+    "RHEA:28486"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "Fe2+"
+   ],
+   "cargo": [
+    "Fe2+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000090674"
+   ],
+   "equation": "Fe2+ <=> Fe2+"
+  },
+  {
+   "reaction": "THG_RHEA_28486_vc",
+   "rhea": [
+    "RHEA:28486"
+   ],
+   "membrane": "cv",
+   "mechanism": "uniport",
+   "species": [
+    "Fe2+"
+   ],
+   "cargo": [
+    "Fe2+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam01821c_v_2ea651f2109b"
+   ],
+   "genes": [
+    "ENSG00000090674"
+   ],
+   "equation": "Fe2+ <=> Fe2+"
+  },
+  {
+   "reaction": "THG_RHEA_28695_ec",
+   "rhea": [
+    "RHEA:28695"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "HCO3-"
+   ],
+   "cargo": [
+    "HCO3-"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000001626",
+    "ENSG00000039987",
+    "ENSG00000156282",
+    "ENSG00000167995"
+   ],
+   "equation": "HCO3- <=> HCO3-"
+  },
+  {
+   "reaction": "THG_RHEA_28695_rc",
+   "rhea": [
+    "RHEA:28695"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "HCO3-"
+   ],
+   "cargo": [
+    "HCO3-"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02046c_r_567ae2740ce4"
+   ],
+   "genes": [
+    "ENSG00000001626"
+   ],
+   "equation": "HCO3- <=> HCO3-"
+  },
+  {
+   "reaction": "THG_RHEA_28699_ec",
+   "rhea": [
+    "RHEA:28699"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Mn(2+)"
+   ],
+   "cargo": [
+    "Mn(2+)"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_29035_c_372e3ae4e98e",
+    "THG_chebi_29035_e_20e52a934d14"
+   ],
+   "genes": [
+    "ENSG00000083067",
+    "ENSG00000134160"
+   ],
+   "equation": "Mn(2+) <=> Mn(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_28699_rc",
+   "rhea": [
+    "RHEA:28699"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "Mn(2+)"
+   ],
+   "cargo": [
+    "Mn(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_29035_c_372e3ae4e98e",
+    "THG_chebi_29035_r_ab63ff81772f"
+   ],
+   "genes": [
+    "ENSG00000134160"
+   ],
+   "equation": "Mn(2+) <=> Mn(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_28703_gc",
+   "rhea": [
+    "RHEA:28703"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "Cu2+"
+   ],
+   "cargo": [
+    "Cu2+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam01624c_g_ed1d3e4ae860"
+   ],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "Cu2+ <=> Cu2+"
+  },
+  {
+   "reaction": "THG_RHEA_28703_rc",
+   "rhea": [
+    "RHEA:28703"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "Cu2+"
+   ],
+   "cargo": [
+    "Cu2+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam01624c_r_d20455c7af41"
+   ],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "Cu2+ <=> Cu2+"
+  },
+  {
+   "reaction": "THG_RHEA_28703_vc",
+   "rhea": [
+    "RHEA:28703"
+   ],
+   "membrane": "cv",
+   "mechanism": "uniport",
+   "species": [
+    "Cu2+"
+   ],
+   "cargo": [
+    "Cu2+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam01624c_v_fa555851986a"
+   ],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "Cu2+ <=> Cu2+"
+  },
+  {
+   "reaction": "THG_RHEA_28707_ec",
+   "rhea": [
+    "RHEA:28707"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Cd(2+)"
+   ],
+   "cargo": [
+    "Cd(2+)"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_48775_c_7d44d9a2c527",
+    "THG_chebi_48775_e_404170e274fe"
+   ],
+   "genes": [
+    "ENSG00000165794"
+   ],
+   "equation": "Cd(2+) <=> Cd(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_28943_ec",
+   "rhea": [
+    "RHEA:28943"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "betaine"
+   ],
+   "cargo": [
+    "betaine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000163393"
+   ],
+   "equation": "betaine <=> betaine"
+  },
+  {
+   "reaction": "THG_RHEA_29007_ec",
+   "rhea": [
+    "RHEA:29007"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "Mn(2+)"
+   ],
+   "cargo": [
+    "Mn(2+)"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_29035_c_372e3ae4e98e",
+    "THG_chebi_29035_e_20e52a934d14"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + Mn(2+) <=> H+ + Mn(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_29007_lc",
+   "rhea": [
+    "RHEA:29007"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "Mn(2+)"
+   ],
+   "cargo": [
+    "Mn(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_29035_c_372e3ae4e98e",
+    "THG_chebi_29035_l_1f51fbdb9020"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + Mn(2+) <=> H+ + Mn(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_29351_lc",
+   "rhea": [
+    "RHEA:29351"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "zinc"
+   ],
+   "cargo": [
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam03157c_l_e372f750f445"
+   ],
+   "genes": [
+    "ENSG00000152128"
+   ],
+   "equation": "zinc --> zinc"
+  },
+  {
+   "reaction": "THG_RHEA_29351_vc",
+   "rhea": [
+    "RHEA:29351"
+   ],
+   "membrane": "cv",
+   "mechanism": "uniport",
+   "species": [
+    "zinc"
+   ],
+   "cargo": [
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam03157c_v_e89c7b77fc3d"
+   ],
+   "genes": [
+    "ENSG00000165915"
+   ],
+   "equation": "zinc <=> zinc"
+  },
+  {
+   "reaction": "THG_RHEA_29463_lc",
+   "rhea": [
+    "RHEA:29463"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "K+"
+   ],
+   "cargo": [
+    "K+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02200c_l_092685c26d0f"
+   ],
+   "genes": [
+    "ENSG00000099337",
+    "ENSG00000127419",
+    "ENSG00000135124",
+    "ENSG00000137216"
+   ],
+   "equation": "K+ <=> K+"
+  },
+  {
+   "reaction": "THG_RHEA_29463_mc",
+   "rhea": [
+    "RHEA:29463"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "K+"
+   ],
+   "cargo": [
+    "K+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02200c_m_49801e32ae85"
+   ],
+   "genes": [
+    "ENSG00000164051"
+   ],
+   "equation": "K+ <=> K+"
+  },
+  {
+   "reaction": "THG_RHEA_29463_rc",
+   "rhea": [
+    "RHEA:29463"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "K+"
+   ],
+   "cargo": [
+    "K+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02200c_r_c74aa0843fed"
+   ],
+   "genes": [
+    "ENSG00000103335",
+    "ENSG00000110218",
+    "ENSG00000118762",
+    "ENSG00000184261",
+    "ENSG00000185933"
+   ],
+   "equation": "K+ <=> K+"
+  },
+  {
+   "reaction": "THG_RHEA_29463_vc",
+   "rhea": [
+    "RHEA:29463"
+   ],
+   "membrane": "cv",
+   "mechanism": "uniport",
+   "species": [
+    "K+"
+   ],
+   "cargo": [
+    "K+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02200c_v_2768d1e60e29"
+   ],
+   "genes": [
+    "ENSG00000053918",
+    "ENSG00000118762"
+   ],
+   "equation": "K+ <=> K+"
+  },
+  {
+   "reaction": "THG_RHEA_29467_mc",
+   "rhea": [
+    "RHEA:29467"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "K+"
+   ],
+   "cargo": [
+    "H+",
+    "K+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02200c_m_49801e32ae85"
+   ],
+   "genes": [
+    "ENSG00000168924"
+   ],
+   "equation": "H+ + K+ <=> H+ + K+"
+  },
+  {
+   "reaction": "THG_RHEA_29579_lc",
+   "rhea": [
+    "RHEA:29579"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "Fe2+",
+    "H+"
+   ],
+   "cargo": [
+    "Fe2+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "Fe2+ + H+ <=> H+ + Fe2+"
+  },
+  {
+   "reaction": "THG_RHEA_29671_lc",
+   "rhea": [
+    "RHEA:29671"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "Ca2+"
+   ],
+   "cargo": [
+    "Ca2+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam01413c_l_4fe21081a2b3"
+   ],
+   "genes": [
+    "ENSG00000055732",
+    "ENSG00000090674",
+    "ENSG00000135124",
+    "ENSG00000137216",
+    "ENSG00000153898",
+    "ENSG00000162341",
+    "ENSG00000186815"
+   ],
+   "equation": "Ca2+ <=> Ca2+"
+  },
+  {
+   "reaction": "THG_RHEA_29671_mc",
+   "rhea": [
+    "RHEA:29671"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "Ca2+"
+   ],
+   "cargo": [
+    "Ca2+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam01413c_m_3be60f326e58"
+   ],
+   "genes": [
+    "ENSG00000156026"
+   ],
+   "equation": "Ca2+ <=> Ca2+"
+  },
+  {
+   "reaction": "THG_RHEA_29671_vc",
+   "rhea": [
+    "RHEA:29671"
+   ],
+   "membrane": "cv",
+   "mechanism": "uniport",
+   "species": [
+    "Ca2+"
+   ],
+   "cargo": [
+    "Ca2+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam01413c_v_a34047638420"
+   ],
+   "genes": [
+    "ENSG00000090674",
+    "ENSG00000118762"
+   ],
+   "equation": "Ca2+ <=> Ca2+"
+  },
+  {
+   "reaction": "THG_RHEA_29675_rc",
+   "rhea": [
+    "RHEA:29675"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "glycerol"
+   ],
+   "cargo": [
+    "glycerol"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000178301"
+   ],
+   "equation": "glycerol <=> glycerol"
+  },
+  {
+   "reaction": "THG_RHEA_29675_vc",
+   "rhea": [
+    "RHEA:29675"
+   ],
+   "membrane": "cv",
+   "mechanism": "uniport",
+   "species": [
+    "glycerol"
+   ],
+   "cargo": [
+    "glycerol"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000178301"
+   ],
+   "equation": "glycerol <=> glycerol"
+  },
+  {
+   "reaction": "THG_RHEA_29823_gc",
+   "rhea": [
+    "RHEA:29823"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "chloride"
+   ],
+   "cargo": [
+    "chloride"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam01442c_g_ab9dd238197b"
+   ],
+   "genes": [
+    "ENSG00000117262",
+    "ENSG00000188092"
+   ],
+   "equation": "chloride <=> chloride"
+  },
+  {
+   "reaction": "THG_RHEA_29823_lc",
+   "rhea": [
+    "RHEA:29823"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "chloride"
+   ],
+   "cargo": [
+    "chloride"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000136802",
+    "ENSG00000164073"
+   ],
+   "equation": "chloride <=> chloride"
+  },
+  {
+   "reaction": "THG_RHEA_29823_rc",
+   "rhea": [
+    "RHEA:29823"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "chloride"
+   ],
+   "cargo": [
+    "chloride"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000001626",
+    "ENSG00000110218",
+    "ENSG00000121940",
+    "ENSG00000185933"
+   ],
+   "equation": "chloride <=> chloride"
+  },
+  {
+   "reaction": "THG_RHEA_29827_rc",
+   "rhea": [
+    "RHEA:29827"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "Mg2+"
+   ],
+   "cargo": [
+    "Mg2+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02482c_r_251d53aee250"
+   ],
+   "genes": [
+    "ENSG00000103335",
+    "ENSG00000134160",
+    "ENSG00000185933"
+   ],
+   "equation": "Mg2+ <=> Mg2+"
+  },
+  {
+   "reaction": "THG_RHEA_29831_ec",
+   "rhea": [
+    "RHEA:29831"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Ni(2+)"
+   ],
+   "cargo": [
+    "Ni(2+)"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_49786_c_466761cd7810",
+    "THG_chebi_49786_e_dbd7f0dcd2ef"
+   ],
+   "genes": [
+    "ENSG00000134160"
+   ],
+   "equation": "Ni(2+) <=> Ni(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_29831_rc",
+   "rhea": [
+    "RHEA:29831"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "Ni(2+)"
+   ],
+   "cargo": [
+    "Ni(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49786_c_466761cd7810",
+    "THG_chebi_49786_r_1d21fd4883d9"
+   ],
+   "genes": [
+    "ENSG00000134160"
+   ],
+   "equation": "Ni(2+) <=> Ni(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_32143_mc",
+   "rhea": [
+    "RHEA:32143"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "arginine"
+   ],
+   "cargo": [
+    "arginine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "arginine <=> arginine"
+  },
+  {
+   "reaction": "THG_RHEA_32747_rc",
+   "rhea": [
+    "RHEA:32747"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "ethanolamine"
+   ],
+   "cargo": [
+    "ethanolamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000119686"
+   ],
+   "equation": "ethanolamine <=> ethanolamine"
+  },
+  {
+   "reaction": "THG_RHEA_34923_ec",
+   "rhea": [
+    "RHEA:34923"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "nitrate"
+   ],
+   "cargo": [
+    "nitrate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_17632_c_0b509dad3fbc",
+    "THG_chebi_17632_e_b03a7ac4cc18"
+   ],
+   "genes": [
+    "ENSG00000115902",
+    "ENSG00000134873",
+    "ENSG00000156282",
+    "ENSG00000184908",
+    "ENSG00000188037",
+    "ENSG00000206394",
+    "ENSG00000213719",
+    "ENSG00000223639",
+    "ENSG00000226248",
+    "ENSG00000226417",
+    "ENSG00000226651",
+    "ENSG00000230685",
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "nitrate <=> nitrate"
+  },
+  {
+   "reaction": "THG_RHEA_34963_lc",
+   "rhea": [
+    "RHEA:34963"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "Na+"
+   ],
+   "cargo": [
+    "Na+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02519c_l_a5de1364e2d7"
+   ],
+   "genes": [
+    "ENSG00000135124",
+    "ENSG00000137216",
+    "ENSG00000162341",
+    "ENSG00000186815"
+   ],
+   "equation": "Na+ <=> Na+"
+  },
+  {
+   "reaction": "THG_RHEA_34963_rc",
+   "rhea": [
+    "RHEA:34963"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "Na+"
+   ],
+   "cargo": [
+    "Na+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103335",
+    "ENSG00000110218",
+    "ENSG00000118762",
+    "ENSG00000185933"
+   ],
+   "equation": "Na+ <=> Na+"
+  },
+  {
+   "reaction": "THG_RHEA_34963_vc",
+   "rhea": [
+    "RHEA:34963"
+   ],
+   "membrane": "cv",
+   "mechanism": "uniport",
+   "species": [
+    "Na+"
+   ],
+   "cargo": [
+    "Na+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02519c_v_9f3ea87146e7"
+   ],
+   "genes": [
+    "ENSG00000118762"
+   ],
+   "equation": "Na+ <=> Na+"
+  },
+  {
+   "reaction": "THG_RHEA_34979_lc",
+   "rhea": [
+    "RHEA:34979"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "H+"
+   ],
+   "cargo": [
+    "H+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000127419",
+    "ENSG00000184584",
+    "ENSG00000288243"
+   ],
+   "equation": "H+ <=> H+"
+  },
+  {
+   "reaction": "THG_RHEA_34983_ec",
+   "rhea": [
+    "RHEA:34983"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "sulfate"
+   ],
+   "cargo": [
+    "sulfate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000147606"
+   ],
+   "equation": "sulfate <=> sulfate"
+  },
+  {
+   "reaction": "THG_RHEA_34987_ec",
+   "rhea": [
+    "RHEA:34987"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "L-lactate"
+   ],
+   "cargo": [
+    "L-lactate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103569"
+   ],
+   "equation": "L-lactate <=> L-lactate"
+  },
+  {
+   "reaction": "THG_RHEA_34991_mc",
+   "rhea": [
+    "RHEA:34991"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "arginine",
+    "ornithine"
+   ],
+   "cargo": [
+    "arginine",
+    "ornithine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "arginine + ornithine <=> arginine + ornithine"
+  },
+  {
+   "reaction": "THG_RHEA_35015_mc",
+   "rhea": [
+    "RHEA:35015"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "riboflavin"
+   ],
+   "cargo": [
+    "riboflavin"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02842c_m_148c613c0c95"
+   ],
+   "genes": [
+    "ENSG00000144671"
+   ],
+   "equation": "riboflavin <=> riboflavin"
+  },
+  {
+   "reaction": "THG_RHEA_45264_rc",
+   "rhea": [
+    "RHEA:45264"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "linoleate"
+   ],
+   "cargo": [
+    "linoleate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000167114"
+   ],
+   "equation": "linoleate <=> linoleate"
+  },
+  {
+   "reaction": "THG_RHEA_45680_ec",
+   "rhea": [
+    "RHEA:45680"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "N-(hexadecanoyl)-sphing-4-enine-1-phosphate"
+   ],
+   "cargo": [
+    "N-(hexadecanoyl)-sphing-4-enine-1-phosphate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_72963_c_84f3f334603d",
+    "THG_chebi_72963_e_02e96758875a"
+   ],
+   "genes": [
+    "ENSG00000224051"
+   ],
+   "equation": "N-(hexadecanoyl)-sphing-4-enine-1-phosphate <=> N-(hexadecanoyl)-sphing-4-enine-1-phosphate"
+  },
+  {
+   "reaction": "THG_RHEA_45680_gc",
+   "rhea": [
+    "RHEA:45680"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "N-(hexadecanoyl)-sphing-4-enine-1-phosphate"
+   ],
+   "cargo": [
+    "N-(hexadecanoyl)-sphing-4-enine-1-phosphate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_72963_c_84f3f334603d",
+    "THG_chebi_72963_g_537c4964e290"
+   ],
+   "genes": [
+    "ENSG00000224051"
+   ],
+   "equation": "N-(hexadecanoyl)-sphing-4-enine-1-phosphate <=> N-(hexadecanoyl)-sphing-4-enine-1-phosphate"
+  },
+  {
+   "reaction": "THG_RHEA_45688_ec",
+   "rhea": [
+    "RHEA:45688"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate"
+   ],
+   "cargo": [
+    "N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_85378_c_305d92f705e1",
+    "THG_chebi_85378_e_05602b594239"
+   ],
+   "genes": [
+    "ENSG00000224051"
+   ],
+   "equation": "N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate <=> N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate"
+  },
+  {
+   "reaction": "THG_RHEA_45688_gc",
+   "rhea": [
+    "RHEA:45688"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate"
+   ],
+   "cargo": [
+    "N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_85378_c_305d92f705e1",
+    "THG_chebi_85378_g_300fc110688f"
+   ],
+   "genes": [
+    "ENSG00000224051"
+   ],
+   "equation": "N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate <=> N-(9Z-octadecenoyl)-sphing-4-enine-1-phosphate"
+  },
+  {
+   "reaction": "THG_RHEA_60368_lc",
+   "rhea": [
+    "RHEA:60368"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "urate"
+   ],
+   "cargo": [
+    "urate"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "urate <=> urate"
+  },
+  {
+   "reaction": "THG_RHEA_64408_ec",
+   "rhea": [
+    "RHEA:64408"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "N-acetylmuramyl-L-alanyl-D-isoglutamine"
+   ],
+   "cargo": [
+    "N-acetylmuramyl-L-alanyl-D-isoglutamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_155830_c_70296244b7e8",
+    "THG_chebi_155830_e_98899e1f9951"
+   ],
+   "genes": [
+    "ENSG00000088386"
+   ],
+   "equation": "2 H+ + N-acetylmuramyl-L-alanyl-D-isoglutamine <=> 2 H+ + N-acetylmuramyl-L-alanyl-D-isoglutamine"
+  },
+  {
+   "reaction": "THG_RHEA_64420_ec",
+   "rhea": [
+    "RHEA:64420"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "L-alanyl-L-proline"
+   ],
+   "cargo": [
+    "L-alanyl-L-proline"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_155848_c_7d4cd72ce831",
+    "THG_chebi_155848_e_1ac6a7498e6b"
+   ],
+   "genes": [
+    "ENSG00000088386"
+   ],
+   "equation": "H+ + L-alanyl-L-proline <=> H+ + L-alanyl-L-proline"
+  },
+  {
+   "reaction": "THG_RHEA_64432_ec",
+   "rhea": [
+    "RHEA:64432"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "L-alanyl-L-prolylglycine"
+   ],
+   "cargo": [
+    "L-alanyl-L-prolylglycine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_155849_c_5fc7d0b4d8fd",
+    "THG_chebi_155849_e_6e80c6525f8a"
+   ],
+   "genes": [
+    "ENSG00000088386"
+   ],
+   "equation": "H+ + L-alanyl-L-prolylglycine <=> H+ + L-alanyl-L-prolylglycine"
+  },
+  {
+   "reaction": "THG_RHEA_64436_ec",
+   "rhea": [
+    "RHEA:64436"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "glycylglycyl-L-isoleucine"
+   ],
+   "cargo": [
+    "glycylglycyl-L-isoleucine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_155850_c_68df636ca9ea",
+    "THG_chebi_155850_e_afd25afd30e8"
+   ],
+   "genes": [
+    "ENSG00000088386"
+   ],
+   "equation": "H+ + glycylglycyl-L-isoleucine <=> H+ + glycylglycyl-L-isoleucine"
+  },
+  {
+   "reaction": "THG_RHEA_64440_ec",
+   "rhea": [
+    "RHEA:64440"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "glycylglycyl-L-proline"
+   ],
+   "cargo": [
+    "glycylglycyl-L-proline"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_155851_c_2b74dceee5ad",
+    "THG_chebi_155851_e_af3dcfb3c982"
+   ],
+   "genes": [
+    "ENSG00000088386"
+   ],
+   "equation": "H+ + glycylglycyl-L-proline <=> H+ + glycylglycyl-L-proline"
+  },
+  {
+   "reaction": "THG_RHEA_64720_rc",
+   "rhea": [
+    "RHEA:64720"
+   ],
+   "membrane": "cr",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "pyruvate"
+   ],
+   "cargo": [
+    "pyruvate"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02819c_r_8657a042d719"
+   ],
+   "genes": [
+    "ENSG00000174326"
+   ],
+   "equation": "H+ + pyruvate <=> H+ + pyruvate"
+  },
+  {
+   "reaction": "THG_RHEA_66172_ec",
+   "rhea": [
+    "RHEA:66172"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "cystine"
+   ],
+   "cargo": [
+    "cystine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000040531"
+   ],
+   "equation": "cystine + H+ --> cystine + H+"
+  },
+  {
+   "reaction": "THG_RHEA_66172_lc",
+   "rhea": [
+    "RHEA:66172"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "cystine"
+   ],
+   "cargo": [
+    "cystine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam01629c_l_52e15e087a77"
+   ],
+   "genes": [
+    "ENSG00000040531"
+   ],
+   "equation": "H+ + cystine --> cystine + H+"
+  },
+  {
+   "reaction": "THG_RHEA_66320_ec",
+   "rhea": [
+    "RHEA:66320"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "2',3'-cGAMP"
+   ],
+   "cargo": [
+    "2',3'-cGAMP"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_143093_c_a73e32f26d42",
+    "THG_chebi_143093_e_41cb0ce28658"
+   ],
+   "genes": [
+    "ENSG00000136802",
+    "ENSG00000171017",
+    "ENSG00000171488"
+   ],
+   "equation": "2',3'-cGAMP <=> 2',3'-cGAMP"
+  },
+  {
+   "reaction": "THG_RHEA_66320_lc",
+   "rhea": [
+    "RHEA:66320"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "2',3'-cGAMP"
+   ],
+   "cargo": [
+    "2',3'-cGAMP"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_143093_c_a73e32f26d42",
+    "THG_chebi_143093_l_7655e1d65750"
+   ],
+   "genes": [
+    "ENSG00000136802",
+    "ENSG00000171017"
+   ],
+   "equation": "2',3'-cGAMP <=> 2',3'-cGAMP"
+  },
+  {
+   "reaction": "THG_RHEA_66320_rc",
+   "rhea": [
+    "RHEA:66320"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "2',3'-cGAMP"
+   ],
+   "cargo": [
+    "2',3'-cGAMP"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_143093_c_a73e32f26d42",
+    "THG_chebi_143093_r_e614096f42ad"
+   ],
+   "genes": [
+    "ENSG00000171017"
+   ],
+   "equation": "2',3'-cGAMP <=> 2',3'-cGAMP"
+  },
+  {
+   "reaction": "THG_RHEA_66324_gc",
+   "rhea": [
+    "RHEA:66324"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "iodide"
+   ],
+   "cargo": [
+    "iodide"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02174c_g_9c5a850a7304"
+   ],
+   "genes": [
+    "ENSG00000117262",
+    "ENSG00000188092"
+   ],
+   "equation": "iodide <=> iodide"
+  },
+  {
+   "reaction": "THG_RHEA_66324_lc",
+   "rhea": [
+    "RHEA:66324"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "iodide"
+   ],
+   "cargo": [
+    "iodide"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02174c_l_3abb56dd33d8"
+   ],
+   "genes": [
+    "ENSG00000136802",
+    "ENSG00000164073"
+   ],
+   "equation": "iodide <=> iodide"
+  },
+  {
+   "reaction": "THG_RHEA_66328_lc",
+   "rhea": [
+    "RHEA:66328"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "taurine"
+   ],
+   "cargo": [
+    "taurine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02961c_l_c5b5a5c9315f"
+   ],
+   "genes": [
+    "ENSG00000136802"
+   ],
+   "equation": "taurine <=> taurine"
+  },
+  {
+   "reaction": "THG_RHEA_66336_ec",
+   "rhea": [
+    "RHEA:66336"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "glutamate"
+   ],
+   "cargo": [
+    "glutamate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000039987",
+    "ENSG00000119899"
+   ],
+   "equation": "glutamate <=> glutamate"
+  },
+  {
+   "reaction": "THG_RHEA_66524_ec",
+   "rhea": [
+    "RHEA:66524"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "ascorbate",
+    "monodehydroascorbate"
+   ],
+   "cargo": [
+    "ascorbate",
+    "monodehydroascorbate"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02489c_e_7773eca652fe"
+   ],
+   "genes": [
+    "ENSG00000071967"
+   ],
+   "equation": "ascorbate + monodehydroascorbate <=> ascorbate + monodehydroascorbate"
+  },
+  {
+   "reaction": "THG_RHEA_66616_ec",
+   "rhea": [
+    "RHEA:66616"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "Mg2+",
+    "Na+"
+   ],
+   "cargo": [
+    "Mg2+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000133065"
+   ],
+   "equation": "Mg2+ + 2 Na+ <=> Mg2+ + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_66616_mc",
+   "rhea": [
+    "RHEA:66616"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "Mg2+",
+    "Na+"
+   ],
+   "cargo": [
+    "Mg2+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02482c_m_3c21266be982",
+    "THG_mam02519c_m_cbca4cbd653e"
+   ],
+   "genes": [
+    "ENSG00000114544"
+   ],
+   "equation": "Mg2+ + 2 Na+ <=> 2 Na+ + Mg2+"
+  },
+  {
+   "reaction": "THG_RHEA_66816_ec",
+   "rhea": [
+    "RHEA:66816"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "tetrahydroxoborate"
+   ],
+   "cargo": [
+    "tetrahydroxoborate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_41132_c_248ebadecef6",
+    "THG_chebi_41132_e_cda9a11a144f"
+   ],
+   "genes": [
+    "ENSG00000088836"
+   ],
+   "equation": "2 Na+ + tetrahydroxoborate <=> 2 Na+ + tetrahydroxoborate"
+  },
+  {
+   "reaction": "THG_RHEA_68236_lc",
+   "rhea": [
+    "RHEA:68236"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "glutamine"
+   ],
+   "cargo": [
+    "glutamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02519c_l_a5de1364e2d7"
+   ],
+   "genes": [
+    "ENSG00000103042"
+   ],
+   "equation": "glutamine + Na+ <=> glutamine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_68260_ec",
+   "rhea": [
+    "RHEA:68260"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "D-serine",
+    "Na+"
+   ],
+   "cargo": [
+    "D-serine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "D-serine + 2 Na+ <=> D-serine + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_69404_lc",
+   "rhea": [
+    "RHEA:69404"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "uracil"
+   ],
+   "cargo": [
+    "uracil"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam03118c_l_531f952b2204"
+   ],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "uracil <=> uracil"
+  },
+  {
+   "reaction": "THG_RHEA_69556_lc",
+   "rhea": [
+    "RHEA:69556"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "glucose"
+   ],
+   "cargo": [
+    "glucose"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000162426"
+   ],
+   "equation": "glucose + H+ <=> glucose + H+"
+  },
+  {
+   "reaction": "THG_RHEA_69907_rc",
+   "rhea": [
+    "RHEA:69907"
+   ],
+   "membrane": "cr",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "uridine"
+   ],
+   "cargo": [
+    "uridine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197506"
+   ],
+   "equation": "2 Na+ + uridine <=> 2 Na+ + uridine"
+  },
+  {
+   "reaction": "THG_RHEA_70647_ec",
+   "rhea": [
+    "RHEA:70647"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "D-serine",
+    "H+"
+   ],
+   "cargo": [
+    "D-serine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000123643"
+   ],
+   "equation": "D-serine + H+ <=> D-serine + H+"
+  },
+  {
+   "reaction": "THG_RHEA_70647_lc",
+   "rhea": [
+    "RHEA:70647"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "D-serine",
+    "H+"
+   ],
+   "cargo": [
+    "D-serine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam01744c_l_cd12314ca67c"
+   ],
+   "genes": [
+    "ENSG00000123643"
+   ],
+   "equation": "H+ + D-serine <=> D-serine + H+"
+  },
+  {
+   "reaction": "THG_RHEA_70783_mc",
+   "rhea": [
+    "RHEA:70783"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "aspartate",
+    "glutamate"
+   ],
+   "cargo": [
+    "aspartate",
+    "glutamate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000004864",
+    "ENSG00000115840",
+    "ENSG00000292099"
+   ],
+   "equation": "aspartate + glutamate + H+ <=> aspartate + glutamate + H+"
+  },
+  {
+   "reaction": "THG_RHEA_70827_mc",
+   "rhea": [
+    "RHEA:70827"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "arginine",
+    "lysine"
+   ],
+   "cargo": [
+    "arginine",
+    "lysine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "arginine + lysine <=> arginine + lysine"
+  },
+  {
+   "reaction": "THG_RHEA_70871_ec",
+   "rhea": [
+    "RHEA:70871"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "Na+",
+    "glutamine",
+    "valine"
+   ],
+   "cargo": [
+    "glutamine",
+    "valine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000105281"
+   ],
+   "equation": "glutamine + Na+ + valine <=> glutamine + Na+ + valine"
+  },
+  {
+   "reaction": "THG_RHEA_70883_ec",
+   "rhea": [
+    "RHEA:70883"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "Na+",
+    "glutamate",
+    "glutamine"
+   ],
+   "cargo": [
+    "glutamate",
+    "glutamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000105281"
+   ],
+   "equation": "glutamate + glutamine + H+ + Na+ <=> glutamate + glutamine + H+ + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_70919_ec",
+   "rhea": [
+    "RHEA:70919"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "chloride",
+    "dopamine"
+   ],
+   "cargo": [
+    "dopamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103546",
+    "ENSG00000142319",
+    "ENSG00000276996"
+   ],
+   "equation": "chloride + dopamine + Na+ <=> chloride + dopamine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_70923_ec",
+   "rhea": [
+    "RHEA:70923"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "chloride",
+    "noradrenaline"
+   ],
+   "cargo": [
+    "noradrenaline"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103546"
+   ],
+   "equation": "chloride + Na+ + noradrenaline <=> chloride + Na+ + noradrenaline"
+  },
+  {
+   "reaction": "THG_RHEA_70931_ec",
+   "rhea": [
+    "RHEA:70931"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "chloride",
+    "dopamine"
+   ],
+   "cargo": [
+    "dopamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103546",
+    "ENSG00000142319",
+    "ENSG00000276996"
+   ],
+   "equation": "chloride + dopamine + 2 Na+ <=> chloride + dopamine + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_70935_mc",
+   "rhea": [
+    "RHEA:70935"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "lysine"
+   ],
+   "cargo": [
+    "lysine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "lysine <=> lysine"
+  },
+  {
+   "reaction": "THG_RHEA_70967_mc",
+   "rhea": [
+    "RHEA:70967"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "3-sulfinoalanine",
+    "H+",
+    "glutamate"
+   ],
+   "cargo": [
+    "3-sulfinoalanine",
+    "glutamate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000004864",
+    "ENSG00000115840",
+    "ENSG00000292099"
+   ],
+   "equation": "3-sulfinoalanine + glutamate + H+ <=> 3-sulfinoalanine + glutamate + H+"
+  },
+  {
+   "reaction": "THG_RHEA_70995_lc",
+   "rhea": [
+    "RHEA:70995"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "cystine",
+    "glutamate"
+   ],
+   "cargo": [
+    "cystine",
+    "glutamate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam01629c_l_52e15e087a77"
+   ],
+   "genes": [
+    "ENSG00000151012"
+   ],
+   "equation": "glutamate + cystine <=> cystine + glutamate"
+  },
+  {
+   "reaction": "THG_RHEA_71003_lc",
+   "rhea": [
+    "RHEA:71003"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "histidine",
+    "phenylalanine"
+   ],
+   "cargo": [
+    "histidine",
+    "phenylalanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "histidine + phenylalanine <=> histidine + phenylalanine"
+  },
+  {
+   "reaction": "THG_RHEA_71007_lc",
+   "rhea": [
+    "RHEA:71007"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "phenylalanine",
+    "tryptophan"
+   ],
+   "cargo": [
+    "phenylalanine",
+    "tryptophan"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "phenylalanine + tryptophan <=> phenylalanine + tryptophan"
+  },
+  {
+   "reaction": "THG_RHEA_71011_lc",
+   "rhea": [
+    "RHEA:71011"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "isoleucine",
+    "phenylalanine"
+   ],
+   "cargo": [
+    "isoleucine",
+    "phenylalanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "isoleucine + phenylalanine <=> isoleucine + phenylalanine"
+  },
+  {
+   "reaction": "THG_RHEA_71019_lc",
+   "rhea": [
+    "RHEA:71019"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "phenylalanine",
+    "valine"
+   ],
+   "cargo": [
+    "phenylalanine",
+    "valine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "phenylalanine + valine <=> phenylalanine + valine"
+  },
+  {
+   "reaction": "THG_RHEA_71023_lc",
+   "rhea": [
+    "RHEA:71023"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "leucine",
+    "phenylalanine"
+   ],
+   "cargo": [
+    "leucine",
+    "phenylalanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + phenylalanine <=> leucine + phenylalanine"
+  },
+  {
+   "reaction": "THG_RHEA_71027_lc",
+   "rhea": [
+    "RHEA:71027"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "glutamine",
+    "phenylalanine"
+   ],
+   "cargo": [
+    "glutamine",
+    "phenylalanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "glutamine + phenylalanine <=> glutamine + phenylalanine"
+  },
+  {
+   "reaction": "THG_RHEA_71031_lc",
+   "rhea": [
+    "RHEA:71031"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "cysteine",
+    "phenylalanine"
+   ],
+   "cargo": [
+    "cysteine",
+    "phenylalanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "cysteine + phenylalanine <=> cysteine + phenylalanine"
+  },
+  {
+   "reaction": "THG_RHEA_71035_lc",
+   "rhea": [
+    "RHEA:71035"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "phenylalanine",
+    "serine"
+   ],
+   "cargo": [
+    "phenylalanine",
+    "serine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "phenylalanine + serine <=> phenylalanine + serine"
+  },
+  {
+   "reaction": "THG_RHEA_71039_lc",
+   "rhea": [
+    "RHEA:71039"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "methionine",
+    "phenylalanine"
+   ],
+   "cargo": [
+    "methionine",
+    "phenylalanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "methionine + phenylalanine <=> methionine + phenylalanine"
+  },
+  {
+   "reaction": "THG_RHEA_71043_lc",
+   "rhea": [
+    "RHEA:71043"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "alanine",
+    "phenylalanine"
+   ],
+   "cargo": [
+    "alanine",
+    "phenylalanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "alanine + phenylalanine <=> alanine + phenylalanine"
+  },
+  {
+   "reaction": "THG_RHEA_71047_lc",
+   "rhea": [
+    "RHEA:71047"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "glycine",
+    "phenylalanine"
+   ],
+   "cargo": [
+    "glycine",
+    "phenylalanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "glycine + phenylalanine <=> glycine + phenylalanine"
+  },
+  {
+   "reaction": "THG_RHEA_71051_lc",
+   "rhea": [
+    "RHEA:71051"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "leucine",
+    "methionine"
+   ],
+   "cargo": [
+    "leucine",
+    "methionine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + methionine <=> leucine + methionine"
+  },
+  {
+   "reaction": "THG_RHEA_71055_lc",
+   "rhea": [
+    "RHEA:71055"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "cysteine",
+    "methionine"
+   ],
+   "cargo": [
+    "cysteine",
+    "methionine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "cysteine + methionine <=> cysteine + methionine"
+  },
+  {
+   "reaction": "THG_RHEA_71063_mc",
+   "rhea": [
+    "RHEA:71063"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "arginine",
+    "histidine"
+   ],
+   "cargo": [
+    "arginine",
+    "histidine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "arginine + histidine <=> arginine + histidine"
+  },
+  {
+   "reaction": "THG_RHEA_71075_ec",
+   "rhea": [
+    "RHEA:71075"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "arginine",
+    "cystine"
+   ],
+   "cargo": [
+    "arginine",
+    "cystine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000021488"
+   ],
+   "equation": "arginine + cystine <=> arginine + cystine"
+  },
+  {
+   "reaction": "THG_RHEA_71179_lc",
+   "rhea": [
+    "RHEA:71179"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "histidine",
+    "tryptophan"
+   ],
+   "cargo": [
+    "histidine",
+    "tryptophan"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "histidine + tryptophan <=> histidine + tryptophan"
+  },
+  {
+   "reaction": "THG_RHEA_71183_ec",
+   "rhea": [
+    "RHEA:71183"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "kynurenine",
+    "tryptophan"
+   ],
+   "cargo": [
+    "kynurenine",
+    "tryptophan"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "kynurenine + tryptophan <=> kynurenine + tryptophan"
+  },
+  {
+   "reaction": "THG_RHEA_71183_lc",
+   "rhea": [
+    "RHEA:71183"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "kynurenine",
+    "tryptophan"
+   ],
+   "cargo": [
+    "kynurenine",
+    "tryptophan"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02319c_l_bf8fccd3022d"
+   ],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "tryptophan + kynurenine <=> kynurenine + tryptophan"
+  },
+  {
+   "reaction": "THG_RHEA_71187_lc",
+   "rhea": [
+    "RHEA:71187"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "3-hydroxy-L-kynurenine",
+    "tryptophan"
+   ],
+   "cargo": [
+    "3-hydroxy-L-kynurenine",
+    "tryptophan"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam00788c_l_b663327a03c7"
+   ],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "tryptophan + 3-hydroxy-L-kynurenine <=> 3-hydroxy-L-kynurenine + tryptophan"
+  },
+  {
+   "reaction": "THG_RHEA_71195_lc",
+   "rhea": [
+    "RHEA:71195"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "zinc"
+   ],
+   "cargo": [
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam03157c_l_e372f750f445"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + zinc <=> H+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_71199_mc",
+   "rhea": [
+    "RHEA:71199"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "ornithine"
+   ],
+   "cargo": [
+    "ornithine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "ornithine <=> ornithine"
+  },
+  {
+   "reaction": "THG_RHEA_71203_ec",
+   "rhea": [
+    "RHEA:71203"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "L-homoarginine"
+   ],
+   "cargo": [
+    "L-homoarginine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_143006_c_361bf2824b4d",
+    "THG_chebi_143006_e_aea9c0e70278"
+   ],
+   "genes": [
+    "ENSG00000173930"
+   ],
+   "equation": "L-homoarginine <=> L-homoarginine"
+  },
+  {
+   "reaction": "THG_RHEA_71211_ec",
+   "rhea": [
+    "RHEA:71211"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "chlorate"
+   ],
+   "cargo": [
+    "chlorate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49709_c_58b5a98d394f",
+    "THG_chebi_49709_e_a42f60c96ac7"
+   ],
+   "genes": [
+    "ENSG00000105641"
+   ],
+   "equation": "2 Na+ + chlorate <=> 2 Na+ + chlorate"
+  },
+  {
+   "reaction": "THG_RHEA_71215_ec",
+   "rhea": [
+    "RHEA:71215"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "thiocyanate"
+   ],
+   "cargo": [
+    "thiocyanate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000105641"
+   ],
+   "equation": "2 Na+ + thiocyanate <=> 2 Na+ + thiocyanate"
+  },
+  {
+   "reaction": "THG_RHEA_71219_ec",
+   "rhea": [
+    "RHEA:71219"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "nitrate"
+   ],
+   "cargo": [
+    "nitrate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_17632_c_0b509dad3fbc",
+    "THG_chebi_17632_e_b03a7ac4cc18"
+   ],
+   "genes": [
+    "ENSG00000105641"
+   ],
+   "equation": "2 Na+ + nitrate <=> 2 Na+ + nitrate"
+  },
+  {
+   "reaction": "THG_RHEA_71227_ec",
+   "rhea": [
+    "RHEA:71227"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "selenocyanate"
+   ],
+   "cargo": [
+    "selenocyanate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_29445_c_836080f0e742",
+    "THG_chebi_29445_e_b0eaec2424c9"
+   ],
+   "genes": [
+    "ENSG00000105641"
+   ],
+   "equation": "2 Na+ + selenocyanate <=> 2 Na+ + selenocyanate"
+  },
+  {
+   "reaction": "THG_RHEA_71383_lc",
+   "rhea": [
+    "RHEA:71383"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "asparagine"
+   ],
+   "cargo": [
+    "asparagine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02519c_l_a5de1364e2d7"
+   ],
+   "genes": [
+    "ENSG00000103042"
+   ],
+   "equation": "asparagine + Na+ <=> asparagine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_71531_lc",
+   "rhea": [
+    "RHEA:71531"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "guanine"
+   ],
+   "cargo": [
+    "guanine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02037c_l_d95606f75e15"
+   ],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "guanine <=> guanine"
+  },
+  {
+   "reaction": "THG_RHEA_71539_ec",
+   "rhea": [
+    "RHEA:71539"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "nitrate"
+   ],
+   "cargo": [
+    "nitrate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_17632_c_0b509dad3fbc",
+    "THG_chebi_17632_e_b03a7ac4cc18"
+   ],
+   "genes": [
+    "ENSG00000119899"
+   ],
+   "equation": "H+ + 2 nitrate <=> H+ + 2 nitrate"
+  },
+  {
+   "reaction": "THG_RHEA_71539_lc",
+   "rhea": [
+    "RHEA:71539"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "nitrate"
+   ],
+   "cargo": [
+    "nitrate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_17632_c_0b509dad3fbc",
+    "THG_chebi_17632_l_c70ca55aedc1"
+   ],
+   "genes": [
+    "ENSG00000119899"
+   ],
+   "equation": "H+ + 2 nitrate <=> H+ + 2 nitrate"
+  },
+  {
+   "reaction": "THG_RHEA_71579_gc",
+   "rhea": [
+    "RHEA:71579"
+   ],
+   "membrane": "cg",
+   "mechanism": "antiport",
+   "species": [
+    "CDP",
+    "CDP-L-ribitol"
+   ],
+   "cargo": [
+    "CDP",
+    "CDP-L-ribitol"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_57608_c_348e9caa0fd6",
+    "THG_chebi_57608_g_71cdd0444a29",
+    "THG_mam01424c_g_c64857c07f78"
+   ],
+   "genes": [
+    "ENSG00000176087"
+   ],
+   "equation": "CDP-L-ribitol + CDP <=> CDP + CDP-L-ribitol"
+  },
+  {
+   "reaction": "THG_RHEA_71695_ec",
+   "rhea": [
+    "RHEA:71695"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "L-alanyl-L-aspartate"
+   ],
+   "cargo": [
+    "L-alanyl-L-aspartate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_74363_c_c76a6e220375",
+    "THG_chebi_74363_e_112a7a6197b9"
+   ],
+   "genes": [
+    "ENSG00000088386"
+   ],
+   "equation": "2 H+ + L-alanyl-L-aspartate <=> 2 H+ + L-alanyl-L-aspartate"
+  },
+  {
+   "reaction": "THG_RHEA_71703_rc",
+   "rhea": [
+    "RHEA:71703"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "taurocholate"
+   ],
+   "cargo": [
+    "taurocholate"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02963c_r_8e521e80ed28"
+   ],
+   "genes": [
+    "ENSG00000257046"
+   ],
+   "equation": "taurocholate <=> taurocholate"
+  },
+  {
+   "reaction": "THG_RHEA_71823_ec",
+   "rhea": [
+    "RHEA:71823"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "3,3-diiodo-L-thyronine"
+   ],
+   "cargo": [
+    "3,3-diiodo-L-thyronine"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000092068",
+    "ENSG00000147100",
+    "ENSG00000149150",
+    "ENSG00000167703",
+    "ENSG00000278550"
+   ],
+   "equation": "3,3-diiodo-L-thyronine <=> 3,3-diiodo-L-thyronine"
+  },
+  {
+   "reaction": "THG_RHEA_71831_ec",
+   "rhea": [
+    "RHEA:71831"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "chloride",
+    "creatine"
+   ],
+   "cargo": [
+    "creatine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000130821"
+   ],
+   "equation": "chloride + creatine + 2 Na+ <=> chloride + creatine + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_71843_ec",
+   "rhea": [
+    "RHEA:71843"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "tauroursodeoxycholate"
+   ],
+   "cargo": [
+    "tauroursodeoxycholate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000084453"
+   ],
+   "equation": "tauroursodeoxycholate <=> tauroursodeoxycholate"
+  },
+  {
+   "reaction": "THG_RHEA_71931_ec",
+   "rhea": [
+    "RHEA:71931"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "fumarate"
+   ],
+   "cargo": [
+    "fumarate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000007216",
+    "ENSG00000158296"
+   ],
+   "equation": "fumarate + 3 Na+ <=> fumarate + 3 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_71955_ec",
+   "rhea": [
+    "RHEA:71955"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Glutarate",
+    "Na+"
+   ],
+   "cargo": [
+    "Glutarate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000158296"
+   ],
+   "equation": "3 Na+ + Glutarate <=> 3 Na+ + Glutarate"
+  },
+  {
+   "reaction": "THG_RHEA_72023_ec",
+   "rhea": [
+    "RHEA:72023"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "nicotinate",
+    "urate"
+   ],
+   "cargo": [
+    "nicotinate",
+    "urate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197891"
+   ],
+   "equation": "nicotinate + urate <=> nicotinate + urate"
+  },
+  {
+   "reaction": "THG_RHEA_72039_ec",
+   "rhea": [
+    "RHEA:72039"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "nicotinate",
+    "orotate"
+   ],
+   "cargo": [
+    "nicotinate",
+    "orotate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197891"
+   ],
+   "equation": "nicotinate + orotate <=> nicotinate + orotate"
+  },
+  {
+   "reaction": "THG_RHEA_72051_ec",
+   "rhea": [
+    "RHEA:72051"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "butyrate",
+    "estrone 3-sulfate"
+   ],
+   "cargo": [
+    "butyrate",
+    "estrone 3-sulfate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000149742"
+   ],
+   "equation": "butyrate + estrone 3-sulfate <=> butyrate + estrone 3-sulfate"
+  },
+  {
+   "reaction": "THG_RHEA_72095_ec",
+   "rhea": [
+    "RHEA:72095"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "(S)-carnitine",
+    "Na+"
+   ],
+   "cargo": [
+    "(S)-carnitine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_11060_c_f67b5fc44806",
+    "THG_chebi_11060_e_ec15aa9e558b"
+   ],
+   "genes": [
+    "ENSG00000197375"
+   ],
+   "equation": "Na+ + (S)-carnitine <=> Na+ + (S)-carnitine"
+  },
+  {
+   "reaction": "THG_RHEA_72115_ec",
+   "rhea": [
+    "RHEA:72115"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "betaine"
+   ],
+   "cargo": [
+    "betaine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197208",
+    "ENSG00000197375"
+   ],
+   "equation": "betaine + Na+ <=> betaine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72119_ec",
+   "rhea": [
+    "RHEA:72119"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "L-carnitine",
+    "betaine"
+   ],
+   "cargo": [
+    "L-carnitine",
+    "betaine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197375"
+   ],
+   "equation": "betaine + L-carnitine <=> betaine + L-carnitine"
+  },
+  {
+   "reaction": "THG_RHEA_72123_ec",
+   "rhea": [
+    "RHEA:72123"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "O-butanoylcarnitine"
+   ],
+   "cargo": [
+    "O-butanoylcarnitine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197375"
+   ],
+   "equation": "Na+ + O-butanoylcarnitine <=> Na+ + O-butanoylcarnitine"
+  },
+  {
+   "reaction": "THG_RHEA_72127_ec",
+   "rhea": [
+    "RHEA:72127"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "agmatine"
+   ],
+   "cargo": [
+    "agmatine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000142494"
+   ],
+   "equation": "agmatine + H+ <=> agmatine + H+"
+  },
+  {
+   "reaction": "THG_RHEA_72139_ec",
+   "rhea": [
+    "RHEA:72139"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "estrone 3-sulfate"
+   ],
+   "cargo": [
+    "estrone 3-sulfate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000142494",
+    "ENSG00000180638"
+   ],
+   "equation": "estrone 3-sulfate + H+ <=> estrone 3-sulfate + H+"
+  },
+  {
+   "reaction": "THG_RHEA_72151_ec",
+   "rhea": [
+    "RHEA:72151"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "Glutarate",
+    "estrone 3-sulfate"
+   ],
+   "cargo": [
+    "Glutarate",
+    "estrone 3-sulfate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000149452",
+    "ENSG00000168065"
+   ],
+   "equation": "estrone 3-sulfate + Glutarate <=> estrone 3-sulfate + Glutarate"
+  },
+  {
+   "reaction": "THG_RHEA_72183_ec",
+   "rhea": [
+    "RHEA:72183"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "creatinine"
+   ],
+   "cargo": [
+    "creatinine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000142494",
+    "ENSG00000180638"
+   ],
+   "equation": "creatinine + H+ <=> creatinine + H+"
+  },
+  {
+   "reaction": "THG_RHEA_72199_mc",
+   "rhea": [
+    "RHEA:72199"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "Ca2+",
+    "H+"
+   ],
+   "cargo": [
+    "Ca2+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam01413c_m_3be60f326e58"
+   ],
+   "genes": [
+    "ENSG00000168924"
+   ],
+   "equation": "Ca2+ + 2 H+ <=> 2 H+ + Ca2+"
+  },
+  {
+   "reaction": "THG_RHEA_72263_ec",
+   "rhea": [
+    "RHEA:72263"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "chloride",
+    "oxalate"
+   ],
+   "cargo": [
+    "oxalate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000225697"
+   ],
+   "equation": "chloride + oxalate <=> chloride + oxalate"
+  },
+  {
+   "reaction": "THG_RHEA_72267_ec",
+   "rhea": [
+    "RHEA:72267"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "chloride",
+    "formate"
+   ],
+   "cargo": [
+    "formate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000091137"
+   ],
+   "equation": "chloride + formate <=> chloride + formate"
+  },
+  {
+   "reaction": "THG_RHEA_72275_ec",
+   "rhea": [
+    "RHEA:72275"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "oxalate",
+    "sulfate"
+   ],
+   "cargo": [
+    "oxalate",
+    "sulfate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000155850"
+   ],
+   "equation": "oxalate + sulfate <=> oxalate + sulfate"
+  },
+  {
+   "reaction": "THG_RHEA_72295_ec",
+   "rhea": [
+    "RHEA:72295"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "malate"
+   ],
+   "cargo": [
+    "malate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000158296"
+   ],
+   "equation": "malate + 3 Na+ <=> malate + 3 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72403_ec",
+   "rhea": [
+    "RHEA:72403"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "AKG",
+    "urate"
+   ],
+   "cargo": [
+    "AKG",
+    "urate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000149452"
+   ],
+   "equation": "AKG + urate <=> AKG + urate"
+  },
+  {
+   "reaction": "THG_RHEA_72407_ec",
+   "rhea": [
+    "RHEA:72407"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "Li+"
+   ],
+   "cargo": [
+    "Li+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000090020",
+    "ENSG00000164038"
+   ],
+   "equation": "H+ + Li+ <=> H+ + Li+"
+  },
+  {
+   "reaction": "THG_RHEA_72415_ec",
+   "rhea": [
+    "RHEA:72415"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "Li+",
+    "Na+"
+   ],
+   "cargo": [
+    "Li+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000090020",
+    "ENSG00000164038"
+   ],
+   "equation": "Li+ + Na+ <=> Li+ + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72551_ec",
+   "rhea": [
+    "RHEA:72551"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "Glutarate",
+    "urate"
+   ],
+   "cargo": [
+    "Glutarate",
+    "urate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000149452"
+   ],
+   "equation": "urate + Glutarate <=> urate + Glutarate"
+  },
+  {
+   "reaction": "THG_RHEA_72555_ec",
+   "rhea": [
+    "RHEA:72555"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "estrone 3-sulfate",
+    "propanoate"
+   ],
+   "cargo": [
+    "estrone 3-sulfate",
+    "propanoate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000149742"
+   ],
+   "equation": "estrone 3-sulfate + propanoate <=> estrone 3-sulfate + propanoate"
+  },
+  {
+   "reaction": "THG_RHEA_72559_ec",
+   "rhea": [
+    "RHEA:72559"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "estrone 3-sulfate",
+    "valeric acid"
+   ],
+   "cargo": [
+    "estrone 3-sulfate",
+    "valeric acid"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000149742"
+   ],
+   "equation": "estrone 3-sulfate + valeric acid <=> estrone 3-sulfate + valeric acid"
+  },
+  {
+   "reaction": "THG_RHEA_72599_ec",
+   "rhea": [
+    "RHEA:72599"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "N-acetyl-L-aspartyl-L-glutamate"
+   ],
+   "cargo": [
+    "N-acetyl-L-aspartyl-L-glutamate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_76931_c_051fc26da45a",
+    "THG_chebi_76931_e_638ccbc4ec42"
+   ],
+   "genes": [
+    "ENSG00000119899"
+   ],
+   "equation": "N-acetyl-L-aspartyl-L-glutamate <=> N-acetyl-L-aspartyl-L-glutamate"
+  },
+  {
+   "reaction": "THG_RHEA_72599_lc",
+   "rhea": [
+    "RHEA:72599"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "N-acetyl-L-aspartyl-L-glutamate"
+   ],
+   "cargo": [
+    "N-acetyl-L-aspartyl-L-glutamate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_76931_c_051fc26da45a",
+    "THG_chebi_76931_l_7cbf0cab3df3"
+   ],
+   "genes": [
+    "ENSG00000119899"
+   ],
+   "equation": "N-acetyl-L-aspartyl-L-glutamate <=> N-acetyl-L-aspartyl-L-glutamate"
+  },
+  {
+   "reaction": "THG_RHEA_72627_ec",
+   "rhea": [
+    "RHEA:72627"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "zinc"
+   ],
+   "cargo": [
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000164756",
+    "ENSG00000170385"
+   ],
+   "equation": "2 H+ + zinc <=> 2 H+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_72627_gc",
+   "rhea": [
+    "RHEA:72627"
+   ],
+   "membrane": "cg",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "zinc"
+   ],
+   "cargo": [
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000145740",
+    "ENSG00000170385"
+   ],
+   "equation": "2 H+ + zinc <=> 2 H+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_72627_rc",
+   "rhea": [
+    "RHEA:72627"
+   ],
+   "membrane": "cr",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "zinc"
+   ],
+   "cargo": [
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "2 H+ + zinc <=> 2 H+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_72627_vc",
+   "rhea": [
+    "RHEA:72627"
+   ],
+   "membrane": "cv",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "zinc"
+   ],
+   "cargo": [
+    "zinc"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam03157c_v_e89c7b77fc3d"
+   ],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "zinc + 2 H+ <=> 2 H+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_72691_ec",
+   "rhea": [
+    "RHEA:72691"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "17beta-estradiol 17-O-(beta-D-glucuronate)"
+   ],
+   "cargo": [
+    "17beta-estradiol 17-O-(beta-D-glucuronate)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_82961_c_e538e5f29cdf",
+    "THG_chebi_82961_e_211dd04c923c"
+   ],
+   "genes": [
+    "ENSG00000084453",
+    "ENSG00000111700",
+    "ENSG00000134538",
+    "ENSG00000257046"
+   ],
+   "equation": "17beta-estradiol 17-O-(beta-D-glucuronate) <=> 17beta-estradiol 17-O-(beta-D-glucuronate)"
+  },
+  {
+   "reaction": "THG_RHEA_72691_rc",
+   "rhea": [
+    "RHEA:72691"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "17beta-estradiol 17-O-(beta-D-glucuronate)"
+   ],
+   "cargo": [
+    "17beta-estradiol 17-O-(beta-D-glucuronate)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_82961_c_e538e5f29cdf",
+    "THG_chebi_82961_r_4a80542e2e66"
+   ],
+   "genes": [
+    "ENSG00000257046"
+   ],
+   "equation": "17beta-estradiol 17-O-(beta-D-glucuronate) <=> 17beta-estradiol 17-O-(beta-D-glucuronate)"
+  },
+  {
+   "reaction": "THG_RHEA_72739_ec",
+   "rhea": [
+    "RHEA:72739"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "HCO3-",
+    "Na+",
+    "chloride"
+   ],
+   "cargo": [
+    "HCO3-"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000050438"
+   ],
+   "equation": "chloride + 2 HCO3- + Na+ <=> chloride + 2 HCO3- + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72799_mc",
+   "rhea": [
+    "RHEA:72799"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "L-homoarginine",
+    "arginine"
+   ],
+   "cargo": [
+    "L-homoarginine",
+    "arginine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_143006_c_361bf2824b4d",
+    "THG_chebi_143006_m_a898beb3d2b7"
+   ],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "arginine + L-homoarginine <=> arginine + L-homoarginine"
+  },
+  {
+   "reaction": "THG_RHEA_72803_mc",
+   "rhea": [
+    "RHEA:72803"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "N(omega)-methyl-L-arginine",
+    "arginine"
+   ],
+   "cargo": [
+    "N(omega)-methyl-L-arginine",
+    "arginine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_114953_c_f4110ffffea2",
+    "THG_chebi_114953_m_f0be050b223f"
+   ],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "arginine + N(omega)-methyl-L-arginine <=> arginine + N(omega)-methyl-L-arginine"
+  },
+  {
+   "reaction": "THG_RHEA_72807_mc",
+   "rhea": [
+    "RHEA:72807"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "histidine"
+   ],
+   "cargo": [
+    "histidine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197119"
+   ],
+   "equation": "histidine <=> histidine"
+  },
+  {
+   "reaction": "THG_RHEA_72839_mc",
+   "rhea": [
+    "RHEA:72839"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "ADP",
+    "CoA"
+   ],
+   "cargo": [
+    "ADP",
+    "CoA"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000181035"
+   ],
+   "equation": "ADP + CoA <=> ADP + CoA"
+  },
+  {
+   "reaction": "THG_RHEA_72847_mc",
+   "rhea": [
+    "RHEA:72847"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "ADP",
+    "PAP"
+   ],
+   "cargo": [
+    "ADP",
+    "PAP"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000181035"
+   ],
+   "equation": "ADP + PAP <=> ADP + PAP"
+  },
+  {
+   "reaction": "THG_RHEA_72847_xc",
+   "rhea": [
+    "RHEA:72847"
+   ],
+   "membrane": "cx",
+   "mechanism": "antiport",
+   "species": [
+    "ADP",
+    "PAP"
+   ],
+   "cargo": [
+    "ADP",
+    "PAP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02681c_x_72d4a9d16a88"
+   ],
+   "genes": [
+    "ENSG00000100372"
+   ],
+   "equation": "ADP + PAP <=> ADP + PAP"
+  },
+  {
+   "reaction": "THG_RHEA_72851_mc",
+   "rhea": [
+    "RHEA:72851"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "ADP",
+    "AMP"
+   ],
+   "cargo": [
+    "ADP",
+    "AMP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000181035"
+   ],
+   "equation": "ADP + AMP <=> ADP + AMP"
+  },
+  {
+   "reaction": "THG_RHEA_72855_mc",
+   "rhea": [
+    "RHEA:72855"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "ADP",
+    "dADP"
+   ],
+   "cargo": [
+    "ADP",
+    "dADP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000151475",
+    "ENSG00000181035"
+   ],
+   "equation": "ADP + dADP <=> ADP + dADP"
+  },
+  {
+   "reaction": "THG_RHEA_72935_ec",
+   "rhea": [
+    "RHEA:72935"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "L-lactate",
+    "Na+"
+   ],
+   "cargo": [
+    "L-lactate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "L-lactate + 2 Na+ <=> L-lactate + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72939_ec",
+   "rhea": [
+    "RHEA:72939"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "propanoate"
+   ],
+   "cargo": [
+    "propanoate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "2 Na+ + propanoate <=> 2 Na+ + propanoate"
+  },
+  {
+   "reaction": "THG_RHEA_72943_ec",
+   "rhea": [
+    "RHEA:72943"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "pyruvate"
+   ],
+   "cargo": [
+    "pyruvate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "2 Na+ + pyruvate <=> 2 Na+ + pyruvate"
+  },
+  {
+   "reaction": "THG_RHEA_72947_ec",
+   "rhea": [
+    "RHEA:72947"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "acetate"
+   ],
+   "cargo": [
+    "acetate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "acetate + 2 Na+ <=> acetate + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72951_ec",
+   "rhea": [
+    "RHEA:72951"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "butyrate"
+   ],
+   "cargo": [
+    "butyrate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "butyrate + 2 Na+ <=> butyrate + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72955_ec",
+   "rhea": [
+    "RHEA:72955"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "nicotinate"
+   ],
+   "cargo": [
+    "nicotinate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "2 Na+ + nicotinate <=> 2 Na+ + nicotinate"
+  },
+  {
+   "reaction": "THG_RHEA_72959_ec",
+   "rhea": [
+    "RHEA:72959"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "(R)-3-hydroxybutanoate",
+    "Na+"
+   ],
+   "cargo": [
+    "(R)-3-hydroxybutanoate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "(R)-3-hydroxybutanoate + 2 Na+ <=> (R)-3-hydroxybutanoate + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72963_ec",
+   "rhea": [
+    "RHEA:72963"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "acetoacetate"
+   ],
+   "cargo": [
+    "acetoacetate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "acetoacetate + 2 Na+ <=> acetoacetate + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_72967_ec",
+   "rhea": [
+    "RHEA:72967"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "4-methyl-2-oxopentanoate",
+    "Na+"
+   ],
+   "cargo": [
+    "4-methyl-2-oxopentanoate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "4-methyl-2-oxopentanoate + 2 Na+ <=> 4-methyl-2-oxopentanoate + 2 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_73015_ec",
+   "rhea": [
+    "RHEA:73015"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "D-leucine"
+   ],
+   "cargo": [
+    "D-leucine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_143079_c_f89f15a8bd9a",
+    "THG_chebi_143079_e_f98d3917e127"
+   ],
+   "genes": [
+    "ENSG00000149150"
+   ],
+   "equation": "D-leucine <=> D-leucine"
+  },
+  {
+   "reaction": "THG_RHEA_73031_ec",
+   "rhea": [
+    "RHEA:73031"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Cd(2+)",
+    "H+"
+   ],
+   "cargo": [
+    "Cd(2+)"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_48775_c_7d44d9a2c527",
+    "THG_chebi_48775_e_404170e274fe"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + Cd(2+) <=> H+ + Cd(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_73031_lc",
+   "rhea": [
+    "RHEA:73031"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "Cd(2+)",
+    "H+"
+   ],
+   "cargo": [
+    "Cd(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_48775_c_7d44d9a2c527",
+    "THG_chebi_48775_l_82242083c875"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + Cd(2+) <=> H+ + Cd(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_73035_ec",
+   "rhea": [
+    "RHEA:73035"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Co(2+)",
+    "H+"
+   ],
+   "cargo": [
+    "Co(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_48828_c_da52d9ef2836",
+    "THG_chebi_48828_e_879eca90cce0"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + Co(2+) <=> H+ + Co(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_73035_lc",
+   "rhea": [
+    "RHEA:73035"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "Co(2+)",
+    "H+"
+   ],
+   "cargo": [
+    "Co(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_48828_c_da52d9ef2836",
+    "THG_chebi_48828_l_265692c4f264"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + Co(2+) <=> H+ + Co(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_73039_ec",
+   "rhea": [
+    "RHEA:73039"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "Ni(2+)"
+   ],
+   "cargo": [
+    "Ni(2+)"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_49786_c_466761cd7810",
+    "THG_chebi_49786_e_dbd7f0dcd2ef"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + Ni(2+) <=> H+ + Ni(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_73039_lc",
+   "rhea": [
+    "RHEA:73039"
+   ],
+   "membrane": "cl",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "Ni(2+)"
+   ],
+   "cargo": [
+    "Ni(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49786_c_466761cd7810",
+    "THG_chebi_49786_l_910d2ec0522e"
+   ],
+   "genes": [
+    "ENSG00000110911"
+   ],
+   "equation": "H+ + Ni(2+) <=> H+ + Ni(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_73059_ec",
+   "rhea": [
+    "RHEA:73059"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "Ca2+",
+    "Mn(2+)"
+   ],
+   "cargo": [
+    "Ca2+",
+    "Mn(2+)"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_29035_c_372e3ae4e98e",
+    "THG_chebi_29035_e_20e52a934d14"
+   ],
+   "genes": [
+    "ENSG00000196660"
+   ],
+   "equation": "Ca2+ + Mn(2+) <=> Ca2+ + Mn(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_73059_gc",
+   "rhea": [
+    "RHEA:73059"
+   ],
+   "membrane": "cg",
+   "mechanism": "antiport",
+   "species": [
+    "Ca2+",
+    "Mn(2+)"
+   ],
+   "cargo": [
+    "Ca2+",
+    "Mn(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_29035_c_372e3ae4e98e",
+    "THG_chebi_29035_g_b11f68a86680"
+   ],
+   "genes": [
+    "ENSG00000196660"
+   ],
+   "equation": "Ca2+ + Mn(2+) <=> Ca2+ + Mn(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_73139_ec",
+   "rhea": [
+    "RHEA:73139"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "lithocholate"
+   ],
+   "cargo": [
+    "lithocholate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000257046"
+   ],
+   "equation": "lithocholate <=> lithocholate"
+  },
+  {
+   "reaction": "THG_RHEA_73147_xc",
+   "rhea": [
+    "RHEA:73147"
+   ],
+   "membrane": "cx",
+   "mechanism": "antiport",
+   "species": [
+    "FAD",
+    "PAP"
+   ],
+   "cargo": [
+    "FAD",
+    "PAP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02681c_x_72d4a9d16a88"
+   ],
+   "genes": [
+    "ENSG00000100372"
+   ],
+   "equation": "FAD + PAP <=> FAD + PAP"
+  },
+  {
+   "reaction": "THG_RHEA_73155_xc",
+   "rhea": [
+    "RHEA:73155"
+   ],
+   "membrane": "cx",
+   "mechanism": "antiport",
+   "species": [
+    "FMN",
+    "PAP"
+   ],
+   "cargo": [
+    "FMN",
+    "PAP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02681c_x_72d4a9d16a88"
+   ],
+   "genes": [
+    "ENSG00000100372"
+   ],
+   "equation": "FMN + PAP <=> FMN + PAP"
+  },
+  {
+   "reaction": "THG_RHEA_73171_xc",
+   "rhea": [
+    "RHEA:73171"
+   ],
+   "membrane": "cx",
+   "mechanism": "antiport",
+   "species": [
+    "NAD+",
+    "PAP"
+   ],
+   "cargo": [
+    "NAD+",
+    "PAP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02681c_x_72d4a9d16a88"
+   ],
+   "genes": [
+    "ENSG00000100372"
+   ],
+   "equation": "NAD+ + PAP <=> NAD+ + PAP"
+  },
+  {
+   "reaction": "THG_RHEA_73311_ec",
+   "rhea": [
+    "RHEA:73311"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "L-thyroxine sulfate"
+   ],
+   "cargo": [
+    "L-thyroxine sulfate"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_176512_c_18c5a01536f7",
+    "THG_chebi_176512_e_dadd44dd5ebf"
+   ],
+   "genes": [
+    "ENSG00000139155"
+   ],
+   "equation": "L-thyroxine sulfate <=> L-thyroxine sulfate"
+  },
+  {
+   "reaction": "THG_RHEA_73447_xc",
+   "rhea": [
+    "RHEA:73447"
+   ],
+   "membrane": "cx",
+   "mechanism": "antiport",
+   "species": [
+    "AMP",
+    "acetyl-CoA"
+   ],
+   "cargo": [
+    "AMP",
+    "acetyl-CoA"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000100372"
+   ],
+   "equation": "acetyl-CoA + AMP <=> acetyl-CoA + AMP"
+  },
+  {
+   "reaction": "THG_RHEA_73451_xc",
+   "rhea": [
+    "RHEA:73451"
+   ],
+   "membrane": "cx",
+   "mechanism": "antiport",
+   "species": [
+    "AMP",
+    "PAP"
+   ],
+   "cargo": [
+    "AMP",
+    "PAP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam02681c_x_72d4a9d16a88"
+   ],
+   "genes": [
+    "ENSG00000100372"
+   ],
+   "equation": "AMP + PAP <=> AMP + PAP"
+  },
+  {
+   "reaction": "THG_RHEA_73699_mc",
+   "rhea": [
+    "RHEA:73699"
+   ],
+   "membrane": "cm",
+   "mechanism": "antiport",
+   "species": [
+    "ADP",
+    "dATP"
+   ],
+   "cargo": [
+    "ADP",
+    "dATP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000151475"
+   ],
+   "equation": "ADP + dATP <=> ADP + dATP"
+  },
+  {
+   "reaction": "THG_RHEA_73703_rc",
+   "rhea": [
+    "RHEA:73703"
+   ],
+   "membrane": "cr",
+   "mechanism": "antiport",
+   "species": [
+    "UDP-N-acetylglucosamine",
+    "UDP-glucuronate"
+   ],
+   "cargo": [
+    "UDP-N-acetylglucosamine",
+    "UDP-glucuronate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000116704"
+   ],
+   "equation": "UDP-glucuronate + UDP-N-acetylglucosamine <=> UDP-glucuronate + UDP-N-acetylglucosamine"
+  },
+  {
+   "reaction": "THG_RHEA_73863_lc",
+   "rhea": [
+    "RHEA:73863"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "dopamine"
+   ],
+   "cargo": [
+    "dopamine"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "dopamine <=> dopamine"
+  },
+  {
+   "reaction": "THG_RHEA_73867_lc",
+   "rhea": [
+    "RHEA:73867"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "serotonin"
+   ],
+   "cargo": [
+    "serotonin"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02897c_l_8b8234ae5b95"
+   ],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "serotonin <=> serotonin"
+  },
+  {
+   "reaction": "THG_RHEA_73871_lc",
+   "rhea": [
+    "RHEA:73871"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "noradrenaline"
+   ],
+   "cargo": [
+    "noradrenaline"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02617c_l_c2320293b663"
+   ],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "noradrenaline <=> noradrenaline"
+  },
+  {
+   "reaction": "THG_RHEA_74351_ec",
+   "rhea": [
+    "RHEA:74351"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "L-lactate",
+    "prostaglandin E3"
+   ],
+   "cargo": [
+    "L-lactate",
+    "prostaglandin E3"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000174640"
+   ],
+   "equation": "2 L-lactate + prostaglandin E3 <=> 2 L-lactate + prostaglandin E3"
+  },
+  {
+   "reaction": "THG_RHEA_74375_vc",
+   "rhea": [
+    "RHEA:74375"
+   ],
+   "membrane": "cv",
+   "mechanism": "uniport",
+   "species": [
+    "H2O2"
+   ],
+   "cargo": [
+    "H2O2"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000178301"
+   ],
+   "equation": "H2O2 <=> H2O2"
+  },
+  {
+   "reaction": "THG_RHEA_74383_ec",
+   "rhea": [
+    "RHEA:74383"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "L-lactate",
+    "prostaglandin E2"
+   ],
+   "cargo": [
+    "L-lactate",
+    "prostaglandin E2"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000174640"
+   ],
+   "equation": "2 L-lactate + prostaglandin E2 <=> 2 L-lactate + prostaglandin E2"
+  },
+  {
+   "reaction": "THG_RHEA_74387_ec",
+   "rhea": [
+    "RHEA:74387"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "formamide"
+   ],
+   "cargo": [
+    "formamide"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_16397_c_d1b4fb80431b",
+    "THG_chebi_16397_e_20f690925a64"
+   ],
+   "genes": [
+    "ENSG00000103375"
+   ],
+   "equation": "formamide <=> formamide"
+  },
+  {
+   "reaction": "THG_RHEA_74387_mc",
+   "rhea": [
+    "RHEA:74387"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "formamide"
+   ],
+   "cargo": [
+    "formamide"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_16397_c_d1b4fb80431b",
+    "THG_chebi_16397_m_61ad56b88d3e"
+   ],
+   "genes": [
+    "ENSG00000103375"
+   ],
+   "equation": "formamide <=> formamide"
+  },
+  {
+   "reaction": "THG_RHEA_74391_mc",
+   "rhea": [
+    "RHEA:74391"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "methylamine"
+   ],
+   "cargo": [
+    "methylamine"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103375"
+   ],
+   "equation": "methylamine <=> methylamine"
+  },
+  {
+   "reaction": "THG_RHEA_74567_ec",
+   "rhea": [
+    "RHEA:74567"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "N-acetyl-L-cysteine",
+    "glutamate"
+   ],
+   "cargo": [
+    "N-acetyl-L-cysteine",
+    "glutamate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000151012"
+   ],
+   "equation": "glutamate + N-acetyl-L-cysteine <=> glutamate + N-acetyl-L-cysteine"
+  },
+  {
+   "reaction": "THG_RHEA_74567_lc",
+   "rhea": [
+    "RHEA:74567"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "N-acetyl-L-cysteine",
+    "glutamate"
+   ],
+   "cargo": [
+    "N-acetyl-L-cysteine",
+    "glutamate"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02534c_l_17ac1fe55345"
+   ],
+   "genes": [
+    "ENSG00000151012"
+   ],
+   "equation": "glutamate + N-acetyl-L-cysteine <=> glutamate + N-acetyl-L-cysteine"
+  },
+  {
+   "reaction": "THG_RHEA_74671_rc",
+   "rhea": [
+    "RHEA:74671"
+   ],
+   "membrane": "cr",
+   "mechanism": "antiport",
+   "species": [
+    "UDP-beta-L-arabinopyranose",
+    "UMP"
+   ],
+   "cargo": [
+    "UDP-beta-L-arabinopyranose",
+    "UMP"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_61457_c_7078a6f3caf9",
+    "THG_chebi_61457_r_70b5f842792a"
+   ],
+   "genes": [
+    "ENSG00000116704"
+   ],
+   "equation": "UMP + UDP-beta-L-arabinopyranose <=> UMP + UDP-beta-L-arabinopyranose"
+  },
+  {
+   "reaction": "THG_RHEA_74679_rc",
+   "rhea": [
+    "RHEA:74679"
+   ],
+   "membrane": "cr",
+   "mechanism": "antiport",
+   "species": [
+    "UDP-beta-L-arabinofuranose",
+    "UMP"
+   ],
+   "cargo": [
+    "UDP-beta-L-arabinofuranose",
+    "UMP"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_61463_c_af373ef884e4",
+    "THG_chebi_61463_r_9531c8726542"
+   ],
+   "genes": [
+    "ENSG00000116704"
+   ],
+   "equation": "UMP + UDP-beta-L-arabinofuranose <=> UMP + UDP-beta-L-arabinofuranose"
+  },
+  {
+   "reaction": "THG_RHEA_74783_lc",
+   "rhea": [
+    "RHEA:74783"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "tyramine"
+   ],
+   "cargo": [
+    "tyramine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam03099c_l_688706e78e8e"
+   ],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "tyramine <=> tyramine"
+  },
+  {
+   "reaction": "THG_RHEA_74787_ec",
+   "rhea": [
+    "RHEA:74787"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "cyclo(L-His-L-Pro)"
+   ],
+   "cargo": [
+    "cyclo(L-His-L-Pro)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_90039_c_7a26cf3619d4",
+    "THG_chebi_90039_e_5b04664a2ca9"
+   ],
+   "genes": [
+    "ENSG00000112499",
+    "ENSG00000146477",
+    "ENSG00000175003"
+   ],
+   "equation": "cyclo(L-His-L-Pro) <=> cyclo(L-His-L-Pro)"
+  },
+  {
+   "reaction": "THG_RHEA_74835_rc",
+   "rhea": [
+    "RHEA:74835"
+   ],
+   "membrane": "cr",
+   "mechanism": "antiport",
+   "species": [
+    "UDP-N-acetyl-D-galactosamine",
+    "UDP-glucuronate"
+   ],
+   "cargo": [
+    "UDP-N-acetyl-D-galactosamine",
+    "UDP-glucuronate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000116704"
+   ],
+   "equation": "UDP-glucuronate + UDP-N-acetyl-D-galactosamine <=> UDP-glucuronate + UDP-N-acetyl-D-galactosamine"
+  },
+  {
+   "reaction": "THG_RHEA_75047_ec",
+   "rhea": [
+    "RHEA:75047"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "NG,NG-dimethyl-L-arginine"
+   ],
+   "cargo": [
+    "NG,NG-dimethyl-L-arginine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02577c_e_fc2267292bdd"
+   ],
+   "genes": [
+    "ENSG00000173930"
+   ],
+   "equation": "NG,NG-dimethyl-L-arginine <=> NG,NG-dimethyl-L-arginine"
+  },
+  {
+   "reaction": "THG_RHEA_75047_mc",
+   "rhea": [
+    "RHEA:75047"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "NG,NG-dimethyl-L-arginine"
+   ],
+   "cargo": [
+    "NG,NG-dimethyl-L-arginine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02577c_m_73b400ba9c96"
+   ],
+   "genes": [
+    "ENSG00000162241"
+   ],
+   "equation": "NG,NG-dimethyl-L-arginine <=> NG,NG-dimethyl-L-arginine"
+  },
+  {
+   "reaction": "THG_RHEA_75051_ec",
+   "rhea": [
+    "RHEA:75051"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "chenodiol"
+   ],
+   "cargo": [
+    "chenodiol"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000173930"
+   ],
+   "equation": "chenodiol <=> chenodiol"
+  },
+  {
+   "reaction": "THG_RHEA_75091_ec",
+   "rhea": [
+    "RHEA:75091"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "chloride",
+    "sulfate"
+   ],
+   "cargo": [
+    "sulfate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000155850"
+   ],
+   "equation": "2 chloride + sulfate <=> 2 chloride + sulfate"
+  },
+  {
+   "reaction": "THG_RHEA_75207_ec",
+   "rhea": [
+    "RHEA:75207"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Ag(+)"
+   ],
+   "cargo": [
+    "Ag(+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49468_c_001cf35a4638",
+    "THG_chebi_49468_e_e40fd23c054a"
+   ],
+   "genes": [
+    "ENSG00000136868"
+   ],
+   "equation": "Ag(+) <=> Ag(+)"
+  },
+  {
+   "reaction": "THG_RHEA_75211_ec",
+   "rhea": [
+    "RHEA:75211"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Cu(+)"
+   ],
+   "cargo": [
+    "Cu(+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49552_c_01a46a372093",
+    "THG_chebi_49552_e_b18f011f930b"
+   ],
+   "genes": [
+    "ENSG00000136868"
+   ],
+   "equation": "Cu(+) <=> Cu(+)"
+  },
+  {
+   "reaction": "THG_RHEA_75307_ec",
+   "rhea": [
+    "RHEA:75307"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "D-serine",
+    "Na+",
+    "glutamine"
+   ],
+   "cargo": [
+    "D-serine",
+    "glutamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000105281"
+   ],
+   "equation": "D-serine + glutamine + Na+ <=> D-serine + glutamine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_75311_ec",
+   "rhea": [
+    "RHEA:75311"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "D-serine",
+    "Na+",
+    "alanine"
+   ],
+   "cargo": [
+    "D-serine",
+    "alanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000105281",
+    "ENSG00000115902"
+   ],
+   "equation": "alanine + D-serine + Na+ <=> alanine + D-serine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_75383_ec",
+   "rhea": [
+    "RHEA:75383"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "bromide"
+   ],
+   "cargo": [
+    "bromide"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02143c_e_f4c472443a62"
+   ],
+   "genes": [
+    "ENSG00000156282",
+    "ENSG00000184908",
+    "ENSG00000188037",
+    "ENSG00000206394",
+    "ENSG00000213719",
+    "ENSG00000223639",
+    "ENSG00000226248",
+    "ENSG00000226417",
+    "ENSG00000226651",
+    "ENSG00000230685",
+    "ENSG00000256870",
+    "ENSG00000262217"
+   ],
+   "equation": "bromide <=> bromide"
+  },
+  {
+   "reaction": "THG_RHEA_75383_gc",
+   "rhea": [
+    "RHEA:75383"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "bromide"
+   ],
+   "cargo": [
+    "bromide"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02143c_g_4a0f51a8ab28"
+   ],
+   "genes": [
+    "ENSG00000117262",
+    "ENSG00000188092"
+   ],
+   "equation": "bromide <=> bromide"
+  },
+  {
+   "reaction": "THG_RHEA_75471_ec",
+   "rhea": [
+    "RHEA:75471"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "thiamin-PP"
+   ],
+   "cargo": [
+    "thiamin-PP"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02984c_e_282754e6d465"
+   ],
+   "genes": [
+    "ENSG00000204385",
+    "ENSG00000206378",
+    "ENSG00000228263",
+    "ENSG00000229077",
+    "ENSG00000231479",
+    "ENSG00000232180",
+    "ENSG00000235336"
+   ],
+   "equation": "thiamin-PP <=> thiamin-PP"
+  },
+  {
+   "reaction": "THG_RHEA_75687_lc",
+   "rhea": [
+    "RHEA:75687"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "ATP"
+   ],
+   "cargo": [
+    "ATP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "ATP <=> ATP"
+  },
+  {
+   "reaction": "THG_RHEA_75687_rc",
+   "rhea": [
+    "RHEA:75687"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "ATP"
+   ],
+   "cargo": [
+    "ATP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000185933"
+   ],
+   "equation": "ATP <=> ATP"
+  },
+  {
+   "reaction": "THG_RHEA_75691_lc",
+   "rhea": [
+    "RHEA:75691"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "deoxyadenosine"
+   ],
+   "cargo": [
+    "deoxyadenosine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "deoxyadenosine <=> deoxyadenosine"
+  },
+  {
+   "reaction": "THG_RHEA_75695_lc",
+   "rhea": [
+    "RHEA:75695"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "deoxycytidine"
+   ],
+   "cargo": [
+    "deoxycytidine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000198246"
+   ],
+   "equation": "deoxycytidine <=> deoxycytidine"
+  },
+  {
+   "reaction": "THG_RHEA_75787_ec",
+   "rhea": [
+    "RHEA:75787"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "GTP"
+   ],
+   "cargo": [
+    "GTP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000137204"
+   ],
+   "equation": "GTP <=> GTP"
+  },
+  {
+   "reaction": "THG_RHEA_75839_ec",
+   "rhea": [
+    "RHEA:75839"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "K+",
+    "Na+",
+    "serotonin"
+   ],
+   "cargo": [
+    "serotonin"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000108576"
+   ],
+   "equation": "H+ + K+ + Na+ + serotonin <=> H+ + K+ + Na+ + serotonin"
+  },
+  {
+   "reaction": "THG_RHEA_75843_ec",
+   "rhea": [
+    "RHEA:75843"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "ergothioneine"
+   ],
+   "cargo": [
+    "ergothioneine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_134344_c_4c4e4d58c241",
+    "THG_chebi_134344_e_50c64708a2ad"
+   ],
+   "genes": [
+    "ENSG00000197208"
+   ],
+   "equation": "Na+ + ergothioneine <=> Na+ + ergothioneine"
+  },
+  {
+   "reaction": "THG_RHEA_76159_ec",
+   "rhea": [
+    "RHEA:76159"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "fluoride"
+   ],
+   "cargo": [
+    "fluoride"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_17051_c_cdc6fac7864a",
+    "THG_chebi_17051_e_6ef721640bc7"
+   ],
+   "genes": [
+    "ENSG00000156282",
+    "ENSG00000206394",
+    "ENSG00000213719",
+    "ENSG00000223639",
+    "ENSG00000226248",
+    "ENSG00000226417",
+    "ENSG00000226651",
+    "ENSG00000230685"
+   ],
+   "equation": "fluoride <=> fluoride"
+  },
+  {
+   "reaction": "THG_RHEA_76159_gc",
+   "rhea": [
+    "RHEA:76159"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "fluoride"
+   ],
+   "cargo": [
+    "fluoride"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_17051_c_cdc6fac7864a",
+    "THG_chebi_17051_g_ebb346d5d152"
+   ],
+   "genes": [
+    "ENSG00000117262",
+    "ENSG00000188092"
+   ],
+   "equation": "fluoride <=> fluoride"
+  },
+  {
+   "reaction": "THG_RHEA_76159_lc",
+   "rhea": [
+    "RHEA:76159"
+   ],
+   "membrane": "cl",
+   "mechanism": "uniport",
+   "species": [
+    "fluoride"
+   ],
+   "cargo": [
+    "fluoride"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_17051_c_cdc6fac7864a",
+    "THG_chebi_17051_l_7fc126106bd3"
+   ],
+   "genes": [
+    "ENSG00000164073"
+   ],
+   "equation": "fluoride <=> fluoride"
+  },
+  {
+   "reaction": "THG_RHEA_76191_ec",
+   "rhea": [
+    "RHEA:76191"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "carnosine"
+   ],
+   "cargo": [
+    "carnosine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000163406"
+   ],
+   "equation": "carnosine + 2 H+ --> carnosine + 2 H+"
+  },
+  {
+   "reaction": "THG_RHEA_76199_ec",
+   "rhea": [
+    "RHEA:76199"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "oxalate"
+   ],
+   "cargo": [
+    "oxalate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000147606"
+   ],
+   "equation": "oxalate <=> oxalate"
+  },
+  {
+   "reaction": "THG_RHEA_76207_ec",
+   "rhea": [
+    "RHEA:76207"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "cGMP"
+   ],
+   "cargo": [
+    "cGMP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000137204"
+   ],
+   "equation": "cGMP <=> cGMP"
+  },
+  {
+   "reaction": "THG_RHEA_76211_ec",
+   "rhea": [
+    "RHEA:76211"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "GMP"
+   ],
+   "cargo": [
+    "GMP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000137204"
+   ],
+   "equation": "GMP <=> GMP"
+  },
+  {
+   "reaction": "THG_RHEA_76219_ec",
+   "rhea": [
+    "RHEA:76219"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "GDP"
+   ],
+   "cargo": [
+    "GDP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000137204"
+   ],
+   "equation": "GDP <=> GDP"
+  },
+  {
+   "reaction": "THG_RHEA_76223_ec",
+   "rhea": [
+    "RHEA:76223"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "cAMP"
+   ],
+   "cargo": [
+    "cAMP"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000137204"
+   ],
+   "equation": "cAMP <=> cAMP"
+  },
+  {
+   "reaction": "THG_RHEA_76231_ec",
+   "rhea": [
+    "RHEA:76231"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "AKG"
+   ],
+   "cargo": [
+    "AKG"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000137204"
+   ],
+   "equation": "AKG <=> AKG"
+  },
+  {
+   "reaction": "THG_RHEA_76263_ec",
+   "rhea": [
+    "RHEA:76263"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "ergothioneine"
+   ],
+   "cargo": [
+    "ergothioneine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_134344_c_4c4e4d58c241",
+    "THG_chebi_134344_e_50c64708a2ad"
+   ],
+   "genes": [
+    "ENSG00000163393"
+   ],
+   "equation": "ergothioneine <=> ergothioneine"
+  },
+  {
+   "reaction": "THG_RHEA_76339_ec",
+   "rhea": [
+    "RHEA:76339"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "urate"
+   ],
+   "cargo": [
+    "urate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000170482"
+   ],
+   "equation": "2 Na+ + urate <=> 2 Na+ + urate"
+  },
+  {
+   "reaction": "THG_RHEA_76375_ec",
+   "rhea": [
+    "RHEA:76375"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "H+",
+    "N-acetylmuramyl-L-alanyl-D-isoglutamine"
+   ],
+   "cargo": [
+    "N-acetylmuramyl-L-alanyl-D-isoglutamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_chebi_155830_c_70296244b7e8",
+    "THG_chebi_155830_e_98899e1f9951"
+   ],
+   "genes": [
+    "ENSG00000163406"
+   ],
+   "equation": "3 H+ + N-acetylmuramyl-L-alanyl-D-isoglutamine --> 3 H+ + N-acetylmuramyl-L-alanyl-D-isoglutamine"
+  },
+  {
+   "reaction": "THG_RHEA_76591_ec",
+   "rhea": [
+    "RHEA:76591"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "dimethylglycine"
+   ],
+   "cargo": [
+    "dimethylglycine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000197375"
+   ],
+   "equation": "dimethylglycine + Na+ <=> dimethylglycine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_77263_gc",
+   "rhea": [
+    "RHEA:77263"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "beta-D-glucosyl-(1<->1)-N-octadecanoylsphing-4-enine"
+   ],
+   "cargo": [
+    "beta-D-glucosyl-(1<->1)-N-octadecanoylsphing-4-enine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_84719_c_bef507a5a73a",
+    "THG_chebi_84719_g_0218f5ec4283"
+   ],
+   "genes": [
+    "ENSG00000106086"
+   ],
+   "equation": "beta-D-glucosyl-(1<->1)-N-octadecanoylsphing-4-enine <=> beta-D-glucosyl-(1<->1)-N-octadecanoylsphing-4-enine"
+  },
+  {
+   "reaction": "THG_RHEA_78547_ec",
+   "rhea": [
+    "RHEA:78547"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Rb(+)"
+   ],
+   "cargo": [
+    "Rb(+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49847_c_c685945c417a",
+    "THG_chebi_49847_e_5f22ab30330b"
+   ],
+   "genes": [
+    "ENSG00000075043",
+    "ENSG00000106404",
+    "ENSG00000113946",
+    "ENSG00000134873",
+    "ENSG00000135750",
+    "ENSG00000144191",
+    "ENSG00000170289",
+    "ENSG00000182450",
+    "ENSG00000184156"
+   ],
+   "equation": "Rb(+) <=> Rb(+)"
+  },
+  {
+   "reaction": "THG_RHEA_78547_rc",
+   "rhea": [
+    "RHEA:78547"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "Rb(+)"
+   ],
+   "cargo": [
+    "Rb(+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49847_c_c685945c417a",
+    "THG_chebi_49847_r_785bf09d893a"
+   ],
+   "genes": [
+    "ENSG00000185933"
+   ],
+   "equation": "Rb(+) <=> Rb(+)"
+  },
+  {
+   "reaction": "THG_RHEA_78551_ec",
+   "rhea": [
+    "RHEA:78551"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Li+"
+   ],
+   "cargo": [
+    "Li+"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000106404",
+    "ENSG00000110881",
+    "ENSG00000113946",
+    "ENSG00000133107",
+    "ENSG00000134873",
+    "ENSG00000135750",
+    "ENSG00000144191",
+    "ENSG00000144935",
+    "ENSG00000170289"
+   ],
+   "equation": "Li+ <=> Li+"
+  },
+  {
+   "reaction": "THG_RHEA_78551_rc",
+   "rhea": [
+    "RHEA:78551"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "Li+"
+   ],
+   "cargo": [
+    "Li+"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02382c_r_7d84ae59450c"
+   ],
+   "genes": [
+    "ENSG00000185933"
+   ],
+   "equation": "Li+ <=> Li+"
+  },
+  {
+   "reaction": "THG_RHEA_78555_ec",
+   "rhea": [
+    "RHEA:78555"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Cs(+)"
+   ],
+   "cargo": [
+    "Cs(+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49547_c_1ce31986b32b",
+    "THG_chebi_49547_e_f16fdea2200e"
+   ],
+   "genes": [
+    "ENSG00000075043",
+    "ENSG00000106404",
+    "ENSG00000113946",
+    "ENSG00000124780",
+    "ENSG00000133107",
+    "ENSG00000134873",
+    "ENSG00000135750",
+    "ENSG00000144191",
+    "ENSG00000144935",
+    "ENSG00000170289",
+    "ENSG00000182450",
+    "ENSG00000184156"
+   ],
+   "equation": "Cs(+) <=> Cs(+)"
+  },
+  {
+   "reaction": "THG_RHEA_78555_rc",
+   "rhea": [
+    "RHEA:78555"
+   ],
+   "membrane": "cr",
+   "mechanism": "uniport",
+   "species": [
+    "Cs(+)"
+   ],
+   "cargo": [
+    "Cs(+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_49547_c_1ce31986b32b",
+    "THG_chebi_49547_r_b0c2410a1ef1"
+   ],
+   "genes": [
+    "ENSG00000185933"
+   ],
+   "equation": "Cs(+) <=> Cs(+)"
+  },
+  {
+   "reaction": "THG_RHEA_78679_ec",
+   "rhea": [
+    "RHEA:78679"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "Sr(2+)"
+   ],
+   "cargo": [
+    "Sr(2+)"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_35104_c_8af23c74122b",
+    "THG_chebi_35104_e_08ba6feedb67"
+   ],
+   "genes": [
+    "ENSG00000134873"
+   ],
+   "equation": "Sr(2+) <=> Sr(2+)"
+  },
+  {
+   "reaction": "THG_RHEA_82295_ec",
+   "rhea": [
+    "RHEA:82295"
+   ],
+   "membrane": "ce",
+   "mechanism": "symport",
+   "species": [
+    "Na+",
+    "itaconate"
+   ],
+   "cargo": [
+    "itaconate"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000158296"
+   ],
+   "equation": "itaconate + 3 Na+ <=> itaconate + 3 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_82559_ec",
+   "rhea": [
+    "RHEA:82559"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "H+",
+    "K+",
+    "Na+",
+    "cysteine"
+   ],
+   "cargo": [
+    "cysteine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000106688"
+   ],
+   "equation": "cysteine + H+ + K+ + 3 Na+ <=> cysteine + H+ + K+ + 3 Na+"
+  },
+  {
+   "reaction": "THG_RHEA_82863_ec",
+   "rhea": [
+    "RHEA:82863"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "Ca2+",
+    "zinc"
+   ],
+   "cargo": [
+    "Ca2+",
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "Ca2+ + zinc <=> Ca2+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_82863_gc",
+   "rhea": [
+    "RHEA:82863"
+   ],
+   "membrane": "cg",
+   "mechanism": "antiport",
+   "species": [
+    "Ca2+",
+    "zinc"
+   ],
+   "cargo": [
+    "Ca2+",
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "Ca2+ + zinc <=> Ca2+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_82863_rc",
+   "rhea": [
+    "RHEA:82863"
+   ],
+   "membrane": "cr",
+   "mechanism": "antiport",
+   "species": [
+    "Ca2+",
+    "zinc"
+   ],
+   "cargo": [
+    "Ca2+",
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "Ca2+ + zinc <=> Ca2+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_82863_vc",
+   "rhea": [
+    "RHEA:82863"
+   ],
+   "membrane": "cv",
+   "mechanism": "antiport",
+   "species": [
+    "Ca2+",
+    "zinc"
+   ],
+   "cargo": [
+    "Ca2+",
+    "zinc"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [
+    "THG_mam01413c_v_a34047638420",
+    "THG_mam03157c_v_e89c7b77fc3d"
+   ],
+   "genes": [
+    "ENSG00000170385"
+   ],
+   "equation": "zinc + Ca2+ <=> Ca2+ + zinc"
+  },
+  {
+   "reaction": "THG_RHEA_82879_ec",
+   "rhea": [
+    "RHEA:82879"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "3,5-diiodo-L-tyrosine"
+   ],
+   "cargo": [
+    "3,5-diiodo-L-tyrosine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000092068",
+    "ENSG00000147100"
+   ],
+   "equation": "3,5-diiodo-L-tyrosine <=> 3,5-diiodo-L-tyrosine"
+  },
+  {
+   "reaction": "THG_RHEA_82883_ec",
+   "rhea": [
+    "RHEA:82883"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "3-iodo-L-tyrosine"
+   ],
+   "cargo": [
+    "3-iodo-L-tyrosine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000092068",
+    "ENSG00000147100",
+    "ENSG00000149150",
+    "ENSG00000167703",
+    "ENSG00000278550"
+   ],
+   "equation": "3-iodo-L-tyrosine <=> 3-iodo-L-tyrosine"
+  },
+  {
+   "reaction": "THG_RHEA_84319_ec",
+   "rhea": [
+    "RHEA:84319"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "D-serine",
+    "Na+",
+    "serine"
+   ],
+   "cargo": [
+    "D-serine",
+    "serine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000115902"
+   ],
+   "equation": "D-serine + Na+ + serine <=> D-serine + Na+ + serine"
+  },
+  {
+   "reaction": "THG_RHEA_84323_ec",
+   "rhea": [
+    "RHEA:84323"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "D-serine",
+    "Na+",
+    "alanine"
+   ],
+   "cargo": [
+    "D-serine",
+    "alanine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000115902"
+   ],
+   "equation": "alanine + D-serine + Na+ <=> alanine + D-serine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_84327_ec",
+   "rhea": [
+    "RHEA:84327"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "D-serine",
+    "Na+",
+    "glutamine"
+   ],
+   "cargo": [
+    "D-serine",
+    "glutamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000105281"
+   ],
+   "equation": "D-serine + glutamine + Na+ <=> D-serine + glutamine + Na+"
+  },
+  {
+   "reaction": "THG_RHEA_84351_ec",
+   "rhea": [
+    "RHEA:84351"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "Na+",
+    "alanine",
+    "proline"
+   ],
+   "cargo": [
+    "alanine",
+    "proline"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000115902"
+   ],
+   "equation": "alanine + Na+ + proline <=> alanine + Na+ + proline"
+  },
+  {
+   "reaction": "THG_RHEA_84363_ec",
+   "rhea": [
+    "RHEA:84363"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "D-serine",
+    "Na+",
+    "serine"
+   ],
+   "cargo": [
+    "D-serine",
+    "serine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000115902"
+   ],
+   "equation": "D-serine + Na+ + serine <=> D-serine + Na+ + serine"
+  },
+  {
+   "reaction": "THG_RHEA_85679_ec",
+   "rhea": [
+    "RHEA:85679"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "queuine"
+   ],
+   "cargo": [
+    "queuine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02820c_e_d726939ce8aa"
+   ],
+   "genes": [
+    "ENSG00000110660"
+   ],
+   "equation": "queuine <=> queuine"
+  },
+  {
+   "reaction": "THG_RHEA_85679_gc",
+   "rhea": [
+    "RHEA:85679"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "queuine"
+   ],
+   "cargo": [
+    "queuine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02820c_g_1d84d2fa6cd2"
+   ],
+   "genes": [
+    "ENSG00000110660"
+   ],
+   "equation": "queuine <=> queuine"
+  },
+  {
+   "reaction": "THG_RHEA_85683_ec",
+   "rhea": [
+    "RHEA:85683"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "queuosine"
+   ],
+   "cargo": [
+    "queuosine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_60193_c_f8b3aab320c2",
+    "THG_chebi_60193_e_55174cde3532"
+   ],
+   "genes": [
+    "ENSG00000110660"
+   ],
+   "equation": "queuosine <=> queuosine"
+  },
+  {
+   "reaction": "THG_RHEA_85683_gc",
+   "rhea": [
+    "RHEA:85683"
+   ],
+   "membrane": "cg",
+   "mechanism": "uniport",
+   "species": [
+    "queuosine"
+   ],
+   "cargo": [
+    "queuosine"
+   ],
+   "flux_capable": false,
+   "reason": "new chemical",
+   "created_pools": [
+    "THG_chebi_60193_c_f8b3aab320c2",
+    "THG_chebi_60193_g_4e21c0c31a94"
+   ],
+   "genes": [
+    "ENSG00000110660"
+   ],
+   "equation": "queuosine <=> queuosine"
+  },
+  {
+   "reaction": "THG_RHEA_86419_mc",
+   "rhea": [
+    "RHEA:86419"
+   ],
+   "membrane": "cm",
+   "mechanism": "uniport",
+   "species": [
+    "N6,N6,N6-trimethyl-L-lysine"
+   ],
+   "cargo": [
+    "N6,N6,N6-trimethyl-L-lysine"
+   ],
+   "flux_capable": false,
+   "reason": "native pools",
+   "created_pools": [],
+   "genes": [
+    "ENSG00000162241"
+   ],
+   "equation": "N6,N6,N6-trimethyl-L-lysine <=> N6,N6,N6-trimethyl-L-lysine"
+  },
+  {
+   "reaction": "THG_RHEA_86427_ec",
+   "rhea": [
+    "RHEA:86427"
+   ],
+   "membrane": "ce",
+   "mechanism": "uniport",
+   "species": [
+    "N-acetylglucosamine"
+   ],
+   "cargo": [
+    "N-acetylglucosamine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000112494"
+   ],
+   "equation": "N-acetylglucosamine <=> N-acetylglucosamine"
+  },
+  {
+   "reaction": "THG_RHEA_86703_lc",
+   "rhea": [
+    "RHEA:86703"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "glutamine",
+    "leucine"
+   ],
+   "cargo": [
+    "glutamine",
+    "leucine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "glutamine + leucine <=> glutamine + leucine"
+  },
+  {
+   "reaction": "THG_RHEA_86723_lc",
+   "rhea": [
+    "RHEA:86723"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "leucine",
+    "tyrosine"
+   ],
+   "cargo": [
+    "leucine",
+    "tyrosine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + tyrosine <=> leucine + tyrosine"
+  },
+  {
+   "reaction": "THG_RHEA_86727_lc",
+   "rhea": [
+    "RHEA:86727"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "L-dopa",
+    "leucine"
+   ],
+   "cargo": [
+    "L-dopa",
+    "leucine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02354c_l_f22fc2654283"
+   ],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + L-dopa <=> L-dopa + leucine"
+  },
+  {
+   "reaction": "THG_RHEA_86731_lc",
+   "rhea": [
+    "RHEA:86731"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "3-O-methyldopa",
+    "leucine"
+   ],
+   "cargo": [
+    "3-O-methyldopa",
+    "leucine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam00830c_l_d8b6f60a4c49"
+   ],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + 3-O-methyldopa <=> 3-O-methyldopa + leucine"
+  },
+  {
+   "reaction": "THG_RHEA_86743_ec",
+   "rhea": [
+    "RHEA:86743"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "leucine",
+    "triiodothyronine"
+   ],
+   "cargo": [
+    "leucine",
+    "triiodothyronine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + triiodothyronine <=> leucine + triiodothyronine"
+  },
+  {
+   "reaction": "THG_RHEA_86743_lc",
+   "rhea": [
+    "RHEA:86743"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "leucine",
+    "triiodothyronine"
+   ],
+   "cargo": [
+    "leucine",
+    "triiodothyronine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam03052c_l_680a3b8d088a"
+   ],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + triiodothyronine <=> leucine + triiodothyronine"
+  },
+  {
+   "reaction": "THG_RHEA_86747_ec",
+   "rhea": [
+    "RHEA:86747"
+   ],
+   "membrane": "ce",
+   "mechanism": "antiport",
+   "species": [
+    "leucine",
+    "thyroxine"
+   ],
+   "cargo": [
+    "leucine",
+    "thyroxine"
+   ],
+   "flux_capable": true,
+   "reason": null,
+   "created_pools": [],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + thyroxine <=> leucine + thyroxine"
+  },
+  {
+   "reaction": "THG_RHEA_86747_lc",
+   "rhea": [
+    "RHEA:86747"
+   ],
+   "membrane": "cl",
+   "mechanism": "antiport",
+   "species": [
+    "leucine",
+    "thyroxine"
+   ],
+   "cargo": [
+    "leucine",
+    "thyroxine"
+   ],
+   "flux_capable": false,
+   "reason": "compartment copy",
+   "created_pools": [
+    "THG_mam02998c_l_d0dcdf9277d5"
+   ],
+   "genes": [
+    "ENSG00000103257"
+   ],
+   "equation": "leucine + thyroxine <=> leucine + thyroxine"
+  }
+ ]
+}

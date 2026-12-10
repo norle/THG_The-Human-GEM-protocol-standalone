@@ -1,0 +1,3861 @@
+{
+  "v6": {
+    "label": "v6",
+    "reference": "runs/draft-v6-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+    "placement_counts": {
+      "added": 14,
+      "ambiguous": 1,
+      "missing_pool": 36,
+      "new_genes": 4,
+      "present": 49,
+      "records": 127,
+      "rejected_energy": 0,
+      "unbalanced": 0
+    },
+    "reactions": 17196,
+    "metabolites": 13579,
+    "genes": 2874,
+    "objective_default_bounds": 107.09142419157288,
+    "blocked_reactions": 4439,
+    "ptr_transfers": 55,
+    "ptr_touching_created_pools": 0,
+    "created_pools_in_reference": 0,
+    "rhea_reactions": 14,
+    "rhea_flux_capable": 13,
+    "rhea_blocked": 1,
+    "rhea_blocked_touching_created_pools": 0,
+    "tasks": {
+      "draft-v6": {
+        "VerifyModel": {
+          "passed": 20,
+          "error": 1
+        }
+      },
+      "draft-v6-glpk": {
+        "Essential": {
+          "passed": 57
+        },
+        "Full": {
+          "passed": 255,
+          "invalid": 2
+        },
+        "VerifyModel": {
+          "passed": 21
+        }
+      }
+    },
+    "rhea_flux": [
+      {
+        "reaction": "THG_RHEA_29351_ec",
+        "rhea": [
+          "RHEA:29351"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29655_lc",
+        "rhea": [
+          "RHEA:29655"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29823_lc",
+        "rhea": [
+          "RHEA:29823"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_60368_ec",
+        "rhea": [
+          "RHEA:60368"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66324_ec",
+        "rhea": [
+          "RHEA:66324"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66616_ec",
+        "rhea": [
+          "RHEA:66616"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71059_ec",
+        "rhea": [
+          "RHEA:71059"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71067_ec",
+        "rhea": [
+          "RHEA:71067"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71071_ec",
+        "rhea": [
+          "RHEA:71071"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71075_ec",
+        "rhea": [
+          "RHEA:71075"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72855_mc",
+        "rhea": [
+          "RHEA:72855"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73699_mc",
+        "rhea": [
+          "RHEA:73699"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73703_rc",
+        "rhea": [
+          "RHEA:73703"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76339_ec",
+        "rhea": [
+          "RHEA:76339"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      }
+    ]
+  },
+  "v7": {
+    "label": "v7",
+    "reference": "runs/draft-v7-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+    "placement_counts": {
+      "added": 272,
+      "added_new_pool": 95,
+      "ambiguous": 3,
+      "annotated": 63,
+      "created_pools": 148,
+      "generic_chemical": 45,
+      "missing_pool": 0,
+      "new_genes": 87,
+      "present": 254,
+      "records": 1653,
+      "rejected_energy": 0,
+      "unbalanced": 0,
+      "undefined_stoichiometry": 18
+    },
+    "reactions": 17454,
+    "metabolites": 13727,
+    "genes": 2957,
+    "objective_default_bounds": 107.09142419157294,
+    "blocked_reactions": 4518,
+    "ptr_transfers": 55,
+    "ptr_touching_created_pools": 0,
+    "created_pools_in_reference": 148,
+    "rhea_reactions": 272,
+    "rhea_flux_capable": 167,
+    "rhea_blocked": 105,
+    "rhea_blocked_touching_created_pools": 95,
+    "tasks": {
+      "draft-v7": {
+        "VerifyModel": {
+          "passed": 21
+        }
+      },
+      "draft-v7-glpk": {
+        "Essential": {
+          "passed": 57
+        },
+        "Full": {
+          "passed": 254,
+          "error": 1,
+          "invalid": 2
+        },
+        "VerifyModel": {
+          "passed": 21
+        }
+      }
+    },
+    "rhea_flux": [
+      {
+        "reaction": "THG_RHEA_28486_lc",
+        "rhea": [
+          "RHEA:28486"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28486_vc",
+        "rhea": [
+          "RHEA:28486"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam01821c_v_2ea651f2109b"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28695_ec",
+        "rhea": [
+          "RHEA:28695"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28695_rc",
+        "rhea": [
+          "RHEA:28695"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02046c_r_567ae2740ce4"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28699_ec",
+        "rhea": [
+          "RHEA:28699"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_29035_c_372e3ae4e98e",
+          "THG_chebi_29035_e_20e52a934d14"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28699_rc",
+        "rhea": [
+          "RHEA:28699"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_29035_c_372e3ae4e98e",
+          "THG_chebi_29035_r_ab63ff81772f"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28703_gc",
+        "rhea": [
+          "RHEA:28703"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam01624c_g_ed1d3e4ae860"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28703_rc",
+        "rhea": [
+          "RHEA:28703"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam01624c_r_d20455c7af41"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28703_vc",
+        "rhea": [
+          "RHEA:28703"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam01624c_v_fa555851986a"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28707_ec",
+        "rhea": [
+          "RHEA:28707"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_48775_c_7d44d9a2c527",
+          "THG_chebi_48775_e_404170e274fe"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_28943_ec",
+        "rhea": [
+          "RHEA:28943"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29007_ec",
+        "rhea": [
+          "RHEA:29007"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_29035_c_372e3ae4e98e",
+          "THG_chebi_29035_e_20e52a934d14"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29007_lc",
+        "rhea": [
+          "RHEA:29007"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_29035_c_372e3ae4e98e",
+          "THG_chebi_29035_l_1f51fbdb9020"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29351_lc",
+        "rhea": [
+          "RHEA:29351"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam03157c_l_e372f750f445"
+        ],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29351_vc",
+        "rhea": [
+          "RHEA:29351"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam03157c_v_e89c7b77fc3d"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29463_lc",
+        "rhea": [
+          "RHEA:29463"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02200c_l_092685c26d0f"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29463_mc",
+        "rhea": [
+          "RHEA:29463"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02200c_m_49801e32ae85"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29463_rc",
+        "rhea": [
+          "RHEA:29463"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02200c_r_c74aa0843fed"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29463_vc",
+        "rhea": [
+          "RHEA:29463"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02200c_v_2768d1e60e29"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29467_mc",
+        "rhea": [
+          "RHEA:29467"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02200c_m_49801e32ae85"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29579_lc",
+        "rhea": [
+          "RHEA:29579"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29671_lc",
+        "rhea": [
+          "RHEA:29671"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam01413c_l_4fe21081a2b3"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29671_mc",
+        "rhea": [
+          "RHEA:29671"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam01413c_m_3be60f326e58"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29671_vc",
+        "rhea": [
+          "RHEA:29671"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam01413c_v_a34047638420"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29675_rc",
+        "rhea": [
+          "RHEA:29675"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29675_vc",
+        "rhea": [
+          "RHEA:29675"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29823_gc",
+        "rhea": [
+          "RHEA:29823"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam01442c_g_ab9dd238197b"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29823_lc",
+        "rhea": [
+          "RHEA:29823"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29823_rc",
+        "rhea": [
+          "RHEA:29823"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29827_rc",
+        "rhea": [
+          "RHEA:29827"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02482c_r_251d53aee250"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29831_ec",
+        "rhea": [
+          "RHEA:29831"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_49786_c_466761cd7810",
+          "THG_chebi_49786_e_dbd7f0dcd2ef"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_29831_rc",
+        "rhea": [
+          "RHEA:29831"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49786_c_466761cd7810",
+          "THG_chebi_49786_r_1d21fd4883d9"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_32143_mc",
+        "rhea": [
+          "RHEA:32143"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_32747_rc",
+        "rhea": [
+          "RHEA:32747"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_34923_ec",
+        "rhea": [
+          "RHEA:34923"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_17632_c_0b509dad3fbc",
+          "THG_chebi_17632_e_b03a7ac4cc18"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_34963_lc",
+        "rhea": [
+          "RHEA:34963"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02519c_l_a5de1364e2d7"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_34963_rc",
+        "rhea": [
+          "RHEA:34963"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_34963_vc",
+        "rhea": [
+          "RHEA:34963"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02519c_v_9f3ea87146e7"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_34979_lc",
+        "rhea": [
+          "RHEA:34979"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_34983_ec",
+        "rhea": [
+          "RHEA:34983"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_34987_ec",
+        "rhea": [
+          "RHEA:34987"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_34991_mc",
+        "rhea": [
+          "RHEA:34991"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_35015_mc",
+        "rhea": [
+          "RHEA:35015"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02842c_m_148c613c0c95"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_45264_rc",
+        "rhea": [
+          "RHEA:45264"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_45680_ec",
+        "rhea": [
+          "RHEA:45680"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_72963_c_84f3f334603d",
+          "THG_chebi_72963_e_02e96758875a"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_45680_gc",
+        "rhea": [
+          "RHEA:45680"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_72963_c_84f3f334603d",
+          "THG_chebi_72963_g_537c4964e290"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_45688_ec",
+        "rhea": [
+          "RHEA:45688"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_85378_c_305d92f705e1",
+          "THG_chebi_85378_e_05602b594239"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_45688_gc",
+        "rhea": [
+          "RHEA:45688"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_85378_c_305d92f705e1",
+          "THG_chebi_85378_g_300fc110688f"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_60368_lc",
+        "rhea": [
+          "RHEA:60368"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_64408_ec",
+        "rhea": [
+          "RHEA:64408"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_155830_c_70296244b7e8",
+          "THG_chebi_155830_e_98899e1f9951"
+        ],
+        "fva": [
+          -1000.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_64420_ec",
+        "rhea": [
+          "RHEA:64420"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_155848_c_7d4cd72ce831",
+          "THG_chebi_155848_e_1ac6a7498e6b"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_64432_ec",
+        "rhea": [
+          "RHEA:64432"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_155849_c_5fc7d0b4d8fd",
+          "THG_chebi_155849_e_6e80c6525f8a"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_64436_ec",
+        "rhea": [
+          "RHEA:64436"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_155850_c_68df636ca9ea",
+          "THG_chebi_155850_e_afd25afd30e8"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_64440_ec",
+        "rhea": [
+          "RHEA:64440"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_155851_c_2b74dceee5ad",
+          "THG_chebi_155851_e_af3dcfb3c982"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_64720_rc",
+        "rhea": [
+          "RHEA:64720"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02819c_r_8657a042d719"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66172_ec",
+        "rhea": [
+          "RHEA:66172"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66172_lc",
+        "rhea": [
+          "RHEA:66172"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam01629c_l_52e15e087a77"
+        ],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66320_ec",
+        "rhea": [
+          "RHEA:66320"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_143093_c_a73e32f26d42",
+          "THG_chebi_143093_e_41cb0ce28658"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66320_lc",
+        "rhea": [
+          "RHEA:66320"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_143093_c_a73e32f26d42",
+          "THG_chebi_143093_l_7655e1d65750"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66320_rc",
+        "rhea": [
+          "RHEA:66320"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_143093_c_a73e32f26d42",
+          "THG_chebi_143093_r_e614096f42ad"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66324_gc",
+        "rhea": [
+          "RHEA:66324"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02174c_g_9c5a850a7304"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66324_lc",
+        "rhea": [
+          "RHEA:66324"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02174c_l_3abb56dd33d8"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66328_lc",
+        "rhea": [
+          "RHEA:66328"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02961c_l_c5b5a5c9315f"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66336_ec",
+        "rhea": [
+          "RHEA:66336"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66524_ec",
+        "rhea": [
+          "RHEA:66524"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02489c_e_7773eca652fe"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66616_ec",
+        "rhea": [
+          "RHEA:66616"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66616_mc",
+        "rhea": [
+          "RHEA:66616"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02482c_m_3c21266be982",
+          "THG_mam02519c_m_cbca4cbd653e"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_66816_ec",
+        "rhea": [
+          "RHEA:66816"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_41132_c_248ebadecef6",
+          "THG_chebi_41132_e_cda9a11a144f"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_68236_lc",
+        "rhea": [
+          "RHEA:68236"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02519c_l_a5de1364e2d7"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_68260_ec",
+        "rhea": [
+          "RHEA:68260"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_69404_lc",
+        "rhea": [
+          "RHEA:69404"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam03118c_l_531f952b2204"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_69556_lc",
+        "rhea": [
+          "RHEA:69556"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_69907_rc",
+        "rhea": [
+          "RHEA:69907"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70647_ec",
+        "rhea": [
+          "RHEA:70647"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70647_lc",
+        "rhea": [
+          "RHEA:70647"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam01744c_l_cd12314ca67c"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70783_mc",
+        "rhea": [
+          "RHEA:70783"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70827_mc",
+        "rhea": [
+          "RHEA:70827"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70871_ec",
+        "rhea": [
+          "RHEA:70871"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70883_ec",
+        "rhea": [
+          "RHEA:70883"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70919_ec",
+        "rhea": [
+          "RHEA:70919"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70923_ec",
+        "rhea": [
+          "RHEA:70923"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70931_ec",
+        "rhea": [
+          "RHEA:70931"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70935_mc",
+        "rhea": [
+          "RHEA:70935"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70967_mc",
+        "rhea": [
+          "RHEA:70967"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_70995_lc",
+        "rhea": [
+          "RHEA:70995"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam01629c_l_52e15e087a77"
+        ],
+        "fva": [
+          -1000.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71003_lc",
+        "rhea": [
+          "RHEA:71003"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71007_lc",
+        "rhea": [
+          "RHEA:71007"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71011_lc",
+        "rhea": [
+          "RHEA:71011"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -62.5,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71019_lc",
+        "rhea": [
+          "RHEA:71019"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -88.88888888888889,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71023_lc",
+        "rhea": [
+          "RHEA:71023"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71027_lc",
+        "rhea": [
+          "RHEA:71027"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71031_lc",
+        "rhea": [
+          "RHEA:71031"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71035_lc",
+        "rhea": [
+          "RHEA:71035"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -104.16581861602015,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71039_lc",
+        "rhea": [
+          "RHEA:71039"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71043_lc",
+        "rhea": [
+          "RHEA:71043"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71047_lc",
+        "rhea": [
+          "RHEA:71047"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71051_lc",
+        "rhea": [
+          "RHEA:71051"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71055_lc",
+        "rhea": [
+          "RHEA:71055"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71063_mc",
+        "rhea": [
+          "RHEA:71063"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71075_ec",
+        "rhea": [
+          "RHEA:71075"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71179_lc",
+        "rhea": [
+          "RHEA:71179"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71183_ec",
+        "rhea": [
+          "RHEA:71183"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71183_lc",
+        "rhea": [
+          "RHEA:71183"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02319c_l_bf8fccd3022d"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71187_lc",
+        "rhea": [
+          "RHEA:71187"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam00788c_l_b663327a03c7"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71195_lc",
+        "rhea": [
+          "RHEA:71195"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam03157c_l_e372f750f445"
+        ],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71199_mc",
+        "rhea": [
+          "RHEA:71199"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71203_ec",
+        "rhea": [
+          "RHEA:71203"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_143006_c_361bf2824b4d",
+          "THG_chebi_143006_e_aea9c0e70278"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71211_ec",
+        "rhea": [
+          "RHEA:71211"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49709_c_58b5a98d394f",
+          "THG_chebi_49709_e_a42f60c96ac7"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71215_ec",
+        "rhea": [
+          "RHEA:71215"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71219_ec",
+        "rhea": [
+          "RHEA:71219"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_17632_c_0b509dad3fbc",
+          "THG_chebi_17632_e_b03a7ac4cc18"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71227_ec",
+        "rhea": [
+          "RHEA:71227"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_29445_c_836080f0e742",
+          "THG_chebi_29445_e_b0eaec2424c9"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71383_lc",
+        "rhea": [
+          "RHEA:71383"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02519c_l_a5de1364e2d7"
+        ],
+        "fva": [
+          -54.16666666666667,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71531_lc",
+        "rhea": [
+          "RHEA:71531"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02037c_l_d95606f75e15"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71539_ec",
+        "rhea": [
+          "RHEA:71539"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_17632_c_0b509dad3fbc",
+          "THG_chebi_17632_e_b03a7ac4cc18"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71539_lc",
+        "rhea": [
+          "RHEA:71539"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_17632_c_0b509dad3fbc",
+          "THG_chebi_17632_l_c70ca55aedc1"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71579_gc",
+        "rhea": [
+          "RHEA:71579"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_57608_c_348e9caa0fd6",
+          "THG_chebi_57608_g_71cdd0444a29",
+          "THG_mam01424c_g_c64857c07f78"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71695_ec",
+        "rhea": [
+          "RHEA:71695"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_74363_c_c76a6e220375",
+          "THG_chebi_74363_e_112a7a6197b9"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71703_rc",
+        "rhea": [
+          "RHEA:71703"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02963c_r_8e521e80ed28"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71823_ec",
+        "rhea": [
+          "RHEA:71823"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71831_ec",
+        "rhea": [
+          "RHEA:71831"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71843_ec",
+        "rhea": [
+          "RHEA:71843"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71931_ec",
+        "rhea": [
+          "RHEA:71931"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_71955_ec",
+        "rhea": [
+          "RHEA:71955"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72023_ec",
+        "rhea": [
+          "RHEA:72023"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72039_ec",
+        "rhea": [
+          "RHEA:72039"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72051_ec",
+        "rhea": [
+          "RHEA:72051"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72095_ec",
+        "rhea": [
+          "RHEA:72095"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_11060_c_f67b5fc44806",
+          "THG_chebi_11060_e_ec15aa9e558b"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72115_ec",
+        "rhea": [
+          "RHEA:72115"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72119_ec",
+        "rhea": [
+          "RHEA:72119"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72123_ec",
+        "rhea": [
+          "RHEA:72123"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72127_ec",
+        "rhea": [
+          "RHEA:72127"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72139_ec",
+        "rhea": [
+          "RHEA:72139"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72151_ec",
+        "rhea": [
+          "RHEA:72151"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72183_ec",
+        "rhea": [
+          "RHEA:72183"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72199_mc",
+        "rhea": [
+          "RHEA:72199"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam01413c_m_3be60f326e58"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72263_ec",
+        "rhea": [
+          "RHEA:72263"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72267_ec",
+        "rhea": [
+          "RHEA:72267"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72275_ec",
+        "rhea": [
+          "RHEA:72275"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72295_ec",
+        "rhea": [
+          "RHEA:72295"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72403_ec",
+        "rhea": [
+          "RHEA:72403"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72407_ec",
+        "rhea": [
+          "RHEA:72407"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72415_ec",
+        "rhea": [
+          "RHEA:72415"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72551_ec",
+        "rhea": [
+          "RHEA:72551"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72555_ec",
+        "rhea": [
+          "RHEA:72555"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72559_ec",
+        "rhea": [
+          "RHEA:72559"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72599_ec",
+        "rhea": [
+          "RHEA:72599"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_76931_c_051fc26da45a",
+          "THG_chebi_76931_e_638ccbc4ec42"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72599_lc",
+        "rhea": [
+          "RHEA:72599"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_76931_c_051fc26da45a",
+          "THG_chebi_76931_l_7cbf0cab3df3"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72627_ec",
+        "rhea": [
+          "RHEA:72627"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72627_gc",
+        "rhea": [
+          "RHEA:72627"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72627_rc",
+        "rhea": [
+          "RHEA:72627"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72627_vc",
+        "rhea": [
+          "RHEA:72627"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam03157c_v_e89c7b77fc3d"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72691_ec",
+        "rhea": [
+          "RHEA:72691"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_82961_c_e538e5f29cdf",
+          "THG_chebi_82961_e_211dd04c923c"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72691_rc",
+        "rhea": [
+          "RHEA:72691"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_82961_c_e538e5f29cdf",
+          "THG_chebi_82961_r_4a80542e2e66"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72739_ec",
+        "rhea": [
+          "RHEA:72739"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72799_mc",
+        "rhea": [
+          "RHEA:72799"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_143006_c_361bf2824b4d",
+          "THG_chebi_143006_m_a898beb3d2b7"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72803_mc",
+        "rhea": [
+          "RHEA:72803"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_114953_c_f4110ffffea2",
+          "THG_chebi_114953_m_f0be050b223f"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72807_mc",
+        "rhea": [
+          "RHEA:72807"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72839_mc",
+        "rhea": [
+          "RHEA:72839"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72847_mc",
+        "rhea": [
+          "RHEA:72847"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72847_xc",
+        "rhea": [
+          "RHEA:72847"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02681c_x_72d4a9d16a88"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72851_mc",
+        "rhea": [
+          "RHEA:72851"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72855_mc",
+        "rhea": [
+          "RHEA:72855"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72935_ec",
+        "rhea": [
+          "RHEA:72935"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72939_ec",
+        "rhea": [
+          "RHEA:72939"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72943_ec",
+        "rhea": [
+          "RHEA:72943"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72947_ec",
+        "rhea": [
+          "RHEA:72947"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72951_ec",
+        "rhea": [
+          "RHEA:72951"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72955_ec",
+        "rhea": [
+          "RHEA:72955"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72959_ec",
+        "rhea": [
+          "RHEA:72959"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72963_ec",
+        "rhea": [
+          "RHEA:72963"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_72967_ec",
+        "rhea": [
+          "RHEA:72967"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73015_ec",
+        "rhea": [
+          "RHEA:73015"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_143079_c_f89f15a8bd9a",
+          "THG_chebi_143079_e_f98d3917e127"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73031_ec",
+        "rhea": [
+          "RHEA:73031"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_48775_c_7d44d9a2c527",
+          "THG_chebi_48775_e_404170e274fe"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73031_lc",
+        "rhea": [
+          "RHEA:73031"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_48775_c_7d44d9a2c527",
+          "THG_chebi_48775_l_82242083c875"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73035_ec",
+        "rhea": [
+          "RHEA:73035"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_48828_c_da52d9ef2836",
+          "THG_chebi_48828_e_879eca90cce0"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73035_lc",
+        "rhea": [
+          "RHEA:73035"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_48828_c_da52d9ef2836",
+          "THG_chebi_48828_l_265692c4f264"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73039_ec",
+        "rhea": [
+          "RHEA:73039"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_49786_c_466761cd7810",
+          "THG_chebi_49786_e_dbd7f0dcd2ef"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73039_lc",
+        "rhea": [
+          "RHEA:73039"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49786_c_466761cd7810",
+          "THG_chebi_49786_l_910d2ec0522e"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73059_ec",
+        "rhea": [
+          "RHEA:73059"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_29035_c_372e3ae4e98e",
+          "THG_chebi_29035_e_20e52a934d14"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73059_gc",
+        "rhea": [
+          "RHEA:73059"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_29035_c_372e3ae4e98e",
+          "THG_chebi_29035_g_b11f68a86680"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73139_ec",
+        "rhea": [
+          "RHEA:73139"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73147_xc",
+        "rhea": [
+          "RHEA:73147"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02681c_x_72d4a9d16a88"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73155_xc",
+        "rhea": [
+          "RHEA:73155"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02681c_x_72d4a9d16a88"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73171_xc",
+        "rhea": [
+          "RHEA:73171"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02681c_x_72d4a9d16a88"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73311_ec",
+        "rhea": [
+          "RHEA:73311"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_176512_c_18c5a01536f7",
+          "THG_chebi_176512_e_dadd44dd5ebf"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73447_xc",
+        "rhea": [
+          "RHEA:73447"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73451_xc",
+        "rhea": [
+          "RHEA:73451"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam02681c_x_72d4a9d16a88"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73699_mc",
+        "rhea": [
+          "RHEA:73699"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73703_rc",
+        "rhea": [
+          "RHEA:73703"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73863_lc",
+        "rhea": [
+          "RHEA:73863"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73867_lc",
+        "rhea": [
+          "RHEA:73867"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02897c_l_8b8234ae5b95"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_73871_lc",
+        "rhea": [
+          "RHEA:73871"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02617c_l_c2320293b663"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74351_ec",
+        "rhea": [
+          "RHEA:74351"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74375_vc",
+        "rhea": [
+          "RHEA:74375"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74383_ec",
+        "rhea": [
+          "RHEA:74383"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74387_ec",
+        "rhea": [
+          "RHEA:74387"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_16397_c_d1b4fb80431b",
+          "THG_chebi_16397_e_20f690925a64"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74387_mc",
+        "rhea": [
+          "RHEA:74387"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_16397_c_d1b4fb80431b",
+          "THG_chebi_16397_m_61ad56b88d3e"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74391_mc",
+        "rhea": [
+          "RHEA:74391"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74567_ec",
+        "rhea": [
+          "RHEA:74567"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74567_lc",
+        "rhea": [
+          "RHEA:74567"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02534c_l_17ac1fe55345"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74671_rc",
+        "rhea": [
+          "RHEA:74671"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_61457_c_7078a6f3caf9",
+          "THG_chebi_61457_r_70b5f842792a"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74679_rc",
+        "rhea": [
+          "RHEA:74679"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_61463_c_af373ef884e4",
+          "THG_chebi_61463_r_9531c8726542"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74783_lc",
+        "rhea": [
+          "RHEA:74783"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam03099c_l_688706e78e8e"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74787_ec",
+        "rhea": [
+          "RHEA:74787"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_90039_c_7a26cf3619d4",
+          "THG_chebi_90039_e_5b04664a2ca9"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_74835_rc",
+        "rhea": [
+          "RHEA:74835"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75047_ec",
+        "rhea": [
+          "RHEA:75047"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02577c_e_fc2267292bdd"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75047_mc",
+        "rhea": [
+          "RHEA:75047"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02577c_m_73b400ba9c96"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75051_ec",
+        "rhea": [
+          "RHEA:75051"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75091_ec",
+        "rhea": [
+          "RHEA:75091"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75207_ec",
+        "rhea": [
+          "RHEA:75207"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49468_c_001cf35a4638",
+          "THG_chebi_49468_e_e40fd23c054a"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75211_ec",
+        "rhea": [
+          "RHEA:75211"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49552_c_01a46a372093",
+          "THG_chebi_49552_e_b18f011f930b"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75307_ec",
+        "rhea": [
+          "RHEA:75307"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75311_ec",
+        "rhea": [
+          "RHEA:75311"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75383_ec",
+        "rhea": [
+          "RHEA:75383"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02143c_e_f4c472443a62"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75383_gc",
+        "rhea": [
+          "RHEA:75383"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02143c_g_4a0f51a8ab28"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75471_ec",
+        "rhea": [
+          "RHEA:75471"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02984c_e_282754e6d465"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75687_lc",
+        "rhea": [
+          "RHEA:75687"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          500.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75687_rc",
+        "rhea": [
+          "RHEA:75687"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75691_lc",
+        "rhea": [
+          "RHEA:75691"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75695_lc",
+        "rhea": [
+          "RHEA:75695"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75787_ec",
+        "rhea": [
+          "RHEA:75787"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75839_ec",
+        "rhea": [
+          "RHEA:75839"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_75843_ec",
+        "rhea": [
+          "RHEA:75843"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_134344_c_4c4e4d58c241",
+          "THG_chebi_134344_e_50c64708a2ad"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76159_ec",
+        "rhea": [
+          "RHEA:76159"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_17051_c_cdc6fac7864a",
+          "THG_chebi_17051_e_6ef721640bc7"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76159_gc",
+        "rhea": [
+          "RHEA:76159"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_17051_c_cdc6fac7864a",
+          "THG_chebi_17051_g_ebb346d5d152"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76159_lc",
+        "rhea": [
+          "RHEA:76159"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_17051_c_cdc6fac7864a",
+          "THG_chebi_17051_l_7fc126106bd3"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76191_ec",
+        "rhea": [
+          "RHEA:76191"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76199_ec",
+        "rhea": [
+          "RHEA:76199"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76207_ec",
+        "rhea": [
+          "RHEA:76207"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76211_ec",
+        "rhea": [
+          "RHEA:76211"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76219_ec",
+        "rhea": [
+          "RHEA:76219"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76223_ec",
+        "rhea": [
+          "RHEA:76223"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76231_ec",
+        "rhea": [
+          "RHEA:76231"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76263_ec",
+        "rhea": [
+          "RHEA:76263"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_134344_c_4c4e4d58c241",
+          "THG_chebi_134344_e_50c64708a2ad"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76339_ec",
+        "rhea": [
+          "RHEA:76339"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76375_ec",
+        "rhea": [
+          "RHEA:76375"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_chebi_155830_c_70296244b7e8",
+          "THG_chebi_155830_e_98899e1f9951"
+        ],
+        "fva": [
+          0.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_76591_ec",
+        "rhea": [
+          "RHEA:76591"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_77263_gc",
+        "rhea": [
+          "RHEA:77263"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_84719_c_bef507a5a73a",
+          "THG_chebi_84719_g_0218f5ec4283"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_78547_ec",
+        "rhea": [
+          "RHEA:78547"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49847_c_c685945c417a",
+          "THG_chebi_49847_e_5f22ab30330b"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_78547_rc",
+        "rhea": [
+          "RHEA:78547"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49847_c_c685945c417a",
+          "THG_chebi_49847_r_785bf09d893a"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_78551_ec",
+        "rhea": [
+          "RHEA:78551"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_78551_rc",
+        "rhea": [
+          "RHEA:78551"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02382c_r_7d84ae59450c"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_78555_ec",
+        "rhea": [
+          "RHEA:78555"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49547_c_1ce31986b32b",
+          "THG_chebi_49547_e_f16fdea2200e"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_78555_rc",
+        "rhea": [
+          "RHEA:78555"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_49547_c_1ce31986b32b",
+          "THG_chebi_49547_r_b0c2410a1ef1"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_78679_ec",
+        "rhea": [
+          "RHEA:78679"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_35104_c_8af23c74122b",
+          "THG_chebi_35104_e_08ba6feedb67"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_82295_ec",
+        "rhea": [
+          "RHEA:82295"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_82559_ec",
+        "rhea": [
+          "RHEA:82559"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_82863_ec",
+        "rhea": [
+          "RHEA:82863"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_82863_gc",
+        "rhea": [
+          "RHEA:82863"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_82863_rc",
+        "rhea": [
+          "RHEA:82863"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_82863_vc",
+        "rhea": [
+          "RHEA:82863"
+        ],
+        "flux_capable": true,
+        "created_pools": [
+          "THG_mam01413c_v_a34047638420",
+          "THG_mam03157c_v_e89c7b77fc3d"
+        ],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_82879_ec",
+        "rhea": [
+          "RHEA:82879"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_82883_ec",
+        "rhea": [
+          "RHEA:82883"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_84319_ec",
+        "rhea": [
+          "RHEA:84319"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_84323_ec",
+        "rhea": [
+          "RHEA:84323"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_84327_ec",
+        "rhea": [
+          "RHEA:84327"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_84351_ec",
+        "rhea": [
+          "RHEA:84351"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_84363_ec",
+        "rhea": [
+          "RHEA:84363"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_85679_ec",
+        "rhea": [
+          "RHEA:85679"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02820c_e_d726939ce8aa"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_85679_gc",
+        "rhea": [
+          "RHEA:85679"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02820c_g_1d84d2fa6cd2"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_85683_ec",
+        "rhea": [
+          "RHEA:85683"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_60193_c_f8b3aab320c2",
+          "THG_chebi_60193_e_55174cde3532"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_85683_gc",
+        "rhea": [
+          "RHEA:85683"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_chebi_60193_c_f8b3aab320c2",
+          "THG_chebi_60193_g_4e21c0c31a94"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86419_mc",
+        "rhea": [
+          "RHEA:86419"
+        ],
+        "flux_capable": false,
+        "created_pools": [],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86427_ec",
+        "rhea": [
+          "RHEA:86427"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86703_lc",
+        "rhea": [
+          "RHEA:86703"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86723_lc",
+        "rhea": [
+          "RHEA:86723"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          51.85185185185185
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86727_lc",
+        "rhea": [
+          "RHEA:86727"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02354c_l_f22fc2654283"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86731_lc",
+        "rhea": [
+          "RHEA:86731"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam00830c_l_d8b6f60a4c49"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86743_ec",
+        "rhea": [
+          "RHEA:86743"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86743_lc",
+        "rhea": [
+          "RHEA:86743"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam03052c_l_680a3b8d088a"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86747_ec",
+        "rhea": [
+          "RHEA:86747"
+        ],
+        "flux_capable": true,
+        "created_pools": [],
+        "fva": [
+          -1000.0,
+          1000.0
+        ]
+      },
+      {
+        "reaction": "THG_RHEA_86747_lc",
+        "rhea": [
+          "RHEA:86747"
+        ],
+        "flux_capable": false,
+        "created_pools": [
+          "THG_mam02998c_l_d0dcdf9277d5"
+        ],
+        "fva": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+}
