@@ -1,0 +1,77 @@
+{
+  "model": "runs/draft-v7-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "tasks": [
+    "114",
+    "179"
+  ],
+  "solvers": {
+    "glpk": {
+      "alone": {
+        "114": {
+          "status": "passed",
+          "solver_status": "optimal",
+          "max_bound_violation": 4.228858786289271e-16,
+          "max_constraint_violation": 1.7560987324639618e-16,
+          "numerical_reliability": "reliable"
+        },
+        "179": {
+          "status": "passed",
+          "solver_status": "optimal",
+          "max_bound_violation": 5.212616846836885e-15,
+          "max_constraint_violation": 6.703512887938364e-15,
+          "numerical_reliability": "reliable"
+        }
+      },
+      "in_order": {
+        "114": {
+          "status": "error",
+          "solver_status": "optimal",
+          "max_bound_violation": 2.9066628413920122e-08,
+          "max_constraint_violation": 6.313138751200233e-06,
+          "numerical_reliability": "unreliable"
+        },
+        "179": {
+          "status": "passed",
+          "solver_status": "optimal",
+          "max_bound_violation": 1.093047662858585e-15,
+          "max_constraint_violation": 1.0485384725644592e-15,
+          "numerical_reliability": "reliable"
+        }
+      }
+    },
+    "gurobi": {
+      "alone": {
+        "114": {
+          "status": "passed",
+          "solver_status": "optimal",
+          "max_bound_violation": 0.0,
+          "max_constraint_violation": 0.0,
+          "numerical_reliability": "reliable"
+        },
+        "179": {
+          "status": "passed",
+          "solver_status": "optimal",
+          "max_bound_violation": 0.0,
+          "max_constraint_violation": 0.0,
+          "numerical_reliability": "reliable"
+        }
+      },
+      "in_order": {
+        "114": {
+          "status": "passed",
+          "solver_status": "optimal",
+          "max_bound_violation": 0.0,
+          "max_constraint_violation": 0.0,
+          "numerical_reliability": "reliable"
+        },
+        "179": {
+          "status": "passed",
+          "solver_status": "optimal",
+          "max_bound_violation": 0.0,
+          "max_constraint_violation": 0.0,
+          "numerical_reliability": "reliable"
+        }
+      }
+    }
+  }
+}
