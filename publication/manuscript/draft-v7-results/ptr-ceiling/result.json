@@ -1,0 +1,204 @@
+{
+  "source": {
+    "source_sha256": "5d0853db514ebdb93b8a7be87287f6ffc49163c7d7f99d22e50ef99ad26e7693",
+    "ptrs_added": 0,
+    "reactions": 17399,
+    "blocked": 4595,
+    "by_kind": {
+      "copy:a": {
+        "total": 546,
+        "flux_capable": 39
+      },
+      "copy:c": {
+        "total": 189,
+        "flux_capable": 80
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 131
+      },
+      "copy:g": {
+        "total": 182,
+        "flux_capable": 46
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 49
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 12
+      },
+      "copy:m": {
+        "total": 590,
+        "flux_capable": 157
+      },
+      "copy:n": {
+        "total": 468,
+        "flux_capable": 64
+      },
+      "copy:r": {
+        "total": 752,
+        "flux_capable": 296
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 12
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 150
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11601
+      },
+      "rhea": {
+        "total": 272,
+        "flux_capable": 167
+      }
+    },
+    "seconds": 1122.8
+  },
+  "selected": {
+    "source_sha256": "5d0853db514ebdb93b8a7be87287f6ffc49163c7d7f99d22e50ef99ad26e7693",
+    "ptrs_added": 55,
+    "reactions": 17454,
+    "blocked": 4518,
+    "by_kind": {
+      "copy:a": {
+        "total": 546,
+        "flux_capable": 39
+      },
+      "copy:c": {
+        "total": 189,
+        "flux_capable": 82
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 132
+      },
+      "copy:g": {
+        "total": 182,
+        "flux_capable": 47
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 49
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 12
+      },
+      "copy:m": {
+        "total": 590,
+        "flux_capable": 180
+      },
+      "copy:n": {
+        "total": 468,
+        "flux_capable": 65
+      },
+      "copy:r": {
+        "total": 752,
+        "flux_capable": 305
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 12
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 167
+      },
+      "gapfill": {
+        "total": 55,
+        "flux_capable": 55
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11624
+      },
+      "rhea": {
+        "total": 272,
+        "flux_capable": 167
+      }
+    },
+    "seconds": 1144.1,
+    "unblocked_vs_source": 77
+  },
+  "all": {
+    "source_sha256": "5d0853db514ebdb93b8a7be87287f6ffc49163c7d7f99d22e50ef99ad26e7693",
+    "ptrs_added": 3489,
+    "reactions": 20888,
+    "blocked": 4423,
+    "by_kind": {
+      "copy:a": {
+        "total": 546,
+        "flux_capable": 463
+      },
+      "copy:c": {
+        "total": 189,
+        "flux_capable": 93
+      },
+      "copy:e": {
+        "total": 366,
+        "flux_capable": 196
+      },
+      "copy:g": {
+        "total": 182,
+        "flux_capable": 51
+      },
+      "copy:i": {
+        "total": 491,
+        "flux_capable": 57
+      },
+      "copy:l": {
+        "total": 100,
+        "flux_capable": 26
+      },
+      "copy:m": {
+        "total": 590,
+        "flux_capable": 205
+      },
+      "copy:n": {
+        "total": 468,
+        "flux_capable": 86
+      },
+      "copy:r": {
+        "total": 752,
+        "flux_capable": 427
+      },
+      "copy:v": {
+        "total": 386,
+        "flux_capable": 196
+      },
+      "copy:x": {
+        "total": 309,
+        "flux_capable": 168
+      },
+      "gapfill": {
+        "total": 3489,
+        "flux_capable": 2586
+      },
+      "native": {
+        "total": 12748,
+        "flux_capable": 11740
+      },
+      "rhea": {
+        "total": 272,
+        "flux_capable": 171
+      }
+    },
+    "seconds": 1527.4,
+    "energy_cycles": {
+      "solver": "optlang.gurobi_interface",
+      "tolerance": 1e-07,
+      "status": "evaluated",
+      "passed": false,
+      "positive": [
+        "MAM01261c"
+      ]
+    },
+    "unblocked_vs_source": 1075
+  }
+}
