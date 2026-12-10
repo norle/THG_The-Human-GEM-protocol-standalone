@@ -133,7 +133,12 @@ def _protein(accession, activities, locations):
 
 
 PROTEINS = [
-    _protein("O60931", [_activity("66172", ["left-to-right"])], ["Lysosome membrane"]),
+    {
+        **_protein(
+            "O60931", [_activity("66172", ["left-to-right"])], ["Lysosome membrane"]
+        ),
+        "genes": [{"geneName": {"value": "CTNS"}}],
+    },
     _protein(
         "P00001",
         [_activity("70000", ["left-to-right", "right-to-left"])],
@@ -346,10 +351,21 @@ def test_schema_3_funnel_counts(frozen3):
     assert funnel["experimental_activities"] >= funnel["with_mapped_location"]
 
 
+def test_schema3_record_carries_gene_symbol(frozen3):
+    (record,) = _records(frozen3, "RHEA:66172", "O60931")
+    assert record["symbol"] == "CTNS"
+
+
+def test_schema3_record_without_gene_name_has_no_symbol(frozen3):
+    (record,) = _records(frozen3, "RHEA:70004", "P00002")
+    assert "symbol" not in record
+
+
 def test_schema_2_unchanged(frozen):
     assert frozen["schema_version"] == 2
     assert _records(frozen, "RHEA:70004", "P00003") == []
     assert "stoichiometry" not in frozen["records"][0]
+    assert all("symbol" not in record for record in frozen["records"])
     assert "funnel" not in frozen
 
 

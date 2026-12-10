@@ -166,16 +166,43 @@ def _same_stoichiometry(reaction, equation):
 def _annotate_rhea(reaction, rid):
     """Add ``rid`` to the reaction's ``rhea`` annotation; return the value added.
 
-    Placed ``THG_RHEA_*`` reactions keep the ``RHEA:<n>`` form; other reactions
-    get the bare number Human-GEM uses. Returns ``None`` if already listed.
+    Every reaction gets the bare number Human-GEM and MEMOTE use (``66172``,
+    not ``RHEA:66172``). Returns ``None`` if already listed in either form.
     """
     number = rid.split(":")[1]
     listed = _listed(reaction.annotation.get("rhea"))
     if rid in listed or number in listed:
         return None
-    value = rid if reaction.id.startswith("THG_RHEA_") else number
-    reaction.annotation["rhea"] = [*listed, value]
-    return value
+    reaction.annotation["rhea"] = [*listed, number]
+    return number
+
+
+def _prefixed(value):
+    """``RHEA:<n>`` for a bare or prefixed Rhea annotation value."""
+    return f"RHEA:{str(value).removeprefix('RHEA:')}"
+
+
+def _annotate_new_genes(model, genes, catalogue_genes):
+    """Name and annotate genes the stage added, from their catalogue records.
+
+    ``catalogue_genes`` maps a gene ID to the UniProt accessions and gene
+    symbols of the records that brought it in.
+    """
+    for gene_id in genes:
+        gene = model.genes.get_by_id(gene_id)
+        info = catalogue_genes.get(gene_id, {"uniprot": set(), "symbol": set()})
+        accessions = sorted(info["uniprot"])
+        symbols = sorted(info["symbol"])
+        annotation = {"ensembl": [gene_id]}
+        if accessions:
+            annotation["uniprot"] = (
+                accessions[0] if len(accessions) == 1 else accessions
+            )
+        if symbols:
+            gene.name = symbols[0]
+            annotation["hgnc.symbol"] = symbols[0] if len(symbols) == 1 else symbols
+        annotation["sbo"] = "SBO:0000243"
+        gene.annotation = annotation
 
 
 def _same_equation(existing, equation, reversible):
@@ -343,7 +370,7 @@ def _new_pool(model, chemical, side, by_chemical, chemicals, registry):
         charge=entry["charge"],
         compartment=side,
     )
-    made.annotation = {"chebi": chemical}
+    made.annotation = {"chebi": chemical, "sbo": "SBO:0000247"}
     if entry.get("mnx"):
         made.annotation["metanetx.chemical"] = entry["mnx"]
     info = {"chebi": chemical, "compartment": side, "kind": "new", "source": None}
@@ -428,6 +455,7 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
         "per_record": [],
     }
     new_pool_reactions = {}  # reaction ID -> Rhea ID
+    catalogue_genes = defaultdict(lambda: {"uniprot": set(), "symbol": set()})
     for group in _grouped(catalogue["records"]):
         rid = group["rhea"]
         reaction_id = f"THG_RHEA_{rid.split(':')[1]}_{group['outside']}c"
@@ -520,9 +548,14 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
                 model.add_reactions([reaction])
                 reaction.add_metabolites(equation)
                 reaction.gene_reaction_rule = " or ".join(genes)
+                for item in group["records"]:
+                    for gene in item.get("genes", []):
+                        catalogue_genes[gene]["uniprot"].add(item["uniprot"])
+                        if item.get("symbol"):
+                            catalogue_genes[gene]["symbol"].add(item["symbol"])
                 reaction.annotation.update(
                     {
-                        "rhea": [rid],
+                        "rhea": [rid.split(":")[1]],
                         "uniprot": sorted({r["uniprot"] for r in group["records"]}),
                         "pubmed": sorted(
                             {
@@ -572,9 +605,9 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
         met = model.metabolites.get_by_id(identifier)
         users = sorted(
             {
-                rhea
+                _prefixed(rhea)
                 for reaction in met.reactions
-                for rhea in reaction.annotation.get("rhea", [])
+                for rhea in _listed(reaction.annotation.get("rhea"))
             }
         )
         if not met.reactions:
@@ -600,6 +633,7 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
     report["new_genes"] = sorted(
         gene.id for gene in model.genes if gene.id not in genes_before
     )
+    _annotate_new_genes(model, report["new_genes"], catalogue_genes)
     report["added"].sort()
     report["counts"] = {
         key: len(report[key])

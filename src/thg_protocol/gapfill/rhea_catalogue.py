@@ -310,6 +310,7 @@ def freeze(
         if entry.get("entryType") != "UniProtKB reviewed (Swiss-Prot)":
             continue
         accession = entry["primaryAccession"]
+        symbol = ((entry.get("genes") or [{}])[0].get("geneName") or {}).get("value")
         grouped: dict[str, dict[str, Any]] = {}
         for rid, references, directions, molecule in _activities(
             entry, set(equations), experimental_directions=v3
@@ -366,6 +367,8 @@ def freeze(
                     if v3
                     else {}
                 )
+                if v3 and symbol:
+                    extra["symbol"] = symbol
                 records.append(
                     {
                         **extra,

@@ -186,3 +186,28 @@ cmp /tmp/catalog.json configs/rhea-transports-v3.json
 
 Two runs give identical bytes; the schema 2 command above still reproduces
 `configs/rhea-transports-v2.json` byte-for-byte.
+
+## Schema 3 catalogue v4 (release build)
+
+[`configs/rhea-transports-v4.json`](../../../configs/rhea-transports-v4.json)
+(SHA-256 `642e9474…`) is v3 with one optional field per record, `symbol`: the
+UniProt gene name (`genes[0].geneName.value`), omitted when UniProt has none.
+`add-rhea-transports` uses it to name and annotate the genes it adds
+(Ensembl ID, UniProt accession, HGNC symbol, `SBO:0000243`). Same command and
+inputs as v3, refrozen 2026-12-10 (Rhea 141 and the MetaNetX files downloaded
+again; their SHA-256 match the values above):
+
+```bash
+python publication/scripts/freeze_rhea_transports.py 141.tar.bz2 \
+  publication/ws1/rhea/uniprot-human-transport-2026_04.json.gz \
+  publication/ws1/rhea/uniprot-human-transport-ensembl-2026-12-04.json.gz \
+  publication/ws1/rhea/chebi_pH7_3_mapping-rhea143.tsv.gz /tmp/catalog.json \
+  --schema 3 --chem-xref chem_xref.tsv.gz --chem-prop chem_prop.tsv.gz
+cmp /tmp/catalog.json configs/rhea-transports-v4.json
+```
+
+Checked: after dropping `symbol`, the 1,653 records equal v3's record for
+record, and every other top-level field (funnel, chemicals, aliases,
+checksums) is identical. All 1,653 records have a symbol. Two runs give
+identical bytes. The current code no longer reproduces v3 (it writes
+`symbol`); v3 stays as the catalogue of the v7 build.

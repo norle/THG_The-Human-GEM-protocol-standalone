@@ -184,6 +184,7 @@ def test_new_metabolite_created_from_catalogue_chemical():
         assert met.annotation["chebi"] == "CHEBI:9"
         assert met.annotation["metanetx.chemical"] == "MNXM9"
         assert met.annotation["thg_rhea_pool"] == ["RHEA:9"]
+        assert met.annotation["sbo"] == "SBO:0000247"
 
 
 def test_generic_formula_not_created():
@@ -340,7 +341,7 @@ def test_places_balanced_symport_with_gene_rule():
     }
     assert reaction.gene_reaction_rule == "ENSG_OLD"
     assert reaction.subsystem == "Transport reactions"
-    assert reaction.annotation["rhea"] == ["RHEA:66172"]
+    assert reaction.annotation["rhea"] == ["66172"]
     assert reaction.annotation["uniprot"] == ["O60931"]
     assert reaction.annotation["pubmed"] == ["1"]
     assert report["per_record"][0]["outcome"] == "added"
@@ -427,7 +428,7 @@ def test_second_rhea_id_with_same_equation_annotates_the_first():
     assert report["added"] == ["THG_RHEA_66172_lc"]
     assert report["present"] == ["RHEA:99999"]
     reaction = model.reactions.THG_RHEA_66172_lc
-    assert reaction.annotation["rhea"] == ["RHEA:66172", "RHEA:99999"]
+    assert reaction.annotation["rhea"] == ["66172", "99999"]
     assert reaction.bounds == (0, 1000)
 
 
@@ -464,6 +465,73 @@ def test_new_gene_is_created_and_listed():
     assert model.reactions.THG_RHEA_66172_lc.gene_reaction_rule == "ENSG_NEW"
     assert report["new_genes"] == ["ENSG_NEW"]
     assert model.genes.has_id("ENSG_NEW")
+
+
+def test_placed_transport_uses_bare_rhea_number():
+    model = toy()
+    model.metabolites.m35491_l.remove_from_model()
+    report = place_rhea_transports(
+        model, catalogue3(record()), energy_compartments=None
+    )
+    (added_id,) = report["added"]
+    assert model.reactions.get_by_id(added_id).annotation["rhea"] == ["66172"]
+    assert report["added_new_pool"] == ["RHEA:66172"]
+    (created,) = report["created_pools"]
+    assert report["created_pools"][created]["rhea"] == ["RHEA:66172"]
+    met = model.metabolites.get_by_id(created)
+    assert met.annotation["thg_rhea_pool"] == ["RHEA:66172"]
+
+
+def test_new_genes_are_annotated_from_catalogue():
+    model = toy()
+    place_rhea_transports(
+        model,
+        catalogue3(record(genes=["ENSG_NEW"], symbol="SYM1")),
+        energy_compartments=None,
+    )
+    gene = model.genes.get_by_id("ENSG_NEW")
+    assert gene.name == "SYM1"
+    assert gene.annotation == {
+        "ensembl": ["ENSG_NEW"],
+        "uniprot": "O60931",
+        "hgnc.symbol": "SYM1",
+        "sbo": "SBO:0000243",
+    }
+
+
+def test_new_gene_from_several_proteins_lists_every_accession():
+    model = toy()
+    place_rhea_transports(
+        model,
+        catalogue3(
+            record(genes=["ENSG_NEW"], symbol="SYM1"),
+            record(uniprot="P99999", genes=["ENSG_NEW"], symbol="SYM1"),
+        ),
+        energy_compartments=None,
+    )
+    assert model.genes.ENSG_NEW.annotation["uniprot"] == ["O60931", "P99999"]
+
+
+def test_new_gene_without_symbol_has_no_hgnc_symbol():
+    model = toy()
+    place_rhea_transports(
+        model, catalogue3(record(genes=["ENSG_NEW"])), energy_compartments=None
+    )
+    gene = model.genes.ENSG_NEW
+    assert "hgnc.symbol" not in gene.annotation
+    assert gene.annotation["uniprot"] == "O60931"
+    assert gene.annotation["sbo"] == "SBO:0000243"
+
+
+def test_existing_gene_annotation_is_untouched():
+    model = toy()
+    gene = model.genes.get_by_id("ENSG_OLD")
+    gene.annotation = {"ensembl": ["ENSG_OLD"], "hgnc.symbol": "OLD"}
+    before = dict(gene.annotation)
+    place_rhea_transports(
+        model, catalogue3(record(symbol="SYM1")), energy_compartments=None
+    )
+    assert model.genes.get_by_id("ENSG_OLD").annotation == before
 
 
 def test_one_reaction_per_rhea_id_with_or_rule():
