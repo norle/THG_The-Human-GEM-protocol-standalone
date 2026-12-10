@@ -8,10 +8,14 @@ VerifyModel and Essential tasks, and 254 of 257 Full tasks.
 
 ## Open items
 
-- [ ] **Draft v5 on the v7 reference (review of draft v4, 2026-12-09).**
-  Target: PLOS Computational Biology, Research Article (Software is capped at
-  3,500 words; Methods sets a higher bar for extensions of published methods).
-  Line numbers refer to [draft v4](manuscript/draft-v4.md).
+- [ ] **Release build running on rigs-server (Task 18, started 2026-12-10T13:59:53+01:00).**
+  State directory: `~/release` on `rigs-server` (PID `253039`, `publication/ws1/release_pipeline.sh`).
+  Code synced via `git archive` of `b1d3b2b` (includes bare Rhea IDs, annotated 87 new genes, `SBO:0000247` on 97 new Rhea metabolites, `configs/rhea-transports-v4.json` SHA-256 `642e9474…`, names for compartments `a` and `v`, and Option B β2 deduplication so `no-reopened-closures` passes on the full baseline).
+  When `~/release/pipeline.done` appears (~9–10 h): copy back `runs/release-reference` and `~/release`, verify SHA-256 checksums, run `compare_builds.py` against v7, then complete Tasks 19–20 (swap release values into `draft-v5.md`, `table1-v5.csv`, `evidence-audit.md`, rerender figures, build supplement S1–S10 and cover letter).
+
+- [x] **Draft v5 on the v7 reference (Tasks 1–14, completed 2026-12-10).**
+  `publication/manuscript/draft-v5.md`, `table1-v5.csv`, `evidence-audit.md`, and `publication/figures/draft-v5-fig{1..5}-*.svg|pdf` are built on v7 (`56b269d`, title placeholder `# [Title TBD]`). Target: PLOS Computational Biology, Research Article.
+  Line numbers below refer to [draft v4](manuscript/draft-v4.md).
 
   Can be written now (no new numbers needed):
   - [ ] Title: one of the three working titles in the journal memo
