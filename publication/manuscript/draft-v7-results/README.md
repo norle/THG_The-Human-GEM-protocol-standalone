@@ -1,10 +1,10 @@
 # Draft v7 results: v6 with the schema 3 Rhea transport catalogue
 
-Status as of 2026-12-09 13:45: **second v7 build running** on rigs-server
-(`~/v7`, started 11:31, code `0bcd87b`; `pipeline.log` says `a238589` because
-code is synced by `git archive`). Expected: reference about 14:15, quality step
-about 15:10, then lung, endothelial, energy assay and MEMOTE. The first build is
-superseded (see [First build: duplicates](#first-build-duplicates)).
+Status as of 2026-12-10: **second v7 build finished** on rigs-server
+(`~/v7`, 2026-12-09 11:31–20:46, code `0bcd87b`; `pipeline.log` says `a238589`
+because code is synced by `git archive`). Every step exited 0. Results are
+copied back (see [Results](#results)). The first build is superseded (see
+[First build: duplicates](#first-build-duplicates)).
 
 ## Decision
 
@@ -84,5 +84,48 @@ and rigs) with state in `~/v7-first-duplicates` (local copy:
 mkdir -p ~/v7 && nohup bash publication/ws1/v7_pipeline.sh > ~/v7/pipeline.out 2>&1 < /dev/null &
 ```
 
-Results (gates, v6 vs v7 comparison, flux status of every Rhea transport) are
-added here when the pipeline finishes.
+## Results
+
+Local copies: reference `runs/draft-v7-reference` (identical to rigs, all 143
+files), pipeline state `runs/v7-rigs` (with `lung-model/` and
+`endothelial-model/`, the two cell-specific models, and
+`memote-snapshot.html`). Export SHA-256 `8ebe448cd7e8…`.
+
+**Reference.** Gates passed. Biomass 107.09 (same as v5). Tasks 21/21
+VerifyModel, 57/57 Essential, 254/257 Full (GLPK).
+
+**Quality** ([`quality/rows.json`](quality/rows.json), from
+`extend_table.py`; the v5 and v6 rows match `rows-first-v7-build.json`):
+
+| | v5 | v6 | v7 first build | v7 |
+|---|---:|---:|---:|---:|
+| Reactions | 17,196 | 17,196 | 17,600 | 17,454 |
+| Metabolites | 13,579 | 13,579 | 13,727 | 13,727 |
+| Genes | 2,874 | 2,874 | 3,031 | 2,957 |
+| Mass / charge imbalanced | 21 / 156 | 21 / 156 | 21 / 156 | 21 / 156 |
+| Unconserved / cytosolic cycles / leaks | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Dead-end metabolites | 3,890 | 3,863 | 3,846 | 3,847 |
+| Blocked reactions | 4,448 | 4,439 | 4,513 | 4,518 |
+| THG copies, flux-capable | 1,073 / 4,380 | 1,074 / 4,379 | 1,090 / 4,379 | 1,090 / 4,379 |
+| PTRs, flux-capable | 54 / 54 | 55 / 55 | 55 / 55 | 55 / 55 |
+| Rhea transports, flux-capable | 13 / 14 | 13 / 14 | 313 / 418 | 167 / 272 |
+
+**Energy, all 11 compartments** (`runs/v7-rigs/energy-all`): 90 assays each,
+all solved, 0 cycles in v7, the lung model and the endothelial model.
+
+**Cell-specific models** (604/604 samples each):
+
+| | v5 | v7 |
+|---|---:|---:|
+| Lung: source → retained (removed) | 17,196 → 16,962 (234) | 17,454 → 17,211 (243) |
+| Endothelial: source → retained (removed) | 17,503 → 17,269 (234) | 17,761 → 17,518 (243) |
+
+`validation_status` is `failed` for both, as in v5.
+
+**MEMOTE** ([`memote/memote-draft-v7`](memote/memote-draft-v7); HTML snapshot
+only in `runs/v7-rigs`): 91 failed, 46 passed, 10 skipped, the same counts as
+v5. Total score 0.6443 (v5 0.6478). The largest section drop is in gene annotation,
+0.455 vs 0.466: the 87 new genes have no annotation (the deferred Rhea
+annotation fix in `publication/remaining-work.md`). Section scores: consistency
+0.449 (0.450), metabolite annotation 0.776 (0.777), reaction annotation 0.769
+(0.770), SBO 0.810 (0.816).

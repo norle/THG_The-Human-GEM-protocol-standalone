@@ -8,14 +8,63 @@ VerifyModel and Essential tasks, and 254 of 257 Full tasks.
 
 ## Open items
 
-- [ ] **Read draft v3 once end to end.** Check the new sections (direction
-  curation, Rhea first, endothelial module) against the rest. Check the
-  figures at print size. [Draft v3](manuscript/draft-v3.md) · [Figures](figures/README.md)
-- [ ] **Rhea annotations.** `add-rhea-transports` writes `RHEA:<n>`
-  instead of the bare number used by Human-GEM and MEMOTE. The 4 new genes get
-  no name, UniProt accession or other annotation. These cause v5's 3 extra
-  MEMOTE failures. Fix the stage and apply it in the next rebuild; the fix
-  changes the reference checksum. [MEMOTE](manuscript/draft-v5-results/memote/README.md)
+- [ ] **Draft v5 on the v7 reference (review of draft v4, 2026-12-09).**
+  Target: PLOS Computational Biology, Research Article (Software is capped at
+  3,500 words; Methods sets a higher bar for extensions of published methods).
+  Line numbers refer to [draft v4](manuscript/draft-v4.md).
+
+  Can be written now (no new numbers needed):
+  - [ ] Title: one of the three working titles in the journal memo
+    ("THG journal shortlist" artifact).
+  - [ ] Abstract at most 300 words (v4 has 382): problem, workflow, one
+    sentence per improvement, the limit, availability.
+  - [ ] Author Summary, 150–200 words, first person, non-technical.
+  - [ ] Introduction: use the three questions from the Discussion opening
+    (location, direction, flux support) as the thesis; give THG-2023's defects
+    (10/11 cytosolic cycles, 7,331 unconserved, 9 leaks, biomass 187) as the
+    motivation; add related work on compartment assignment, gap filling and
+    energy-cycle detection, and more references (v4 has 23).
+  - [ ] Results open with the before/after comparison against Human-GEM 2.1.1
+    (compact Table 1); headings state improvements (no "caps flux" or
+    "bottlenecked").
+  - [ ] Remove the UniProt direction material (Fig 2B split, ΔG paragraph,
+    Limitation 2, Methods paragraph); 25 rule directions.
+  - [ ] Move lab history and reaction-level detail to the supplement (lines
+    515, 535, 547); define or replace β1, β2, PTR, copies and export in Results.
+  - [ ] Tone down overclaims: "permanently blocked" (343), "earlier workflows
+    conflated" (561), "proves" (586), "the clear prerequisite" (599), "100% flux
+    capability" (608).
+  - [ ] Discussion: add what other modellers can reuse (the two rules, the
+    all-compartment assay, the stoichiometric presence rule, the AND-paralog
+    screen); fold Limitations into it.
+  - [ ] Methods: gate definitions and thresholds, gap-filling MILP formulation,
+    Rhea pool matching and created pools, the presence rule (first v7 build as
+    rationale), determinism and checksums, installation and runtime.
+  - [ ] Replace internal `../ws1/` links with S1–Sn supplementary files.
+
+  Waits for the v7 downstream results or the final release build:
+  - [ ] Rewrite the Rhea section and Fig 4 for v7 (272 added, 167 carry flux,
+    63 Human-GEM reactions annotated, 87 new genes, 55 putative transports
+    either way); give the reason each blocked transport is blocked.
+  - [ ] Rerun the PTR ceiling and the Rhea-first comparison on v7's
+    `export-beta2`, so Fig 3C and the Rhea section use one build.
+  - [ ] Table 1, Figs 2–3 and flux-capable copies from v7; lung, endothelial
+    and MEMOTE numbers. The v7 pipeline finished 2026-12-09 and its results are
+    copied back ([v7 results](manuscript/draft-v7-results/README.md#results)).
+  - [ ] Final numbers and Data Availability DOIs from the release build (after
+    the Rhea annotation fix below).
+
+  Optional: run the all-compartment assay on other models (Recon3D, earlier
+  Human-GEM, Mouse-GEM) for PLOS CB's broad-utility criterion; add a gate that
+  fails when a stage reopens a curated or patched closure.
+- [ ] **Rhea annotations (deferred, 2026-12-09).** `add-rhea-transports` still
+  writes `RHEA:<n>` on placed transports instead of the bare number used by
+  Human-GEM and MEMOTE (`src/thg_protocol/gapfill/rhea.py`, reaction
+  annotation), and new genes get no name, UniProt accession or other
+  annotation. In v5 this caused 3 extra MEMOTE failures with 4 new genes; v7
+  adds 87 new genes, so the MEMOTE gap may grow. Not fixed in the v7 build. The
+  user chose to wait; fix it before the final release build (the fix changes
+  the reference checksum). [MEMOTE](manuscript/draft-v5-results/memote/README.md)
 - [ ] **Compartment names.** `a` and `v` have empty names in the v5 export.
   Fill them in (cell membrane, vesicle) before release.
 - [ ] **Unexplained details to state or trace.** Why ATP synthase (MAR06916) is

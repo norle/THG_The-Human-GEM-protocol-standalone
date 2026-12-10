@@ -1,0 +1,29 @@
+{
+  "raw_sha256": "299aa5014b11ab195ea50a16c56df217114e3593bf0a2a11b1a30ed2b2fcf09c",
+  "tests": 77,
+  "score": {
+    "sections": [
+      {
+        "section": "consistency",
+        "score": 0.44929771280879194
+      },
+      {
+        "section": "annotation_met",
+        "score": 0.7762823280267894
+      },
+      {
+        "section": "annotation_rxn",
+        "score": 0.7690914530893905
+      },
+      {
+        "section": "annotation_gene",
+        "score": 0.4548754368165934
+      },
+      {
+        "section": "annotation_sbo",
+        "score": 0.809545579987114
+      }
+    ],
+    "total_score": 0.6442847437706599
+  }
+}
