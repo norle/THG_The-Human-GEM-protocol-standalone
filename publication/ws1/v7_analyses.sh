@@ -15,6 +15,8 @@
 # Usage, from the repo root on rigs-server:
 #   mkdir -p ~/v7-analyses && nohup bash publication/ws1/v7_analyses.sh \
 #     > ~/v7-analyses/pipeline.out 2>&1 < /dev/null &
+# Another build: set V7_ANALYSES (state directory), ANALYSES_RUN (reference run)
+# and ANALYSES_LUNG_RUN (lung run), as release_pipeline.sh does.
 set -u
 cd "$(dirname -- "$0")/../.." || exit 1
 export GRB_LICENSE_FILE=$HOME/gurobi.lic PYTHONPATH=src
@@ -22,7 +24,8 @@ export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
 PY=$HOME/thg_standalone_run/env/bin/python
 OUT=${V7_ANALYSES:-$HOME/v7-analyses}
 LOG=$OUT/pipeline.log
-RUN=runs/draft-v7-reference
+RUN=${ANALYSES_RUN:-runs/draft-v7-reference}
+LUNG_RUN=${ANALYSES_LUNG_RUN:-runs/draft-v7-lung-preserved}
 V6=runs/draft-v6-reference
 V5R=publication/manuscript/draft-v5-results
 V7R=publication/manuscript/draft-v7-results
@@ -43,7 +46,7 @@ step() {
 latest() { ls -d "$1/artifacts/$2"/attempt-* 2>/dev/null | sort | tail -1; }
 
 REF=$(latest "$RUN" export-reference)/thg-reference.json
-LUNG=$(latest runs/draft-v7-lung-preserved export-cell-specific)/cell-specific-model.json
+LUNG=$(latest "$LUNG_RUN" export-cell-specific)/cell-specific-model.json
 note "analyses started at $(git rev-parse --short HEAD 2>/dev/null || echo archive) on $REF $(sha256sum "$REF" | cut -c1-12)"
 
 lung_trace() {
