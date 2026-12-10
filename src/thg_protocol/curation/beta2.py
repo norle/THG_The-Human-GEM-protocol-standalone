@@ -400,6 +400,24 @@ def _signature(stoichiometry: Mapping[str, float], bounds: Any) -> tuple[object,
     return tuple(sorted(stoichiometry.items())), tuple(float(v) for v in bounds)
 
 
+def _stoich_key(
+    stoichiometry: Mapping[str, float],
+) -> tuple[tuple[tuple[str, float], ...], float] | None:
+    coefficients = sorted(
+        (str(m), float(v)) for m, v in stoichiometry.items() if float(v) != 0.0
+    )
+    if not coefficients:
+        return None
+    first = coefficients[0][1]
+    return tuple((m, round(v / first, 9)) for m, v in coefficients), first
+
+
+def _allowed_directions(lower: float, upper: float, ratio: float) -> set[str]:
+    forward = upper > 0 if ratio > 0 else lower < 0
+    reverse = lower < 0 if ratio > 0 else upper > 0
+    return {name for name, on in (("forward", forward), ("reverse", reverse)) if on}
+
+
 def generate_expansion_plan(
     model: Any,
     location_rules: Mapping[str, Mapping[str, str]],
@@ -458,12 +476,56 @@ def generate_expansion_plan(
         )
         return compartment, stoichiometry, reaction.bounds
 
+    def chemistry_stoich_key(
+        reaction: Any,
+        compartment_override: str | None = None,
+    ) -> tuple[tuple[object, ...], float] | None:
+        compartments = {
+            str(getattr(metabolite, "compartment", ""))
+            for metabolite in reaction.metabolites
+        }
+        compartment = (
+            compartment_override
+            if compartment_override is not None
+            else next(iter(compartments))
+            if len(compartments) == 1
+            else ""
+        )
+        items = sorted(
+            (
+                (
+                    bases[metabolite.id],
+                    str(getattr(metabolite, "formula", "") or ""),
+                    getattr(metabolite, "charge", None),
+                ),
+                float(coefficient),
+            )
+            for metabolite, coefficient in reaction.metabolites.items()
+            if float(coefficient) != 0.0
+        )
+        if not items:
+            return None
+        first = items[0][1]
+        norm = tuple((spec, round(coeff / first, 9)) for spec, coeff in items)
+        return (compartment, norm), first
+
     # Formula agreement cannot distinguish isomers; source identity must agree.
     equivalent_index: dict[tuple[object, ...], list[str]] = {}
+    chem_allowed: dict[tuple[object, ...], set[str]] = {}
+    chem_by_stoich: dict[tuple[object, ...], list[str]] = {}
     for existing in ordered_reactions:
         equivalent_index.setdefault(chemistry_key(existing), []).append(
             str(existing.id)
         )
+        ckeyed = chemistry_stoich_key(existing)
+        if ckeyed is not None:
+            ckey, cfirst = ckeyed
+            chem_allowed.setdefault(ckey, set()).update(
+                _allowed_directions(
+                    float(existing.lower_bound), float(existing.upper_bound), cfirst
+                )
+            )
+            chem_by_stoich.setdefault(ckey, []).append(str(existing.id))
 
     from thg_protocol.analysis.consistency import charge_balance, reaction_balance
 
@@ -502,17 +564,26 @@ def generate_expansion_plan(
         return shared_pools[key]
 
     signatures: dict[tuple[object, ...], str] = {}
+    existing_allowed: dict[tuple[tuple[str, float], ...], set[str]] = {}
+    existing_by_stoich: dict[tuple[tuple[str, float], ...], list[str]] = {}
     for existing in ordered_reactions:
+        existing_stoich = {
+            str(item.id): float(coefficient)
+            for item, coefficient in existing.metabolites.items()
+        }
         signatures.setdefault(
-            _signature(
-                {
-                    str(item.id): float(coefficient)
-                    for item, coefficient in existing.metabolites.items()
-                },
-                existing.bounds,
-            ),
+            _signature(existing_stoich, existing.bounds),
             str(existing.id),
         )
+        keyed = _stoich_key(existing_stoich)
+        if keyed is not None:
+            skey, first = keyed
+            existing_allowed.setdefault(skey, set()).update(
+                _allowed_directions(
+                    float(existing.lower_bound), float(existing.upper_bound), first
+                )
+            )
+            existing_by_stoich.setdefault(skey, []).append(str(existing.id))
 
     for reaction in ordered_reactions:
         policy = reaction_policy(reaction)
@@ -643,18 +714,49 @@ def generate_expansion_plan(
                 if identifier != str(reaction.id)
             ]
             bounds = [float(reaction.lower_bound), float(reaction.upper_bound)]
-            mapped = _signature(
-                {
-                    metabolite_ids[str(item.id)]: float(coefficient)
-                    for item, coefficient in reaction.metabolites.items()
-                },
-                bounds,
-            )
+            mapped_stoich = {
+                metabolite_ids[str(item.id)]: float(coefficient)
+                for item, coefficient in reaction.metabolites.items()
+            }
+            mapped = _signature(mapped_stoich, bounds)
             if mapped in signatures:
                 # Reuse can make the copy identical to an existing reaction or
                 # to an earlier copy; it must not be added twice.
                 equivalent = sorted({*equivalent, signatures[mapped]})
-            elif not equivalent:
+            else:
+                keyed = _stoich_key(mapped_stoich)
+                if keyed is not None and keyed[0] in existing_by_stoich:
+                    skey, first = keyed
+                    opened = _allowed_directions(bounds[0], bounds[1], first)
+                    if opened - existing_allowed[skey]:
+                        # Do not add a copy that reopens a direction forbidden
+                        # by an existing closed or one-way reaction.
+                        equivalent = sorted(
+                            {
+                                *equivalent,
+                                *(
+                                    eid
+                                    for eid in existing_by_stoich[skey]
+                                    if eid != str(reaction.id)
+                                ),
+                            }
+                        )
+                ckeyed = chemistry_stoich_key(reaction, target)
+                if ckeyed is not None and ckeyed[0] in chem_by_stoich:
+                    ckey, cfirst = ckeyed
+                    opened = _allowed_directions(bounds[0], bounds[1], cfirst)
+                    if opened - chem_allowed[ckey]:
+                        equivalent = sorted(
+                            {
+                                *equivalent,
+                                *(
+                                    eid
+                                    for eid in chem_by_stoich[ckey]
+                                    if eid != str(reaction.id)
+                                ),
+                            }
+                        )
+            if not equivalent and mapped not in signatures:
                 signatures[mapped] = str(new_id)
             subunits = (
                 dict(subunit_stoichiometry.get(str(reaction.id), {}))

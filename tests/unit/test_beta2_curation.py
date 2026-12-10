@@ -132,6 +132,28 @@ def test_expansion_does_not_conflate_isomers_or_different_bounds():
     assert _plans(model)[0]["equivalent_existing"] == ["EQUIVALENT"]
 
 
+def test_expansion_does_not_reopen_existing_one_way_or_closed_reaction():
+    model = _expansion_fixture()
+    # Parent R1 is reversible (-1000, 1000) in cytosol; target m has a one-way reaction.
+    model.reactions.R1.bounds = (-1000.0, 1000.0)
+    one_way = Reaction("EXISTING_IRREV", lower_bound=0.0, upper_bound=1000.0)
+    one_way.add_metabolites(
+        {
+            Metabolite("a_m", formula="C6H12O6", charge=0, compartment="m"): -1,
+            Metabolite("b_m", formula="C6H12O6", charge=0, compartment="m"): 1,
+        }
+    )
+    model.add_reactions([one_way])
+    plan = _plans(model)[0]
+    assert plan["action"] == "retain"
+    assert plan["equivalent_existing"] == ["EXISTING_IRREV"]
+    # Also prevents reopening a closed reaction (0, 0).
+    one_way.bounds = (0.0, 0.0)
+    plan_closed = _plans(model)[0]
+    assert plan_closed["action"] == "retain"
+    assert plan_closed["equivalent_existing"] == ["EXISTING_IRREV"]
+
+
 def test_expansion_provenance_supports_equivalence_and_transport_pairing():
     from thg_protocol.gapfill.core import _as_mapping, _transport_candidates
     from thg_protocol.gapfill.ptr import generate_ptr_candidates, network_components
