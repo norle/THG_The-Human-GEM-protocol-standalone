@@ -1,0 +1,364 @@
+{
+ "run": "runs/draft-v7-reference",
+ "curated": 25,
+ "biomass": 107.09142419157294,
+ "biomass_all_reopened": 124.93999489016836,
+ "restoring": [
+  "MAR02124",
+  "MAR02125",
+  "MAR02186",
+  "MAR04390"
+ ],
+ "reactions": [
+  {
+   "reaction": "MAR01093",
+   "name": "arachidonate 12-lipoxygenase (5,6-epoxytetraene)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": true,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "H+ + leukotriene A4 + NADPH + O2 --> 5,6-epoxytetraene + H2O + NADP+",
+   "biomass_if_reopened": 107.0914241915729
+  },
+  {
+   "reaction": "MAR01352",
+   "name": "phosphatidate phosphatase (1-lyso-2-arachidonoyl-phosphatidate)",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "1-lyso-2-arachidonoyl-phosphatidate + H2O --> 2-arachidonoylglycerol + Pi",
+   "biomass_if_reopened": 107.0914241915729
+  },
+  {
+   "reaction": "MAR01960",
+   "name": "cytochrome P450 (17alpha-hydroxypregnenolone)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "17alpha-hydroxypregnenolone + NADPH + O2 --> acetate + dehydroepiandrosterone + H2O + NADP+",
+   "biomass_if_reopened": 107.0914241915729
+  },
+  {
+   "reaction": "MAR01987",
+   "name": "cytochrome P450 (17alpha-hydroxyprogesterone)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "17alpha-hydroxyprogesterone + NADPH + O2 --> 4-androstene-3,17-dione + acetate + H2O + NADP+",
+   "biomass_if_reopened": 107.0914241915729
+  },
+  {
+   "reaction": "MAR02124",
+   "name": "DTDP Diphosphohydrolase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "dTDP + H2O --> dTMP + H+ + Pi",
+   "biomass_if_reopened": 124.93999489016836
+  },
+  {
+   "reaction": "MAR02125",
+   "name": "DTTP Nucleotidohydrolase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "dTTP + H2O --> dTDP + H+ + Pi",
+   "biomass_if_reopened": 124.93999489016842
+  },
+  {
+   "reaction": "MAR02186",
+   "name": "alkaline phosphatase, biomineralization associated",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "6-[(1S,2R)-1,2-dihydroxy-3-triphosphooxypropyl]-7,8-dihydropterin + 3.0 H2O --> dihydroneopterin + 2.0 H+ + 3.0 Pi",
+   "biomass_if_reopened": 124.93999489016842
+  },
+  {
+   "reaction": "MAR02446",
+   "name": "12,13-epoxy-9-hydroperoxy... to 12,13-epoxylinoleic acid-radical conversion",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": true,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "12,13-epoxylinoleic acid-radical + ascorbate + O2 --> 12,13-epoxy-9-hydroperoxy-(10E)-octadecenoate + monodehydroascorbate",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR02781",
+   "name": "Phosphatidylinositol-3,4-Bisphosphate 4-Phosphatase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "H2O + phosphatidylinositol-4,5-bisphosphate --> 1-phosphatidyl-1D-myo-inositol-5-phosphate + Pi",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR02782",
+   "name": "Phosphatidylinositol-3,4-Bisphosphate 4-Phosphatase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "H2O + phosphatidylinositol-4,5-bisphosphate --> 1-phosphatidyl-1D-myo-inositol-5-phosphate + Pi",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR02950",
+   "name": "propionyl-CoA C2-trimethyltridecanoyltransferase",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "25(R)DHCA-CoA + CoA + O2 --> chenodeoxycholoyl-CoA + H2O + propanoyl-CoA",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR03010",
+   "name": "Phosphatidate Phosphatase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "1-lyso-2-arachidonoyl-phosphatidate + H2O --> 2-arachidonoylglycerol + Pi",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR03012",
+   "name": "Phosphatidate Phosphatase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "1-lyso-2-arachidonoyl-phosphatidate + H2O --> 2-arachidonoylglycerol + Pi",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR03383",
+   "name": "Alkylacetylglycerophosphatase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "H2O + 1-Alkyl-2-Acetyl-Sn-Glycerol 3-Phosphate --> 1-alkyl-2-acetyl-sn-glycerol + Pi",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR03481",
+   "name": "ATP binding cassette subfamily D ((3R)-phytanoyl-CoA)",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "ATP + 2.0 H2O + (3R)-phytanoyl-CoA --> ADP + CoA + 2.0 H+ + (3R)-phytanic acid + Pi",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR03776",
+   "name": "Phosphatidylinositol-3,4,5-Trisphosphate 3-Phosphatase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "H2O + phosphatidylinositol-3,4,5-trisphosphate --> phosphatidylinositol-3,5-bisphosphate + Pi",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR04071",
+   "name": "pyridoxine:oxygen oxidoreductase (deaminating)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": true,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "O2 + pyridoxine --> H2O2 + pyridoxal",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR04190",
+   "name": "L-arginine,NADPH:oxygen oxidoreductase (N-(omega)-hydroxyarginine-forming)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "arginine + H+ + NADPH + O2 --> H2O + N-(omega)-hydroxyarginine + NADP+",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR04220",
+   "name": "L-Kynurenine,NADPH:oxygen oxidoreductase (3-hydroxylating)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": true,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "H+ + kynurenine + NADPH + O2 --> 3-hydroxy-L-kynurenine + H2O + NADP+",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR04390",
+   "name": "Glycerone phosphate phosphohydrolase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "DHAP + H2O --> glycerone + Pi",
+   "biomass_if_reopened": 124.93999489016836
+  },
+  {
+   "reaction": "MAR06611",
+   "name": "urate:oxygen oxidoreductase",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "H2O + O2 + urate --> 5-hydroxyisourate + H2O2",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR07019",
+   "name": "unspecific monooxygenase (aflatoxin M1)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "aflatoxin M1 + H+ + NADPH + O2 --> aflatoxin M1-8,9-epoxide + H2O + NADP+",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR07048",
+   "name": "bromobenzene, NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "bromobenzene + H+ + NADPH + O2 --> bromobenzene-2,3-oxide + H2O + NADP+",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR07139",
+   "name": "ATP:L-selenomethione S-adenosyltransferase",
+   "sources": [
+    "rule:phosphate-hydrolysis"
+   ],
+   "reoriented": false,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "ATP + H2O + selenomethionine --> Pi + PPi + se-adenosylselenomethionine",
+   "biomass_if_reopened": 107.09142419157288
+  },
+  {
+   "reaction": "MAR09542",
+   "name": "[peptide]-glycine,ascorbate:oxygen oxidoreductase (2-hydroxylating)",
+   "sources": [
+    "rule:oxygenation"
+   ],
+   "reoriented": true,
+   "bounds": [
+    0.0,
+    1000.0
+   ],
+   "equation": "ascorbate + O2 + peptidylglycine --> dehydroascorbic acid + H2O + peptidylamidoglycolate",
+   "biomass_if_reopened": 107.09142419157288
+  }
+ ]
+}
