@@ -8,7 +8,21 @@ VerifyModel and Essential tasks, and 254 of 257 Full tasks.
 
 ## Open items
 
-- [ ] **Release build running on rigs-server (Task 18, started 2026-12-10T13:59:53+01:00).**
+- [ ] **v8 build running on rigs-server (started 2026-12-11T15:02:55+01:00).**
+  Release config plus the Human Database (`configs/rhea-enzymes-v1.json`, SHA-256 `a5d4ee46…`).
+  Code `3378231` synced into `~/thg-standalone` by `git archive`; state `~/v8`,
+  run `runs/v8-reference`, `publication/ws1/v8_pipeline.sh`. Dry run on the
+  release β2 export: 2,123 enzyme reactions added, 2,581 created pools,
+  transports unchanged (`manuscript/draft-v8-results/human-database/`).
+  When `~/v8/pipeline.done` appears: Monday Tasks 8–12 of
+  `docs/superpowers/plans/2026-12-11-human-database-v8-weekend.md`.
+
+- [x] **Comparison models (2026-12-11).** Connectivity, all-compartment
+  energy and HPA for Human-GEM 2.1.1, Human1 2022, THG-2023, the 2025 legacy
+  builds, Recon3D and the release: `manuscript/comparison-results/README.md`.
+
+- [x] **Release build (Task 18, 2026-12-10T13:59:53 → 2026-12-11T01:16:01, all rc 0).**
+  Copied back: `manuscript/release-results/README.md`.
   State directory: `~/release` on `rigs-server` (PID `253039`, `publication/ws1/release_pipeline.sh`).
   Code synced via `git archive` of `b1d3b2b` (includes bare Rhea IDs, annotated 87 new genes, `SBO:0000247` on 97 new Rhea metabolites, `configs/rhea-transports-v4.json` SHA-256 `642e9474…`, names for compartments `a` and `v`, and Option B β2 deduplication so `no-reopened-closures` passes on the full baseline).
   When `~/release/pipeline.done` appears (~9–10 h): copy back `runs/release-reference` and `~/release`, verify SHA-256 checksums, run `compare_builds.py` against v7, then complete Tasks 19–20 (swap release values into `draft-v5.md`, `table1-v5.csv`, `evidence-audit.md`, rerender figures, build supplement S1–S10 and cover letter).
