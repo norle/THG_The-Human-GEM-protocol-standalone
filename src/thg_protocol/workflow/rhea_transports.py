@@ -1,10 +1,12 @@
 """Reference stage: place reviewed human Rhea transports before PTR gapfill.
 
-Off unless ``gapfill.rhea_before_ptr`` is true. Takes the gapfill source model
-(Human Database integration if it ran, else the β2 export) after the β2 gate,
-adds the curated ChEBI cross-references in ``gapfill.rhea_chebi_additions``
-(if set), places ``gapfill.rhea_catalogue`` with ``place_rhea_transports`` and gates the
-additions over ``gapfill.energy_assay_compartments`` (``"all"`` if unset).
+Off unless ``gapfill.rhea_before_ptr`` is true. Takes the first completed of
+``add-human-database`` (Rhea enzyme reactions), ``integrate-human-database``
+and the β2 export, after the β2 gate, adds the curated ChEBI cross-references
+in ``gapfill.rhea_chebi_additions`` (if set; ``add-human-database`` has
+already added them to its model), places ``gapfill.rhea_catalogue`` with
+``place_rhea_transports`` and gates the additions over
+``gapfill.energy_assay_compartments`` (``"all"`` if unset).
 ``load-gapfill-source`` then starts from this model.
 """
 
@@ -25,6 +27,9 @@ from thg_protocol.runtime.stage import (
     dump_json,
 )
 
+#: The transports take the model of the first of these that completed.
+_SOURCE_STAGES = ("add-human-database", "integrate-human-database", "export-beta2")
+
 
 def _section(config: Any) -> Mapping[str, Any]:
     value = getattr(config, "sections", {}).get("gapfill", {})
@@ -32,9 +37,9 @@ def _section(config: Any) -> Mapping[str, Any]:
 
 
 class RheaTransportStage:
-    implementation_version = 1
+    implementation_version = 2
     id = "add-rhea-transports"
-    dependencies = ("gate-beta2", "integrate-human-database")
+    dependencies = ("gate-beta2", "add-human-database", "integrate-human-database")
     kind = "mutation"
 
     def enabled(self, config: Any) -> bool:
@@ -76,12 +81,14 @@ class RheaTransportStage:
         if gate.get("status") not in {"passed", "warning"}:
             raise ValueError("β2 gate did not pass")
         steps = context.manifest.get("steps", {})
-        integrated = steps.get("integrate-human-database", {})
-        source_stage = (
-            "integrate-human-database"
-            if isinstance(integrated, Mapping)
-            and integrated.get("status") == "completed"
-            else "export-beta2"
+        source_stage = next(
+            (
+                stage_id
+                for stage_id in _SOURCE_STAGES[:-1]
+                if isinstance(steps.get(stage_id), Mapping)
+                and steps[stage_id].get("status") == "completed"
+            ),
+            _SOURCE_STAGES[-1],
         )
         source = dependency_path(context, source_stage, "model")
         catalogue_path = Path(str(section["rhea_catalogue"]))
@@ -89,12 +96,14 @@ class RheaTransportStage:
         with default_solver(resolve_solver(section.get("solver"))):
             model = load_model(source)
             additions_path = section.get("rhea_chebi_additions")
+            # add-human-database applied the additions to its model already.
+            applied_upstream = source_stage == "add-human-database"
             chebi_added = (
                 add_chebi_crossrefs(
                     model,
                     json.loads(Path(str(additions_path)).read_text(encoding="utf-8")),
                 )
-                if additions_path
+                if additions_path and not applied_upstream
                 else None
             )
             report = place_rhea_transports(
@@ -102,7 +111,9 @@ class RheaTransportStage:
                 catalogue,
                 energy_compartments=section.get("energy_assay_compartments", "all"),
             )
-        if chebi_added is not None:
+        if additions_path and applied_upstream:
+            report["chebi_additions"] = {"applied_in": "add-human-database"}
+        elif chebi_added is not None:
             report["chebi_additions"] = {
                 "path": str(additions_path),
                 "sha256": sha256_file(Path(str(additions_path))),

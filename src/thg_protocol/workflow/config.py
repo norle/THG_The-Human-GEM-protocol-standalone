@@ -196,6 +196,7 @@ WORKFLOW_SECTION_KEYS = {
         "energy_assay_compartments",
         "rhea_before_ptr",
         "rhea_catalogue",
+        "rhea_enzyme_catalogue",
         "rhea_chebi_additions",
         "connection_costs",
         "validation_profile",
@@ -1026,6 +1027,7 @@ def _parse_workflow(
                     )
                 for file_key in (
                     "rhea_catalogue",
+                    "rhea_enzyme_catalogue",
                     "rhea_chebi_additions",
                     "rhea_transport_file",
                     "candidate_universe",

@@ -230,6 +230,7 @@ def _diff_chain(manifest: Mapping[str, object]) -> list[tuple[str, str, str, str
         ("directions", "curate-directions", None),
         ("beta2", "export-beta2", "always"),
         ("human-database", "integrate-human-database", None),
+        ("human-database-rhea", "add-human-database", None),
         ("rhea-transports", "add-rhea-transports", None),
     ):
         if consumer or completed(stage_id):

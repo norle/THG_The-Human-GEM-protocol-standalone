@@ -298,7 +298,12 @@ def _coverage_lines(path: Path) -> tuple[str | None, list[dict[str, Any]]]:
 
 
 #: Reference gapfill takes the first of these that completed.
-_SOURCE_STAGES = ("add-rhea-transports", "integrate-human-database", "export-beta2")
+_SOURCE_STAGES = (
+    "add-rhea-transports",
+    "add-human-database",
+    "integrate-human-database",
+    "export-beta2",
+)
 
 
 def _gapfill_source_stage(manifest: Mapping[str, object]) -> str:
@@ -332,6 +337,7 @@ def _parameters(section: Mapping[str, object]) -> dict[str, Any]:
             "solver",
             "rhea_before_ptr",
             "rhea_catalogue",
+            "rhea_enzyme_catalogue",
             "rhea_chebi_additions",
         }
     }
@@ -1259,7 +1265,12 @@ def gapfill_stages(*, reference: bool = False) -> tuple[GapfillStage, ...]:
     return (
         GapfillStage(
             "load-gapfill-source",
-            ("gate-beta2", "integrate-human-database", "add-rhea-transports")
+            (
+                "gate-beta2",
+                "add-human-database",
+                "integrate-human-database",
+                "add-rhea-transports",
+            )
             if reference
             else (),
         ),

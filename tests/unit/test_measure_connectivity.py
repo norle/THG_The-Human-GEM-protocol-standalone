@@ -71,12 +71,8 @@ def test_currency_metabolites_do_not_connect_components(connectivity, tmp_path):
     model = cobra.Model("toy")
     cur = {k: _met(k, "c", v) for k, v in CURRENCY.items()}
     a, b, x, y = (_met(n, "c") for n in "abxy")
-    _reaction(
-        model, "R1", {a: -1, cur["atp"]: -1, b: 1, cur["adp"]: 1, cur["h"]: 1}
-    )
-    _reaction(
-        model, "R2", {x: -1, cur["atp"]: -1, y: 1, cur["adp"]: 1, cur["h2o"]: -1}
-    )
+    _reaction(model, "R1", {a: -1, cur["atp"]: -1, b: 1, cur["adp"]: 1, cur["h"]: 1})
+    _reaction(model, "R2", {x: -1, cur["atp"]: -1, y: 1, cur["adp"]: 1, cur["h2o"]: -1})
     out = _run(connectivity, tmp_path, model)
     # two pathways sharing only ATP/ADP/H2O/H+ stay two components
     assert out["toy"]["components"] == 2
