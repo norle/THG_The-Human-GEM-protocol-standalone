@@ -277,7 +277,9 @@ def _grouped(records):
             }
             continue
         group["records"].append(record)
-        if record["direction"] != group["direction"]:
+        if record["direction"] != group["direction"] or sorted(terms) != sorted(
+            group["terms"]
+        ):
             # Proteins disagree on the one-way direction, or one is reversible.
             group["direction"] = "both"
     return list(groups.values())
@@ -407,6 +409,64 @@ def add_chebi_crossrefs(model, additions):
     return report
 
 
+#: Subsystem and SBO term of Human Database (Rhea enzyme) reactions.
+ENZYME_SUBSYSTEM = "Human Database (Rhea)"
+ENZYME_SBO = "SBO:0000176"
+
+
+def place_rhea_reactions(model, catalogue, *, energy_compartments="all"):
+    """Add Human Database enzyme reactions (``kind`` ``"enzyme"``) to ``model``.
+
+    Each Rhea reaction and compartment becomes one reaction
+    ``THG_RHEA_<number>_<compartment>`` (subsystem ``ENZYME_SUBSYSTEM``, SBO
+    ``ENZYME_SBO``), placed with the rules of ``place_rhea_transports``:
+    pools by ChEBI and MetaNetX, created pools tagged ``RHEA_POOL``, and an
+    existing reaction with the same stoichiometry up to a non-zero factor
+    marks the record ``present`` (it gets the Rhea number, its bounds stay).
+
+    Before the energy gate, each reversible addition goes through the rules
+    of ``curation.directions.RULES``; the first that orients it makes it
+    one-way (``direction_rules``). A one-way addition (UniProt experimental
+    direction) keeps its bounds; a rule that disagrees is listed in
+    ``direction_conflicts``. ``default_cytosol`` lists additions whose every
+    protein had no location that maps.
+    """
+    if (
+        catalogue.get("kind") != "enzyme"
+        or catalogue.get("schema_version") != 3
+        or catalogue.get("taxon") != 9606
+    ):
+        raise ValueError("expected human Rhea enzyme catalogue (schema 3)")
+    return _place_rhea(
+        model, catalogue, kind="enzyme", energy_compartments=energy_compartments
+    )
+
+
+def _orient_by_rules(model, reaction_ids, reversible, report):
+    from thg_protocol.curation.directions import RULES, rule_orientation
+
+    report["direction_rules"] = {}
+    report["direction_conflicts"] = {}
+    for reaction_id in reaction_ids:
+        reaction = model.reactions.get_by_id(reaction_id)
+        if reaction_id in reversible:
+            for rule in RULES:
+                orientation = rule_orientation(reaction, rule)
+                if orientation:
+                    if orientation < 0:
+                        reaction.add_metabolites(
+                            {m: -2 * v for m, v in reaction.metabolites.items()}
+                        )
+                    reaction.bounds = (0, 1000)
+                    report["direction_rules"][reaction_id] = rule
+                    break
+            continue
+        for rule in RULES:
+            if rule_orientation(reaction, rule) == -1:
+                report["direction_conflicts"][reaction_id] = rule
+                break
+
+
 def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
     """Add catalogue transports to ``model`` in place, before PTR gapfill.
 
@@ -425,12 +485,24 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
     get no other reaction, and are removed again if the energy gate rejects
     every transport that used them.
     """
+    schema = catalogue.get("schema_version")
+    if (
+        schema not in (2, 3)
+        or catalogue.get("taxon") != 9606
+        or catalogue.get("kind", "transport") != "transport"
+    ):
+        raise ValueError("expected human Rhea transport catalogue version 2 or 3")
+    return _place_rhea(
+        model, catalogue, kind="transport", energy_compartments=energy_compartments
+    )
+
+
+def _place_rhea(model, catalogue, *, kind, energy_compartments):
+    """Shared engine of ``place_rhea_transports`` and ``place_rhea_reactions``."""
     from thg_protocol.workflow.ids import DeterministicIdRegistry
 
-    schema = catalogue.get("schema_version")
-    if schema not in (2, 3) or catalogue.get("taxon") != 9606:
-        raise ValueError("expected human Rhea transport catalogue version 2 or 3")
-    v3 = schema == 3
+    enzyme = kind == "enzyme"
+    v3 = catalogue.get("schema_version") == 3
     chemicals = catalogue.get("chemicals", {}) if v3 else {}
     pools = _pools(model, catalogue.get("aliases", {}), chemicals if v3 else None)
     by_chemical = defaultdict(set)
@@ -455,10 +527,13 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
         "per_record": [],
     }
     new_pool_reactions = {}  # reaction ID -> Rhea ID
+    reversible_added = set()
+    default_cytosol = set()
     catalogue_genes = defaultdict(lambda: {"uniprot": set(), "symbol": set()})
     for group in _grouped(catalogue["records"]):
         rid = group["rhea"]
-        reaction_id = f"THG_RHEA_{rid.split(':')[1]}_{group['outside']}c"
+        suffix = group["outside"] if enzyme else f"{group['outside']}c"
+        reaction_id = f"THG_RHEA_{rid.split(':')[1]}_{suffix}"
         matches = [
             pools.get((chemical, side), set()) for chemical, side, _ in group["terms"]
         ]
@@ -541,7 +616,7 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
                 reaction = Reaction(
                     reaction_id,
                     name=group["records"][0]["equation"],
-                    subsystem="Transport reactions",
+                    subsystem=ENZYME_SUBSYSTEM if enzyme else "Transport reactions",
                     lower_bound=-1000 if reversible else 0,
                     upper_bound=1000,
                 )
@@ -563,10 +638,16 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
                                 for r in group["records"]
                             }
                         ),
-                        "sbo": "SBO:0000185",
+                        "sbo": ENZYME_SBO if enzyme else "SBO:0000185",
                     }
                 )
                 report["added"].append(reaction_id)
+                if reversible:
+                    reversible_added.add(reaction_id)
+                if all(
+                    r.get("location") == "default-cytosol" for r in group["records"]
+                ):
+                    default_cytosol.add(reaction_id)
                 if uses_created:
                     new_pool_reactions[reaction_id] = rid
         if outcome not in ("added", "added-new-pool"):
@@ -578,13 +659,15 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
                 {
                     "rhea": rid,
                     "uniprot": record["uniprot"],
-                    "membrane": record["membrane"],
+                    "membrane": record.get("membrane"),
                     "outcome": outcome,
                     "reaction": reaction_id
                     if outcome in ("added", "added-new-pool")
                     else None,
                 }
             )
+    if enzyme:
+        _orient_by_rules(model, report["added"], reversible_added, report)
     if energy_compartments is not None and report["added"]:
         from .gate import apply_energy_cycle_gate
 
@@ -652,6 +735,10 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
             "new_genes",
         )
     }
+    if enzyme:
+        report["default_cytosol"] = sorted(default_cytosol & set(report["added"]))
+        for key in ("direction_rules", "direction_conflicts", "default_cytosol"):
+            report["counts"][key] = len(report[key])
     report["counts"]["records"] = len(report["per_record"])
     return report
 

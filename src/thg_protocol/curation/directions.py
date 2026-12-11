@@ -83,7 +83,8 @@ def _gradient_coupled(reaction: Any) -> bool:
     return False
 
 
-def _rule_orientation(reaction: Any, rule: str) -> int | None:
+def rule_orientation(reaction: Any, rule: str) -> int | None:
+    """+1 if ``rule`` orients ``reaction`` forward as written, -1 reverse, else None."""
     left, right = _sides(reaction)
     if _gradient_coupled(reaction):
         return None
@@ -110,6 +111,9 @@ def _rule_orientation(reaction: Any, rule: str) -> int | None:
                 return sign
         return None
     raise ValueError(f"unknown direction rule: {rule}")
+
+
+_rule_orientation = rule_orientation
 
 
 def _master(identifier: str) -> str:
@@ -418,4 +422,5 @@ __all__ = [
     "curate_directions",
     "freeze_direction_evidence",
     "proposals",
+    "rule_orientation",
 ]
