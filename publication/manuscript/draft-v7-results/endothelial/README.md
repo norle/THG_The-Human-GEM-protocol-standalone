@@ -29,5 +29,6 @@ blocked from the full validation (`compare_versions.py`, rigs 2026-12-10,
 `runs/v7-rigs/energy-all`. The 243 reactions removed are exactly those
 removed from the lung model ([`../lung/README.md`](../lung/README.md)). As in v5,
 `validation_status` is `failed` because 4 Full tasks fail (the bile acid tasks
-241–244). The 89 extra mass- and 92 extra charge-imbalanced reactions are module
-reactions marked lumped (v5 README); the module did not change.
+241–244). The 89 extra mass- and 92 extra charge-imbalanced reactions relative
+to the lung model (`21/155`; 89 and 91 relative to the v7 reference, `21/156`)
+are module reactions marked lumped (v5 README); the module did not change.

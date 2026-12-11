@@ -4,9 +4,12 @@
 # The release config (publication/ws1/release-reference-rigs.json) is the v7
 # config with `gapfill.rhea_catalogue` -> configs/rhea-transports-v4.json (v3
 # plus gene symbols). Code changes since v7: bare Rhea numbers on placed
-# transports, annotated new genes and created metabolites, names for the `a`
-# and `v` compartments. The model's reactions, bounds, stoichiometry and gene
-# rules must equal v7 (publication/scripts/compare_builds.py, run after copy-back).
+# transports, annotated new genes and created metabolites (`SBO:0000247`), names
+# for the `a` and `v` compartments, and Option B β2 deduplication (`b1d3b2b`) so
+# `no-reopened-closures` passes on the full `curate-directions` baseline (which
+# suppresses the ~65 reversible β2 copies that reopened one-way Human-GEM
+# reactions in v7; inspect structural and annotation diffs with
+# `publication/scripts/compare_builds.py` after copy-back).
 #
 # Steps as in v7_pipeline.sh: build, release gates (release_gates.py, with the
 # closure check), then downstream results one at a time, then the draft-v5

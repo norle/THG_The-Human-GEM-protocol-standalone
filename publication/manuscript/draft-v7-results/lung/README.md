@@ -2,7 +2,7 @@
 
 Step `lung` of the v7 pipeline (rigs-server, 2026-12-09) on the v7 reference
 export (`8ebe448cd7e8…`) using 604 GTEx v10 bulk lung samples (1 CPM threshold,
-union consensus, `MAR06914` and `MAR06916` preserved alongside 1,652 exchange
+union consensus, `MAR06914` and `MAR06916` preserved alongside 1,654 exchange
 and demand reactions).
 
 - **Source → retained (removed):** 17,454 → 17,211 (**243 removed**)
@@ -24,7 +24,10 @@ and demand reactions).
 By subsystem: Transport reactions 148, unassigned β2 copies 30, Bile acid
 biosynthesis 15, Drug metabolism 7, Fatty acid oxidation 5, Sphingolipid
 metabolism 4, Phenylalanine/tyrosine/tryptophan biosynthesis 4, Galactose
-metabolism 3, and 27 reactions across 20 other subsystems (1–2 each).
+metabolism 3, and 27 reactions across 20 other subsystems (1–2 each). Compared
+with v5 (204 Human-GEM reactions removed), the one extra Human-GEM reaction
+removed in v7 is `MAR01820` (*UDP-Glucuronosyltransferase 1-10 Precursor,
+Microsomal*, Steroid metabolism, `ENSG00000242366`).
 
 The 8 removed Rhea transports are all plasma-membrane (`c–e`) solute carriers
 with median lung expression < 0.08 CPM:

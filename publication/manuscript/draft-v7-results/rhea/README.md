@@ -36,7 +36,8 @@ Both definitions of "blocked" agree on every count.
 
 ## Placement funnel (`add-rhea-transports` report)
 
-1,653 catalogue records → 272 added (95 of them need a created pool), 254
+1,653 catalogue records → 272 added (128 reactions touching a created pool: 95
+blocked and 33 flux-capable; 95 unique Rhea IDs in `added_new_pool`), 254
 present (63 of these are Human-GEM reactions that gained the Rhea ID), 3
 ambiguous, 45 generic chemical, 18 undefined stoichiometry, 0 unbalanced, 0
 rejected by the energy gate. 148 pools created, 87 new genes.
