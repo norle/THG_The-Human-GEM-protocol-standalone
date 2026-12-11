@@ -38,8 +38,8 @@ its 0 dead ends are not comparable with the others.
 |---|---:|---:|---|
 | Human-GEM 2.1.1 (patched) | 53 | 1 | acetyl-CoA in ER (`MNXM21@r`) |
 | Human1 2022-06-21 | 49 | 1 | acetyl-CoA in ER (`MNXM21@r`) |
-| THG-2023 | 73 | 51 | 9 carriers across c, e, g, l, m, n, r, x |
-| Legacy 2025 (before PTRs) | 98 | 56 | 10 carriers, all compartments with pools |
+| THG-2023 | 73 | 51 | 10 carriers across c, e, g, l, m, n, r, x |
+| Legacy 2025 (before PTRs) | 98 | 56 | 11 carriers, all compartments with pools |
 | Legacy 2025 (after PTRs) | 98 | 66 | as before, plus the `ci` compartment |
 | Recon3D (BiGG) | 29 | 3 | acetyl-CoA in Golgi, mitochondria, peroxisome |
 | Release reference | 90 | 0 | — |

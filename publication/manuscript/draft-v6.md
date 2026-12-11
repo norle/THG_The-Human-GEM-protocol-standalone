@@ -53,13 +53,12 @@ under one validation profile (Table 1) showed what the update had to fix: it
 charges 10 of 11 assayed cytosolic energy carriers from nothing, contains
 7,331 stoichiometrically unconserved metabolites, leaks 9 metabolites with all
 boundaries closed, and reaches a default-bounds biomass optimum of 187.35
-(against 124.87 in patched Human-GEM 2.1.1). Its compartments are also poorly
-connected: its metabolite–reaction graph splits into ⟦cmp:connectivity.thg2023.components⟧
-components, and ⟦cmp:connectivity.thg2023.isolated⟧ subnetworks lie entirely
-inside one compartment. The 2025 builds made on Human-GEM 1.19 with the
-unpublished follow-up scripts are no better connected
-(⟦cmp:connectivity.legacy2025.components⟧ components before and
-⟦cmp:connectivity.legacy2025ptr.components⟧ after their transport gap filling).
+(against 124.87 in patched Human-GEM 2.1.1). Compartment expansion also
+fragments the network: with currency metabolites removed, the
+metabolite–reaction graph of Human-GEM 2.1.1 has 220 components, that of
+THG-2023 has 529, and those of the 2025 builds made on Human-GEM 1.19 with
+unpublished follow-up scripts have 870 before and 752 after their transport
+gap filling.
 
 Updating THG meant answering, for each placed reaction, three questions that
 any compartment expansion has to answer: **where** does the enzyme go,
@@ -201,8 +200,7 @@ gene-to-compartment assignments with the Human Protein Atlas subcellular map
 [3], resolved to the same compartments through the same GO graph (Methods).
 Of the ⟦v8:hpa.v8.genes⟧ genes compared, ⟦v8:hpa.v8.exact_match⟧ match HPA
 exactly and ⟦v8:hpa.v8.any_overlap⟧ share at least one compartment, against
-⟦cmp:hpa.humangem211.any_overlap⟧ of ⟦cmp:hpa.humangem211.genes⟧ in Human-GEM
-2.1.1 and ⟦cmp:hpa.thg2023.any_overlap⟧ of ⟦cmp:hpa.thg2023.genes⟧ in THG-2023
+975 of 1,494 in Human-GEM 2.1.1 and 1,018 of 1,479 in THG-2023
 (Figure 2C).
 
 ---
@@ -295,13 +293,14 @@ from inorganic phosphate and membrane nucleoside-diphosphate kinase copies
 pass the phosphate on (net NDP + Pᵢ → NTP). Supplementary Data S3 lists every
 witness reaction with its flux.
 
-The same assay on the comparison models (Figure 3A, right) finds
-⟦cmp:energy.human1_2022.cycles⟧ in the Human1 release behind THG-2023,
-⟦cmp:energy.recon3d.cycles⟧ in Recon3D (over the
-⟦cmp:energy.recon3d.pools⟧ pools whose carriers carry MetaNetX annotations;
-Methods), ⟦cmp:energy.thg2023.cycles⟧ in THG-2023 across all compartments, and
-⟦cmp:energy.legacy2025.cycles⟧ and ⟦cmp:energy.legacy2025ptr.cycles⟧ in the
-2025 legacy builds before and after their gap filling.
+The same assay on the comparison models (Figure 3A, right) finds the same
+single ER acetyl-CoA cycle in the Human1 release behind THG-2023 (one of 49
+pools), so the cycle predates Human-GEM 2.1.1. Recon3D has three acetyl-CoA
+cycles, in the Golgi, mitochondria and peroxisome (over the 29 pools whose
+carriers carry MetaNetX annotations; Methods). THG-2023 has 51 cycles over 73
+pools, for ten carriers in eight compartments, and the 2025 legacy builds have
+56 of 98 before and 66 of 98 after their gap filling. The release reference
+has none of 90.
 
 Copied reactions inherit their parent's reversibility, so the update makes
 chemically irreversible reactions one-way on the β1 export, before β2 copies
@@ -404,14 +403,12 @@ ceiling.]*
 The 2023 protocol had no gap filling. The problem came later: the November
 2025 builds on Human-GEM 1.19 left compartments and components disconnected
 (`models/Read.txt`), and unpublished follow-up scripts were written to connect
-them. Graph connectivity shows the size of the problem and what the update
-changes (Figure 6A). The metabolite–reaction graph, with currency metabolites
-and boundary reactions removed (Methods), has
-⟦cmp:connectivity.legacy2025.components⟧ components in the 2025 build and
-⟦cmp:connectivity.legacy2025ptr.components⟧ after its gap filling, against
-⟦cmp:connectivity.humangem211.components⟧ in Human-GEM 2.1.1,
-⟦cmp:connectivity.recon3d.components⟧ in Recon3D and
-⟦v8:connectivity.v8.components⟧ in the v8 reference. The largest component
+them. The metabolite–reaction graph, with currency metabolites and boundary
+reactions removed (Methods), has 870 components in the 2025 build and 752
+after its gap filling, against 220 in Human-GEM 2.1.1, 47 in Recon3D, 529 in
+THG-2023 and ⟦v8:connectivity.v8.components⟧ in the v8 reference
+(Figure 6A). *[Task 10: v8 is likely near the release's 737; explain by the
+blocked copies and created pools kept as evidence (R4c), not as a gain.]* The largest component
 holds ⟦v8:connectivity.v8.largest_fraction⟧ of the v8 reactions in the graph,
 and ⟦v8:connectivity.v8.isolated⟧ subnetworks lie entirely inside one
 compartment.
@@ -696,7 +693,7 @@ compartment. Boundary reactions are closed and internal bounds set to
 pools, a dissipation reaction on that compartment's pools is maximized; an
 optimum above `10⁻⁷` flags a cycle, and a parsimonious FBA solution [33] is
 kept as a least-flux witness. Carriers are matched by MetaNetX identity, so
-for Recon3D only the ⟦cmp:recon3d.mnx_metabolites⟧ metabolites with a
+for Recon3D only the 3,703 of 5,835 metabolites with a
 MetaNetX annotation can be matched. The release gates require β2 and gapfill
 gate status `passed` or `warning`, zero cycles in every compartment in both
 JSON and SBML exports, all 57 Essential tasks, and no reopened closure
