@@ -1,0 +1,98 @@
+{
+  "enzyme_counts": {
+    "added": 2123,
+    "added_new_pool": 1148,
+    "ambiguous": 856,
+    "annotated": 69,
+    "created_pools": 2581,
+    "default_cytosol": 36,
+    "direction_conflicts": 0,
+    "direction_rules": 285,
+    "generic_chemical": 541,
+    "missing_pool": 0,
+    "new_genes": 259,
+    "present": 540,
+    "records": 7949,
+    "rejected_energy": 28,
+    "unbalanced": 80,
+    "undefined_stoichiometry": 0
+  },
+  "enzyme_direction_rules": {
+    "oxygenation": 164,
+    "phosphate-hydrolysis": 121
+  },
+  "enzyme_funnel": {
+    "activities": 13591,
+    "default_cytosol": 351,
+    "experimental_activities": 9505,
+    "experimental_rhea_reactions": 4733,
+    "metanetx_multiple": [],
+    "non_chebi_participant": 2437,
+    "other_evidence_activities": 4086,
+    "proteins": 4872,
+    "records": 7949,
+    "records_per_compartment": {
+      "a": 883,
+      "c": 2210,
+      "e": 495,
+      "g": 445,
+      "i": 116,
+      "l": 290,
+      "m": 830,
+      "n": 678,
+      "r": 1430,
+      "v": 267,
+      "x": 305
+    },
+    "transport_skipped": 1921,
+    "unbalanced_or_unapproved": 35,
+    "undefined_stoichiometry": 0
+  },
+  "enzyme_seconds": 242.0,
+  "inputs": {
+    "configs/rhea-chebi-additions-v1.json": "abf5dbc02874f3af9b5e148dac7efd0e27a394ce8fbff65a4b02bd6c0cf5ad59",
+    "configs/rhea-enzymes-v1.json": "a5d4ee46d99dafd1ee209b1bc2b2ac178b6add7f40663b6dcaba05be59c0a81a",
+    "configs/rhea-transports-v4.json": "642e94740dc394f25e8971dad7356a475a51f9c395c73f1d5d6cf34995bbe1f1"
+  },
+  "reactions_after_enzymes": 19185,
+  "reactions_after_transports": 19457,
+  "reactions_before": 17062,
+  "records_per_compartment": {
+    "a": 883,
+    "c": 2210,
+    "e": 495,
+    "g": 445,
+    "i": 116,
+    "l": 290,
+    "m": 830,
+    "n": 678,
+    "r": 1430,
+    "v": 267,
+    "x": 305
+  },
+  "source": {
+    "path": "/home/rmui0001/thg-standalone/runs/release-reference/artifacts/export-beta2/attempt-0001/thg-beta2-candidate.json",
+    "sha256": "e61a9b0f10cdc115f938dd2ed81cd5d01ac999265ab302c9cd5476f7db2d5dc7"
+  },
+  "transport_change_vs_release": {
+    "added": 0,
+    "annotated": 0,
+    "present": 0
+  },
+  "transport_counts": {
+    "added": 272,
+    "added_new_pool": 94,
+    "ambiguous": 3,
+    "annotated": 63,
+    "created_pools": 139,
+    "generic_chemical": 45,
+    "missing_pool": 0,
+    "new_genes": 79,
+    "present": 254,
+    "records": 1653,
+    "rejected_energy": 0,
+    "unbalanced": 0,
+    "undefined_stoichiometry": 18
+  },
+  "transport_seconds": 95.1
+}
