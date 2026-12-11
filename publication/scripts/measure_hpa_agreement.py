@@ -20,6 +20,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 import subprocess
 from collections import Counter
 from pathlib import Path
@@ -35,6 +36,17 @@ REGISTRY = ROOT / "publication/ws1/frozen/sources/compartment-registry.json"
 
 def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def code_commit() -> str:
+    """THG_CODE_COMMIT if set (git-archive checkouts), else the checkout HEAD."""
+    if os.environ.get("THG_CODE_COMMIT"):
+        return os.environ["THG_CODE_COMMIT"]
+    result = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
+                            capture_output=True, text=True)
+    if result.returncode == 0:
+        return result.stdout.strip()
+    return "unknown"
 
 
 def hpa_locations(registry, graph, keep_uncertain):
@@ -156,8 +168,7 @@ def main():
             bool(v["compartments"]) for v in hpa.values()),
         "hpa_terms_unmapped": unmapped.most_common(15),
         "hpa_terms_mapped": mapped.most_common(15),
-        "code_commit": subprocess.check_output(
-            ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
+        "code_commit": code_commit(),
         "script_sha256": sha256(Path(__file__)),
         "models": {},
     }
