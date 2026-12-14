@@ -8314,6 +8314,48 @@
    "formula": "C11H14O19P3R2",
    "id": "MAM02736c",
    "name": "phosphatidylinositol-4,5-bisphosphate"
+  },
+  {
+   "annotation": {
+    "bigg.metabolite": "pail_hs",
+    "chebi": "CHEBI:16749",
+    "kegg": [
+     "C01194"
+    ],
+    "kegg.compound": "C01194",
+    "metanetx.chemical": "MNXM2416",
+    "sbo": "SBO:0000247",
+    "vmhmetabolite": "pail_hs"
+   },
+   "charge": -1,
+   "compartment": "c",
+   "formula": "C11H16O13PR2",
+   "id": "MAM02750c",
+   "name": "PI pool",
+   "notes": {
+    "metFrom": "HMRdatabase"
+   }
+  },
+  {
+   "annotation": {
+    "bigg.metabolite": "pail_hs",
+    "chebi": "CHEBI:16749",
+    "kegg": [
+     "C01194"
+    ],
+    "kegg.compound": "C01194",
+    "metanetx.chemical": "MNXM2416",
+    "sbo": "SBO:0000247",
+    "vmhmetabolite": "pail_hs"
+   },
+   "charge": -1,
+   "compartment": "r",
+   "formula": "C11H16O13PR2",
+   "id": "MAM02750r",
+   "name": "PI pool",
+   "notes": {
+    "metFrom": "HMRdatabase"
+   }
   }
  ],
  "reactions": []

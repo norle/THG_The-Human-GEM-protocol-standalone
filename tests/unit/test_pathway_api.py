@@ -99,6 +99,48 @@ def test_find_metabolite_robust_can_copy_formula_match_to_target_compartment():
     assert len(model["metabolites"]) == 2
 
 
+def _named(identifier, name, compartment="c", formula="C2H5NO2"):
+    return {
+        "id": identifier,
+        "name": name,
+        "compartment": compartment,
+        "formula": formula,
+        "charge": 0,
+    }
+
+
+def test_find_metabolite_robust_refuses_a_name_inside_a_longer_name():
+    # "L-glycine" is a substring of "Acetyl-Glycine"; that is not glycine.
+    model = {"metabolites": [_named("MAM03397c", "Acetyl-Glycine", formula="C4H6NO3")]}
+
+    assert pathway.find_metabolite_robust(model, "L-glycine", {}, "c") is None
+
+
+def test_find_metabolite_robust_matches_a_bracketed_model_name():
+    # Equations cannot spell "[...]", so "[myosin light chain]" is written bare.
+    model = {
+        "metabolites": [
+            _named("MAM00191c", "[myosin light chain]-phosphate"),
+            _named("MAM00190c", "[myosin light chain]"),
+        ]
+    }
+
+    metabolite = pathway.find_metabolite_robust(model, "myosin light chain", {}, "c")
+
+    assert metabolite["id"] == "MAM00190c"
+
+
+def test_find_metabolite_robust_refuses_an_ambiguous_bracketed_name():
+    model = {
+        "metabolites": [
+            _named("MAM00001c", "[x]", formula="C1"),
+            _named("MAM00002c", "[X]", formula="C2"),
+        ]
+    }
+
+    assert pathway.find_metabolite_robust(model, "x", {}, "c") is None
+
+
 def test_parse_reaction_equation_preserves_names_with_plus_signs():
     parsed = pathway.parse_reaction_equation("2 ATP[c] + H+[m] <=> ADP[c] + H2O[m]")
 

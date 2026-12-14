@@ -8,6 +8,27 @@ VerifyModel and Essential tasks, and 254 of 257 Full tasks.
 
 ## Open items
 
+- [ ] **Endothelial pathway names fixed (2026-12-14); rerun endothelial and
+  energy-all on rigs.** v8 `endothelial` failed (rc 2): `T_Lglycine_c_r`
+  imbalanced, C +18 H +28. Cause: the pathway loader's substring fallback
+  (`find_metabolite_robust`) resolved names the model does not use to the first
+  metabolite *containing* them: `L-glycine` → Acetyl-Glycine[c] and, in v8,
+  N-arachidonoyl-glycine[r] (created by the Human Database stage);
+  `phosphatidylinositol` → glucosaminyl-acylphosphatidylinositol[c,r].
+  **The release endothelial model is affected too:** its 15 ER core-protein
+  synthesis reactions consume Acetyl-Glycine[r] instead of glycine, and
+  `T_PI_c_r` / `R_Synth_GPI_Anchor` use the wrong PI species; it passed only
+  because acetylglycine ⇌ acetylglycine balances. `energy-all` (rc 1) failed
+  only because the endothelial model was missing.
+  Fix: config renamed `L-glycine` → `glycine` (16 terms) and
+  `phosphatidylinositol` → `PI pool` (3 terms); the loader now matches only
+  exact, annotation, or bracket-stripped names (`myosin light chain` ↔
+  `[myosin light chain]`) and refuses ambiguous ones, never a substring.
+  Checked with `implement_pathway` on both the v8 and release source models:
+  validated, glycine = MAM01986, PI pool = MAM02750. Do not use release
+  endothelial numbers; draft v6 has none (all `⟦v8:endothelial.*⟧`).
+  `compare-release` (rc 1) still to be read in Task 8.
+
 - [ ] **v8 build running on rigs-server (started 2026-12-11T15:02:55+01:00).**
   Release config plus the Human Database (`configs/rhea-enzymes-v1.json`, SHA-256 `a5d4ee46…`).
   Code `3378231` synced into `~/thg-standalone` by `git archive`; state `~/v8`,

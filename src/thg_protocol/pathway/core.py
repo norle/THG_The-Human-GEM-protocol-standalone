@@ -476,6 +476,14 @@ def create_metabolite_in_new_compartment(
     return new_id
 
 
+def _bare_name(name: str) -> str:
+    """Return ``name`` lower-cased, without surrounding brackets or spaces."""
+    bare = name.strip().lower()
+    if bare.startswith("[") and bare.endswith("]"):
+        bare = bare[1:-1].strip()
+    return bare
+
+
 def find_metabolite_robust(
     model: dict[str, Any],
     metabolite_name: str,
@@ -483,7 +491,7 @@ def find_metabolite_robust(
     compartment: str = "c",
     auto_create: bool = False,
 ) -> dict[str, Any] | None:
-    """Find a metabolite by exact, annotation, substring, or formula matching."""
+    """Find a metabolite by exact, annotation, bracketed-name, or formula matching."""
     for metabolite in model["metabolites"]:
         if (
             metabolite["name"] == metabolite_name
@@ -504,12 +512,20 @@ def find_metabolite_robust(
     if metabolite:
         return metabolite
 
-    for metabolite in model["metabolites"]:
-        if (
-            metabolite_name.lower() in metabolite["name"].lower()
-            and metabolite["compartment"] == compartment
-        ):
-            return metabolite
+    # Equations cannot spell brackets, so "myosin light chain" stands for the
+    # model's "[myosin light chain]". A plain substring match is not used: it
+    # resolved "L-glycine" to "Acetyl-Glycine". Ambiguous matches are refused.
+    wanted = _bare_name(metabolite_name)
+    bracketed = [
+        metabolite
+        for metabolite in model["metabolites"]
+        if metabolite["compartment"] == compartment
+        and _bare_name(metabolite["name"]) == wanted
+    ]
+    if len(bracketed) == 1:
+        return bracketed[0]
+    if len(bracketed) > 1:
+        return None
 
     if not auto_create:
         return None
