@@ -1,0 +1,431 @@
+{
+  "model": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "sha256": "84f03554f5d8c83fba28877ba01da1bd04a426ee37bcabd4cbcd8bc1714756e3",
+  "biomass_as_built": 168.27195371971712,
+  "biomass_without_human_database": 107.09142419157288,
+  "human_database_flux_at_optimum": [
+    {
+      "reaction": "THG_RHEA_59568_c",
+      "flux": -1000.0,
+      "equation": "4-aminobutyrate + ATP + histidine <=> ADP + H+ + homocarnosine + Pi"
+    },
+    {
+      "reaction": "THG_RHEA_27658_c",
+      "flux": 1000.0,
+      "equation": "2-deoxy-alpha-D-ribose 1-phosphate <=> 2-deoxy-D-ribose 5-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_22824_c",
+      "flux": 1000.0,
+      "equation": "deoxyuridine + Pi <=> uracil + 2-deoxy-alpha-D-ribose 1-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_19297_c",
+      "flux": -1000.0,
+      "equation": "ATP + beta-alanine + histidine <=> ADP + carnosine + H+ + Pi"
+    },
+    {
+      "reaction": "THG_RHEA_12821_c",
+      "flux": 1000.0,
+      "equation": "2-deoxy-D-ribose 5-phosphate <=> acetaldehyde + D-glyceraldehyde 3-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_11264_c",
+      "flux": 544.1309914925813,
+      "equation": "H+ + NADH + O2 --> H2O2 + NAD+"
+    },
+    {
+      "reaction": "THG_RHEA_69596_c",
+      "flux": 450.09335624059725,
+      "equation": "AMP + inosine <=> adenosine + IMP"
+    },
+    {
+      "reaction": "THG_RHEA_15229_c",
+      "flux": -427.7551161538438,
+      "equation": "GTP + H+ + alpha-D-mannose 1-phosphate <=> GDP-mannose + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_13237_c",
+      "flux": 427.7551161538438,
+      "equation": "glutamine + beta-D-fructose 6-phosphate <=> glucosamine-6-phosphate + glutamate"
+    },
+    {
+      "reaction": "THG_RHEA_12356_c",
+      "flux": 427.7551161538438,
+      "equation": "alpha-D-mannose 6-phosphate <=> beta-D-fructose 6-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_11140_c",
+      "flux": 427.7551161538438,
+      "equation": "alpha-D-mannose 1-phosphate <=> alpha-D-mannose 6-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_16109_c",
+      "flux": -399.8554055928882,
+      "equation": "ATP + beta-D-fructose 6-phosphate <=> ADP + H+ + beta-D-fructose 1,6-bisphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_14729_c",
+      "flux": -399.8554055928882,
+      "equation": "beta-D-fructose 1,6-bisphosphate <=> DHAP + D-glyceraldehyde 3-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_17053_c",
+      "flux": -399.1394420842015,
+      "equation": "D-glyceraldehyde 3-phosphate + sedoheptulose-7-phosphate <=> erythrose-4-phosphate + beta-D-fructose 6-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_79859_m",
+      "flux": 7.775089757596377,
+      "equation": "CDP + GTP <=> CTP + GDP"
+    },
+    {
+      "reaction": "THG_RHEA_79855_m",
+      "flux": 7.775089757596377,
+      "equation": "CMP + GTP <=> CDP + GDP"
+    },
+    {
+      "reaction": "THG_RHEA_69592_c",
+      "flux": -7.012043756258947,
+      "equation": "CMP + inosine <=> cytidine + IMP"
+    },
+    {
+      "reaction": "THG_RHEA_45304_g",
+      "flux": -2.2816936527797282,
+      "equation": "H2O + 1,2-dihexadecanoyl-sn-glycero-3-phosphocholine <=> H+ + phosphocholine + 1,2-dihexadecanoyl-sn-glycerol"
+    },
+    {
+      "reaction": "THG_RHEA_43324_g",
+      "flux": 2.2816936527797282,
+      "equation": "ceramide pool + 1,2-dihexadecanoyl-sn-glycero-3-phosphocholine <=> SM pool + 1,2-dihexadecanoyl-sn-glycerol"
+    },
+    {
+      "reaction": "THG_RHEA_79867_m",
+      "flux": 1.3478583492949345,
+      "equation": "dTDP + GTP <=> dTTP + GDP"
+    },
+    {
+      "reaction": "THG_RHEA_23536_c",
+      "flux": -0.7159635086866527,
+      "equation": "alpha-D-glucose 1-phosphate <=> alpha-D-glucose 6-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_19889_c",
+      "flux": 0.7159635086866527,
+      "equation": "H+ + UTP + alpha-D-glucose 1-phosphate --> PPi + UDP-glucose"
+    },
+    {
+      "reaction": "THG_RHEA_11816_c",
+      "flux": -0.7159635086866527,
+      "equation": "alpha-D-glucose 6-phosphate <=> beta-D-fructose 6-phosphate"
+    },
+    {
+      "reaction": "THG_RHEA_79863_m",
+      "flux": 0.006966458883996291,
+      "equation": "GTP + UDP <=> GDP + UTP"
+    },
+    {
+      "reaction": "THG_RHEA_79423_c",
+      "flux": 0.006966458883996291,
+      "equation": "thiamin + UTP <=> H+ + thiamin-PP + UMP"
+    }
+  ],
+  "biomass_ntp_rule_human_database_only": 124.93999489016839,
+  "biomass_ntp_rule_all_reactions": 107.09142419157291,
+  "ntp_rule_matches": [
+    {
+      "reaction": "MAR04147",
+      "kind": "human_gem",
+      "name": "Succinate:CoA ligase (GDP-forming)",
+      "equation_ntp_consuming": "CoA + GTP + succinate <=> GDP + Pi + succinyl-CoA"
+    },
+    {
+      "reaction": "MAR04152",
+      "kind": "human_gem",
+      "name": "Succinate:CoA ligase (ADP-forming)",
+      "equation_ntp_consuming": "(written reverse) ADP + Pi + succinyl-CoA <=> ATP + CoA + succinate"
+    },
+    {
+      "reaction": "MAR06926",
+      "kind": "human_gem",
+      "name": "methylcrotonoyl-CoA carboxylase (2-methylglutaconyl-CoA)",
+      "equation_ntp_consuming": "(written reverse) 2-methylglutaconyl-CoA + ADP + H+ + Pi <=> ATP + HCO3- + tiglyl-CoA"
+    },
+    {
+      "reaction": "MAR08662",
+      "kind": "human_gem",
+      "name": "Itaconate:CoA ligase (GDP-forming)",
+      "equation_ntp_consuming": "CoA + GTP + itaconate <=> GDP + itaconyl-CoA + Pi"
+    },
+    {
+      "reaction": "MAR08663",
+      "kind": "human_gem",
+      "name": "Itaconate:CoA ligase (ADP-forming)",
+      "equation_ntp_consuming": "(written reverse) ADP + itaconyl-CoA + Pi <=> ATP + CoA + itaconate"
+    },
+    {
+      "reaction": "MAR08667",
+      "kind": "human_gem",
+      "name": "succinate-CoA ligase (ADP-forming) (mesaconyl-CoA)",
+      "equation_ntp_consuming": "(written reverse) ADP + mesaconyl-CoA + Pi <=> ATP + CoA + mesaconate"
+    },
+    {
+      "reaction": "MAR08668",
+      "kind": "human_gem",
+      "name": "succinate-CoA ligase (ADP-forming) (mesaconate)",
+      "equation_ntp_consuming": "CoA + GTP + mesaconate <=> GDP + mesaconyl-CoA + Pi"
+    },
+    {
+      "reaction": "MAR09505",
+      "kind": "human_gem",
+      "name": "alpha-tubulin:L-tyrosine ligase (ADP-forming)",
+      "equation_ntp_consuming": "(written reverse) ADP + alpha tubulin + H+ + Pi <=> ATP + detyrosinated alpha-tubulin + tyrosine"
+    },
+    {
+      "reaction": "THG_mar09505_n_f46aff10d031",
+      "kind": "thg_copy",
+      "name": "alpha-tubulin:L-tyrosine ligase (ADP-forming)",
+      "equation_ntp_consuming": "(written reverse) ADP + H+ + Pi + alpha tubulin <=> ATP + detyrosinated alpha-tubulin + tyrosine"
+    },
+    {
+      "reaction": "THG_RHEA_82599_r",
+      "kind": "human_database",
+      "name": "2 ATP = 5'-triphosphoadenylyl-(2'->5')-adenosine + diphosphate",
+      "equation_ntp_consuming": "2 ATP <=> PPi + 5'-triphosphoadenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_82599_n",
+      "kind": "human_database",
+      "name": "2 ATP = 5'-triphosphoadenylyl-(2'->5')-adenosine + diphosphate",
+      "equation_ntp_consuming": "2 ATP <=> PPi + 5'-triphosphoadenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_82599_m",
+      "kind": "human_database",
+      "name": "2 ATP = 5'-triphosphoadenylyl-(2'->5')-adenosine + diphosphate",
+      "equation_ntp_consuming": "2 ATP <=> PPi + 5'-triphosphoadenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_82599_e",
+      "kind": "human_database",
+      "name": "2 ATP = 5'-triphosphoadenylyl-(2'->5')-adenosine + diphosphate",
+      "equation_ntp_consuming": "2 ATP <=> PPi + 5'-triphosphoadenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_82599_c",
+      "kind": "human_database",
+      "name": "2 ATP = 5'-triphosphoadenylyl-(2'->5')-adenosine + diphosphate",
+      "equation_ntp_consuming": "2 ATP <=> PPi + 5'-triphosphoadenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_59568_c",
+      "kind": "human_database",
+      "name": "4-aminobutanoate + L-histidine + ATP = L-homocarnosine + ADP + phosphate + H(+)",
+      "equation_ntp_consuming": "4-aminobutyrate + ATP + histidine <=> ADP + H+ + homocarnosine + Pi"
+    },
+    {
+      "reaction": "THG_RHEA_53612_c",
+      "kind": "human_database",
+      "name": "D-ribulose 5-phosphate + CTP + H(+) = CDP-D-ribulose + diphosphate",
+      "equation_ntp_consuming": "CTP + H+ + ribulose-5-phosphate <=> PPi + CDP-D-ribulose"
+    },
+    {
+      "reaction": "THG_RHEA_47136_r",
+      "kind": "human_database",
+      "name": "lithocholate + ATP + CoA = lithocholoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + CoA + lithocholate <=> AMP + PPi + lithocholoyl-CoA"
+    },
+    {
+      "reaction": "THG_RHEA_47136_a",
+      "kind": "human_database",
+      "name": "lithocholate + ATP + CoA = lithocholoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + CoA + lithocholate <=> lithocholoyl-CoA + AMP + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_45676_r",
+      "kind": "human_database",
+      "name": "1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphate + CTP + H(+) = 1,2-di-(9Z-octadecenoyl)-sn-glycero-3-cytidine-5'-diphosphate + diphosphate",
+      "equation_ntp_consuming": "H+ + 1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphate + CTP <=> PPi + 1,2-di-(9Z-octadecenoyl)-sn-glycero-3-cytidine-5'-diphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_45672_r",
+      "kind": "human_database",
+      "name": "1,2-di-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphate + CTP + H(+) = 1,2-di-(9Z,12Z-octadecadienoyl)-sn-glycero-3-cytidine-5'-diphosphate + diphosphate",
+      "equation_ntp_consuming": "H+ + 1,2-di-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphate + CTP <=> PPi + 1,2-di-(9Z,12Z-octadecadienoyl)-sn-glycero-3-cytidine-5'-diphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_45668_r",
+      "kind": "human_database",
+      "name": "1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphate + CTP + H(+) = 1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-cytidine-5'-diphosphate + diphosphate",
+      "equation_ntp_consuming": "H+ + 1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphate + CTP <=> PPi + 1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-cytidine-5'-diphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_45664_r",
+      "kind": "human_database",
+      "name": "1-octadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphate + CTP + H(+) = 1-octadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-cytidine-5'-diphosphate + diphosphate",
+      "equation_ntp_consuming": "H+ + 1-octadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphate + CTP <=> PPi + 1-octadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-cytidine-5'-diphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_45660_r",
+      "kind": "human_database",
+      "name": "1-octadecanoyl-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphate + CTP + H(+) = 1-octadecanoyl-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-cytidine-5'-diphosphate + diphosphate",
+      "equation_ntp_consuming": "H+ + 1-octadecanoyl-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphate + CTP <=> PPi + 1-octadecanoyl-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-cytidine-5'-diphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_45656_r",
+      "kind": "human_database",
+      "name": "1,2-di-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphate + CTP + H(+) = 1,2-di-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-cytidine-5'-diphosphate + diphosphate",
+      "equation_ntp_consuming": "H+ + 1,2-di-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphate + CTP <=> PPi + 1,2-di-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-cytidine-5'-diphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_45652_r",
+      "kind": "human_database",
+      "name": "1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate + CTP + H(+) = 1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-cytidine-5'-diphosphate + diphosphate",
+      "equation_ntp_consuming": "H+ + 1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate + CTP <=> PPi + 1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-cytidine-5'-diphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_45648_r",
+      "kind": "human_database",
+      "name": "1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate + CTP + H(+) = 1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-cytidine-5'-diphosphate + diphosphate",
+      "equation_ntp_consuming": "H+ + 1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate + CTP <=> PPi + 1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-cytidine-5'-diphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_36139_x",
+      "kind": "human_database",
+      "name": "(E)-hexadec-2-enoate + ATP + CoA = (2E)-hexadecenoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + CoA + (E)-hexadec-2-enoate <=> (2E)-hexadecenoyl-CoA + AMP + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_36139_v",
+      "kind": "human_database",
+      "name": "(E)-hexadec-2-enoate + ATP + CoA = (2E)-hexadecenoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + CoA + (E)-hexadec-2-enoate <=> (2E)-hexadecenoyl-CoA + AMP + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_36139_r",
+      "kind": "human_database",
+      "name": "(E)-hexadec-2-enoate + ATP + CoA = (2E)-hexadecenoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + CoA + (E)-hexadec-2-enoate <=> (2E)-hexadecenoyl-CoA + AMP + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_36139_m",
+      "kind": "human_database",
+      "name": "(E)-hexadec-2-enoate + ATP + CoA = (2E)-hexadecenoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + CoA + (E)-hexadec-2-enoate <=> (2E)-hexadecenoyl-CoA + AMP + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_36139_c",
+      "kind": "human_database",
+      "name": "(E)-hexadec-2-enoate + ATP + CoA = (2E)-hexadecenoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + CoA + (E)-hexadec-2-enoate <=> (2E)-hexadecenoyl-CoA + AMP + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_36139_a",
+      "kind": "human_database",
+      "name": "(E)-hexadec-2-enoate + ATP + CoA = (2E)-hexadecenoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + CoA + (E)-hexadec-2-enoate <=> (2E)-hexadecenoyl-CoA + AMP + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_34935_m",
+      "kind": "human_database",
+      "name": "2 ATP + H(+) = P(1),P(4)-bis(5'-adenosyl) tetraphosphate + diphosphate",
+      "equation_ntp_consuming": "2 ATP + H+ <=> PPi + P1,P4-bis(5-adenosyl)-tetraphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_34935_e",
+      "kind": "human_database",
+      "name": "2 ATP + H(+) = P(1),P(4)-bis(5'-adenosyl) tetraphosphate + diphosphate",
+      "equation_ntp_consuming": "2 ATP + H+ <=> PPi + P1,P4-bis(5-adenosyl)-tetraphosphate"
+    },
+    {
+      "reaction": "THG_RHEA_34935_c",
+      "kind": "human_database",
+      "name": "2 ATP + H(+) = P(1),P(4)-bis(5'-adenosyl) tetraphosphate + diphosphate",
+      "equation_ntp_consuming": "2 ATP + H+ <=> P1,P4-bis(5-adenosyl)-tetraphosphate + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_34407_r",
+      "kind": "human_database",
+      "name": "3 ATP = 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine + 2 diphosphate",
+      "equation_ntp_consuming": "3 ATP <=> 2 PPi + 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_34407_n",
+      "kind": "human_database",
+      "name": "3 ATP = 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine + 2 diphosphate",
+      "equation_ntp_consuming": "3 ATP <=> 2 PPi + 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_34407_m",
+      "kind": "human_database",
+      "name": "3 ATP = 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine + 2 diphosphate",
+      "equation_ntp_consuming": "3 ATP <=> 2 PPi + 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_34407_g",
+      "kind": "human_database",
+      "name": "3 ATP = 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine + 2 diphosphate",
+      "equation_ntp_consuming": "3 ATP <=> 2 PPi + 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_34407_e",
+      "kind": "human_database",
+      "name": "3 ATP = 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine + 2 diphosphate",
+      "equation_ntp_consuming": "3 ATP <=> 2 PPi + 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_34407_c",
+      "kind": "human_database",
+      "name": "3 ATP = 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine + 2 diphosphate",
+      "equation_ntp_consuming": "3 ATP <=> 2 PPi + 5'-triphosphoadenylyl-(2'->5')-adenylyl-(2'->5')-adenosine"
+    },
+    {
+      "reaction": "THG_RHEA_32231_m",
+      "kind": "human_database",
+      "name": "(6S)-NADPHX + ATP = ADP + phosphate + NADPH + H(+)",
+      "equation_ntp_consuming": "ATP + (6S)-NADPHX <=> ADP + H+ + NADPH + Pi"
+    },
+    {
+      "reaction": "THG_RHEA_26193_m",
+      "kind": "human_database",
+      "name": "(S)-malate + ATP + CoA = (S)-malyl-CoA + ADP + phosphate",
+      "equation_ntp_consuming": "ATP + CoA + malate <=> ADP + Pi + (S)-malyl-CoA"
+    },
+    {
+      "reaction": "THG_RHEA_19297_c",
+      "kind": "human_database",
+      "name": "beta-alanine + L-histidine + ATP = carnosine + ADP + phosphate + H(+)",
+      "equation_ntp_consuming": "ATP + beta-alanine + histidine <=> ADP + carnosine + H+ + Pi"
+    },
+    {
+      "reaction": "THG_RHEA_19017_m",
+      "kind": "human_database",
+      "name": "(6S)-NADHX + ATP = ADP + phosphate + NADH + H(+)",
+      "equation_ntp_consuming": "ATP + (6S)-NADHX <=> ADP + H+ + NADH + Pi"
+    },
+    {
+      "reaction": "THG_RHEA_15229_c",
+      "kind": "human_database",
+      "name": "alpha-D-mannose 1-phosphate + GTP + H(+) = GDP-alpha-D-mannose + diphosphate",
+      "equation_ntp_consuming": "GTP + H+ + alpha-D-mannose 1-phosphate <=> GDP-mannose + PPi"
+    },
+    {
+      "reaction": "THG_RHEA_13549_c",
+      "kind": "human_database",
+      "name": "beta-L-fucose 1-phosphate + GTP + H(+) = GDP-beta-L-fucose + diphosphate",
+      "equation_ntp_consuming": "GTP + H+ + beta-L-fucose 1-phosphate <=> PPi + GDP-beta-L-fucose"
+    },
+    {
+      "reaction": "THG_RHEA_12456_c",
+      "kind": "human_database",
+      "name": "D-ribitol 5-phosphate + CTP + H(+) = CDP-L-ribitol + diphosphate",
+      "equation_ntp_consuming": "CTP + H+ + D-ribitol 5-phosphate <=> PPi + CDP-L-ribitol"
+    },
+    {
+      "reaction": "THG_RHEA_10132_m",
+      "kind": "human_database",
+      "name": "benzoate + ATP + CoA = benzoyl-CoA + AMP + diphosphate",
+      "equation_ntp_consuming": "ATP + benzoate + CoA <=> AMP + PPi + benzoyl-CoA"
+    }
+  ]
+}

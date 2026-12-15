@@ -3,7 +3,7 @@
 Run on rigs-server from `~/thg-comparison` (`git archive` of `fab78f2`) by
 `publication/ws1/comparison_pipeline.sh`, state `~/comparison`. Copied back on
 2026-12-11 to `runs/comparison-rigs/` (tar over ssh). All 25 files match rigs
-by SHA-256. Model inputs and their SHA-256 are in
+by SHA-256 (checked again 2026-12-15). Model inputs and their SHA-256 are in
 `runs/comparison-rigs/inputs.log` and `publication/comparison-models/README.md`.
 
 | Step | Start (CET) | End | rc |
