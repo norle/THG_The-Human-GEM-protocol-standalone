@@ -1,15 +1,37 @@
-# Publication checklist — 7 December 2026
+# Publication checklist — 15 December 2026
 
-Draft v3 is written on the v5 reference: text, Figures 1–4 and Table 1. The v5
-reference passes conservation, leak and all-compartment energy checks, all
-VerifyModel and Essential tasks, and 254 of 257 Full tasks.
-[Draft v3](manuscript/draft-v3.md) · [v5 results](manuscript/draft-v5-results/README.md) ·
-[Claim audit](manuscript/evidence-audit.md#draft-v3-v5-reference)
+Draft v6 is written on the v8 reference (release build plus the Human
+Database): text, Abstract, Author Summary, Figures 1–7 and Table 1. The v8
+reference has no energy cycle in 99 pools, passes conservation and leak
+checks, VerifyModel 21/21, Essential 57/57 and Full 255/257 (255/255 mapped
+under Gurobi). Its biomass optimum is 168.27 (107.09 without the Human
+Database), disclosed in R3 and Limitations.
+[Draft v6](manuscript/draft-v6.md) · [v8 results](manuscript/draft-v8-results/README.md) ·
+[Claim audit](manuscript/evidence-audit.md#draft-v6-v8-reference)
 
 ## Open items
 
-- [ ] **Endothelial pathway names fixed (2026-12-14); rerun endothelial and
-  energy-all on rigs.** v8 `endothelial` failed (rc 2): `T_Lglycine_c_r`
+- [ ] **Title.** Pick one of the three candidates under `# [Title TBD]` in
+  draft v6, or another.
+- [ ] **Thesis reference.** Author, title and year for `[REF thesis]` (R6 and
+  Methods); then renumber references 1–42 by first citation.
+- [ ] **Supplement S1–S12** (list at the end of draft v6) and the **cover
+  letter**.
+- [ ] **Release decisions:** public repository and Zenodo deposit (the
+  `[TODO before submission]` in Data and Code Availability); nothing is public
+  yet.
+- [ ] **Full legacy gap-filling rerun on the same input (spec N2).** Draft v6
+  reports only the `sink_only` summary (2,593 of 6,263 targets).
+- [ ] **Reference list checks:** authors of refs 40–42 are marked
+  `[check author list]`.
+
+- [x] **Draft v6 on v8 (Tasks 8–12, 2026-12-15).** v8 results copied back and
+  verified (`e0c34bd`), gap-filling and comparison tables (`c9b33ff`),
+  numbers, Table 1 and claim audit (`def7a1a`), figures (`8798072`), Abstract
+  299 words and Author Summary 189 words; no banned phrases.
+
+- [x] **Endothelial pathway names fixed (2026-12-14); rerun endothelial and
+  energy-all on rigs (done 2026-12-14 11:59, all rc 0).** v8 `endothelial` failed (rc 2): `T_Lglycine_c_r`
   imbalanced, C +18 H +28. Cause: the pathway loader's substring fallback
   (`find_metabolite_robust`) resolved names the model does not use to the first
   metabolite *containing* them: `L-glycine` → Acetyl-Glycine[c] and, in v8,
@@ -29,7 +51,7 @@ VerifyModel and Essential tasks, and 254 of 257 Full tasks.
   endothelial numbers; draft v6 has none (all `⟦v8:endothelial.*⟧`).
   `compare-release` (rc 1) still to be read in Task 8.
 
-- [ ] **v8 build running on rigs-server (started 2026-12-11T15:02:55+01:00).**
+- [x] **v8 build on rigs-server (started 2026-12-11T15:02:55+01:00; finished, copied back 2026-12-15).**
   Release config plus the Human Database (`configs/rhea-enzymes-v1.json`, SHA-256 `a5d4ee46…`).
   Code `3378231` synced into `~/thg-standalone` by `git archive`; state `~/v8`,
   run `runs/v8-reference`, `publication/ws1/v8_pipeline.sh`. Dry run on the
