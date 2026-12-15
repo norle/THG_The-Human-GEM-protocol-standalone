@@ -1,0 +1,15 @@
+{
+  "components": 1065,
+  "outside_largest": {
+    "mixed": 27,
+    "no_human_database": 665,
+    "only_human_database": 372
+  },
+  "human_database_only_by_reactions": {
+    "1": 328,
+    "2": 42,
+    "3+": 2
+  },
+  "human_database_in_largest": 1604,
+  "largest_component_reactions": 15868
+}

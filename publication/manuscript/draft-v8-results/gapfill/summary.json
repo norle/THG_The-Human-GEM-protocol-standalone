@@ -1,0 +1,84 @@
+{
+  "v8": {
+    "method": "sink-milp",
+    "status": "partial",
+    "stop_reason": "energy-cycle-gate",
+    "targets": 6263,
+    "coverable_targets": 520,
+    "sink_only": 2593,
+    "candidates_in_milp": 290,
+    "candidate_coverage": {
+      "already-present": 62,
+      "available": 3239,
+      "connector": 1,
+      "connector-inactive": 33,
+      "rejected-energy-cycle": 1,
+      "selected": 56,
+      "selected-inactive": 69
+    },
+    "connectors_proposed": 34,
+    "connectors_kept": 1,
+    "connectors_inactive": 33,
+    "milp_selected": 126,
+    "kept_after_recheck": 56,
+    "dropped_inactive": 69,
+    "rejected_energy": 1,
+    "rejected_energy_reactions": [
+      "GAPFILL_PTR_MAM02530c_MAM02530m"
+    ],
+    "final_ptrs": 57,
+    "milp_status": "optimal",
+    "mip_gap": 0.0,
+    "before_metrics": {
+      "components": 112,
+      "dead_ends": 8549,
+      "reactions": 19457
+    },
+    "after_metrics": {
+      "components": 110,
+      "dead_ends": 8489,
+      "reactions": 19514
+    }
+  },
+  "release": {
+    "method": "sink-milp",
+    "status": "partial",
+    "stop_reason": "energy-cycle-gate",
+    "targets": 4551,
+    "coverable_targets": 439,
+    "sink_only": 2289,
+    "candidates_in_milp": 271,
+    "candidate_coverage": {
+      "already-present": 62,
+      "available": 3275,
+      "connector": 1,
+      "connector-inactive": 36,
+      "rejected-energy-cycle": 1,
+      "selected": 58,
+      "selected-inactive": 60
+    },
+    "connectors_proposed": 37,
+    "connectors_kept": 1,
+    "connectors_inactive": 36,
+    "milp_selected": 119,
+    "kept_after_recheck": 58,
+    "dropped_inactive": 60,
+    "rejected_energy": 1,
+    "rejected_energy_reactions": [
+      "GAPFILL_PTR_MAM02530c_MAM02530m"
+    ],
+    "final_ptrs": 59,
+    "milp_status": "optimal",
+    "mip_gap": 0.0,
+    "before_metrics": {
+      "components": 105,
+      "dead_ends": 6311,
+      "reactions": 17334
+    },
+    "after_metrics": {
+      "components": 103,
+      "dead_ends": 6248,
+      "reactions": 17393
+    }
+  }
+}
