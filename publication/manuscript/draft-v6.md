@@ -207,7 +207,8 @@ exactly and 1,254 share at least one compartment, against
 
 ### R2b. More human reactions: a Human Database built from reviewed UniProt enzymes and Rhea
 
-*[Figure 5: catalogue funnel, reactions added per compartment, flux classes.]*
+*[Figure 5: (A) catalogue funnel; (B) outcome per placement record;
+(C) added reactions per compartment by flux class.]*
 
 The 2023 protocol merged a separately built Human Database into the expanded
 reference. The update rebuilds it from two curated, openly licensed sources:
@@ -242,12 +243,12 @@ other Rhea reactions, 540 (1,448 records) were already present
 (69 existing Human-GEM reactions gained a Rhea identifier),
 541 (1,292 records) needed a generic chemical, 856 (2,130 records) matched
 several pools and 80 (125 records) did not balance on the model's species
-(Figure 5A). The
+(Figure 5B). The
 direction rules made 285 reversible additions one-way, and no
 one-way addition disagreed with a rule. The energy gate rejected 28 Rhea
 reactions (34 records).
 The additions bring 259 new genes and 2,581
-created pools (Figure 5B).
+created pools.
 
 As for β2 copies, placement is not capability. Of the 2,123 Human
 Database reactions in the reference, 127 carry flux
@@ -260,8 +261,8 @@ created pool and 48 are blocked on native pools only
 
 ### R3. Which direction: energy cycles in every compartment and biomass without ATP-free phosphorylation
 
-*[Figure 3: energy cycles across all compartments for v8 and the comparison
-models, the two rules, biomass.]*
+*[Figure 3: (A) energy assay over 99 pools in v8; (B) cycles in the comparison
+models; (C) the two direction rules; (D) default-bounds biomass optimum.]*
 
 The published THG-2023 model fails even the cytosolic check: it charges 10 of
 11 cytosolic carriers from nothing (Table 1). Standard quality suites assay
@@ -295,7 +296,7 @@ from inorganic phosphate and membrane nucleoside-diphosphate kinase copies
 pass the phosphate on (net NDP + Pᵢ → NTP). Supplementary Data S3 lists every
 witness reaction with its flux.
 
-The same assay on the comparison models (Figure 3A, right) finds the same
+The same assay on the comparison models (Figure 3B) finds the same
 single ER acetyl-CoA cycle in the Human1 release behind THG-2023 (one of 49
 pools), so the cycle predates Human-GEM 2.1.1. Recon3D has three acetyl-CoA
 cycles, in the Golgi, mitochondria and peroxisome (over the 29 pools whose
@@ -306,7 +307,7 @@ has none of 90.
 
 Copied reactions inherit their parent's reversibility, so the update makes
 chemically irreversible reactions one-way on the β1 export, before β2 copies
-anything (Figure 3B). Twenty-five reactions were made irreversible by two
+anything (Figure 3C). Twenty-five reactions were made irreversible by two
 chemical rules: 12 by an O₂-consuming oxygenation rule (7 restricted to their
 existing forward direction, 5 reoriented) and 13 by a phosphate or
 pyrophosphate hydrolysis rule (all restricted). Reactions moving H⁺ or Na⁺
@@ -333,7 +334,7 @@ copy and leaves the ER cycle, which is in the input model before any copying.
 Curating the parent direction removes both kinds of cycle and keeps the copy.
 
 Closing reversible phosphatases also exposed an artifact in the default-bounds
-biomass optimum (Figure 3C). The optimum falls from 124.94 in the uncurated
+biomass optimum (Figure 3D). The optimum falls from 124.94 in the uncurated
 THG build (124.87 in patched Human-GEM 2.1.1; 187.35 in THG-2023 and in the
 Human1 release behind it) to 107.09 in the curated release reference. Reopening any one
 of four phosphatases, `MAR02124` (dTDP diphosphohydrolase), `MAR02125` (dTTP
@@ -373,7 +374,9 @@ artifact; deciding these directions needs per-reaction thermodynamics.
 
 #### R4a. Experimentally supported Rhea transports
 
-*[Figure 4: v5 Figure 4 panels with v8 numbers.]*
+*[Figure 4: (A) single-solute PTR against the SLC41A1 antiporter; (B) catalogue
+outcomes; (C) added transports by membrane and mechanism, by flux and reason;
+(D) pools created by the transport stage.]*
 
 A putative transport reaction moves one solute reversibly between two
 compartments, whereas biological transporters often couple cargo to ion
@@ -412,8 +415,9 @@ inventory of metabolites that the model lacks.
 
 #### R4b. Redesigned gap filling
 
-*[Figure 6: connectivity of the 2025 builds and v8, sink-only credit,
-ceiling.]*
+*[Figure 6: (A) metabolite-graph components across models; (B) sink-only
+targets; (C) PTRs selected by the MILP; (D) the PTR ceiling (v7 gap-fill
+source).]*
 
 The 2023 protocol had no gap filling. The problem came later: the November
 2025 builds on Human-GEM 1.19 left compartments and components disconnected
@@ -441,9 +445,9 @@ The redesign changes four rules of the 2025 scripts (Table 2):
 
 In v8, 6,263 targets were evaluated, of which
 2,593 were unblocked only by temporary sinks: the credit the
-2025 scripts counted and the update does not. Of 126
+2025 scripts counted and the update does not (Figure 6B). Of 126
 PTRs selected by the MILP, 56 were kept after the recheck
-without sinks and the energy gate rejected 1; with
+without sinks and the energy gate rejected 1 (Figure 6C); with
 one connector, the reference has 57 PTRs.
 
 #### R4c. Placement is not capability
@@ -453,7 +457,7 @@ forced every candidate PTR into the gapfill source of the v7 build at once.
 Flux-capable copies rose to 1,968 of 4,379, which still left 2,411 copies
 blocked whatever PTRs are added, and the network gained a cytosolic acetyl-CoA
 energy cycle (`MAM01261c`) even with energy carriers excluded from PTR
-generation (Figure 6C). 608 of the 878 extra flux-capable copies were in `a`
+generation (Figure 6D). 608 of the 878 extra flux-capable copies were in `a`
 (+424) and `v` (+184), shortcut routes into cofactor-poor compartments rather
 than biology. What limits flux in these compartments is missing pools, not
 missing transports. Blocked copies are therefore kept as a record of located
@@ -507,7 +511,8 @@ pseudo-reactions.
 
 ### R6. Tissue and cell-type models: per-sample reduction and module extension
 
-*[Figure 7: per-sample lung reduction and the endothelial module.]*
+*[Figure 7: (A) active reactions per lung sample; (B) tasks and the bile-acid
+trace; (C) reactions removed by GIMME; (D) the endothelial module.]*
 
 The update builds tissue and cell-type models from the pinned reference with a
 per-sample reduction. A MATLAB version of the method was developed in our
@@ -539,7 +544,7 @@ explicitly (Supplementary Data S10).
 **Module extension before reduction.** A curated endothelial glycocalyx and
 cytoskeleton module (307 reactions, 220 metabolites, a new glycocalyx
 compartment `gl`) is added to the pinned reference and then reduced with the
-same per-sample method (Figure 7C). 205 reactions are element-balanced and 102
+same per-sample method (Figure 7D). 205 reactions are element-balanced and 102
 are macromolecule assembly or turnover reactions flagged `"balance": "lumped"`;
 the loader rejects any unflagged imbalance. All
 307 module reactions carry flux and all are kept, with no unconserved

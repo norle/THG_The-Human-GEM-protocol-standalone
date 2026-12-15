@@ -1,0 +1,1223 @@
+{
+ "reference": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+ "lung_model": "runs/v8-lung-preserved/artifacts/export-cell-specific/attempt-0001/cell-specific-model.json",
+ "removed": 305,
+ "by_origin": {
+  "human-gem": 204,
+  "rhea": 71,
+  "copy": 30
+ },
+ "by_subsystem": {
+  "Transport reactions": 148,
+  "Human Database (Rhea)": 63,
+  "": 30,
+  "Bile acid biosynthesis": 15,
+  "Drug metabolism": 7,
+  "Fatty acid oxidation": 5,
+  "Sphingolipid metabolism": 4,
+  "Phenylalanine, tyrosine and tryptophan biosynthesis": 4,
+  "Galactose metabolism": 3,
+  "Glycerophospholipid metabolism": 2,
+  "Glycosphingolipid biosynthesis-ganglio series": 2,
+  "Androgen metabolism": 2,
+  "Pyruvate metabolism": 2,
+  "Retinol metabolism": 2,
+  "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism": 2,
+  "Glycosphingolipid metabolism": 1,
+  "Cholesterol metabolism": 1,
+  "Steroid metabolism": 1,
+  "Phosphatidylinositol phosphate metabolism": 1,
+  "Pyrimidine metabolism": 1,
+  "Glycine, serine and threonine metabolism": 1,
+  "Heme degradation": 1,
+  "Tyrosine metabolism": 1,
+  "Eicosanoid metabolism": 1,
+  "Isolated": 1,
+  "Purine metabolism": 1,
+  "Oxidative phosphorylation": 1,
+  "Acyl-CoA hydrolysis": 1,
+  "Arginine and proline metabolism": 1
+ },
+ "rhea": [
+  {
+   "reaction": "THG_RHEA_10076_a",
+   "membrane": "a",
+   "genes": [
+    {
+     "gene": "ENSG00000115850",
+     "symbol": null,
+     "lung_cpm_median": 0.04
+    }
+   ],
+   "equation": "1 lactose[a] + 1 H2O[a] --> 1 glucose[a] + 1 beta-D-galactose[a]"
+  },
+  {
+   "reaction": "THG_RHEA_11524_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 NADP+[c] + 1 5beta-cholestan-3-one[c] <=> 1 H+[c] + 1 NADPH[c] + 1 cholest-4-en-3-one[c]"
+  },
+  {
+   "reaction": "THG_RHEA_12729_a",
+   "membrane": "a",
+   "genes": [
+    {
+     "gene": "ENSG00000116745",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 lutein[a] <=> 1 (3R,3'S)-zeaxanthin[a]"
+  },
+  {
+   "reaction": "THG_RHEA_12729_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000116745",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 lutein[c] <=> 1 (3R,3'S)-zeaxanthin[c]"
+  },
+  {
+   "reaction": "THG_RHEA_13041_e",
+   "membrane": "e",
+   "genes": [
+    {
+     "gene": "ENSG00000240972",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    },
+    {
+     "gene": "ENSG00000276701",
+     "symbol": null,
+     "lung_cpm_median": null
+    }
+   ],
+   "equation": "1 L-dopachrome[e] <=> 1 5,6-dihydroxyindole-2-carboxylate[e]"
+  },
+  {
+   "reaction": "THG_RHEA_14037_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 NADP+[c] + 1 4,5beta-dihydrocortisone[c] <=> 1 cortisone[c] + 1 H+[c] + 1 NADPH[c]"
+  },
+  {
+   "reaction": "THG_RHEA_14401_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000198610",
+     "symbol": null,
+     "lung_cpm_median": 0.071
+    }
+   ],
+   "equation": "1 NADP+[c] + 1 chlordecone alcohol[c] <=> 1 H+[c] + 1 NADPH[c] + 1 chlordecone[c]"
+  },
+  {
+   "reaction": "THG_RHEA_16709_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000139287",
+     "symbol": null,
+     "lung_cpm_median": 0.017
+    }
+   ],
+   "equation": "1 O2[c] + 1 tryptophan[c] + 1 (6R)-L-erythro-5,6,7,8-tetrahydrobiopterin[c] --> 1 (4aS,6R)-4a-hydroxy-L-erythro-5,6,7,8-tetrahydrobiopterin[c] + 1 5-hydroxy-L-tryptophan[c]"
+  },
+  {
+   "reaction": "THG_RHEA_18201_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000180176",
+     "symbol": null,
+     "lung_cpm_median": 0.071
+    }
+   ],
+   "equation": "1 O2[c] + 1 tyrosine[c] + 1 (6R)-L-erythro-5,6,7,8-tetrahydrobiopterin[c] --> 1 L-dopa[c] + 1 (4aS,6R)-4a-hydroxy-L-erythro-5,6,7,8-tetrahydrobiopterin[c]"
+  },
+  {
+   "reaction": "THG_RHEA_18201_n",
+   "membrane": "n",
+   "genes": [
+    {
+     "gene": "ENSG00000180176",
+     "symbol": null,
+     "lung_cpm_median": 0.071
+    }
+   ],
+   "equation": "1 O2[n] + 1 (6R)-L-erythro-5,6,7,8-tetrahydrobiopterin[n] + 1 tyrosine[n] --> 1 (4aS,6R)-4a-hydroxy-L-erythro-5,6,7,8-tetrahydrobiopterin[n] + 1 L-dopa[n]"
+  },
+  {
+   "reaction": "THG_RHEA_18201_v",
+   "membrane": "v",
+   "genes": [
+    {
+     "gene": "ENSG00000180176",
+     "symbol": null,
+     "lung_cpm_median": 0.071
+    }
+   ],
+   "equation": "1 (6R)-L-erythro-5,6,7,8-tetrahydrobiopterin[v] + 1 O2[v] + 1 tyrosine[v] --> 1 (4aS,6R)-4a-hydroxy-L-erythro-5,6,7,8-tetrahydrobiopterin[v] + 1 L-dopa[v]"
+  },
+  {
+   "reaction": "THG_RHEA_22824_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000007001",
+     "symbol": null,
+     "lung_cpm_median": 0.052
+    }
+   ],
+   "equation": "1 deoxyuridine[c] + 1 Pi[c] <=> 1 uracil[c] + 1 2-deoxy-alpha-D-ribose 1-phosphate[c]"
+  },
+  {
+   "reaction": "THG_RHEA_24596_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000167011",
+     "symbol": null,
+     "lung_cpm_median": 0.013
+    }
+   ],
+   "equation": "1 acetyl-CoA[c] + 1 histidine[c] --> 1 CoA[c] + 1 H+[c] + 1 N(alpha)-acetyl-L-histidine[c]"
+  },
+  {
+   "reaction": "THG_RHEA_28707_ec",
+   "membrane": "ec",
+   "genes": [
+    {
+     "gene": "ENSG00000165794",
+     "symbol": "SLC39A2",
+     "lung_cpm_median": 0.078
+    }
+   ],
+   "equation": "1 Cd(2+)[c] <=> 1 Cd(2+)[e]"
+  },
+  {
+   "reaction": "THG_RHEA_30679_a",
+   "membrane": "a",
+   "genes": [
+    {
+     "gene": "ENSG00000115850",
+     "symbol": null,
+     "lung_cpm_median": 0.04
+    }
+   ],
+   "equation": "1 D-cellobiose[a] + 1 H2O[a] <=> 1 beta-D-glucose[a] + 1 glucose[a]"
+  },
+  {
+   "reaction": "THG_RHEA_31775_a",
+   "membrane": "a",
+   "genes": [
+    {
+     "gene": "ENSG00000116745",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 H2O[a] + 1 retinyl palmitate[a] <=> 1 11-cis-retinol[a] + 1 H+[a] + 1 palmitate[a]"
+  },
+  {
+   "reaction": "THG_RHEA_38223_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000204195",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 oleoyl-CoA[r] + 1 decan-1-ol[r] <=> 1 CoA[r] + 1 1-O-decyl-(9Z)-octadecenoate[r]"
+  },
+  {
+   "reaction": "THG_RHEA_38243_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000204195",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 oleoyl-CoA[r] + 1 eicosan-1-ol[r] <=> 1 CoA[r] + 1 1-O-eicosanyl (9Z)-octadecenoate[r]"
+  },
+  {
+   "reaction": "THG_RHEA_38299_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000106384",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 palmitoyl-CoA[r] + 1 1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycerol[r] <=> 1 CoA[r] + 1 1,3-dihexadecanoyl-2-(9Z-octadecenoyl)glycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_39951_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000166391",
+     "symbol": null,
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 oleoyl-CoA[r] + 1 2-(9Z-octadecenoyl)-glycerol[r] <=> 1 CoA[r] + 1 1,2-di-(9Z-octadecenoyl)-glycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_40575_x",
+   "membrane": "x",
+   "genes": [
+    {
+     "gene": "ENSG00000177465",
+     "symbol": null,
+     "lung_cpm_median": 0.154
+    }
+   ],
+   "equation": "1 H2O[x] + 1 glutaryl-CoA[x] <=> 1 CoA[x] + 1 H+[x] + 1 Glutarate[x]"
+  },
+  {
+   "reaction": "THG_RHEA_41752_a",
+   "membrane": "a",
+   "genes": [
+    {
+     "gene": "ENSG00000158786",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phospho-L-serine[a] + 1 H2O[a] <=> 1 1-hexadecanoyl-sn-glycero-3-phospho-L-serine[a] + 1 H+[a] + 1 oleate[a]"
+  },
+  {
+   "reaction": "THG_RHEA_42120_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000130948",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 5-alpha-dihydrotestosterone[r] + 1 NADP+[r] <=> 1 5alpha-androstane-3,17-dione[r] + 1 H+[r] + 1 NADPH[r]"
+  },
+  {
+   "reaction": "THG_RHEA_42156_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000130948",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 androsterone[r] + 1 H+[r] + 1 NADPH[r] <=> 1 NADP+[r] + 1 5alpha-androstane-3alpha,17beta-diol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_45112_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000186115",
+     "symbol": null,
+     "lung_cpm_median": 0.029
+    }
+   ],
+   "equation": "1 gamma-tocopherol[r] + 1 H+[r] + 1 NADPH[r] + 1 O2[r] --> 1 H2O[r] + 1 NADP+[r] + 1 13-hydroxy-gamma-tocopherol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_46628_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000130948",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 dehydroepiandrosterone[r] + 1 H+[r] + 1 NADPH[r] <=> 1 androstenediol[r] + 1 NADP+[r]"
+  },
+  {
+   "reaction": "THG_RHEA_46636_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 NADP+[c] + 1 5beta-dihydrotestosterone[c] <=> 1 H+[c] + 1 NADPH[c] + 1 testosterone[c]"
+  },
+  {
+   "reaction": "THG_RHEA_46644_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 cortisol[c] + 1 H+[c] + 1 NADPH[c] <=> 1 NADP+[c] + 1 5beta-dihydrocortisol[c]"
+  },
+  {
+   "reaction": "THG_RHEA_46652_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 H+[c] + 1 NADPH[c] + 1 epitestosterone[c] <=> 1 NADP+[c] + 1 5beta-dihydroepitestosterone[c]"
+  },
+  {
+   "reaction": "THG_RHEA_46656_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 4-androstene-3,17-dione[c] + 1 H+[c] + 1 NADPH[c] <=> 1 NADP+[c] + 1 5beta-androstane-3,17-dione[c]"
+  },
+  {
+   "reaction": "THG_RHEA_46660_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 H+[c] + 1 NADPH[c] + 1 progesterone[c] <=> 1 NADP+[c] + 1 5beta-pregnan-3,20-dione[c]"
+  },
+  {
+   "reaction": "THG_RHEA_46664_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 corticosterone[c] + 1 H+[c] + 1 NADPH[c] <=> 1 NADP+[c] + 1 5beta-dihydrocorticosterone[c]"
+  },
+  {
+   "reaction": "THG_RHEA_46668_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 11-deoxycorticosterone[c] + 1 H+[c] + 1 NADPH[c] <=> 1 NADP+[c] + 1 5beta-dihydrodeoxycorticosterone[c]"
+  },
+  {
+   "reaction": "THG_RHEA_46672_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 aldosterone[c] + 1 H+[c] + 1 NADPH[c] <=> 1 NADP+[c] + 1 5beta-dihydroaldosterone[c]"
+  },
+  {
+   "reaction": "THG_RHEA_47076_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 H+[c] + 1 NADPH[c] + 1 17beta-hydroxyandrosta-1,4-dien-3-one[c] <=> 1 NADP+[c] + 1 17beta-hydroxy-5beta-androst-1-en-3-one[c]"
+  },
+  {
+   "reaction": "THG_RHEA_47080_c",
+   "membrane": "c",
+   "genes": [
+    {
+     "gene": "ENSG00000122787",
+     "symbol": null,
+     "lung_cpm_median": 0.015
+    }
+   ],
+   "equation": "1 H+[c] + 1 NADPH[c] + 1 17beta-hydroxyestr-4-en-3-one[c] <=> 1 NADP+[c] + 1 17beta-hydroxy-5beta-estran-3-one[c]"
+  },
+  {
+   "reaction": "THG_RHEA_52448_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242515",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 16alpha-hydroxyestrone[r] + 1 UDP-glucuronate[r] <=> 1 H+[r] + 1 UDP[r] + 1 16alpha-hydroxyestrone 3-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_52468_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242515",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 estriol[r] + 1 UDP-glucuronate[r] <=> 1 H+[r] + 1 UDP[r] + 1 16alpha,17beta-estriol 3-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_52876_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242515",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 16beta,17beta-estriol[r] <=> 1 H+[r] + 1 UDP[r] + 1 16beta,17beta-estriol 3-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_52940_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000271271",
+     "symbol": null,
+     "lung_cpm_median": null
+    },
+    {
+     "gene": "ENSG00000288702",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 chenodiol[r] + 1 UDP-glucuronate[r] <=> 1 UDP[r] + 1 chenodeoxycholoyl-24-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53032_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242366",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 2-hydroxyestradiol-17beta[r] + 1 UDP-glucuronate[r] <=> 1 H+[r] + 1 UDP[r] + 1 17beta-estradiol 2-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53036_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242366",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 4-hydroxy-17beta-estradiol[r] + 1 UDP-glucuronate[r] <=> 1 H+[r] + 1 UDP[r] + 1 4-hydroxy-17beta-estradiol 3-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53052_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242366",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 4-hydroxyestrone[r] <=> 1 H+[r] + 1 UDP[r] + 1 4-hydroxyestrone 3-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53064_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242366",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 2-methoxyestrone[r] + 1 UDP-glucuronate[r] <=> 1 H+[r] + 1 UDP[r] + 1 2-methoxyestrone 3-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53068_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242366",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 4-methoxyestrone[r] <=> 1 H+[r] + 1 UDP[r] + 1 4-methoxyestrone 3-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53080_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242366",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 4-methoxy-17beta-estradiol[r] <=> 1 H+[r] + 1 UDP[r] + 1 4-methoxy-17beta-estradiol 3-O-(beta-D-glucuronate)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53480_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000130948",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 H+[r] + 1 NADPH[r] + 1 3beta-hydroxy-5alpha-androstan-17-one[r] <=> 1 NADP+[r] + 1 5alpha-androstane-3beta,17beta-diol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53484_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000130948",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 H+[r] + 1 NADPH[r] + 1 androst-4-ene-3,11,17-trione[r] <=> 1 NADP+[r] + 1 17beta-hydroxyandrost-4-ene-3,11-dione[r]"
+  },
+  {
+   "reaction": "THG_RHEA_53488_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000130948",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 11beta-hydroxyandrost-4-ene-3,17-dione[r] + 1 H+[r] + 1 NADPH[r] <=> 1 NADP+[r] + 1 11beta,17beta-dihydroxyandrost-4-ene-3-one[r]"
+  },
+  {
+   "reaction": "THG_RHEA_55836_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000244474",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 calcitriol[r] <=> 1 H+[r] + 1 UDP[r] + 1 calcitriol 25-O-(beta-D-glucuronide)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_55840_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000244474",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    },
+    {
+     "gene": "ENSG00000288702",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 calcidiol[r] <=> 1 H+[r] + 1 UDP[r] + 1 calcidiol 25-O-(beta-D-glucuronide)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_55844_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000244474",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 calcidiol[r] <=> 1 H+[r] + 1 UDP[r] + 1 calcidiol 3-O-(beta-D-glucuronide)[r]"
+  },
+  {
+   "reaction": "THG_RHEA_63744_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000242515",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    },
+    {
+     "gene": "ENSG00000288705",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 zolasartan[r] <=> 1 UDP[r] + 1 zolarsartan-1-N-beta-D-glucuronide[r]"
+  },
+  {
+   "reaction": "THG_RHEA_63748_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000288702",
+     "symbol": null,
+     "lung_cpm_median": 0.0
+    }
+   ],
+   "equation": "1 UDP-glucuronate[r] + 1 zolasartan[r] <=> 1 UDP[r] + 1 zolarsartan-2-N-beta-D-glucuronide[r]"
+  },
+  {
+   "reaction": "THG_RHEA_69639_a",
+   "membrane": "a",
+   "genes": [
+    {
+     "gene": "ENSG00000115850",
+     "symbol": null,
+     "lung_cpm_median": 0.04
+    }
+   ],
+   "equation": "1 phlorizin[a] + 1 H2O[a] <=> 1 phloretin[a] + 1 beta-D-glucose[a]"
+  },
+  {
+   "reaction": "THG_RHEA_69655_a",
+   "membrane": "a",
+   "genes": [
+    {
+     "gene": "ENSG00000115850",
+     "symbol": null,
+     "lung_cpm_median": 0.04
+    }
+   ],
+   "equation": "1 quercetin 3-O-beta-D-glucoside[a] + 1 H2O[a] <=> 1 quercetin[a] + 1 beta-D-glucose[a]"
+  },
+  {
+   "reaction": "THG_RHEA_72023_ec",
+   "membrane": "ec",
+   "genes": [
+    {
+     "gene": "ENSG00000197891",
+     "symbol": "SLC22A12",
+     "lung_cpm_median": 0.013
+    }
+   ],
+   "equation": "1 nicotinate[c] + 1 urate[e] <=> 1 nicotinate[e] + 1 urate[c]"
+  },
+  {
+   "reaction": "THG_RHEA_72039_ec",
+   "membrane": "ec",
+   "genes": [
+    {
+     "gene": "ENSG00000197891",
+     "symbol": "SLC22A12",
+     "lung_cpm_median": 0.013
+    }
+   ],
+   "equation": "1 nicotinate[c] + 1 orotate[e] <=> 1 nicotinate[e] + 1 orotate[c]"
+  },
+  {
+   "reaction": "THG_RHEA_72051_ec",
+   "membrane": "ec",
+   "genes": [
+    {
+     "gene": "ENSG00000149742",
+     "symbol": "SLC22A9",
+     "lung_cpm_median": 0.018
+    }
+   ],
+   "equation": "1 butyrate[e] + 1 estrone 3-sulfate[c] <=> 1 butyrate[c] + 1 estrone 3-sulfate[e]"
+  },
+  {
+   "reaction": "THG_RHEA_72403_ec",
+   "membrane": "ec",
+   "genes": [
+    {
+     "gene": "ENSG00000149452",
+     "symbol": "SLC22A8",
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 AKG[e] + 1 urate[c] <=> 1 AKG[c] + 1 urate[e]"
+  },
+  {
+   "reaction": "THG_RHEA_72551_ec",
+   "membrane": "ec",
+   "genes": [
+    {
+     "gene": "ENSG00000149452",
+     "symbol": "SLC22A8",
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 urate[c] + 1 Glutarate[e] <=> 1 urate[e] + 1 Glutarate[c]"
+  },
+  {
+   "reaction": "THG_RHEA_72555_ec",
+   "membrane": "ec",
+   "genes": [
+    {
+     "gene": "ENSG00000149742",
+     "symbol": "SLC22A9",
+     "lung_cpm_median": 0.018
+    }
+   ],
+   "equation": "1 estrone 3-sulfate[e] + 1 propanoate[c] <=> 1 estrone 3-sulfate[c] + 1 propanoate[e]"
+  },
+  {
+   "reaction": "THG_RHEA_72559_ec",
+   "membrane": "ec",
+   "genes": [
+    {
+     "gene": "ENSG00000149742",
+     "symbol": "SLC22A9",
+     "lung_cpm_median": 0.018
+    }
+   ],
+   "equation": "1 estrone 3-sulfate[e] + 1 valeric acid[c] <=> 1 estrone 3-sulfate[c] + 1 valeric acid[e]"
+  },
+  {
+   "reaction": "THG_RHEA_77267_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000166391",
+     "symbol": null,
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 oleoyl-CoA[r] + 1 1-(9Z-octadecenoyl)-sn-glycerol[r] <=> 1 CoA[r] + 1 1,3-di-(9Z-octadecenoyl)-glycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_77275_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000166391",
+     "symbol": null,
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 lauroyl-CoA[r] + 1 2-(9Z-octadecenoyl)-glycerol[r] <=> 1 CoA[r] + 1 1-dodecanoyl-2-(9Z-octadecenoyl)-glycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_77279_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000166391",
+     "symbol": null,
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 myristoyl-CoA[r] + 1 2-(9Z-octadecenoyl)-glycerol[r] <=> 1 CoA[r] + 1 1-tetradecanoyl-2-(9Z-octadecenoyl)-glycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_77283_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000166391",
+     "symbol": null,
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 palmitoyl-CoA[r] + 1 2-(9Z-octadecenoyl)-glycerol[r] <=> 1 CoA[r] + 1 2-(9Z-octadecenoyl)-3-hexadecanoyl-sn-glycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_77287_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000166391",
+     "symbol": null,
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 stearoyl-CoA[r] + 1 2-(9Z-octadecenoyl)-glycerol[r] <=> 1 CoA[r] + 1 1-octadecanoyl-2-(9Z)-octadecenoylglycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_77291_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000166391",
+     "symbol": null,
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 linoleoyl-CoA[r] + 1 2-(9Z-octadecenoyl)-glycerol[r] <=> 1 CoA[r] + 1 1-(9Z,12Z-octadecadienoyl)-2-(9Z-octadecenoyl)-glycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_77547_r",
+   "membrane": "r",
+   "genes": [
+    {
+     "gene": "ENSG00000166391",
+     "symbol": null,
+     "lung_cpm_median": 0.016
+    }
+   ],
+   "equation": "1 arachidonoyl-CoA[r] + 1 2-(9Z-octadecenoyl)-glycerol[r] <=> 1 CoA[r] + 1 1-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-2-(9Z-octadecenoyl)-glycerol[r]"
+  },
+  {
+   "reaction": "THG_RHEA_86383_a",
+   "membrane": "a",
+   "genes": [
+    {
+     "gene": "ENSG00000130055",
+     "symbol": null,
+     "lung_cpm_median": 0.063
+    }
+   ],
+   "equation": "1 H2O[a] + 1 1-Palmitoylglycerophosphoinositol[a] --> 1 1-hexadecanoyl-sn-glycerol[a] + 1 H+[a] + 1 inositol-1-phosphate[a]"
+  }
+ ],
+ "removed_ids": [
+  "MAR00640",
+  "MAR00786",
+  "MAR00819",
+  "MAR00830",
+  "MAR00832",
+  "MAR01497",
+  "MAR01581",
+  "MAR01595",
+  "MAR01598",
+  "MAR01673",
+  "MAR01678",
+  "MAR01740",
+  "MAR01741",
+  "MAR01742",
+  "MAR01743",
+  "MAR01768",
+  "MAR01769",
+  "MAR01770",
+  "MAR01771",
+  "MAR01830",
+  "MAR01831",
+  "MAR01978",
+  "MAR02004",
+  "MAR02014",
+  "MAR02221",
+  "MAR02396",
+  "MAR02398",
+  "MAR02400",
+  "MAR03776",
+  "MAR03793",
+  "MAR04093",
+  "MAR04095",
+  "MAR04415",
+  "MAR04832",
+  "MAR04983",
+  "MAR05038",
+  "MAR05039",
+  "MAR05040",
+  "MAR05341",
+  "MAR05425",
+  "MAR05427",
+  "MAR06057",
+  "MAR06103",
+  "MAR06104",
+  "MAR06105",
+  "MAR06106",
+  "MAR06107",
+  "MAR06123",
+  "MAR06124",
+  "MAR06125",
+  "MAR06126",
+  "MAR06127",
+  "MAR06128",
+  "MAR06130",
+  "MAR06131",
+  "MAR06132",
+  "MAR06133",
+  "MAR06134",
+  "MAR06135",
+  "MAR06136",
+  "MAR06137",
+  "MAR06138",
+  "MAR06139",
+  "MAR06140",
+  "MAR06141",
+  "MAR06145",
+  "MAR06146",
+  "MAR06147",
+  "MAR06148",
+  "MAR06149",
+  "MAR06150",
+  "MAR06151",
+  "MAR06152",
+  "MAR06153",
+  "MAR06154",
+  "MAR06155",
+  "MAR06156",
+  "MAR06157",
+  "MAR06158",
+  "MAR06159",
+  "MAR06160",
+  "MAR06161",
+  "MAR06162",
+  "MAR06163",
+  "MAR06164",
+  "MAR06165",
+  "MAR06166",
+  "MAR06167",
+  "MAR06168",
+  "MAR06169",
+  "MAR06170",
+  "MAR06171",
+  "MAR06172",
+  "MAR06173",
+  "MAR06174",
+  "MAR06175",
+  "MAR06176",
+  "MAR06177",
+  "MAR06178",
+  "MAR06179",
+  "MAR06180",
+  "MAR06181",
+  "MAR06182",
+  "MAR06183",
+  "MAR06184",
+  "MAR06185",
+  "MAR06186",
+  "MAR06187",
+  "MAR06188",
+  "MAR06189",
+  "MAR06190",
+  "MAR06191",
+  "MAR06192",
+  "MAR06193",
+  "MAR06194",
+  "MAR06195",
+  "MAR06196",
+  "MAR06197",
+  "MAR06198",
+  "MAR06199",
+  "MAR06200",
+  "MAR06201",
+  "MAR06202",
+  "MAR06203",
+  "MAR06204",
+  "MAR06205",
+  "MAR06206",
+  "MAR06207",
+  "MAR06208",
+  "MAR06209",
+  "MAR06210",
+  "MAR06211",
+  "MAR06212",
+  "MAR06213",
+  "MAR06348",
+  "MAR06637",
+  "MAR06722",
+  "MAR06727",
+  "MAR06728",
+  "MAR06771",
+  "MAR07154",
+  "MAR07681",
+  "MAR07700",
+  "MAR07703",
+  "MAR07704",
+  "MAR07706",
+  "MAR07736",
+  "MAR07737",
+  "MAR07738",
+  "MAR07813",
+  "MAR07904",
+  "MAR08362",
+  "MAR08537",
+  "MAR08555",
+  "MAR08631",
+  "MAR08635",
+  "MAR08697",
+  "MAR08732",
+  "MAR08764",
+  "MAR08853",
+  "MAR08969",
+  "MAR09556",
+  "MAR09576",
+  "MAR09622",
+  "MAR09819",
+  "MAR09869",
+  "MAR09871",
+  "MAR09872",
+  "MAR09876",
+  "MAR09883",
+  "MAR09888",
+  "MAR09891",
+  "MAR09892",
+  "MAR09895",
+  "MAR09898",
+  "MAR09904",
+  "MAR09907",
+  "MAR09908",
+  "MAR09909",
+  "MAR10116",
+  "MAR10464",
+  "MAR11223",
+  "MAR11518",
+  "MAR11544",
+  "MAR11731",
+  "MAR11734",
+  "MAR11811",
+  "MAR11812",
+  "MAR11813",
+  "MAR11814",
+  "MAR12066",
+  "MAR12067",
+  "MAR12068",
+  "MAR12340",
+  "MAR12347",
+  "MAR12516",
+  "MAR12551",
+  "MAR12758",
+  "MAR12847",
+  "MAR12867",
+  "MAR13081",
+  "MAR20169",
+  "MAR20192",
+  "MAR20208",
+  "THG_RHEA_10076_a",
+  "THG_RHEA_11524_c",
+  "THG_RHEA_12729_a",
+  "THG_RHEA_12729_c",
+  "THG_RHEA_13041_e",
+  "THG_RHEA_14037_c",
+  "THG_RHEA_14401_c",
+  "THG_RHEA_16709_c",
+  "THG_RHEA_18201_c",
+  "THG_RHEA_18201_n",
+  "THG_RHEA_18201_v",
+  "THG_RHEA_22824_c",
+  "THG_RHEA_24596_c",
+  "THG_RHEA_28707_ec",
+  "THG_RHEA_30679_a",
+  "THG_RHEA_31775_a",
+  "THG_RHEA_38223_r",
+  "THG_RHEA_38243_r",
+  "THG_RHEA_38299_r",
+  "THG_RHEA_39951_r",
+  "THG_RHEA_40575_x",
+  "THG_RHEA_41752_a",
+  "THG_RHEA_42120_r",
+  "THG_RHEA_42156_r",
+  "THG_RHEA_45112_r",
+  "THG_RHEA_46628_r",
+  "THG_RHEA_46636_c",
+  "THG_RHEA_46644_c",
+  "THG_RHEA_46652_c",
+  "THG_RHEA_46656_c",
+  "THG_RHEA_46660_c",
+  "THG_RHEA_46664_c",
+  "THG_RHEA_46668_c",
+  "THG_RHEA_46672_c",
+  "THG_RHEA_47076_c",
+  "THG_RHEA_47080_c",
+  "THG_RHEA_52448_r",
+  "THG_RHEA_52468_r",
+  "THG_RHEA_52876_r",
+  "THG_RHEA_52940_r",
+  "THG_RHEA_53032_r",
+  "THG_RHEA_53036_r",
+  "THG_RHEA_53052_r",
+  "THG_RHEA_53064_r",
+  "THG_RHEA_53068_r",
+  "THG_RHEA_53080_r",
+  "THG_RHEA_53480_r",
+  "THG_RHEA_53484_r",
+  "THG_RHEA_53488_r",
+  "THG_RHEA_55836_r",
+  "THG_RHEA_55840_r",
+  "THG_RHEA_55844_r",
+  "THG_RHEA_63744_r",
+  "THG_RHEA_63748_r",
+  "THG_RHEA_69639_a",
+  "THG_RHEA_69655_a",
+  "THG_RHEA_72023_ec",
+  "THG_RHEA_72039_ec",
+  "THG_RHEA_72051_ec",
+  "THG_RHEA_72403_ec",
+  "THG_RHEA_72551_ec",
+  "THG_RHEA_72555_ec",
+  "THG_RHEA_72559_ec",
+  "THG_RHEA_77267_r",
+  "THG_RHEA_77275_r",
+  "THG_RHEA_77279_r",
+  "THG_RHEA_77283_r",
+  "THG_RHEA_77287_r",
+  "THG_RHEA_77291_r",
+  "THG_RHEA_77547_r",
+  "THG_RHEA_86383_a",
+  "THG_mar00663_v_625aa490d5dc",
+  "THG_mar00834_c_67aa76876ffc",
+  "THG_mar00960_v_36ccb6541544",
+  "THG_mar00988_v_83594a20ec51",
+  "THG_mar01043_v_67d8186f0653",
+  "THG_mar02441_v_d12c3a110058",
+  "THG_mar03776_a_e7298706a60c",
+  "THG_mar03776_g_aa20cdd2af94",
+  "THG_mar06550_a_934734282fab",
+  "THG_mar06550_g_59b43a998e6f",
+  "THG_mar06550_r_07c5771e0d9d",
+  "THG_mar06556_a_7f5035432570",
+  "THG_mar06556_g_042916f15b7e",
+  "THG_mar06556_r_614039c4d42c",
+  "THG_mar06559_v_e731e98bf0f8",
+  "THG_mar06583_a_9784475131f7",
+  "THG_mar06637_a_1534882ba193",
+  "THG_mar06727_e_8cc24ccd1724",
+  "THG_mar06728_n_76b16d21a42d",
+  "THG_mar06728_v_62b0c9dc9da3",
+  "THG_mar06771_e_b603484307d8",
+  "THG_mar07622_v_b42d5ad28bcd",
+  "THG_mar07703_x_38b6597cfe76",
+  "THG_mar08537_n_a70b6f37971b",
+  "THG_mar08537_v_69c4c4390ad2",
+  "THG_mar08643_e_d6fe62823a37",
+  "THG_mar08764_a_d45a23497ed5",
+  "THG_mar08822_v_fad4ca064b25",
+  "THG_mar09536_a_ab627de514d0",
+  "THG_mar10116_x_d07c1406801c"
+ ],
+ "v5_inherited_counts": null
+}
