@@ -1,0 +1,420 @@
+{
+  "sha256.json": {
+    "value": "84f03554f5d8c83fba28877ba01da1bd04a426ee37bcabd4cbcd8bc1714756e3",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json"
+  },
+  "sha256.xml": {
+    "value": "05794c5b3ff6c4b821f0a689ff85aa71bbc57e787360f14979810d5cc90b82e5",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.xml"
+  },
+  "quality.reactions": {
+    "value": "19,514",
+    "source": "publication/manuscript/draft-v8-results/quality/rows.json v8.reactions"
+  },
+  "quality.metabolites": {
+    "value": "16,299",
+    "source": "publication/manuscript/draft-v8-results/quality/rows.json v8.metabolites"
+  },
+  "quality.genes": {
+    "value": "3,208",
+    "source": "publication/manuscript/draft-v8-results/quality/rows.json v8.genes"
+  },
+  "quality.mass_imbalanced": {
+    "value": "21",
+    "source": "publication/manuscript/draft-v8-results/quality/rows.json v8.mass_imbalanced"
+  },
+  "quality.charge_imbalanced": {
+    "value": "156",
+    "source": "publication/manuscript/draft-v8-results/quality/rows.json v8.charge_imbalanced"
+  },
+  "quality.unconserved": {
+    "value": "0",
+    "source": "publication/manuscript/draft-v8-results/quality/rows.json v8.unconserved_metabolites"
+  },
+  "quality.leaks": {
+    "value": "0",
+    "source": "publication/manuscript/draft-v8-results/quality/rows.json v8.leaking_metabolites"
+  },
+  "quality.biomass": {
+    "value": "168.27",
+    "source": "runs/v8-rigs/compare/summary.json v8.objective_value_default_bounds"
+  },
+  "beta2.copies": {
+    "value": "4,314",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "beta2.copies_a": {
+    "value": "546",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "beta2.copies_v": {
+    "value": "386",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "quality.copies_flux": {
+    "value": "1,067",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "quality.copies_flux_pct": {
+    "value": "24.7",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "quality.copies_flux_x": {
+    "value": "53.0% (160 of 302)",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "quality.copies_flux_v": {
+    "value": "3.1% (12 of 386)",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "quality.copies_flux_a": {
+    "value": "45",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "quality.copies_flux_by_compartment": {
+    "value": {
+      "a": [
+        45,
+        546,
+        8.2
+      ],
+      "c": [
+        59,
+        166,
+        35.5
+      ],
+      "e": [
+        132,
+        366,
+        36.1
+      ],
+      "g": [
+        55,
+        180,
+        30.6
+      ],
+      "i": [
+        50,
+        491,
+        10.2
+      ],
+      "l": [
+        14,
+        100,
+        14.0
+      ],
+      "m": [
+        164,
+        572,
+        28.7
+      ],
+      "n": [
+        70,
+        467,
+        15.0
+      ],
+      "r": [
+        306,
+        738,
+        41.5
+      ],
+      "v": [
+        12,
+        386,
+        3.1
+      ],
+      "x": [
+        160,
+        302,
+        53.0
+      ]
+    },
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json THG_ copies; blocked from runs/v8-rigs/compare/v8.json flux-consistency"
+  },
+  "hpa.v8.genes": {
+    "value": "1,641",
+    "source": "runs/v8-rigs/hpa/summary.json models.v8.all_compartments"
+  },
+  "hpa.v8.exact_match": {
+    "value": "284",
+    "source": "runs/v8-rigs/hpa/summary.json models.v8.all_compartments"
+  },
+  "hpa.v8.any_overlap": {
+    "value": "1,254",
+    "source": "runs/v8-rigs/hpa/summary.json models.v8.all_compartments"
+  },
+  "hd.records": {
+    "value": "7,949",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.records"
+  },
+  "hd.annotated": {
+    "value": "69",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.annotated"
+  },
+  "hd.direction_rules": {
+    "value": "285",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.direction_rules"
+  },
+  "hd.direction_conflicts": {
+    "value": "0",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.direction_conflicts"
+  },
+  "hd.rejected_energy": {
+    "value": "28 (34 records)",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.rejected_energy; per_record rejected-energy"
+  },
+  "hd.new_genes": {
+    "value": "259",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.new_genes"
+  },
+  "hd.created_pools": {
+    "value": "2,581",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.created_pools"
+  },
+  "hd.added": {
+    "value": "2,123",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.added (reactions)"
+  },
+  "hd.added_rhea": {
+    "value": "1,254",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json per_record, unique rhea with outcome added*"
+  },
+  "hd.added_records": {
+    "value": "2,920",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json per_record"
+  },
+  "hd.present": {
+    "value": "540 (1,448 records)",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.present (Rhea reactions); per_record present"
+  },
+  "hd.generic_chemical": {
+    "value": "541 (1,292 records)",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.generic_chemical (Rhea reactions); per_record generic-chemical"
+  },
+  "hd.ambiguous": {
+    "value": "856 (2,130 records)",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.ambiguous (Rhea reactions); per_record ambiguous"
+  },
+  "hd.unbalanced": {
+    "value": "80 (125 records)",
+    "source": "runs/v8-reference/artifacts/add-human-database/attempt-0001/human-database-placement.json counts.unbalanced (Rhea reactions); per_record unbalanced"
+  },
+  "hd-flux.total": {
+    "value": "2,123",
+    "source": "runs/v8-rigs/hd-flux.json"
+  },
+  "hd-flux.capable_native": {
+    "value": "127",
+    "source": "runs/v8-rigs/hd-flux.json counts.capable_native"
+  },
+  "hd-flux.capable_created_pools": {
+    "value": "217",
+    "source": "runs/v8-rigs/hd-flux.json counts.capable_created_pools"
+  },
+  "hd-flux.blocked_created_pools": {
+    "value": "1,731",
+    "source": "runs/v8-rigs/hd-flux.json counts.blocked_created_pools"
+  },
+  "hd-flux.blocked_native": {
+    "value": "48",
+    "source": "runs/v8-rigs/hd-flux.json counts.blocked_native"
+  },
+  "energy-all.v8.cycles": {
+    "value": "0",
+    "source": "runs/v8-rigs/energy-all/v8.json"
+  },
+  "energy-all.v8.pools": {
+    "value": "99",
+    "source": "runs/v8-rigs/energy-all/v8.json"
+  },
+  "energy-all.lung.cycles": {
+    "value": "0",
+    "source": "runs/v8-rigs/energy-all/lung.json"
+  },
+  "energy-all.lung.pools": {
+    "value": "99",
+    "source": "runs/v8-rigs/energy-all/lung.json"
+  },
+  "energy-all.endothelial.cycles": {
+    "value": "0",
+    "source": "runs/v8-rigs/energy-all-endothelial/endothelial.json"
+  },
+  "energy-all.endothelial.pools": {
+    "value": "99",
+    "source": "runs/v8-rigs/energy-all-endothelial/endothelial.json"
+  },
+  "rhea.added": {
+    "value": "272",
+    "source": "runs/v8-rigs/gates.json rhea_placement.added"
+  },
+  "rhea.present": {
+    "value": "254",
+    "source": "runs/v8-rigs/gates.json rhea_placement.present"
+  },
+  "rhea.annotated": {
+    "value": "63",
+    "source": "runs/v8-rigs/gates.json rhea_placement.annotated"
+  },
+  "rhea.generic_chemical": {
+    "value": "45",
+    "source": "runs/v8-rigs/gates.json rhea_placement.generic_chemical"
+  },
+  "rhea.undefined_stoichiometry": {
+    "value": "18",
+    "source": "runs/v8-rigs/gates.json rhea_placement.undefined_stoichiometry"
+  },
+  "rhea.ambiguous": {
+    "value": "3",
+    "source": "runs/v8-rigs/gates.json rhea_placement.ambiguous"
+  },
+  "rhea.rejected_energy": {
+    "value": "0",
+    "source": "runs/v8-rigs/gates.json rhea_placement.rejected_energy"
+  },
+  "rhea.new_genes": {
+    "value": "79",
+    "source": "runs/v8-rigs/gates.json rhea_placement.new_genes"
+  },
+  "rhea.created_pools": {
+    "value": "139",
+    "source": "runs/v8-rigs/gates.json rhea_placement.created_pools"
+  },
+  "rhea-flux.capable": {
+    "value": "167 of 272",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json Rhea transports (THG_RHEA_* not in Human Database); runs/v8-rigs/compare/v8.json"
+  },
+  "rhea-flux.capable_native": {
+    "value": "134",
+    "source": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json Rhea transports (THG_RHEA_* not in Human Database); runs/v8-rigs/compare/v8.json; no thg_rhea_pool pool"
+  },
+  "connectivity.v8.components": {
+    "value": "1,065",
+    "source": "runs/v8-rigs/connectivity.json"
+  },
+  "connectivity.v8.largest_fraction": {
+    "value": "89.4%",
+    "source": "runs/v8-rigs/connectivity.json"
+  },
+  "connectivity.v8.isolated": {
+    "value": "948",
+    "source": "runs/v8-rigs/connectivity.json"
+  },
+  "gapfill.targets": {
+    "value": "6,263",
+    "source": "publication/manuscript/draft-v8-results/gapfill/summary.json v8.targets"
+  },
+  "gapfill.sink_only": {
+    "value": "2,593",
+    "source": "publication/manuscript/draft-v8-results/gapfill/summary.json v8.sink_only"
+  },
+  "gapfill.selected": {
+    "value": "126",
+    "source": "publication/manuscript/draft-v8-results/gapfill/summary.json v8.milp_selected"
+  },
+  "gapfill.kept": {
+    "value": "56",
+    "source": "publication/manuscript/draft-v8-results/gapfill/summary.json v8.kept_after_recheck"
+  },
+  "gapfill.rejected_energy": {
+    "value": "1",
+    "source": "publication/manuscript/draft-v8-results/gapfill/summary.json v8.rejected_energy"
+  },
+  "protons.summary": {
+    "value": "all 158 unusual-proton flags: 61 native, 97 copies; all 22 fractional-coefficient flags: 20 native, 2 copies; 0 new",
+    "source": "runs/v8-rigs/analyses/protons.json"
+  },
+  "tasks.by_table": {
+    "value": {
+      "glpk": {
+        "VerifyModel": {
+          "passed": 21
+        },
+        "Essential": {
+          "passed": 57
+        },
+        "Full": {
+          "passed": 255,
+          "invalid": 2
+        }
+      },
+      "gurobi_verify": {
+        "VerifyModel": {
+          "passed": 21
+        }
+      }
+    },
+    "source": "runs/v8-rigs/tasks"
+  },
+  "tasks.verify": {
+    "value": "21/21",
+    "source": "runs/v8-rigs/tasks/task_results_v8-glpk.csv; Gurobi 21/21"
+  },
+  "tasks.essential": {
+    "value": "57/57",
+    "source": "runs/v8-rigs/tasks/task_results_v8-glpk.csv"
+  },
+  "tasks.full_glpk": {
+    "value": "255/257",
+    "source": "runs/v8-rigs/tasks/task_results_v8-glpk.csv"
+  },
+  "tasks.full_gurobi": {
+    "value": "255/255",
+    "source": "publication/manuscript/draft-v8-results/tasks/task_results_v8-gurobi.csv (Gurobi, local 2026-12-15; invalid excluded)"
+  },
+  "memote.total": {
+    "value": "0.6464",
+    "source": "publication/manuscript/draft-v8-results/memote/memote-v8/scores.json score.total_score"
+  },
+  "lung.samples_ok": {
+    "value": "604",
+    "source": "runs/v8-rigs/lung-preserved/lung-result.json"
+  },
+  "lung.active_min": {
+    "value": "17,180",
+    "source": "runs/v8-rigs/lung-preserved/per-sample-activity.json"
+  },
+  "lung.active_max": {
+    "value": "18,171",
+    "source": "runs/v8-rigs/lung-preserved/per-sample-activity.json"
+  },
+  "lung.active_median": {
+    "value": "17,750",
+    "source": "runs/v8-rigs/lung-preserved/per-sample-activity.json"
+  },
+  "lung.core": {
+    "value": "16,108",
+    "source": "runs/v8-rigs/lung-preserved/per-sample-activity.json"
+  },
+  "lung.kept": {
+    "value": "19,209",
+    "source": "runs/v8-rigs/lung-preserved/lung-result.json"
+  },
+  "lung.removed": {
+    "value": "305",
+    "source": "runs/v8-rigs/lung-preserved/lung-result.json"
+  },
+  "lung.tasks": {
+    "value": "251 of 255",
+    "source": "runs/v8-rigs/lung-preserved/validation-report.json tasks.counts (invalid excluded)"
+  },
+  "lung.failures": {
+    "value": "tasks 241–244",
+    "source": "runs/v8-rigs/lung-preserved/validation-report.json"
+  },
+  "endothelial.module_flux": {
+    "value": "307",
+    "source": "runs/v8-rigs/endothelial/pathway-report.json configs[0].flux_capable"
+  },
+  "endothelial.module_kept": {
+    "value": "307",
+    "source": "runs/v8-rigs/endothelial/pathway-report.json preserved ∩ runs/v8-endothelial/artifacts/export-cell-specific/attempt-0001/cell-specific-model.json"
+  },
+  "endothelial.unconserved": {
+    "value": "0",
+    "source": "publication/manuscript/draft-v8-results/quality/rows.json v8-endothelial.unconserved_metabolites"
+  },
+  "pipeline.reference_time": {
+    "value": "2 h 57 min",
+    "source": "runs/v8-rigs/pipeline.log START/END reference"
+  }
+}
