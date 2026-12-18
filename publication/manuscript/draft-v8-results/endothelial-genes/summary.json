@@ -1,0 +1,346 @@
+{
+ "reactions": 307,
+ "module_genes": 60,
+ "cpm_check_max_abs_dev_SDC1": 2.842170943040401e-14,
+ "per_class": {
+  "GL": {
+   "reactions": 234,
+   "lumped": 98,
+   "non_lumped": 136,
+   "demand": 56,
+   "with_gpr": 88,
+   "with_gpr_lumped": 84,
+   "with_ec": 106,
+   "with_ec_no_gpr": 18,
+   "gpr_structure": {
+    "single": 65,
+    "OR": 22,
+    "AND": 1
+   },
+   "distinct_genes": 51,
+   "genes_per_gpr_reaction_mean": 1.34,
+   "genes_in_reference": 15,
+   "genes_new": 36,
+   "steps": {
+    "core protein / anchor synthesis": 16,
+    "trafficking/assembly": 91,
+    "glycan chain synthesis": 16,
+    "glycan sulfation": 20,
+    "editing/shedding/degradation": 35,
+    "demand/turnover": 56
+   },
+   "steps_with_gpr": {
+    "core protein / anchor synthesis": 13,
+    "glycan chain synthesis": 16,
+    "glycan sulfation": 20,
+    "editing/shedding/degradation": 35,
+    "trafficking/assembly": 4
+   }
+  },
+  "CK": {
+   "reactions": 16,
+   "lumped": 4,
+   "non_lumped": 12,
+   "demand": 4,
+   "with_gpr": 10,
+   "with_gpr_lumped": 4,
+   "with_ec": 11,
+   "with_ec_no_gpr": 2,
+   "gpr_structure": {
+    "single": 9,
+    "OR": 1
+   },
+   "distinct_genes": 10,
+   "genes_per_gpr_reaction_mean": 1.1,
+   "genes_in_reference": 3,
+   "genes_new": 7,
+   "steps": {
+    "synthesis": 4,
+    "regulation": 4,
+    "dynamics": 4,
+    "turnover": 4
+   },
+   "steps_with_gpr": {
+    "synthesis": 4,
+    "regulation": 4,
+    "dynamics": 2
+   }
+  },
+  "shared transport": {
+   "reactions": 57,
+   "lumped": 0,
+   "non_lumped": 57,
+   "demand": 0,
+   "with_gpr": 0,
+   "with_gpr_lumped": 0,
+   "with_ec": 0,
+   "with_ec_no_gpr": 0,
+   "gpr_structure": {},
+   "distinct_genes": 0,
+   "genes_per_gpr_reaction_mean": 0,
+   "genes_in_reference": 0,
+   "genes_new": 0,
+   "steps": {
+    "Amino acid transport": 20,
+    "Cofactor transport": 25,
+    "Waste export": 3,
+    "GPI anchor precursor transport": 4,
+    "Ion transport": 3,
+    "Solvent transport": 2
+   },
+   "steps_with_gpr": {}
+  }
+ },
+ "genes_overlap_GL_CK": [
+  "ENSG00000239672"
+ ],
+ "gene_counts": {
+  "reference": 3208,
+  "lung": 3191,
+  "pathway_model": 3251,
+  "endothelial": 3234,
+  "endothelial_minus_lung": true,
+  "lung_minus_endothelial": [],
+  "module_genes_in_reference": 17,
+  "module_genes_new": 43,
+  "new_genes_in_endothelial_model": 43,
+  "gimme_expression_input_genes": 2861,
+  "reference_genes_in_gimme_expression_input": 2861,
+  "reference_genes_missing_from_input_but_in_gtex": 248,
+  "module_genes_in_gimme_expression_input": 16,
+  "module_reference_genes_not_in_expression_input": [
+   "ENSG00000075624"
+  ],
+  "new_genes_in_gimme_expression_input": 0,
+  "new_gene_objects_without_symbol": [
+   "ENSG00000011465",
+   "ENSG00000026025",
+   "ENSG00000038427",
+   "ENSG00000068323",
+   "ENSG00000072986",
+   "ENSG00000075785",
+   "ENSG00000101017",
+   "ENSG00000107295",
+   "ENSG00000115204",
+   "ENSG00000115290",
+   "ENSG00000115380",
+   "ENSG00000115841",
+   "ENSG00000122176",
+   "ENSG00000122218",
+   "ENSG00000122862",
+   "ENSG00000124145",
+   "ENSG00000135052",
+   "ENSG00000137288",
+   "ENSG00000137673",
+   "ENSG00000137745",
+   "ENSG00000139329",
+   "ENSG00000142798",
+   "ENSG00000147883",
+   "ENSG00000148826",
+   "ENSG00000150093",
+   "ENSG00000151694",
+   "ENSG00000157766",
+   "ENSG00000159346",
+   "ENSG00000162595",
+   "ENSG00000162614",
+   "ENSG00000163747",
+   "ENSG00000163918",
+   "ENSG00000168264",
+   "ENSG00000174938",
+   "ENSG00000178738",
+   "ENSG00000181029",
+   "ENSG00000182492",
+   "ENSG00000196230",
+   "ENSG00000196377",
+   "ENSG00000196468",
+   "ENSG00000196562",
+   "ENSG000001XXXXXX",
+   "ENSG00000278139"
+  ]
+ },
+ "gene_checks": {
+  "fits reaction": 24,
+  "symbol does not fit reaction": 26,
+  "not in GENCODE v39 (GTEx v10); unverifiable offline": 5,
+  "plausible, loosely matched": 4,
+  "placeholder (not an Ensembl ID)": 1
+ },
+ "gene_checks_new": {
+  "fits reaction": 14,
+  "symbol does not fit reaction": 21,
+  "not in GENCODE v39 (GTEx v10); unverifiable offline": 5,
+  "plausible, loosely matched": 2,
+  "placeholder (not an Ensembl ID)": 1
+ },
+ "module_rxns_in_endothelial_model": 307,
+ "gpr_identical_in_model": 98,
+ "gpr_all_genes_resolve": 98,
+ "gimme": {
+  "status_sample_reaction_pairs": {
+   "no-gpr": 126236,
+   "measured": 13892,
+   "unknown": 39864,
+   "partial": 5436
+  },
+  "gpr_reactions_unknown_in_all_samples": 66,
+  "gpr_reactions_measured_exact": 23,
+  "gpr_reactions_exact_below_1_in_some_sample": [
+   [
+    "R_HS_on_SDC1_Heparanase_Cleavage",
+    "HPSE",
+    2,
+    6.148
+   ],
+   [
+    "R_HS_on_SDC2_Heparanase_Cleavage",
+    "HPSE",
+    2,
+    6.148
+   ],
+   [
+    "R_HS_on_SDC4_Heparanase_Cleavage",
+    "HPSE",
+    2,
+    6.148
+   ],
+   [
+    "R_CS_Fragmentation_A",
+    "HPSE",
+    2,
+    6.148
+   ],
+   [
+    "R_CS_Fragmentation_B",
+    "HPSE",
+    2,
+    6.148
+   ],
+   [
+    "R_CS_Fragmentation_E",
+    "HPSE",
+    2,
+    6.148
+   ],
+   [
+    "R_HS_on_GPC1_Heparanase_Cleavage",
+    "HPSE",
+    2,
+    6.148
+   ],
+   [
+    "R_HS_on_Betaglycan_Heparanase_Cleavage",
+    "HPSE",
+    2,
+    6.148
+   ],
+   [
+    "R_Perlecan_HS_Degradation",
+    "HPSE",
+    2,
+    6.148
+   ]
+  ],
+  "consensus_reasons": {
+   "policy-preserved": 307
+  },
+  "selected_fraction_min": 0.9321,
+  "reactions_selected_in_all_samples": 295
+ },
+ "expression": {
+  "genes_with_gtex_values": 54,
+  "median_ge_1": 51,
+  "median_lt_1": [
+   [
+    "FGF16",
+    0.0
+   ],
+   [
+    "MMP13",
+    0.034
+   ],
+   [
+    "NKX6-2",
+    0.033
+   ]
+  ],
+  "gpr_reactions_full_gtex_median_ge_1": 82,
+  "gpr_reactions_full_gtex_unscorable": 13
+ },
+ "known_genes_missing_from_module_and_reference": [
+  "ACTG1",
+  "ADAM10",
+  "ADAMTS1",
+  "ADAMTS4",
+  "ADAMTS5",
+  "CD44",
+  "CEMIP",
+  "CEMIP2",
+  "CSPG4",
+  "DSEL",
+  "GPC1",
+  "GPC3",
+  "GPC4",
+  "GPC6",
+  "MMP14",
+  "MMP2",
+  "MMP9",
+  "MYH10",
+  "MYH9",
+  "MYL12A",
+  "MYL12B",
+  "MYL6",
+  "MYL9",
+  "NOTUM",
+  "OGT",
+  "PPP1CB",
+  "PPP1R12A",
+  "RHOA",
+  "ROCK1",
+  "ROCK2",
+  "SDC2",
+  "SDC3",
+  "SULF1",
+  "TGFBR3",
+  "TUBA1B"
+ ],
+ "known_genes_in_reference_not_module": [
+  "B3GALT6",
+  "B3GAT3",
+  "B3GNT7",
+  "B4GALT4",
+  "B4GALT7",
+  "CHPF",
+  "CHPF2",
+  "CHST1",
+  "CHST11",
+  "CHST12",
+  "CHST13",
+  "CHST14",
+  "CHST15",
+  "CHST3",
+  "CHST6",
+  "CHSY1",
+  "CHSY3",
+  "CSGALNACT2",
+  "DSE",
+  "EXT1",
+  "EXT2",
+  "EXTL1",
+  "EXTL2",
+  "EXTL3",
+  "FAM20B",
+  "GLCE",
+  "GPLD1",
+  "HS3ST1",
+  "HS6ST2",
+  "HYAL1",
+  "HYAL3",
+  "NDST1",
+  "NDST2",
+  "PIP5K1A",
+  "PIP5K1C",
+  "UST",
+  "XYLT1",
+  "XYLT2"
+ ]
+}

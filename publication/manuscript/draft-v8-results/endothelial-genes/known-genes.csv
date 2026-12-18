@@ -1,0 +1,102 @@
+group,symbol,gene_id,in_module_gpr,in_reference,n_reference_reactions,lung_median_cpm,lung_fraction_samples_ge_1cpm
+Proteoglycan core,SDC1,ENSG00000115884,True,True,2,103.4,1.0
+Proteoglycan core,SDC2,ENSG00000169439,False,False,0,80.173,1.0
+Proteoglycan core,SDC3,ENSG00000162512,False,False,0,97.497,1.0
+Proteoglycan core,SDC4,ENSG00000124145,True,False,0,234.414,1.0
+Proteoglycan core,GPC1,ENSG00000063660,False,False,0,62.032,1.0
+Proteoglycan core,GPC3,ENSG00000147257,False,False,0,206.48,1.0
+Proteoglycan core,GPC4,ENSG00000076716,False,False,0,60.847,1.0
+Proteoglycan core,GPC6,ENSG00000183098,False,False,0,12.358,1.0
+Proteoglycan core,HSPG2,ENSG00000142798,True,False,0,262.2,1.0
+Proteoglycan core,TGFBR3,ENSG00000069702,False,False,0,140.061,1.0
+Proteoglycan core,CSPG4,ENSG00000173546,False,False,0,103.865,1.0
+Proteoglycan core,VCAN,ENSG00000038427,True,False,0,212.185,1.0
+Proteoglycan core,BGN,ENSG00000182492,True,False,0,794.281,1.0
+Proteoglycan core,DCN,ENSG00000011465,True,False,0,1520.39,1.0
+Proteoglycan core,LUM,ENSG00000139329,True,False,0,616.3,1.0
+Proteoglycan core,FMOD,ENSG00000122176,True,False,0,149.701,1.0
+Proteoglycan core,SRGN,ENSG00000122862,True,False,0,270.93,1.0
+Proteoglycan core,ACAN,ENSG00000157766,True,False,0,1.794,0.6921
+Proteoglycan core,CD44,ENSG00000026508,False,False,0,298.86,1.0
+GAG linkage,XYLT1,ENSG00000103489,False,True,3,26.954,1.0
+GAG linkage,XYLT2,ENSG00000015532,False,True,3,24.908,1.0
+GAG linkage,B4GALT7,ENSG00000027847,False,True,5,18.141,1.0
+GAG linkage,B3GALT6,ENSG00000176022,False,True,1,15.206,1.0
+GAG linkage,B3GAT3,ENSG00000149541,False,True,1,38.044,1.0
+GAG linkage,FAM20B,ENSG00000116199,False,True,4,57.979,1.0
+HS polymerisation/modification,EXTL1,ENSG00000158008,False,True,8,0.775,0.3692
+HS polymerisation/modification,EXTL2,ENSG00000162694,False,True,3,15.627,1.0
+HS polymerisation/modification,EXTL3,ENSG00000012232,False,True,20,44.541,1.0
+HS polymerisation/modification,EXT1,ENSG00000182197,False,True,16,72.701,1.0
+HS polymerisation/modification,EXT2,ENSG00000151348,False,True,16,79.798,1.0
+HS polymerisation/modification,NDST1,ENSG00000070614,False,True,4,169.002,1.0
+HS polymerisation/modification,NDST2,ENSG00000166507,False,True,1,57.27,1.0
+HS polymerisation/modification,GLCE,ENSG00000138604,False,True,1,27.252,1.0
+HS polymerisation/modification,HS2ST1,ENSG00000153936,True,True,4,27.634,1.0
+HS polymerisation/modification,HS6ST1,ENSG00000136720,True,True,1,40.363,1.0
+HS polymerisation/modification,HS6ST2,ENSG00000171004,False,True,1,0.581,0.3129
+HS polymerisation/modification,HS3ST1,ENSG00000002587,False,True,2,5.261,0.9983
+HS polymerisation/modification,SULF1,ENSG00000137573,False,False,0,29.494,1.0
+HS polymerisation/modification,SULF2,ENSG00000196562,True,False,0,38.733,1.0
+HS polymerisation/modification,HPSE,ENSG00000173083,True,True,3,6.148,0.9967
+CS/DS,CSGALNACT1,ENSG00000147408,True,True,5,30.177,1.0
+CS/DS,CSGALNACT2,ENSG00000169826,False,True,5,77.635,1.0
+CS/DS,CHSY1,ENSG00000131873,False,True,16,72.871,1.0
+CS/DS,CHSY3,ENSG00000198108,False,True,8,3.639,0.9934
+CS/DS,CHPF,ENSG00000123989,False,True,24,88.918,1.0
+CS/DS,CHPF2,ENSG00000033100,False,True,4,53.449,1.0
+CS/DS,CHST11,ENSG00000171310,False,True,4,49.247,1.0
+CS/DS,CHST12,ENSG00000136213,False,True,4,31.544,1.0
+CS/DS,CHST13,ENSG00000180767,False,True,4,0.634,0.3162
+CS/DS,CHST3,ENSG00000122863,False,True,7,42.738,1.0
+CS/DS,CHST15,ENSG00000182022,False,True,4,62.852,1.0
+CS/DS,CHST14,ENSG00000169105,False,True,4,22.505,1.0
+CS/DS,DSE,ENSG00000111817,False,True,3,67.585,1.0
+CS/DS,DSEL,ENSG00000171451,False,False,0,13.43,1.0
+CS/DS,UST,ENSG00000111962,False,True,5,18.359,1.0
+KS,B4GALT1,ENSG00000086062,True,True,91,155.44,1.0
+KS,B4GALT4,ENSG00000121578,False,True,16,25.206,1.0
+KS,B3GNT7,ENSG00000156966,False,True,20,39.632,1.0
+KS,CHST1,ENSG00000175264,False,True,3,8.048,1.0
+KS,CHST6,ENSG00000183196,False,True,15,1.786,0.6904
+Hyaluronan,HAS1,ENSG00000105509,True,True,2,1.083,0.5166
+Hyaluronan,HAS2,ENSG00000170961,True,True,2,5.938,0.9238
+Hyaluronan,HAS3,ENSG00000103044,True,True,2,6.411,0.9884
+Hyaluronan,HYAL1,ENSG00000114378,False,True,10,49.135,1.0
+Hyaluronan,HYAL2,ENSG00000068001,True,True,10,214.057,1.0
+Hyaluronan,HYAL3,ENSG00000186792,False,True,25,2.131,0.9536
+Hyaluronan,CEMIP,ENSG00000103888,False,False,0,47.851,1.0
+Hyaluronan,CEMIP2,ENSG00000135048,False,False,0,209.071,1.0
+Sheddases,ADAM10,ENSG00000137845,False,False,0,83.034,1.0
+Sheddases,ADAM17,ENSG00000151694,True,False,0,37.63,1.0
+Sheddases,MMP2,ENSG00000087245,False,False,0,621.281,1.0
+Sheddases,MMP7,ENSG00000137673,True,False,0,2.305,0.7351
+Sheddases,MMP9,ENSG00000100985,False,False,0,13.916,0.9818
+Sheddases,MMP13,ENSG00000137745,True,False,0,0.034,0.0679
+Sheddases,MMP14,ENSG00000157227,False,False,0,255.82,1.0
+Sheddases,ADAMTS1,ENSG00000154734,False,False,0,325.621,1.0
+Sheddases,ADAMTS4,ENSG00000158859,False,False,0,77.071,1.0
+Sheddases,ADAMTS5,ENSG00000154736,False,False,0,6.801,0.9983
+Sheddases,GPLD1,ENSG00000112293,False,True,2,2.275,0.8642
+Sheddases,NOTUM,ENSG00000185269,False,False,0,2.558,0.8742
+Cytoskeleton/contractile,ACTB,ENSG00000075624,True,True,1,4454.687,1.0
+Cytoskeleton/contractile,ACTG1,ENSG00000184009,False,False,0,2359.6,1.0
+Cytoskeleton/contractile,TUBA1B,ENSG00000123416,False,False,0,94.005,1.0
+Cytoskeleton/contractile,TUBB,ENSG00000196230,True,False,0,282.149,1.0
+Cytoskeleton/contractile,VIM,ENSG00000026025,True,False,0,795.242,1.0
+Cytoskeleton/contractile,MYH9,ENSG00000100345,False,False,0,1707.817,1.0
+Cytoskeleton/contractile,MYH10,ENSG00000133026,False,False,0,365.31,1.0
+Cytoskeleton/contractile,MYL6,ENSG00000092841,False,False,0,619.758,1.0
+Cytoskeleton/contractile,MYL9,ENSG00000101335,False,False,0,551.752,1.0
+Cytoskeleton/contractile,MYL12A,ENSG00000101608,False,False,0,284.252,1.0
+Cytoskeleton/contractile,MYL12B,ENSG00000118680,False,False,0,363.718,1.0
+Cytoskeleton/contractile,MYLK,ENSG00000065534,True,True,2,324.374,1.0
+Cytoskeleton/contractile,ROCK1,ENSG00000067900,False,False,0,105.165,1.0
+Cytoskeleton/contractile,ROCK2,ENSG00000134318,False,False,0,118.104,1.0
+Cytoskeleton/contractile,PPP1R12A,ENSG00000058272,False,False,0,95.983,1.0
+Cytoskeleton/contractile,PPP1CB,ENSG00000213639,False,False,0,217.247,1.0
+Cytoskeleton/contractile,RHOA,ENSG00000067560,False,False,0,595.299,1.0
+Cytoskeleton/contractile,PIP5K1A,ENSG00000143398,False,True,42,62.498,1.0
+Cytoskeleton/contractile,PIP5K1C,ENSG00000186111,False,True,38,83.728,1.0
+Cytoskeleton/contractile,OGT,ENSG00000147162,False,False,0,411.206,1.0
+Cytoskeleton/contractile,NME1,ENSG00000239672,True,True,59,19.34,1.0

@@ -1,0 +1,61 @@
+gene_id,gtex_symbol,model_gene_name,check,note,expected_symbol,expected_gene_id,expected_median_cpm,classes,n_module_reactions,reactions,in_reference,in_lung_model,in_endothelial_model,in_gimme_expression_input,lung_median_cpm,lung_fraction_samples_ge_1cpm
+ENSG00000011465,DCN,,fits reaction,,,,,GL:1,1,R_Synth_Decorin_Core,False,False,True,False,1520.39,1.0
+ENSG00000026025,VIM,,fits reaction,,,,,CK:1,1,R_Synth_Vimentin,False,False,True,False,795.242,1.0
+ENSG00000038427,VCAN,,fits reaction,,,,,GL:1,1,R_Synth_Versican_Core,False,False,True,False,212.185,1.0
+ENSG00000065534,MYLK,MYLK,fits reaction,,,,,CK:1,1,R_Myosin_Contract,True,True,True,True,324.374,1.0
+ENSG00000068001,HYAL2,HYAL2,fits reaction,,,,,GL:1,1,R_Hyaluronan_Fragmentation,True,True,True,True,214.057,1.0
+ENSG00000068323,TFE3,,symbol does not fit reaction,"hyaluronidase (CEMIP2, formerly TMEM2)",CEMIP2,ENSG00000135048,209.071,GL:1,1,R_Hyaluronan_Fragmentation,False,False,True,False,133.203,1.0
+ENSG00000072986,,,not in GENCODE v39 (GTEx v10); unverifiable offline,hyaluronidase,HYAL1,ENSG00000114378,49.135,GL:1,1,R_Hyaluronan_Fragmentation,False,False,True,False,,
+ENSG00000075624,ACTB,ACTB,fits reaction,,,,,CK:1,1,R_Synth_Actin,True,True,True,False,4454.687,1.0
+ENSG00000075785,RAB7A,,symbol does not fit reaction,tubulin synthesis,TUBA1B,ENSG00000123416,94.005,CK:1,1,R_Synth_Tubulin,False,False,True,False,254.19,1.0
+ENSG00000086062,B4GALT1,B4GALT1,"plausible, loosely matched",B4GALT1 for KS elongation (B4GALT4 is the KS-specific galactosyltransferase),,,,GL:2,2,R_Lumican_KS_Elongation R_Fibromodulin_KS_Elongation,True,True,True,True,155.44,1.0
+ENSG00000101017,CD40,,symbol does not fit reaction,myosin regulatory light chain synthesis,MYL9,ENSG00000101335,551.752,CK:1,1,R_Synth_MyosinLC,False,False,True,False,46.382,1.0
+ENSG00000103044,HAS3,HAS3,symbol does not fit reaction,HS elongation on betaglycan/perlecan (HAS3 is a hyaluronan synthase),EXTL3,ENSG00000012232,44.541,GL:2,2,R_HS_Elongation_on_Betaglycan R_HS_Elongation_on_Perlecan,True,True,True,True,6.411,0.9884
+ENSG00000105509,HAS1,HAS1,fits reaction,,,,,GL:1,1,R_Hyaluronan_Synthesis,True,True,True,True,1.083,0.5166
+ENSG00000107295,SH3GL2,,symbol does not fit reaction,"myosin light chain phosphatase, EC 3.1.3.16",PPP1R12A,ENSG00000058272,95.983,CK:1,1,R_Myosin_Dephospho,False,False,True,False,1.991,0.8278
+ENSG00000112759,SLC29A1,SLC29A1,symbol does not fit reaction,HS 6-O-endosulfatase (3.1.6.-),SULF1,ENSG00000137573,29.494,GL:1,1,R_HS_on_Betaglycan_Sulfatase_Editing,True,True,True,True,81.224,1.0
+ENSG00000115204,MPV17,,symbol does not fit reaction,HS elongation on betaglycan/perlecan,EXT1,ENSG00000182197,72.701,GL:2,2,R_HS_Elongation_on_Betaglycan R_HS_Elongation_on_Perlecan,False,False,True,False,34.566,1.0
+ENSG00000115290,GRB14,,symbol does not fit reaction,"GPC1 release, EC 3.1.4.50 (GPI-PLD); NOTUM also",GPLD1,ENSG00000112293,2.275,GL:1,1,R_HS_on_GPC1_Shedding,False,False,True,False,2.768,0.947
+ENSG00000115380,EFEMP1,,symbol does not fit reaction,hyaluronidase,CEMIP,ENSG00000103888,47.851,GL:1,1,R_Hyaluronan_Fragmentation,False,False,True,False,279.6,1.0
+ENSG00000115841,RMDN2,,symbol does not fit reaction,O-GlcNAc transferase on vimentin/actin,OGT,ENSG00000147162,411.206,CK:2,2,R_Vim_Glyco R_Actin_Mod,False,False,True,False,7.373,0.9868
+ENSG00000115884,SDC1,SDC1,fits reaction,,,,,GL:1,1,R_Synth_SDC1_Core,True,True,True,True,103.4,1.0
+ENSG00000122176,FMOD,,fits reaction,,,,,GL:1,1,R_Synth_Fibromodulin_Core,False,False,True,False,149.701,1.0
+ENSG00000122218,COPA,,"plausible, loosely matched",COPA (COPI coat) on a GTP/ATP-hydrolysing vesicle activation step,,,,GL:1,1,R_HS_on_SDC2_Vesicle_Activation,False,False,True,False,193.573,1.0
+ENSG00000122862,SRGN,,fits reaction,,,,,GL:1,1,R_Synth_Serglycin_Core,False,False,True,False,270.93,1.0
+ENSG00000123124,WWP1,WWP1,symbol does not fit reaction,aggrecan shedding (aggrecanase),ADAMTS5,ENSG00000154736,6.801,GL:2,2,R_Aggrecan_Shedding_A R_Aggrecan_Shedding_B,True,True,True,True,49.397,1.0
+ENSG00000124145,SDC4,,fits reaction,,,,,GL:1,1,R_Synth_SDC4_Core,False,False,True,False,234.414,1.0
+ENSG00000135052,GOLM1,,symbol does not fit reaction,GPC1 core protein synthesis,GPC1,ENSG00000063660,62.032,GL:1,1,R_Synth_GPC1_Core,False,False,True,False,26.142,1.0
+ENSG00000136720,HS6ST1,HS6ST1,fits reaction,,,,,GL:1,1,R_HS_Sulfation_on_SDC2,True,True,True,True,40.363,1.0
+ENSG00000137288,UQCC2,,symbol does not fit reaction,HS sulfation on betaglycan/perlecan,NDST1,ENSG00000070614,169.002,GL:2,2,R_HS_Sulfation_on_Betaglycan R_HS_Sulfation_on_Perlecan,False,False,True,False,10.979,1.0
+ENSG00000137673,MMP7,,fits reaction,,,,,GL:1,1,R_HS_on_Betaglycan_Proteolytic_Shedding,False,False,True,False,2.305,0.7351
+ENSG00000137745,MMP13,,"plausible, loosely matched",MMP13 as syndecan sheddase (MMP9/MMP14/ADAM10 are more usual),,,,GL:3,3,R_HS_on_SDC1_Proteolytic_Shedding R_HS_on_SDC2_Proteolytic_Shedding R_HS_on_SDC4_Proteolytic_Shedding,False,False,True,False,0.034,0.0679
+ENSG00000139329,LUM,,fits reaction,,,,,GL:1,1,R_Synth_Lumican_Core,False,False,True,False,616.3,1.0
+ENSG00000142798,HSPG2,,fits reaction,,,,,GL:1,1,R_Synth_Perlecan_Core,False,False,True,False,262.2,1.0
+ENSG00000144057,ST6GAL2,ST6GAL2,symbol does not fit reaction,CS chain elongation (2.4.1.-),CHSY1,ENSG00000131873,72.871,GL:5,5,R_Versican_CS_Elongation R_Biglycan_CS_Elongation R_Decorin_CS_Elongation R_Serglycin_CS_Elongation R_Aggrecan_CS_Elongation,True,True,True,True,1.345,0.6341
+ENSG00000147408,CSGALNACT1,CSGALNACT1,fits reaction,,,,,GL:5,5,R_Versican_CS_Elongation R_Biglycan_CS_Elongation R_Decorin_CS_Elongation R_Serglycin_CS_Elongation R_Aggrecan_CS_Elongation,True,True,True,True,30.177,1.0
+ENSG00000147883,CDKN2B,,symbol does not fit reaction,SDC2 core protein synthesis,SDC2,ENSG00000169439,80.173,GL:1,1,R_Synth_SDC2_Core,False,False,True,False,25.223,1.0
+ENSG00000148826,NKX6-2,,symbol does not fit reaction,HS elongation on betaglycan/perlecan,EXT2,ENSG00000151348,79.798,GL:2,2,R_HS_Elongation_on_Betaglycan R_HS_Elongation_on_Perlecan,False,False,True,False,0.033,0.0017
+ENSG00000150093,ITGB1,,symbol does not fit reaction,"PI4P 5-kinase, EC 2.7.1.68",PIP5K1C,ENSG00000186111,83.728,CK:1,1,R_PIP2_Synth,False,False,True,False,356.409,1.0
+ENSG00000151694,ADAM17,,fits reaction,,,,,GL:1,1,R_HS_on_SDC1_Proteolytic_Shedding,False,False,True,False,37.63,1.0
+ENSG00000153936,HS2ST1,HS2ST1,fits reaction,,,,,GL:3,3,R_HS_Sulfation_on_SDC2 R_HS_Sulfation_on_Betaglycan R_HS_Sulfation_on_Perlecan,True,True,True,True,27.634,1.0
+ENSG00000157766,ACAN,,fits reaction,,,,,GL:1,1,R_Synth_Aggrecan_Core,False,False,True,False,1.794,0.6921
+ENSG00000159346,ADIPOR1,,symbol does not fit reaction,versican/SLRP/serglycin shedding,ADAMTS4,ENSG00000158859,77.071,GL:9,9,R_Versican_Shedding_A R_Versican_Shedding_B R_Versican_Shedding_E R_Biglycan_Shedding_A R_Biglycan_Shedding_B R_Decorin_Shedding_A R_Decorin_Shedding_B R_Serglycin_Shedding_A R_Serglycin_Shedding_B,False,False,True,False,129.466,1.0
+ENSG00000162595,DIRAS3,,symbol does not fit reaction,KS-proteoglycan shedding,MMP13,ENSG00000137745,0.034,GL:2,2,R_Lumican_Shedding R_Fibromodulin_Shedding,False,False,True,False,3.195,0.9868
+ENSG00000162614,NEXN,,symbol does not fit reaction,HS/CS sulfation (2.8.2.-),NDST1,ENSG00000070614,169.002,GL:6,6,R_HS_Sulfation_on_SDC1 R_HS_Sulfation_on_SDC4 R_CS_Sulfation_A_on_SDC1 R_CS_Epimerization_and_Sulfation_B_on_SDC1 R_CS_Sulfation_E_on_SDC1 R_HS_Sulfation_on_GPC1,False,False,True,False,52.502,1.0
+ENSG00000163747,,,not in GENCODE v39 (GTEx v10); unverifiable offline,KS chain elongation,B3GNT7,ENSG00000156966,39.632,GL:2,2,R_Lumican_KS_Elongation R_Fibromodulin_KS_Elongation,False,False,True,False,,
+ENSG00000163918,RFC4,,symbol does not fit reaction,HS/CS chain elongation (2.4.1.-),EXT2,ENSG00000151348,79.798,GL:6,6,R_HS_Elongation_on_SDC1 R_HS_Elongation_on_SDC2 R_HS_Elongation_on_SDC4 R_CS_Elongation_on_SDC1 R_HS_Elongation_on_GPC1 R_CS_Elongation_on_NG2,False,False,True,False,6.85,1.0
+ENSG00000168264,IRF2BP2,,symbol does not fit reaction,hyaluronan synthase (HAS3 is ENSG00000103044),HAS3,ENSG00000103044,6.411,GL:1,1,R_Hyaluronan_Synthesis,False,False,True,False,101.778,1.0
+ENSG00000170266,GLB1,GLB1,symbol does not fit reaction,"hyaluronidase, EC 3.2.1.35 (GLB1 is beta-galactosidase)",HYAL1,ENSG00000114378,49.135,GL:1,1,R_Hyaluronan_Fragmentation,True,True,True,True,44.371,1.0
+ENSG00000170961,HAS2,HAS2,fits reaction,,,,,GL:1,1,R_Hyaluronan_Synthesis,True,True,True,True,5.938,0.9238
+ENSG00000173083,HPSE,HPSE,fits reaction,,,,,GL:9,9,R_HS_on_SDC1_Heparanase_Cleavage R_HS_on_SDC2_Heparanase_Cleavage R_HS_on_SDC4_Heparanase_Cleavage R_CS_Fragmentation_A R_CS_Fragmentation_B R_CS_Fragmentation_E R_HS_on_GPC1_Heparanase_Cleavage R_HS_on_Betaglycan_Heparanase_Cleavage R_Perlecan_HS_Degradation,True,True,True,True,6.148,0.9967
+ENSG00000174938,SEZ6L2,,symbol does not fit reaction,NG2 core protein synthesis,CSPG4,ENSG00000173546,103.865,GL:1,1,R_Synth_NG2_Core,False,False,True,False,6.259,0.947
+ENSG00000178738,,,not in GENCODE v39 (GTEx v10); unverifiable offline,"KS 6-O-sulfation, EC 2.8.2.23",CHST1,ENSG00000175264,8.048,GL:2,2,R_Lumican_KS_Sulfation R_Fibromodulin_KS_Sulfation,False,False,True,False,,
+ENSG00000181029,TRAPPC5,,symbol does not fit reaction,HS/CS chain elongation (2.4.1.-),EXT1,ENSG00000182197,72.701,GL:6,6,R_HS_Elongation_on_SDC1 R_HS_Elongation_on_SDC2 R_HS_Elongation_on_SDC4 R_CS_Elongation_on_SDC1 R_HS_Elongation_on_GPC1 R_CS_Elongation_on_NG2,False,False,True,False,25.139,1.0
+ENSG00000182492,BGN,,fits reaction,,,,,GL:1,1,R_Synth_Biglycan_Core,False,False,True,False,794.281,1.0
+ENSG00000196230,TUBB,,fits reaction,,,,,CK:1,1,R_Synth_Tubulin,False,False,True,False,282.149,1.0
+ENSG00000196377,,,not in GENCODE v39 (GTEx v10); unverifiable offline,CS-A/B 4-O-sulfation (2.8.2.-),CHST11,ENSG00000171310,49.247,GL:7,7,R_Versican_CS_Sulfation_A R_Versican_CS_Sulfation_B R_Versican_CS_Sulfation_E R_Biglycan_CS_Sulfation_A_B R_Decorin_CS_Sulfation_A_B R_Serglycin_CS_Sulfation_A_B R_Aggrecan_CS_Sulfation_A_B,False,False,True,False,,
+ENSG00000196468,FGF16,,symbol does not fit reaction,"CS-E 4,6-O-sulfation",CHST15,ENSG00000182022,62.852,GL:1,1,R_Versican_CS_Sulfation_E,False,False,True,False,0.0,0.0033
+ENSG00000196562,SULF2,,fits reaction,,,,,GL:4,4,R_HS_on_SDC1_Sulfatase_Editing R_HS_on_SDC2_Sulfatase_Editing R_HS_on_SDC4_Sulfatase_Editing R_HS_on_Betaglycan_Sulfatase_Editing,False,False,True,False,38.733,1.0
+ENSG000001XXXXXX,,,placeholder (not an Ensembl ID),placeholder in NG2 CS sulfation and shedding,CHST11/ADAMTS4,ENSG00000171310 ENSG00000158859,49.247 77.071,GL:5,5,R_CS_Sulfation_A_B_on_NG2 R_CS_Sulfation_E_on_NG2 R_CS_Shedding_A_on_NG2 R_CS_Shedding_B_on_NG2 R_CS_Shedding_E_on_NG2,False,False,True,False,,
+ENSG00000239672,NME1,NME1,"plausible, loosely matched",NME1 (NDP kinase) on CS vesicle activation steps; correct on R_GTP_Regen_NDPK,,,,CK:1 GL:3,4,R_CSA_on_SDC1_Vesicle_Activation R_CSB_on_SDC1_Vesicle_Activation R_CSE_on_SDC1_Vesicle_Activation R_GTP_Regen_NDPK,True,True,True,True,19.34,1.0
+ENSG00000278139,,,not in GENCODE v39 (GTEx v10); unverifiable offline,hyaluronidase,HYAL3,ENSG00000186792,2.131,GL:1,1,R_Hyaluronan_Fragmentation,False,False,True,False,,
