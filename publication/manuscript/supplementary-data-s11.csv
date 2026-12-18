@@ -1,0 +1,9 @@
+Model,Connected components,Largest component share (%),Linked compartment pairs,Single-compartment subnetworks,Dead-end metabolites,Genes compared with HPA,Exact matches,Genes with any overlap,Any overlap (%),Note
+Human1 2022-06-21,204,96.8,26,99,509,1631,254,1064,65.2,
+THG-2023,529,95.5,26,427,3550,1479,169,1018,68.8,
+Patched Human-GEM 2.1.1,220,96.8,26,119,623,1494,244,975,65.3,
+Recon3D (BiGG),47,98.7,20,15,0,NA,NA,NA,NA,Dead ends closed by demand and sink reactions in the BiGG version; 0 is not comparable with other models
+2025 follow-up before gap filling,870,86.8,35,771,4379,NA,NA,NA,NA,
+2025 follow-up after gap filling,752,93.9,38,643,3844,NA,NA,NA,NA,
+Updated THG without Human Database,737,90.7,31,614,3865,1494,230,1140,76.3,
+Updated THG,1065,89.4,31,948,4473,1641,284,1254,76.4,

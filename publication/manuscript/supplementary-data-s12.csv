@@ -1,0 +1,37 @@
+Condition,Putative transports added,Compartment,Reaction copies,Flux-capable copies,Blocked copies,Flux-capable (%),Model energy assay scope,Cytosolic cycle detected
+None,0,All,4314,1013,3301,23.5,All compartments,None
+None,0,Cell membrane,546,45,501,8.2,All compartments,None
+None,0,Cytosol,166,57,109,34.3,All compartments,None
+None,0,Extracellular,366,131,235,35.8,All compartments,None
+None,0,Golgi,180,54,126,30.0,All compartments,None
+None,0,Inner mitochondria,491,50,441,10.2,All compartments,None
+None,0,Lysosome,100,14,86,14.0,All compartments,None
+None,0,Mitochondria,572,141,431,24.7,All compartments,None
+None,0,Nucleus,467,69,398,14.8,All compartments,None
+None,0,Endoplasmic reticulum,738,297,441,40.2,All compartments,None
+None,0,Vesicle,386,12,374,3.1,All compartments,None
+None,0,Peroxisome,302,143,159,47.4,All compartments,None
+Selective,57,All,4314,1067,3247,24.7,All compartments,None
+Selective,57,Cell membrane,546,45,501,8.2,All compartments,None
+Selective,57,Cytosol,166,59,107,35.5,All compartments,None
+Selective,57,Extracellular,366,132,234,36.1,All compartments,None
+Selective,57,Golgi,180,55,125,30.6,All compartments,None
+Selective,57,Inner mitochondria,491,50,441,10.2,All compartments,None
+Selective,57,Lysosome,100,14,86,14.0,All compartments,None
+Selective,57,Mitochondria,572,164,408,28.7,All compartments,None
+Selective,57,Nucleus,467,70,397,15.0,All compartments,None
+Selective,57,Endoplasmic reticulum,738,306,432,41.5,All compartments,None
+Selective,57,Vesicle,386,12,374,3.1,All compartments,None
+Selective,57,Peroxisome,302,160,142,53.0,All compartments,None
+All candidates,3461,All,4314,1927,2387,44.7,Cytosol only,Acetyl-CoA
+All candidates,3461,Cell membrane,546,465,81,85.2,Cytosol only,Acetyl-CoA
+All candidates,3461,Cytosol,166,70,96,42.2,Cytosol only,Acetyl-CoA
+All candidates,3461,Extracellular,366,196,170,53.6,Cytosol only,Acetyl-CoA
+All candidates,3461,Golgi,180,59,121,32.8,Cytosol only,Acetyl-CoA
+All candidates,3461,Inner mitochondria,491,58,433,11.8,Cytosol only,Acetyl-CoA
+All candidates,3461,Lysosome,100,26,74,26.0,Cytosol only,Acetyl-CoA
+All candidates,3461,Mitochondria,572,189,383,33.0,Cytosol only,Acetyl-CoA
+All candidates,3461,Nucleus,467,91,376,19.5,Cytosol only,Acetyl-CoA
+All candidates,3461,Endoplasmic reticulum,738,416,322,56.4,Cytosol only,Acetyl-CoA
+All candidates,3461,Vesicle,386,196,190,50.8,Cytosol only,Acetyl-CoA
+All candidates,3461,Peroxisome,302,161,141,53.3,Cytosol only,Acetyl-CoA

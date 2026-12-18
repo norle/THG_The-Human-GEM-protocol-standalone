@@ -1,5 +1,40 @@
 # Draft publication figures
 
+## Current manuscript
+
+The [current draft](../manuscript/draft-v7.md) uses the same five 180 mm figures as [draft 6](../manuscript/draft-v6.md).
+
+| Figure | Editable SVG | Print PDF |
+|---|---|---|
+| 1 | [Reference reconstruction and specialization](draft-v6-fig1-workflow.svg) | [PDF](draft-v6-fig1-workflow.pdf) |
+| 2 | [Energy-generating cycles](draft-v6-fig2-energy.svg) | [PDF](draft-v6-fig2-energy.pdf) |
+| 3 | [CES1 localization and flux by compartment](draft-v6-fig3-placement.svg) | [PDF](draft-v6-fig3-placement.pdf) |
+| 4 | [UniProt, Rhea and transport gap filling](draft-v6-fig4-flux.svg) | [PDF](draft-v6-fig4-flux.pdf) |
+| 5 | [Endothelial specialization using GTEx lung data](draft-v6-fig5-specialization.svg) | [PDF](draft-v6-fig5-specialization.pdf) |
+
+Run these commands from the repository root in the `thg_standalone` environment.
+The second command uses Pandoc to make a sans-serif browser copy with embedded
+figures and downloadable tables in `build/thg-review-v7.html`.
+
+```sh
+python publication/scripts/plot_draft_v6.py
+python publication/scripts/render_draft_v6.py --draft v7
+```
+
+Omit `--draft v7` to rebuild draft 6 in `build/thg-review.html`.
+
+Rendering uses checked-in results, catalogues and GO evidence. To refresh the
+[figure data](../manuscript/draft-v8-results/figure-data.json), reference energy
+pools and supplementary tables from the local run reports and activity matrices,
+run `python publication/manuscript/draft-v8-results/extract_review_data.py`.
+
+- [S11](../manuscript/supplementary-data-s11.csv) compares connectivity and HPA agreement.
+  NA means the HPA comparison was omitted. The largest component share uses all
+  reactions in the filtered graph as the denominator.
+- [S12](../manuscript/supplementary-data-s12.csv) gives counts of flux-capable
+  copies by compartment for each transport condition. The energy columns describe
+  the whole model. Only the cytosolic test was common to all three conditions.
+
 ## Draft v4 (v5 reference, 5-figure redesign)
 
 Regenerate all five figures (SVG and PDF) and `../manuscript/table1-v4.csv`
