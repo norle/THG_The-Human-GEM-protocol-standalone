@@ -1,0 +1,3005 @@
+{
+ "method": {
+  "blocked_call": "thg_protocol.analysis.consistency.blocked_reactions = cobra.flux_analysis.find_blocked_reactions(zero_cutoff=1e-4); FVA fraction_of_optimum=0",
+  "solver": "Gurobi via optlang; pin_solver(): tolerance 1e-7, FeasibilityTol/OptimalityTol 1e-7, 1 process, 2 threads",
+  "conditions": {
+   "default": "bounds as stored in the model file (Table 1)",
+   "open": "all model.boundary reactions set to [-1000, 1000] (memote.support.helpers.open_boundaries)"
+  },
+  "compartment_classes": "boundary reactions (model.boundary) form their own class; a non-boundary reaction whose metabolites are all in one compartment is assigned to it; a reaction spanning two or more compartments is 'Transport (multi-compartment)' (per-pair counts in transport_pairs)",
+  "compartment_names": {
+   "c": "Cytosol",
+   "e": "Extracellular",
+   "m": "Mitochondria",
+   "i": "Inner mitochondria",
+   "r": "Endoplasmic reticulum",
+   "x": "Peroxisome",
+   "l": "Lysosome",
+   "g": "Golgi",
+   "n": "Nucleus",
+   "a": "Cell membrane",
+   "v": "Vesicle",
+   "gl": "Glycocalyx"
+  }
+ },
+ "models": {
+  "THG-2023": {
+   "path": "models/THG-2023-02-25.xml",
+   "table1_blocked": 5022,
+   "sha256": "72e90e562689eacd66fbfa1c20e2950826bd40fdea368ddf47aac1728dd014d1",
+   "reactions": 20677,
+   "boundary_reactions": 1665,
+   "boundary_open_for_uptake_by_default": 1665,
+   "objective": [
+    "MAR13082"
+   ],
+   "default": {
+    "blocked": 5022,
+    "percent_blocked": 24.29,
+    "objective_value": 187.35362997658078,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 5873,
+      "blocked": 1174,
+      "percent_blocked": 19.99
+     },
+     "Extracellular": {
+      "reactions": 1368,
+      "blocked": 635,
+      "percent_blocked": 46.42
+     },
+     "Mitochondria": {
+      "reactions": 1813,
+      "blocked": 528,
+      "percent_blocked": 29.12
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 1601,
+      "blocked": 581,
+      "percent_blocked": 36.29
+     },
+     "Peroxisome": {
+      "reactions": 965,
+      "blocked": 282,
+      "percent_blocked": 29.22
+     },
+     "Lysosome": {
+      "reactions": 463,
+      "blocked": 141,
+      "percent_blocked": 30.45
+     },
+     "Golgi": {
+      "reactions": 773,
+      "blocked": 436,
+      "percent_blocked": 56.4
+     },
+     "Nucleus": {
+      "reactions": 1307,
+      "blocked": 930,
+      "percent_blocked": 71.16
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4849,
+      "blocked": 156,
+      "percent_blocked": 3.22
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1665,
+      "blocked": 159,
+      "percent_blocked": 9.55
+     }
+    },
+    "transport_pairs": {
+     "c+e": {
+      "reactions": 3077,
+      "blocked": 36
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 118,
+      "blocked": 22
+     },
+     "c+i+m": {
+      "reactions": 51,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 188,
+      "blocked": 13
+     },
+     "c+m": {
+      "reactions": 526,
+      "blocked": 25
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 97,
+      "blocked": 19
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 457,
+      "blocked": 19
+     },
+     "c+x": {
+      "reactions": 193,
+      "blocked": 7
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "e+n": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "e+x": {
+      "reactions": 4,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 1
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 6,
+      "blocked": 1
+     }
+    }
+   },
+   "open": {
+    "blocked": 5022,
+    "percent_blocked": 24.29,
+    "objective_value": 187.35362997658078,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 5873,
+      "blocked": 1174,
+      "percent_blocked": 19.99
+     },
+     "Extracellular": {
+      "reactions": 1368,
+      "blocked": 635,
+      "percent_blocked": 46.42
+     },
+     "Mitochondria": {
+      "reactions": 1813,
+      "blocked": 528,
+      "percent_blocked": 29.12
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 1601,
+      "blocked": 581,
+      "percent_blocked": 36.29
+     },
+     "Peroxisome": {
+      "reactions": 965,
+      "blocked": 282,
+      "percent_blocked": 29.22
+     },
+     "Lysosome": {
+      "reactions": 463,
+      "blocked": 141,
+      "percent_blocked": 30.45
+     },
+     "Golgi": {
+      "reactions": 773,
+      "blocked": 436,
+      "percent_blocked": 56.4
+     },
+     "Nucleus": {
+      "reactions": 1307,
+      "blocked": 930,
+      "percent_blocked": 71.16
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4849,
+      "blocked": 156,
+      "percent_blocked": 3.22
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1665,
+      "blocked": 159,
+      "percent_blocked": 9.55
+     }
+    },
+    "transport_pairs": {
+     "c+e": {
+      "reactions": 3077,
+      "blocked": 36
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 118,
+      "blocked": 22
+     },
+     "c+i+m": {
+      "reactions": 51,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 188,
+      "blocked": 13
+     },
+     "c+m": {
+      "reactions": 526,
+      "blocked": 25
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 97,
+      "blocked": 19
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 457,
+      "blocked": 19
+     },
+     "c+x": {
+      "reactions": 193,
+      "blocked": 7
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "e+n": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "e+x": {
+      "reactions": 4,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 1
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 6,
+      "blocked": 1
+     }
+    }
+   },
+   "unblocked_by_opening": 0,
+   "blocked_only_when_open": 0,
+   "matches_table1": true
+  },
+  "Human1 2022-06-21": {
+   "path": "models/Human-GEM_2022-06-21.xml",
+   "table1_blocked": null,
+   "sha256": "53a74c4495ca4af1334ce67b74cc09fc1ab30c7648eef561f478cac2363f13ab",
+   "reactions": 13070,
+   "boundary_reactions": 1665,
+   "boundary_open_for_uptake_by_default": 1665,
+   "objective": [
+    "MAR13082"
+   ],
+   "default": {
+    "blocked": 1186,
+    "percent_blocked": 9.07,
+    "objective_value": 187.35362997658078,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3329,
+      "blocked": 498,
+      "percent_blocked": 14.96
+     },
+     "Extracellular": {
+      "reactions": 165,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Mitochondria": {
+      "reactions": 983,
+      "blocked": 93,
+      "percent_blocked": 9.46
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 842,
+      "blocked": 107,
+      "percent_blocked": 12.71
+     },
+     "Peroxisome": {
+      "reactions": 490,
+      "blocked": 71,
+      "percent_blocked": 14.49
+     },
+     "Lysosome": {
+      "reactions": 320,
+      "blocked": 27,
+      "percent_blocked": 8.44
+     },
+     "Golgi": {
+      "reactions": 286,
+      "blocked": 24,
+      "percent_blocked": 8.39
+     },
+     "Nucleus": {
+      "reactions": 139,
+      "blocked": 29,
+      "percent_blocked": 20.86
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4851,
+      "blocked": 172,
+      "percent_blocked": 3.55
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1665,
+      "blocked": 165,
+      "percent_blocked": 9.91
+     }
+    },
+    "transport_pairs": {
+     "c+e": {
+      "reactions": 3077,
+      "blocked": 37
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 118,
+      "blocked": 28
+     },
+     "c+i+m": {
+      "reactions": 51,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 188,
+      "blocked": 15
+     },
+     "c+m": {
+      "reactions": 526,
+      "blocked": 27
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 99,
+      "blocked": 17
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 457,
+      "blocked": 25
+     },
+     "c+x": {
+      "reactions": 193,
+      "blocked": 8
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "e+n": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "e+x": {
+      "reactions": 4,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 1
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 6,
+      "blocked": 1
+     }
+    }
+   },
+   "open": {
+    "blocked": 1186,
+    "percent_blocked": 9.07,
+    "objective_value": 187.35362997658078,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3329,
+      "blocked": 498,
+      "percent_blocked": 14.96
+     },
+     "Extracellular": {
+      "reactions": 165,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Mitochondria": {
+      "reactions": 983,
+      "blocked": 93,
+      "percent_blocked": 9.46
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 842,
+      "blocked": 107,
+      "percent_blocked": 12.71
+     },
+     "Peroxisome": {
+      "reactions": 490,
+      "blocked": 71,
+      "percent_blocked": 14.49
+     },
+     "Lysosome": {
+      "reactions": 320,
+      "blocked": 27,
+      "percent_blocked": 8.44
+     },
+     "Golgi": {
+      "reactions": 286,
+      "blocked": 24,
+      "percent_blocked": 8.39
+     },
+     "Nucleus": {
+      "reactions": 139,
+      "blocked": 29,
+      "percent_blocked": 20.86
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4851,
+      "blocked": 172,
+      "percent_blocked": 3.55
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1665,
+      "blocked": 165,
+      "percent_blocked": 9.91
+     }
+    },
+    "transport_pairs": {
+     "c+e": {
+      "reactions": 3077,
+      "blocked": 37
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 118,
+      "blocked": 28
+     },
+     "c+i+m": {
+      "reactions": 51,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 188,
+      "blocked": 15
+     },
+     "c+m": {
+      "reactions": 526,
+      "blocked": 27
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 99,
+      "blocked": 17
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 457,
+      "blocked": 25
+     },
+     "c+x": {
+      "reactions": 193,
+      "blocked": 8
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "e+n": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "e+x": {
+      "reactions": 4,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 1
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 6,
+      "blocked": 1
+     }
+    }
+   },
+   "unblocked_by_opening": 0,
+   "blocked_only_when_open": 0,
+   "matches_table1": null
+  },
+  "Patched Human-GEM 2.1.1": {
+   "path": "runs/human211-patched/Human_211_patched.xml",
+   "table1_blocked": 1257,
+   "sha256": "04cb9de9e9ea3236c2ba06487847348ec2b7d5576d2e1c33e2f1ef9c58ab3f38",
+   "reactions": 12748,
+   "boundary_reactions": 1654,
+   "boundary_open_for_uptake_by_default": 1654,
+   "objective": [
+    "MAR13082"
+   ],
+   "default": {
+    "blocked": 1257,
+    "percent_blocked": 9.86,
+    "objective_value": 124.86814837744572,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3269,
+      "blocked": 497,
+      "percent_blocked": 15.2
+     },
+     "Extracellular": {
+      "reactions": 162,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Mitochondria": {
+      "reactions": 925,
+      "blocked": 95,
+      "percent_blocked": 10.27
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 860,
+      "blocked": 142,
+      "percent_blocked": 16.51
+     },
+     "Peroxisome": {
+      "reactions": 473,
+      "blocked": 69,
+      "percent_blocked": 14.59
+     },
+     "Lysosome": {
+      "reactions": 314,
+      "blocked": 25,
+      "percent_blocked": 7.96
+     },
+     "Golgi": {
+      "reactions": 293,
+      "blocked": 35,
+      "percent_blocked": 11.95
+     },
+     "Nucleus": {
+      "reactions": 152,
+      "blocked": 42,
+      "percent_blocked": 27.63
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4646,
+      "blocked": 189,
+      "percent_blocked": 4.07
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1654,
+      "blocked": 163,
+      "percent_blocked": 9.85
+     }
+    },
+    "transport_pairs": {
+     "c+e": {
+      "reactions": 2921,
+      "blocked": 49
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 114,
+      "blocked": 28
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 185,
+      "blocked": 15
+     },
+     "c+m": {
+      "reactions": 493,
+      "blocked": 30
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 97,
+      "blocked": 17
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 455,
+      "blocked": 28
+     },
+     "c+x": {
+      "reactions": 198,
+      "blocked": 6
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 2
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "open": {
+    "blocked": 1257,
+    "percent_blocked": 9.86,
+    "objective_value": 124.86814837744572,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3269,
+      "blocked": 497,
+      "percent_blocked": 15.2
+     },
+     "Extracellular": {
+      "reactions": 162,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Mitochondria": {
+      "reactions": 925,
+      "blocked": 95,
+      "percent_blocked": 10.27
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 860,
+      "blocked": 142,
+      "percent_blocked": 16.51
+     },
+     "Peroxisome": {
+      "reactions": 473,
+      "blocked": 69,
+      "percent_blocked": 14.59
+     },
+     "Lysosome": {
+      "reactions": 314,
+      "blocked": 25,
+      "percent_blocked": 7.96
+     },
+     "Golgi": {
+      "reactions": 293,
+      "blocked": 35,
+      "percent_blocked": 11.95
+     },
+     "Nucleus": {
+      "reactions": 152,
+      "blocked": 42,
+      "percent_blocked": 27.63
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4646,
+      "blocked": 189,
+      "percent_blocked": 4.07
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1654,
+      "blocked": 163,
+      "percent_blocked": 9.85
+     }
+    },
+    "transport_pairs": {
+     "c+e": {
+      "reactions": 2921,
+      "blocked": 49
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 114,
+      "blocked": 28
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 185,
+      "blocked": 15
+     },
+     "c+m": {
+      "reactions": 493,
+      "blocked": 30
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 97,
+      "blocked": 17
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 455,
+      "blocked": 28
+     },
+     "c+x": {
+      "reactions": 198,
+      "blocked": 6
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 2
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "unblocked_by_opening": 0,
+   "blocked_only_when_open": 0,
+   "matches_table1": true
+  },
+  "Recon3D (BiGG)": {
+   "path": "publication/comparison-models/source/Recon3D.json",
+   "table1_blocked": null,
+   "sha256": "aba925f17547a42f9fdb4c1f685d89364cbf4979bbe7862e9f793af7169b26d5",
+   "reactions": 10600,
+   "boundary_reactions": 1806,
+   "boundary_open_for_uptake_by_default": 1655,
+   "objective": [
+    "BIOMASS_maintenance"
+   ],
+   "default": {
+    "blocked": 0,
+    "percent_blocked": 0.0,
+    "objective_value": 755.003215550663,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 2241,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Extracellular": {
+      "reactions": 242,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Mitochondria": {
+      "reactions": 757,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 532,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Peroxisome": {
+      "reactions": 314,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Lysosome": {
+      "reactions": 203,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Golgi": {
+      "reactions": 194,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Nucleus": {
+      "reactions": 81,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4230,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1806,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     }
+    },
+    "transport_pairs": {
+     "c+e": {
+      "reactions": 2870,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 93,
+      "blocked": 0
+     },
+     "c+l": {
+      "reactions": 89,
+      "blocked": 0
+     },
+     "c+m": {
+      "reactions": 491,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 71,
+      "blocked": 0
+     },
+     "c+r": {
+      "reactions": 359,
+      "blocked": 0
+     },
+     "c+x": {
+      "reactions": 166,
+      "blocked": 0
+     },
+     "e+g": {
+      "reactions": 25,
+      "blocked": 0
+     },
+     "e+l": {
+      "reactions": 23,
+      "blocked": 0
+     },
+     "e+m": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 5,
+      "blocked": 0
+     },
+     "e+x": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 6,
+      "blocked": 0
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 14,
+      "blocked": 0
+     },
+     "m+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 4,
+      "blocked": 0
+     }
+    }
+   },
+   "open": {
+    "blocked": 0,
+    "percent_blocked": 0.0,
+    "objective_value": 823.2126600422259,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 2241,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Extracellular": {
+      "reactions": 242,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Mitochondria": {
+      "reactions": 757,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 532,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Peroxisome": {
+      "reactions": 314,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Lysosome": {
+      "reactions": 203,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Golgi": {
+      "reactions": 194,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Nucleus": {
+      "reactions": 81,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4230,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1806,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     }
+    },
+    "transport_pairs": {
+     "c+e": {
+      "reactions": 2870,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 93,
+      "blocked": 0
+     },
+     "c+l": {
+      "reactions": 89,
+      "blocked": 0
+     },
+     "c+m": {
+      "reactions": 491,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 71,
+      "blocked": 0
+     },
+     "c+r": {
+      "reactions": 359,
+      "blocked": 0
+     },
+     "c+x": {
+      "reactions": 166,
+      "blocked": 0
+     },
+     "e+g": {
+      "reactions": 25,
+      "blocked": 0
+     },
+     "e+l": {
+      "reactions": 23,
+      "blocked": 0
+     },
+     "e+m": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 5,
+      "blocked": 0
+     },
+     "e+x": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 6,
+      "blocked": 0
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 14,
+      "blocked": 0
+     },
+     "m+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 4,
+      "blocked": 0
+     }
+    }
+   },
+   "unblocked_by_opening": 0,
+   "blocked_only_when_open": 0,
+   "matches_table1": null
+  },
+  "Earlier THG build, uncurated directions": {
+   "path": "runs/draft-v4-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+   "table1_blocked": 4379,
+   "sha256": "3e4596b7c1fa43230786c56a59720ef9d5efc616f6d0303f825522168adeca36",
+   "reactions": 17184,
+   "boundary_reactions": 1654,
+   "boundary_open_for_uptake_by_default": 1654,
+   "objective": [
+    "MAR13082"
+   ],
+   "default": {
+    "blocked": 4379,
+    "percent_blocked": 25.48,
+    "objective_value": 124.93999489016838,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3460,
+      "blocked": 581,
+      "percent_blocked": 16.79
+     },
+     "Extracellular": {
+      "reactions": 528,
+      "blocked": 234,
+      "percent_blocked": 44.32
+     },
+     "Mitochondria": {
+      "reactions": 1513,
+      "blocked": 488,
+      "percent_blocked": 32.25
+     },
+     "Inner mitochondria": {
+      "reactions": 491,
+      "blocked": 442,
+      "percent_blocked": 90.02
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 1609,
+      "blocked": 559,
+      "percent_blocked": 34.74
+     },
+     "Peroxisome": {
+      "reactions": 782,
+      "blocked": 195,
+      "percent_blocked": 24.94
+     },
+     "Lysosome": {
+      "reactions": 414,
+      "blocked": 111,
+      "percent_blocked": 26.81
+     },
+     "Golgi": {
+      "reactions": 476,
+      "blocked": 163,
+      "percent_blocked": 34.24
+     },
+     "Nucleus": {
+      "reactions": 621,
+      "blocked": 440,
+      "percent_blocked": 70.85
+     },
+     "Cell membrane": {
+      "reactions": 549,
+      "blocked": 464,
+      "percent_blocked": 84.52
+     },
+     "Vesicle": {
+      "reactions": 386,
+      "blocked": 374,
+      "percent_blocked": 96.89
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4701,
+      "blocked": 168,
+      "percent_blocked": 3.57
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1654,
+      "blocked": 160,
+      "percent_blocked": 9.67
+     }
+    },
+    "transport_pairs": {
+     "a+e": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "a+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "a+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e": {
+      "reactions": 2921,
+      "blocked": 47
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 116,
+      "blocked": 22
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 185,
+      "blocked": 14
+     },
+     "c+m": {
+      "reactions": 518,
+      "blocked": 28
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 98,
+      "blocked": 16
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 466,
+      "blocked": 20
+     },
+     "c+x": {
+      "reactions": 209,
+      "blocked": 5
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 2
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "open": {
+    "blocked": 4379,
+    "percent_blocked": 25.48,
+    "objective_value": 124.93999489016838,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3460,
+      "blocked": 581,
+      "percent_blocked": 16.79
+     },
+     "Extracellular": {
+      "reactions": 528,
+      "blocked": 234,
+      "percent_blocked": 44.32
+     },
+     "Mitochondria": {
+      "reactions": 1513,
+      "blocked": 488,
+      "percent_blocked": 32.25
+     },
+     "Inner mitochondria": {
+      "reactions": 491,
+      "blocked": 442,
+      "percent_blocked": 90.02
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 1609,
+      "blocked": 559,
+      "percent_blocked": 34.74
+     },
+     "Peroxisome": {
+      "reactions": 782,
+      "blocked": 195,
+      "percent_blocked": 24.94
+     },
+     "Lysosome": {
+      "reactions": 414,
+      "blocked": 111,
+      "percent_blocked": 26.81
+     },
+     "Golgi": {
+      "reactions": 476,
+      "blocked": 163,
+      "percent_blocked": 34.24
+     },
+     "Nucleus": {
+      "reactions": 621,
+      "blocked": 440,
+      "percent_blocked": 70.85
+     },
+     "Cell membrane": {
+      "reactions": 549,
+      "blocked": 464,
+      "percent_blocked": 84.52
+     },
+     "Vesicle": {
+      "reactions": 386,
+      "blocked": 374,
+      "percent_blocked": 96.89
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4701,
+      "blocked": 168,
+      "percent_blocked": 3.57
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1654,
+      "blocked": 160,
+      "percent_blocked": 9.67
+     }
+    },
+    "transport_pairs": {
+     "a+e": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "a+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "a+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e": {
+      "reactions": 2921,
+      "blocked": 47
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 116,
+      "blocked": 22
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 185,
+      "blocked": 14
+     },
+     "c+m": {
+      "reactions": 518,
+      "blocked": 28
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 98,
+      "blocked": 16
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 466,
+      "blocked": 20
+     },
+     "c+x": {
+      "reactions": 209,
+      "blocked": 5
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 2
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "unblocked_by_opening": 0,
+   "blocked_only_when_open": 0,
+   "matches_table1": true
+  },
+  "THG reference (updated)": {
+   "path": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+   "table1_blocked": 6238,
+   "sha256": "84f03554f5d8c83fba28877ba01da1bd04a426ee37bcabd4cbcd8bc1714756e3",
+   "reactions": 19514,
+   "boundary_reactions": 1654,
+   "boundary_open_for_uptake_by_default": 1654,
+   "objective": [
+    "MAR13082"
+   ],
+   "default": {
+    "blocked": 6238,
+    "percent_blocked": 31.97,
+    "objective_value": 168.27195371971712,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3788,
+      "blocked": 843,
+      "percent_blocked": 22.25
+     },
+     "Extracellular": {
+      "reactions": 599,
+      "blocked": 301,
+      "percent_blocked": 50.25
+     },
+     "Mitochondria": {
+      "reactions": 1640,
+      "blocked": 596,
+      "percent_blocked": 36.34
+     },
+     "Inner mitochondria": {
+      "reactions": 540,
+      "blocked": 488,
+      "percent_blocked": 90.37
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 2076,
+      "blocked": 918,
+      "percent_blocked": 44.22
+     },
+     "Peroxisome": {
+      "reactions": 900,
+      "blocked": 297,
+      "percent_blocked": 33.0
+     },
+     "Lysosome": {
+      "reactions": 543,
+      "blocked": 222,
+      "percent_blocked": 40.88
+     },
+     "Golgi": {
+      "reactions": 588,
+      "blocked": 260,
+      "percent_blocked": 44.22
+     },
+     "Nucleus": {
+      "reactions": 896,
+      "blocked": 671,
+      "percent_blocked": 74.89
+     },
+     "Cell membrane": {
+      "reactions": 838,
+      "blocked": 760,
+      "percent_blocked": 90.69
+     },
+     "Vesicle": {
+      "reactions": 477,
+      "blocked": 465,
+      "percent_blocked": 97.48
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4975,
+      "blocked": 261,
+      "percent_blocked": 5.25
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1654,
+      "blocked": 156,
+      "percent_blocked": 9.43
+     }
+    },
+    "transport_pairs": {
+     "a+e": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "a+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "a+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e": {
+      "reactions": 3053,
+      "blocked": 77
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 130,
+      "blocked": 30
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 243,
+      "blocked": 40
+     },
+     "c+m": {
+      "reactions": 544,
+      "blocked": 37
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 98,
+      "blocked": 16
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 494,
+      "blocked": 33
+     },
+     "c+v": {
+      "reactions": 10,
+      "blocked": 7
+     },
+     "c+x": {
+      "reactions": 215,
+      "blocked": 5
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 2
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "open": {
+    "blocked": 6238,
+    "percent_blocked": 31.97,
+    "objective_value": 168.27195371971712,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3788,
+      "blocked": 843,
+      "percent_blocked": 22.25
+     },
+     "Extracellular": {
+      "reactions": 599,
+      "blocked": 301,
+      "percent_blocked": 50.25
+     },
+     "Mitochondria": {
+      "reactions": 1640,
+      "blocked": 596,
+      "percent_blocked": 36.34
+     },
+     "Inner mitochondria": {
+      "reactions": 540,
+      "blocked": 488,
+      "percent_blocked": 90.37
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 2076,
+      "blocked": 918,
+      "percent_blocked": 44.22
+     },
+     "Peroxisome": {
+      "reactions": 900,
+      "blocked": 297,
+      "percent_blocked": 33.0
+     },
+     "Lysosome": {
+      "reactions": 543,
+      "blocked": 222,
+      "percent_blocked": 40.88
+     },
+     "Golgi": {
+      "reactions": 588,
+      "blocked": 260,
+      "percent_blocked": 44.22
+     },
+     "Nucleus": {
+      "reactions": 896,
+      "blocked": 671,
+      "percent_blocked": 74.89
+     },
+     "Cell membrane": {
+      "reactions": 838,
+      "blocked": 760,
+      "percent_blocked": 90.69
+     },
+     "Vesicle": {
+      "reactions": 477,
+      "blocked": 465,
+      "percent_blocked": 97.48
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4975,
+      "blocked": 261,
+      "percent_blocked": 5.25
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1654,
+      "blocked": 156,
+      "percent_blocked": 9.43
+     }
+    },
+    "transport_pairs": {
+     "a+e": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "a+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "a+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e": {
+      "reactions": 3053,
+      "blocked": 77
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+g": {
+      "reactions": 130,
+      "blocked": 30
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 6
+     },
+     "c+l": {
+      "reactions": 243,
+      "blocked": 40
+     },
+     "c+m": {
+      "reactions": 544,
+      "blocked": 37
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 98,
+      "blocked": 16
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 494,
+      "blocked": 33
+     },
+     "c+v": {
+      "reactions": 10,
+      "blocked": 7
+     },
+     "c+x": {
+      "reactions": 215,
+      "blocked": 5
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 8,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 8,
+      "blocked": 2
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "unblocked_by_opening": 0,
+   "blocked_only_when_open": 0,
+   "matches_table1": true
+  },
+  "Lung (THG)": {
+   "path": "runs/v8-lung-preserved/artifacts/export-cell-specific/attempt-0001/cell-specific-model.json",
+   "table1_blocked": 6578,
+   "sha256": "e49da8b05845fb6c0fd1292dad3dcea7d949cb07944faafa855b836fb4076213",
+   "reactions": 19209,
+   "boundary_reactions": 1654,
+   "boundary_open_for_uptake_by_default": 1654,
+   "objective": [
+    "MAR13082"
+   ],
+   "default": {
+    "blocked": 6578,
+    "percent_blocked": 34.24,
+    "objective_value": 168.27195371971715,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3734,
+      "blocked": 975,
+      "percent_blocked": 26.11
+     },
+     "Extracellular": {
+      "reactions": 591,
+      "blocked": 298,
+      "percent_blocked": 50.42
+     },
+     "Mitochondria": {
+      "reactions": 1637,
+      "blocked": 646,
+      "percent_blocked": 39.46
+     },
+     "Inner mitochondria": {
+      "reactions": 540,
+      "blocked": 488,
+      "percent_blocked": 90.37
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 2028,
+      "blocked": 960,
+      "percent_blocked": 47.34
+     },
+     "Peroxisome": {
+      "reactions": 895,
+      "blocked": 358,
+      "percent_blocked": 40.0
+     },
+     "Lysosome": {
+      "reactions": 540,
+      "blocked": 223,
+      "percent_blocked": 41.3
+     },
+     "Golgi": {
+      "reactions": 585,
+      "blocked": 262,
+      "percent_blocked": 44.79
+     },
+     "Nucleus": {
+      "reactions": 892,
+      "blocked": 680,
+      "percent_blocked": 76.23
+     },
+     "Cell membrane": {
+      "reactions": 823,
+      "blocked": 745,
+      "percent_blocked": 90.52
+     },
+     "Vesicle": {
+      "reactions": 466,
+      "blocked": 454,
+      "percent_blocked": 97.42
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4824,
+      "blocked": 317,
+      "percent_blocked": 6.57
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1654,
+      "blocked": 172,
+      "percent_blocked": 10.4
+     }
+    },
+    "transport_pairs": {
+     "a+e": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "a+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "a+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e": {
+      "reactions": 2904,
+      "blocked": 83
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 1
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 1
+     },
+     "c+g": {
+      "reactions": 130,
+      "blocked": 31
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 7
+     },
+     "c+l": {
+      "reactions": 243,
+      "blocked": 43
+     },
+     "c+m": {
+      "reactions": 544,
+      "blocked": 51
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 98,
+      "blocked": 17
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 494,
+      "blocked": 50
+     },
+     "c+v": {
+      "reactions": 10,
+      "blocked": 7
+     },
+     "c+x": {
+      "reactions": 215,
+      "blocked": 17
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 7,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 7,
+      "blocked": 1
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "open": {
+    "blocked": 6578,
+    "percent_blocked": 34.24,
+    "objective_value": 168.27195371971715,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3734,
+      "blocked": 975,
+      "percent_blocked": 26.11
+     },
+     "Extracellular": {
+      "reactions": 591,
+      "blocked": 298,
+      "percent_blocked": 50.42
+     },
+     "Mitochondria": {
+      "reactions": 1637,
+      "blocked": 646,
+      "percent_blocked": 39.46
+     },
+     "Inner mitochondria": {
+      "reactions": 540,
+      "blocked": 488,
+      "percent_blocked": 90.37
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 2028,
+      "blocked": 960,
+      "percent_blocked": 47.34
+     },
+     "Peroxisome": {
+      "reactions": 895,
+      "blocked": 358,
+      "percent_blocked": 40.0
+     },
+     "Lysosome": {
+      "reactions": 540,
+      "blocked": 223,
+      "percent_blocked": 41.3
+     },
+     "Golgi": {
+      "reactions": 585,
+      "blocked": 262,
+      "percent_blocked": 44.79
+     },
+     "Nucleus": {
+      "reactions": 892,
+      "blocked": 680,
+      "percent_blocked": 76.23
+     },
+     "Cell membrane": {
+      "reactions": 823,
+      "blocked": 745,
+      "percent_blocked": 90.52
+     },
+     "Vesicle": {
+      "reactions": 466,
+      "blocked": 454,
+      "percent_blocked": 97.42
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 4824,
+      "blocked": 317,
+      "percent_blocked": 6.57
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1654,
+      "blocked": 172,
+      "percent_blocked": 10.4
+     }
+    },
+    "transport_pairs": {
+     "a+e": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "a+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "a+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+e": {
+      "reactions": 2904,
+      "blocked": 83
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 1
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 1
+     },
+     "c+g": {
+      "reactions": 130,
+      "blocked": 31
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 7
+     },
+     "c+l": {
+      "reactions": 243,
+      "blocked": 43
+     },
+     "c+m": {
+      "reactions": 544,
+      "blocked": 51
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 98,
+      "blocked": 17
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 494,
+      "blocked": 50
+     },
+     "c+v": {
+      "reactions": 10,
+      "blocked": 7
+     },
+     "c+x": {
+      "reactions": 215,
+      "blocked": 17
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 7,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 9,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 7,
+      "blocked": 1
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "unblocked_by_opening": 0,
+   "blocked_only_when_open": 0,
+   "matches_table1": true
+  },
+  "Lung + endothelial module (THG)": {
+   "path": "runs/v8-endothelial/artifacts/export-cell-specific/attempt-0001/cell-specific-model.json",
+   "table1_blocked": 6571,
+   "sha256": "6e2d746bf15e9bb92c85d6a56d518576ec7c27586055cecebfbdc8e6af5f9ccb",
+   "reactions": 19516,
+   "boundary_reactions": 1714,
+   "boundary_open_for_uptake_by_default": 1654,
+   "objective": [
+    "MAR13082"
+   ],
+   "default": {
+    "blocked": 6571,
+    "percent_blocked": 33.67,
+    "objective_value": 168.27195371971715,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3746,
+      "blocked": 975,
+      "percent_blocked": 26.03
+     },
+     "Extracellular": {
+      "reactions": 591,
+      "blocked": 298,
+      "percent_blocked": 50.42
+     },
+     "Mitochondria": {
+      "reactions": 1637,
+      "blocked": 646,
+      "percent_blocked": 39.46
+     },
+     "Inner mitochondria": {
+      "reactions": 540,
+      "blocked": 488,
+      "percent_blocked": 90.37
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 2044,
+      "blocked": 957,
+      "percent_blocked": 46.82
+     },
+     "Peroxisome": {
+      "reactions": 895,
+      "blocked": 358,
+      "percent_blocked": 40.0
+     },
+     "Lysosome": {
+      "reactions": 540,
+      "blocked": 223,
+      "percent_blocked": 41.3
+     },
+     "Golgi": {
+      "reactions": 620,
+      "blocked": 262,
+      "percent_blocked": 42.26
+     },
+     "Nucleus": {
+      "reactions": 892,
+      "blocked": 680,
+      "percent_blocked": 76.23
+     },
+     "Cell membrane": {
+      "reactions": 823,
+      "blocked": 745,
+      "percent_blocked": 90.52
+     },
+     "Vesicle": {
+      "reactions": 466,
+      "blocked": 454,
+      "percent_blocked": 97.42
+     },
+     "Glycocalyx": {
+      "reactions": 5,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 5003,
+      "blocked": 314,
+      "percent_blocked": 6.28
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1714,
+      "blocked": 171,
+      "percent_blocked": 9.98
+     }
+    },
+    "transport_pairs": {
+     "a+e": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "a+e+gl": {
+      "reactions": 10,
+      "blocked": 0
+     },
+     "a+gl": {
+      "reactions": 11,
+      "blocked": 0
+     },
+     "a+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "a+v": {
+      "reactions": 12,
+      "blocked": 0
+     },
+     "c+e": {
+      "reactions": 2908,
+      "blocked": 83
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 1
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 1
+     },
+     "c+g": {
+      "reactions": 147,
+      "blocked": 28
+     },
+     "c+gl": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 7
+     },
+     "c+l": {
+      "reactions": 243,
+      "blocked": 43
+     },
+     "c+m": {
+      "reactions": 544,
+      "blocked": 51
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 98,
+      "blocked": 17
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 524,
+      "blocked": 50
+     },
+     "c+v": {
+      "reactions": 30,
+      "blocked": 7
+     },
+     "c+x": {
+      "reactions": 215,
+      "blocked": 17
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+gl": {
+      "reactions": 27,
+      "blocked": 0
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 7,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 23,
+      "blocked": 0
+     },
+     "g+v": {
+      "reactions": 20,
+      "blocked": 0
+     },
+     "gl+v": {
+      "reactions": 14,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 7,
+      "blocked": 1
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "open": {
+    "blocked": 6571,
+    "percent_blocked": 33.67,
+    "objective_value": 168.27195371971717,
+    "by_compartment": {
+     "Cytosol": {
+      "reactions": 3746,
+      "blocked": 975,
+      "percent_blocked": 26.03
+     },
+     "Extracellular": {
+      "reactions": 591,
+      "blocked": 298,
+      "percent_blocked": 50.42
+     },
+     "Mitochondria": {
+      "reactions": 1637,
+      "blocked": 646,
+      "percent_blocked": 39.46
+     },
+     "Inner mitochondria": {
+      "reactions": 540,
+      "blocked": 488,
+      "percent_blocked": 90.37
+     },
+     "Endoplasmic reticulum": {
+      "reactions": 2044,
+      "blocked": 957,
+      "percent_blocked": 46.82
+     },
+     "Peroxisome": {
+      "reactions": 895,
+      "blocked": 358,
+      "percent_blocked": 40.0
+     },
+     "Lysosome": {
+      "reactions": 540,
+      "blocked": 223,
+      "percent_blocked": 41.3
+     },
+     "Golgi": {
+      "reactions": 620,
+      "blocked": 262,
+      "percent_blocked": 42.26
+     },
+     "Nucleus": {
+      "reactions": 892,
+      "blocked": 680,
+      "percent_blocked": 76.23
+     },
+     "Cell membrane": {
+      "reactions": 823,
+      "blocked": 745,
+      "percent_blocked": 90.52
+     },
+     "Vesicle": {
+      "reactions": 466,
+      "blocked": 454,
+      "percent_blocked": 97.42
+     },
+     "Glycocalyx": {
+      "reactions": 5,
+      "blocked": 0,
+      "percent_blocked": 0.0
+     },
+     "Transport (multi-compartment)": {
+      "reactions": 5003,
+      "blocked": 314,
+      "percent_blocked": 6.28
+     },
+     "Boundary (exchange/demand/sink)": {
+      "reactions": 1714,
+      "blocked": 171,
+      "percent_blocked": 9.98
+     }
+    },
+    "transport_pairs": {
+     "a+e": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "a+e+gl": {
+      "reactions": 10,
+      "blocked": 0
+     },
+     "a+gl": {
+      "reactions": 11,
+      "blocked": 0
+     },
+     "a+r": {
+      "reactions": 2,
+      "blocked": 0
+     },
+     "a+v": {
+      "reactions": 12,
+      "blocked": 0
+     },
+     "c+e": {
+      "reactions": 2908,
+      "blocked": 83
+     },
+     "c+e+l+m+r+x": {
+      "reactions": 1,
+      "blocked": 1
+     },
+     "c+e+m+n+r+x": {
+      "reactions": 1,
+      "blocked": 1
+     },
+     "c+g": {
+      "reactions": 147,
+      "blocked": 28
+     },
+     "c+gl": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+i+m": {
+      "reactions": 48,
+      "blocked": 7
+     },
+     "c+l": {
+      "reactions": 243,
+      "blocked": 43
+     },
+     "c+m": {
+      "reactions": 544,
+      "blocked": 51
+     },
+     "c+m+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "c+n": {
+      "reactions": 98,
+      "blocked": 17
+     },
+     "c+n+r": {
+      "reactions": 2,
+      "blocked": 2
+     },
+     "c+r": {
+      "reactions": 524,
+      "blocked": 50
+     },
+     "c+v": {
+      "reactions": 30,
+      "blocked": 7
+     },
+     "c+x": {
+      "reactions": 215,
+      "blocked": 17
+     },
+     "e+g": {
+      "reactions": 28,
+      "blocked": 1
+     },
+     "e+gl": {
+      "reactions": 27,
+      "blocked": 0
+     },
+     "e+l": {
+      "reactions": 38,
+      "blocked": 2
+     },
+     "e+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "e+r": {
+      "reactions": 7,
+      "blocked": 0
+     },
+     "g+l": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "g+r": {
+      "reactions": 23,
+      "blocked": 0
+     },
+     "g+v": {
+      "reactions": 20,
+      "blocked": 0
+     },
+     "gl+v": {
+      "reactions": 14,
+      "blocked": 0
+     },
+     "i+m": {
+      "reactions": 7,
+      "blocked": 1
+     },
+     "l+m": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "l+r": {
+      "reactions": 22,
+      "blocked": 1
+     },
+     "m+r": {
+      "reactions": 3,
+      "blocked": 1
+     },
+     "m+x": {
+      "reactions": 3,
+      "blocked": 0
+     },
+     "n+r": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+v": {
+      "reactions": 1,
+      "blocked": 0
+     },
+     "r+x": {
+      "reactions": 5,
+      "blocked": 1
+     }
+    }
+   },
+   "unblocked_by_opening": 0,
+   "blocked_only_when_open": 0,
+   "matches_table1": true
+  }
+ }
+}

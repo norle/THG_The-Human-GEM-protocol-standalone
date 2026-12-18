@@ -1,0 +1,203 @@
+model,condition,compartment,reactions,blocked,percent_blocked
+THG-2023,default,Cytosol,5873,1174,19.99
+THG-2023,default,Extracellular,1368,635,46.42
+THG-2023,default,Mitochondria,1813,528,29.12
+THG-2023,default,Endoplasmic reticulum,1601,581,36.29
+THG-2023,default,Peroxisome,965,282,29.22
+THG-2023,default,Lysosome,463,141,30.45
+THG-2023,default,Golgi,773,436,56.4
+THG-2023,default,Nucleus,1307,930,71.16
+THG-2023,default,Transport (multi-compartment),4849,156,3.22
+THG-2023,default,Boundary (exchange/demand/sink),1665,159,9.55
+THG-2023,default,All reactions,20677,5022,24.29
+THG-2023,open,Cytosol,5873,1174,19.99
+THG-2023,open,Extracellular,1368,635,46.42
+THG-2023,open,Mitochondria,1813,528,29.12
+THG-2023,open,Endoplasmic reticulum,1601,581,36.29
+THG-2023,open,Peroxisome,965,282,29.22
+THG-2023,open,Lysosome,463,141,30.45
+THG-2023,open,Golgi,773,436,56.4
+THG-2023,open,Nucleus,1307,930,71.16
+THG-2023,open,Transport (multi-compartment),4849,156,3.22
+THG-2023,open,Boundary (exchange/demand/sink),1665,159,9.55
+THG-2023,open,All reactions,20677,5022,24.29
+Human1 2022-06-21,default,Cytosol,3329,498,14.96
+Human1 2022-06-21,default,Extracellular,165,0,0.0
+Human1 2022-06-21,default,Mitochondria,983,93,9.46
+Human1 2022-06-21,default,Endoplasmic reticulum,842,107,12.71
+Human1 2022-06-21,default,Peroxisome,490,71,14.49
+Human1 2022-06-21,default,Lysosome,320,27,8.44
+Human1 2022-06-21,default,Golgi,286,24,8.39
+Human1 2022-06-21,default,Nucleus,139,29,20.86
+Human1 2022-06-21,default,Transport (multi-compartment),4851,172,3.55
+Human1 2022-06-21,default,Boundary (exchange/demand/sink),1665,165,9.91
+Human1 2022-06-21,default,All reactions,13070,1186,9.07
+Human1 2022-06-21,open,Cytosol,3329,498,14.96
+Human1 2022-06-21,open,Extracellular,165,0,0.0
+Human1 2022-06-21,open,Mitochondria,983,93,9.46
+Human1 2022-06-21,open,Endoplasmic reticulum,842,107,12.71
+Human1 2022-06-21,open,Peroxisome,490,71,14.49
+Human1 2022-06-21,open,Lysosome,320,27,8.44
+Human1 2022-06-21,open,Golgi,286,24,8.39
+Human1 2022-06-21,open,Nucleus,139,29,20.86
+Human1 2022-06-21,open,Transport (multi-compartment),4851,172,3.55
+Human1 2022-06-21,open,Boundary (exchange/demand/sink),1665,165,9.91
+Human1 2022-06-21,open,All reactions,13070,1186,9.07
+Patched Human-GEM 2.1.1,default,Cytosol,3269,497,15.2
+Patched Human-GEM 2.1.1,default,Extracellular,162,0,0.0
+Patched Human-GEM 2.1.1,default,Mitochondria,925,95,10.27
+Patched Human-GEM 2.1.1,default,Endoplasmic reticulum,860,142,16.51
+Patched Human-GEM 2.1.1,default,Peroxisome,473,69,14.59
+Patched Human-GEM 2.1.1,default,Lysosome,314,25,7.96
+Patched Human-GEM 2.1.1,default,Golgi,293,35,11.95
+Patched Human-GEM 2.1.1,default,Nucleus,152,42,27.63
+Patched Human-GEM 2.1.1,default,Transport (multi-compartment),4646,189,4.07
+Patched Human-GEM 2.1.1,default,Boundary (exchange/demand/sink),1654,163,9.85
+Patched Human-GEM 2.1.1,default,All reactions,12748,1257,9.86
+Patched Human-GEM 2.1.1,open,Cytosol,3269,497,15.2
+Patched Human-GEM 2.1.1,open,Extracellular,162,0,0.0
+Patched Human-GEM 2.1.1,open,Mitochondria,925,95,10.27
+Patched Human-GEM 2.1.1,open,Endoplasmic reticulum,860,142,16.51
+Patched Human-GEM 2.1.1,open,Peroxisome,473,69,14.59
+Patched Human-GEM 2.1.1,open,Lysosome,314,25,7.96
+Patched Human-GEM 2.1.1,open,Golgi,293,35,11.95
+Patched Human-GEM 2.1.1,open,Nucleus,152,42,27.63
+Patched Human-GEM 2.1.1,open,Transport (multi-compartment),4646,189,4.07
+Patched Human-GEM 2.1.1,open,Boundary (exchange/demand/sink),1654,163,9.85
+Patched Human-GEM 2.1.1,open,All reactions,12748,1257,9.86
+Recon3D (BiGG),default,Cytosol,2241,0,0.0
+Recon3D (BiGG),default,Extracellular,242,0,0.0
+Recon3D (BiGG),default,Mitochondria,757,0,0.0
+Recon3D (BiGG),default,Endoplasmic reticulum,532,0,0.0
+Recon3D (BiGG),default,Peroxisome,314,0,0.0
+Recon3D (BiGG),default,Lysosome,203,0,0.0
+Recon3D (BiGG),default,Golgi,194,0,0.0
+Recon3D (BiGG),default,Nucleus,81,0,0.0
+Recon3D (BiGG),default,Transport (multi-compartment),4230,0,0.0
+Recon3D (BiGG),default,Boundary (exchange/demand/sink),1806,0,0.0
+Recon3D (BiGG),default,All reactions,10600,0,0.0
+Recon3D (BiGG),open,Cytosol,2241,0,0.0
+Recon3D (BiGG),open,Extracellular,242,0,0.0
+Recon3D (BiGG),open,Mitochondria,757,0,0.0
+Recon3D (BiGG),open,Endoplasmic reticulum,532,0,0.0
+Recon3D (BiGG),open,Peroxisome,314,0,0.0
+Recon3D (BiGG),open,Lysosome,203,0,0.0
+Recon3D (BiGG),open,Golgi,194,0,0.0
+Recon3D (BiGG),open,Nucleus,81,0,0.0
+Recon3D (BiGG),open,Transport (multi-compartment),4230,0,0.0
+Recon3D (BiGG),open,Boundary (exchange/demand/sink),1806,0,0.0
+Recon3D (BiGG),open,All reactions,10600,0,0.0
+"Earlier THG build, uncurated directions",default,Cytosol,3460,581,16.79
+"Earlier THG build, uncurated directions",default,Extracellular,528,234,44.32
+"Earlier THG build, uncurated directions",default,Mitochondria,1513,488,32.25
+"Earlier THG build, uncurated directions",default,Inner mitochondria,491,442,90.02
+"Earlier THG build, uncurated directions",default,Endoplasmic reticulum,1609,559,34.74
+"Earlier THG build, uncurated directions",default,Peroxisome,782,195,24.94
+"Earlier THG build, uncurated directions",default,Lysosome,414,111,26.81
+"Earlier THG build, uncurated directions",default,Golgi,476,163,34.24
+"Earlier THG build, uncurated directions",default,Nucleus,621,440,70.85
+"Earlier THG build, uncurated directions",default,Cell membrane,549,464,84.52
+"Earlier THG build, uncurated directions",default,Vesicle,386,374,96.89
+"Earlier THG build, uncurated directions",default,Transport (multi-compartment),4701,168,3.57
+"Earlier THG build, uncurated directions",default,Boundary (exchange/demand/sink),1654,160,9.67
+"Earlier THG build, uncurated directions",default,All reactions,17184,4379,25.48
+"Earlier THG build, uncurated directions",open,Cytosol,3460,581,16.79
+"Earlier THG build, uncurated directions",open,Extracellular,528,234,44.32
+"Earlier THG build, uncurated directions",open,Mitochondria,1513,488,32.25
+"Earlier THG build, uncurated directions",open,Inner mitochondria,491,442,90.02
+"Earlier THG build, uncurated directions",open,Endoplasmic reticulum,1609,559,34.74
+"Earlier THG build, uncurated directions",open,Peroxisome,782,195,24.94
+"Earlier THG build, uncurated directions",open,Lysosome,414,111,26.81
+"Earlier THG build, uncurated directions",open,Golgi,476,163,34.24
+"Earlier THG build, uncurated directions",open,Nucleus,621,440,70.85
+"Earlier THG build, uncurated directions",open,Cell membrane,549,464,84.52
+"Earlier THG build, uncurated directions",open,Vesicle,386,374,96.89
+"Earlier THG build, uncurated directions",open,Transport (multi-compartment),4701,168,3.57
+"Earlier THG build, uncurated directions",open,Boundary (exchange/demand/sink),1654,160,9.67
+"Earlier THG build, uncurated directions",open,All reactions,17184,4379,25.48
+THG reference (updated),default,Cytosol,3788,843,22.25
+THG reference (updated),default,Extracellular,599,301,50.25
+THG reference (updated),default,Mitochondria,1640,596,36.34
+THG reference (updated),default,Inner mitochondria,540,488,90.37
+THG reference (updated),default,Endoplasmic reticulum,2076,918,44.22
+THG reference (updated),default,Peroxisome,900,297,33.0
+THG reference (updated),default,Lysosome,543,222,40.88
+THG reference (updated),default,Golgi,588,260,44.22
+THG reference (updated),default,Nucleus,896,671,74.89
+THG reference (updated),default,Cell membrane,838,760,90.69
+THG reference (updated),default,Vesicle,477,465,97.48
+THG reference (updated),default,Transport (multi-compartment),4975,261,5.25
+THG reference (updated),default,Boundary (exchange/demand/sink),1654,156,9.43
+THG reference (updated),default,All reactions,19514,6238,31.97
+THG reference (updated),open,Cytosol,3788,843,22.25
+THG reference (updated),open,Extracellular,599,301,50.25
+THG reference (updated),open,Mitochondria,1640,596,36.34
+THG reference (updated),open,Inner mitochondria,540,488,90.37
+THG reference (updated),open,Endoplasmic reticulum,2076,918,44.22
+THG reference (updated),open,Peroxisome,900,297,33.0
+THG reference (updated),open,Lysosome,543,222,40.88
+THG reference (updated),open,Golgi,588,260,44.22
+THG reference (updated),open,Nucleus,896,671,74.89
+THG reference (updated),open,Cell membrane,838,760,90.69
+THG reference (updated),open,Vesicle,477,465,97.48
+THG reference (updated),open,Transport (multi-compartment),4975,261,5.25
+THG reference (updated),open,Boundary (exchange/demand/sink),1654,156,9.43
+THG reference (updated),open,All reactions,19514,6238,31.97
+Lung (THG),default,Cytosol,3734,975,26.11
+Lung (THG),default,Extracellular,591,298,50.42
+Lung (THG),default,Mitochondria,1637,646,39.46
+Lung (THG),default,Inner mitochondria,540,488,90.37
+Lung (THG),default,Endoplasmic reticulum,2028,960,47.34
+Lung (THG),default,Peroxisome,895,358,40.0
+Lung (THG),default,Lysosome,540,223,41.3
+Lung (THG),default,Golgi,585,262,44.79
+Lung (THG),default,Nucleus,892,680,76.23
+Lung (THG),default,Cell membrane,823,745,90.52
+Lung (THG),default,Vesicle,466,454,97.42
+Lung (THG),default,Transport (multi-compartment),4824,317,6.57
+Lung (THG),default,Boundary (exchange/demand/sink),1654,172,10.4
+Lung (THG),default,All reactions,19209,6578,34.24
+Lung (THG),open,Cytosol,3734,975,26.11
+Lung (THG),open,Extracellular,591,298,50.42
+Lung (THG),open,Mitochondria,1637,646,39.46
+Lung (THG),open,Inner mitochondria,540,488,90.37
+Lung (THG),open,Endoplasmic reticulum,2028,960,47.34
+Lung (THG),open,Peroxisome,895,358,40.0
+Lung (THG),open,Lysosome,540,223,41.3
+Lung (THG),open,Golgi,585,262,44.79
+Lung (THG),open,Nucleus,892,680,76.23
+Lung (THG),open,Cell membrane,823,745,90.52
+Lung (THG),open,Vesicle,466,454,97.42
+Lung (THG),open,Transport (multi-compartment),4824,317,6.57
+Lung (THG),open,Boundary (exchange/demand/sink),1654,172,10.4
+Lung (THG),open,All reactions,19209,6578,34.24
+Lung + endothelial module (THG),default,Cytosol,3746,975,26.03
+Lung + endothelial module (THG),default,Extracellular,591,298,50.42
+Lung + endothelial module (THG),default,Mitochondria,1637,646,39.46
+Lung + endothelial module (THG),default,Inner mitochondria,540,488,90.37
+Lung + endothelial module (THG),default,Endoplasmic reticulum,2044,957,46.82
+Lung + endothelial module (THG),default,Peroxisome,895,358,40.0
+Lung + endothelial module (THG),default,Lysosome,540,223,41.3
+Lung + endothelial module (THG),default,Golgi,620,262,42.26
+Lung + endothelial module (THG),default,Nucleus,892,680,76.23
+Lung + endothelial module (THG),default,Cell membrane,823,745,90.52
+Lung + endothelial module (THG),default,Vesicle,466,454,97.42
+Lung + endothelial module (THG),default,Glycocalyx,5,0,0.0
+Lung + endothelial module (THG),default,Transport (multi-compartment),5003,314,6.28
+Lung + endothelial module (THG),default,Boundary (exchange/demand/sink),1714,171,9.98
+Lung + endothelial module (THG),default,All reactions,19516,6571,33.67
+Lung + endothelial module (THG),open,Cytosol,3746,975,26.03
+Lung + endothelial module (THG),open,Extracellular,591,298,50.42
+Lung + endothelial module (THG),open,Mitochondria,1637,646,39.46
+Lung + endothelial module (THG),open,Inner mitochondria,540,488,90.37
+Lung + endothelial module (THG),open,Endoplasmic reticulum,2044,957,46.82
+Lung + endothelial module (THG),open,Peroxisome,895,358,40.0
+Lung + endothelial module (THG),open,Lysosome,540,223,41.3
+Lung + endothelial module (THG),open,Golgi,620,262,42.26
+Lung + endothelial module (THG),open,Nucleus,892,680,76.23
+Lung + endothelial module (THG),open,Cell membrane,823,745,90.52
+Lung + endothelial module (THG),open,Vesicle,466,454,97.42
+Lung + endothelial module (THG),open,Glycocalyx,5,0,0.0
+Lung + endothelial module (THG),open,Transport (multi-compartment),5003,314,6.28
+Lung + endothelial module (THG),open,Boundary (exchange/demand/sink),1714,171,9.98
+Lung + endothelial module (THG),open,All reactions,19516,6571,33.67
