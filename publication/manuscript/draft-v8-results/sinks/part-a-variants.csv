@@ -1,0 +1,12 @@
+variant,sinks,sink_bounds,a_copies_total,a_copies_flux_capable,a_all_total,a_all_flux_capable,a_human_db_flux_capable,a_human_db_total,a_ptr_flux_capable,a_ptr_total,model_flux_capable_excl_sinks
+base,0,-1000.0/1000.0,546,45,842,82,33,292,4,4,13276
+singletons,710,-1000.0/1000.0,546,214,842,406,188,292,4,4,13600
+singletons_consume_only,710,0.0/1000.0,546,45,842,82,33,292,4,4,13276
+dead_ends,787,-1000.0/1000.0,546,433,842,697,260,292,4,4,13891
+dead_ends_consume_only,787,0.0/1000.0,546,45,842,82,33,292,4,4,13276
+cofactors_12,12,-1000.0/1000.0,546,88,842,130,38,292,4,4,13324
+cofactors_5_h2o_pi_h_atp_adp,5,-1000.0/1000.0,546,86,842,127,37,292,4,4,13321
+cofactors_12_plus_singletons,722,-1000.0/1000.0,546,285,842,517,228,292,4,4,13711
+ceiling_all_a_metabolites,1146,-1000.0/1000.0,546,546,842,842,292,292,4,4,14037
+minimum_set,821,-1000.0/1000.0,546,546,842,842,292,292,4,4,14037
+ceiling_consume_only,1146,0.0/1000.0,546,45,842,82,33,292,4,4,13277

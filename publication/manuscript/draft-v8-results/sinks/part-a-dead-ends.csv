@@ -1,0 +1,788 @@
+metabolite,name,singleton,only_produced,only_consumed,n_reactions
+THG_chebi_131964_a_858469b02630,"(14S,15R)-epoxy-(5Z,8Z,11Z)-eicosatrienoate",False,False,True,2
+THG_chebi_131965_a_00425da51164,"(14R,15S)-epoxy-(5Z,8Z,11Z)-eicosatrienoate",False,False,True,2
+THG_chebi_132060_a_3d4aef795038,"N-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-taurine",True,False,True,1
+THG_chebi_132062_a_c78a8c4e667e,"N-(15S)-hydroperoxy-(5Z,8Z,11Z,13E)-eicosatetraenoyl-taurine",True,True,False,1
+THG_chebi_132063_a_c3cd055d1104,"(12S)-hydroperoxy-(14R,15S)-epoxy-(5Z,8Z,10E)-eicosatrienoate",True,True,False,1
+THG_chebi_132065_a_62f93f96f1d4,"(12S)-hydroperoxy-(14S,15R)-epoxy-(5Z,8Z,10E)-eicosatrienoate",True,True,False,1
+THG_chebi_132067_a_971513ec0116,"(5S)-hydroperoxy-(14R,15S)-epoxy-(6E,8Z,11Z)-eicosatrienoate",True,True,False,1
+THG_chebi_132068_a_dd59b1056fa5,"(8S)-hydroperoxy-(14S,15R)-epoxy-(5Z,9E,11Z)-eicosatrienoate",True,True,False,1
+THG_chebi_132070_a_1c5b394ba7ec,"(14S,15S)-epoxy-(5Z,8Z,10E,12E)-eicosatetraenoate",True,False,False,1
+THG_chebi_132071_a_9845b1902618,"N-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-alanine",True,False,True,1
+THG_chebi_132072_a_4393ead0c6f3,"N-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-gamma-aminobutanoate",True,False,True,1
+THG_chebi_132076_a_77f2b13bc225,"N-(15S)-hydroperoxy-(5Z,8Z,11Z,13E)-eicosatetraenoyl-glycine",True,True,False,1
+THG_chebi_132077_a_a2a68acb952a,"N-(15S)-hydroperoxy-(5Z,8Z,11Z,13E)-eicosatetraenoyl-alanine",True,True,False,1
+THG_chebi_132078_a_4024ca87d3e9,"N-(15S)-hydroperoxy-(5Z,8Z,11Z,13E)-eicosatetraenoyl-gamma-aminobutanoate",True,True,False,1
+THG_chebi_133069_a_11889a34e7c5,[des-Arg(9)]-bradykinin,True,False,False,1
+THG_chebi_133795_a_84c7dab5a919,"(17S)-hydroperoxy-(4Z,7Z,10Z,13Z,15E,19Z)-docosahexaenoate",True,True,False,1
+THG_chebi_133899_a_03ffc61851c5,"(8S,15S)-dihydroperoxy-(5Z,9E,11Z,13E)-eicosatetraenoate",True,True,False,1
+THG_chebi_133900_a_63601be3d214,"(14R,15S)-dihydroperoxy-(5Z,8Z,10E,12E)-eicosatetraenoate",True,True,False,1
+THG_chebi_136302_a_9fbd4d0ff5d7,12-(9Z-octadecenoyloxy)-octadecanoate,True,False,False,1
+THG_chebi_136303_a_c6c65ce3ef06,13-(9Z-octadecenoyloxy)-octadecanoate,True,False,False,1
+THG_chebi_136312_a_b00b81924d75,12-(9Z-hexadecenoyloxy)-octadecanoate,True,False,False,1
+THG_chebi_136315_a_e45585b9a2f8,13-(9Z-hexadecenoyloxy)-octadecanoate,True,False,False,1
+THG_chebi_136330_a_0236dc083329,12-octadecanoyloxy-octadecanoate,True,False,False,1
+THG_chebi_136335_a_23ad75f2afd8,13-octadecanoyloxy-octadecanoate,True,False,False,1
+THG_chebi_136369_a_a8db897da682,5-(9Z-hexadecenoyloxy)-octadecanoate,True,False,False,1
+THG_chebi_136373_a_fbf8e88a07d1,9-octadecanoyloxy-octadecanoate,True,False,False,1
+THG_chebi_136389_a_86f818744c1c,5-(9Z-octadecenoyloxy)-octadecanoate,True,False,False,1
+THG_chebi_136975_a_0988b147b632,4-methoxy-17beta-estradiol,True,False,False,1
+THG_chebi_136980_a_047a97655086,2-hydroxy-3-methoxy-estrone,True,False,False,1
+THG_chebi_137187_a_183e70e68d25,"2-[15(S)-hydroperoxy-(5Z,8Z,11Z,13E)-eicosatetraenoyl]-glycerol",True,True,False,1
+THG_chebi_137407_a_20c95a59bdc3,"(13R)-S-glutathionyl-(14S)-hydroxy-(4Z,7Z,9E,11E,16Z,19Z)-docosahexaenoate",True,False,False,1
+THG_chebi_137408_a_e9bd71d8113c,"(13R)-S-cysteinylglycinyl-(14S)-hydroxy-(4Z,7Z,9E,11E,16Z,19Z)-docosahexaenoate",True,False,False,1
+THG_chebi_137542_a_c642d598bc10,"(5S,6R)-dihydroxy-(7E,9E,11Z,14Z)-eicosatetraenoate",True,False,True,1
+THG_chebi_137543_a_77a73c26698b,"(5S,15S)-dihydroperoxy-(6E,8Z,11Z,13E)-eicosatetraenoate",True,True,False,1
+THG_chebi_137546_a_dbe82984e8e4,"(5S)-hydroxy-(15S)-hydroperoxy-(6E,8Z,11Z,13E)-eicosatetraenoate",True,True,False,1
+THG_chebi_137547_a_5f41637c458b,"(5S,6R)-dihydroxy-(15S)-hydroperoxy-(7E,9E,11Z,13E)-eicosatetraenoate",True,True,False,1
+THG_chebi_138197_a_5770735b0622,1-hexanoyl-2-heptanoyl-sn-glycero-3-phosphocholine,True,True,False,1
+THG_chebi_138216_a_f996e1c97063,"1,2-dihexanoyl-sn-glycero-3-phosphoethanolamine",True,False,True,1
+THG_chebi_138218_a_9ad0ce709136,"1,2-diheptadecanoyl-sn-glycero-3-phosphoethanolamine",False,False,True,2
+THG_chebi_138220_a_27a2bb4453c2,"1,2-diheptadecanoyl-sn-glycero-3-phospho-N-hexadecanoyl-ethanolamine",True,True,False,1
+THG_chebi_138222_a_014411eaf524,"1,2-diheptadecanoyl-sn-glycero-3-phospho-N-(9Z-octadecenoyl)-ethanolamine",True,True,False,1
+THG_chebi_138266_a_513949a5ac28,2-heptanoyl-sn-glycero-3-phosphocholine,True,False,True,1
+THG_chebi_138267_a_e13a80770b1d,hexanoyl-sn-glycero-3-phosphoethanolamine,True,True,False,1
+THG_chebi_138919_a_d72a0e6da5a5,"(3R,3'S)-zeaxanthin",True,False,False,1
+THG_chebi_140349_a_28c73fe317fa,"(7S,17S)-dihydroperoxy-(4Z,8E,10Z,13Z,15E,19Z)-docosahexaenoate",True,True,False,1
+THG_chebi_141569_a_90206c3fb29f,N(2)-(1-hydroxy-2-oxopropyl)-dGTP,True,False,False,1
+THG_chebi_141570_a_f475fd01c18e,N(2)-(1-hydroxy-2-oxopropyl)-GTP,True,False,False,1
+THG_chebi_141571_a_257e4e9b0209,N(2)-(1-hydroxy-2-oxoethyl)-GTP,True,False,False,1
+THG_chebi_141573_a_f0efdd4484f2,N(2)-(1-hydroxy-2-oxopropyl)-GDP,True,False,False,1
+THG_chebi_141575_a_193b9d1eb3e3,N(2)-(1-hydroxy-2-oxopropyl)-GMP,True,False,False,1
+THG_chebi_142460_a_22e458658a76,kojibiose,True,False,False,1
+THG_chebi_142593_a_b2408fff5b29,a 4-hydroxynonenal,True,False,False,1
+THG_chebi_142606_a_c9696baa91b2,a 4-hydroxynonen-1-ol,True,False,False,1
+THG_chebi_142686_a_33497f16739a,aldehydo-D-glucuronate,True,False,False,1
+THG_chebi_143183_a_f4c56abb24e8,alpha-maltoheptaose,True,False,False,1
+THG_chebi_143812_a_e23ed0740dac,L-cystine-bis-glycine,True,False,False,1
+THG_chebi_144437_a_5dfdfa8df546,quercetin 3-O-beta-D-glucoside,True,False,False,1
+THG_chebi_145465_a_06cacb0b64c9,N-(9Z-octadecenoyl)-ethanolamine phosphate,True,False,True,1
+THG_chebi_145546_a_ae2a507a19f7,S-nitroso-CoA,True,False,True,1
+THG_chebi_145548_a_c58e92f7ba55,sulfinamide-CoA,True,True,False,1
+THG_chebi_145925_a_1b5779c4944f,glycyldehydrophenylalanine,True,False,False,1
+THG_chebi_145926_a_0b3cd4386b54,"2,3-didehydrophenylalanine",True,False,False,1
+THG_chebi_146254_a_c9d29b77e09c,"2-[12-hydroperoxy-(5Z,8Z,10E,14Z)-eicosatetraenoyl]-glycerol",True,True,False,1
+THG_chebi_146282_a_83b4181bb615,"1-octadecanoyl-2-(15-hydroperoxy-5Z,8Z,11Z,13E-eicosatetraenoyl)-sn-glycero-3-phosphoethanolamine",True,True,False,1
+THG_chebi_146283_a_43b9f5e02b11,"1-octadecanoyl-2-(15-hydroperoxy-5Z,8Z,11Z,13E-eicosatetraenoyl)-sn-glycero-3-phosphocholine",True,True,False,1
+THG_chebi_146284_a_f4e8f5516be8,"1-octadecanoyl-2-(15-hydroperoxy-5Z,8Z,11Z,13E-eicosatetraenoyl)-sn-glycero-3-phospho-(1D-myo-inositol)",True,True,False,1
+THG_chebi_146292_a_fd4bd83c0582,"(15S)-hydroperoxy-(8Z,11Z,13E)-eicosatrienoate",True,True,False,1
+THG_chebi_147351_a_64ff8294a445,angiotensin-(1-9),True,False,False,1
+THG_chebi_147352_a_b0e2d331cb9c,"[des-Phe(8), des-Arg(9)]-bradykinin",True,False,False,1
+THG_chebi_147363_a_e5c4a7b628bc,neurotensin-(1-12),True,False,False,1
+THG_chebi_147365_a_5c45d5903f6e,kinetensin-(1-8),True,False,False,1
+THG_chebi_147381_a_35349d209e77,dynorphin A-(1-13),True,False,False,1
+THG_chebi_147383_a_52a5501f0e22,dynorphin A-(1-12),True,False,False,1
+THG_chebi_147390_a_b52cd0d72956,beta-casomorphin-7,True,False,False,1
+THG_chebi_147391_a_4bdd411d0b38,beta-casomorphin-6,True,False,False,1
+THG_chebi_147392_a_d55c13664b73,L-histidyl-L-leucine,True,True,False,1
+THG_chebi_147393_a_acef96899168,neurotensin-(1-8),True,False,False,1
+THG_chebi_147394_a_bf140f94c253,neurotensin-(1-7),True,False,False,1
+THG_chebi_147395_a_8091b168f49e,apelin-13,True,False,False,1
+THG_chebi_147396_a_4b0879849125,apelin-12,True,False,False,1
+THG_chebi_147415_a_743454ffbd1c,[Pyr1]apelin-13,True,False,True,1
+THG_chebi_147416_a_65476e525569,[Pyr1]apelin-12,True,True,False,1
+THG_chebi_147417_a_245db9681069,neocasomorphin,True,False,False,1
+THG_chebi_147418_a_760e3afe0f68,neocasomorphin-(1-5),True,False,False,1
+THG_chebi_147421_a_8cd5c2af7fbe,apelin-17,True,False,True,1
+THG_chebi_147422_a_211d86b7fb5b,apelin-16,True,True,False,1
+THG_chebi_15368_a_10bee5557036,acrolein,True,False,False,1
+THG_chebi_156049_a_c0cbc391da98,"(7S)-hydroperoxy-(4Z,8E,10Z,13Z,16Z,19Z)-docosahexaenoate",False,False,True,2
+THG_chebi_156082_a_5e888b26847c,"(7S,14S)-dihydroperoxy-(4Z,8E,10Z,12E,16Z,19Z)-docosahexaenoate",True,True,False,1
+THG_chebi_156131_a_59595d53661d,"(11S)-hydroperoxy-(4Z,7Z,9E,13Z,16Z,19Z)-docosahexaenoate",True,True,False,1
+THG_chebi_15688_a_330386812627,acetoin,True,False,False,1
+THG_chebi_16583_a_5116ca374133,diacetyl,True,False,False,1
+THG_chebi_16605_a_923c76cb4096,allyl alcohol,True,False,False,1
+THG_chebi_16698_a_16e89721614e,cyanamide,True,False,False,1
+THG_chebi_17057_a_dccf87fb2325,D-cellobiose,True,False,False,1
+THG_chebi_17276_a_e55a8872ddfe,phloretin,True,False,False,1
+THG_chebi_17378_a_1ebb0303ca0c,D-glyceraldehyde,True,False,False,1
+THG_chebi_18155_a_a6bbe0ab2359,"1,2-didecanoyl-sn-glycerol",True,False,False,1
+THG_chebi_18394_a_be0eab8b01a7,6-O-alpha-D-glucopyranosyl-beta-D-fructofuranose,True,False,False,1
+THG_chebi_27975_a_02aa3c7a48fa,L-glyceraldehyde,True,False,False,1
+THG_chebi_28345_a_98e580d3ffbe,pyridine-3-carbaldehyde,True,False,False,1
+THG_chebi_28610_a_3597201d0d1b,1-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine,False,True,False,2
+THG_chebi_28838_a_a3af7b37359e,lutein,True,False,False,1
+THG_chebi_28869_a_434ec510967b,menadione,True,False,True,1
+THG_chebi_35020_a_979329e946dc,"1,2,3-tributanoylglycerol",True,False,False,1
+THG_chebi_44811_a_7c52bcfc9e6a,1-O-hexadecyl-2-acetyl-sn-glycero-3-phosphocholine,True,False,False,1
+THG_chebi_45213_a_8f5971db07bc,pyridine 3-methanol,True,False,False,1
+THG_chebi_46979_a_594fee1d4b52,N-(acetyl)-sphing-4-enine,True,False,False,1
+THG_chebi_57694_a_e98de01f41bb,quercetin,True,False,False,1
+THG_chebi_57798_a_d57d0a7f75c4,"1D-myo-inositol 1,2,4,5,6-pentakisphosphate",True,True,False,1
+THG_chebi_58321_a_8a039321e75c,(S)-2-amino-6-oxohexanoate,True,False,True,1
+THG_chebi_58450_a_07e4528b16bb,adenosine 5'-tetraphosphate,True,False,False,1
+THG_chebi_58747_a_855645bc7353,"1D-myo-inositol 1,2,3,5,6-pentakisphosphate",True,True,False,1
+THG_chebi_58922_a_de5306e14f26,angiotensin-(1-7),True,True,False,1
+THG_chebi_59002_a_55051add8af3,"N-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-glycine",True,False,True,1
+THG_chebi_60152_a_5517ba658465,N-acetyl-beta-lactosamine,True,True,False,1
+THG_chebi_61563_a_402a748b0a2e,"(2E,6E)-farnesyl triphosphate",True,True,False,1
+THG_chebi_62041_a_1f28166e45d5,"P(1),P(5)-bis(5'-adenosyl) pentaphosphate",True,False,False,1
+THG_chebi_64563_a_c11aff8aee93,hexadecanoyl-sn-glycero-3-phosphocholine,True,False,False,1
+THG_chebi_65221_a_c38033dcbbf6,"1,2-dioctanoyl-sn-glycero-3-phospho-(1D-myo-inositol)",True,True,False,1
+THG_chebi_70760_a_b911bad882b8,all-trans-retinyl 9Z-octadecenoate,True,False,False,1
+THG_chebi_72829_a_301ff9175573,"1,2-dihexadecanoyl-sn-glycero-3-phospho-(1'-sn-glycerol)",True,False,False,1
+THG_chebi_72841_a_9fe1b98016ad,1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phospho-(1'-sn-glycerol),True,False,False,1
+THG_chebi_72864_a_c37b563c3bf8,"1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_72961_a_7cada2d4caff,N-octadecanoylsphing-4-enine,True,False,True,1
+THG_chebi_72963_a_cbb123b55499,N-(hexadecanoyl)-sphing-4-enine-1-phosphate,True,True,False,1
+THG_chebi_72965_a_3c0a5f68d508,N-tetracosanoyl-sphing-4-enine,True,False,False,1
+THG_chebi_73000_a_977f0a759f28,1-hexadecanoyl-2-octadecanoyl-sn-glycero-3-phosphocholine,False,False,True,2
+THG_chebi_73858_a_92851f28c460,1-octadecanoyl-sn-glycero-3-phosphocholine,True,True,False,1
+THG_chebi_74001_a_f8ebdccfbd84,1-O-octadecyl-sn-glycerol,True,False,False,1
+THG_chebi_74309_a_4c6f0c37580d,pentadecanoyl-CoA,True,False,False,1
+THG_chebi_74450_a_a82c5b3ca8c3,N-(15Z-tetracosenoyl)-sphing-4-enine,True,False,False,1
+THG_chebi_74535_a_c65315c6c78e,N-(15Z-tetracosenoyl)sphing-4-enine-1-phosphocholine,True,False,False,1
+THG_chebi_74554_a_b3310a6535ac,1-heptadecanoyl-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_74556_a_281990a49a36,1-heptadecanoyl-2-(9Z)-octadecenoyl-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_74558_a_af6b3a542d81,1-(9Z)-octadecenoyl-2-heptadecanoyl-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_74563_a_d06de8a38855,"1-(9Z)-octadecenoyl-2-(9Z,12Z)-octadecadienoyl-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_74578_a_f28cfd4f0728,1-(9Z)-octadecenoyl-2-pentadecanoyl-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_74579_a_06d53c3aaa7a,1-(9Z)-octadecenoyl-2-tetradecanoyl-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_74667_a_41e0b7275d18,1-(9Z-octadecenoyl)-2-hexadecanoyl-sn-glycero-3-phosphocholine,False,False,True,2
+THG_chebi_74946_a_1501817a75c8,"1-diphospho-myo-inositol 2,3,4,5,6-pentakisphosphate",True,True,False,1
+THG_chebi_74963_a_b7c13d059ed9,"1-hexadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine",True,False,False,1
+THG_chebi_74965_a_96d0a1600742,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine",True,False,True,1
+THG_chebi_75020_a_c768f7c5b0f6,1-hexadecanoyl-sn-glycero-3-phospho-L-serine,True,False,False,1
+THG_chebi_75026_a_3ca1e83317fa,1-octadecanoyl-2-hexadecanoyl-sn-glycero-3-phosphocholine,False,False,True,2
+THG_chebi_75029_a_0e3d1be81257,1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phospho-L-serine,True,False,False,1
+THG_chebi_75104_a_3447a6124934,1-(9Z)-octadecenoyl-2-nonadecanoyl-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_75216_a_f5490083fb64,1-O-octadecyl-sn-glycero-3-phosphocholine,True,False,False,1
+THG_chebi_75447_a_d95a36703d11,1-(9Z-octadecenoyl)-2-hexadecanoyl-sn-glycerol,True,False,False,1
+THG_chebi_75448_a_2a3a8213f096,1-(9Z-octadecenoyl)-2-octadecanoyl-sn-glycerol,True,False,False,1
+THG_chebi_75449_a_2ec65e95ccc2,"1-(9Z-octadecenoyl)-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycerol",True,False,False,1
+THG_chebi_75450_a_ee80dc2dfd28,"1-(9Z-octadecenoyl)-2-(9Z,12Z-octadecadienoyl)-sn-glycerol",True,False,False,1
+THG_chebi_75456_a_fb4bb723f7d6,2-octadecanoylglycerol,True,False,False,1
+THG_chebi_75457_a_420df63cabe1,"2-(9Z,12Z-octadecadienoyl)-glycerol",True,False,False,1
+THG_chebi_75468_a_90b0aa036573,1-octadecanoyl-2-(9Z-octadecenoyl)-sn-glycerol,True,False,False,1
+THG_chebi_7570_a_d68d21670675,nigerose,True,False,False,1
+THG_chebi_75757_a_5e487e65a7b1,1-(9Z-octadecenoyl)-sn-glycerol,True,True,False,1
+THG_chebi_75841_a_8f12b41c5373,"1,2,3-tri-(9Z)-hexadecenoylglycerol",True,False,False,1
+THG_chebi_75853_a_6850238c0168,"2,3-di-(9Z)-hexadecenoyl-sn-glycerol",True,False,False,1
+THG_chebi_75868_a_386e02f3aced,1-hexadecanoyl-3-(9Z)-octadecenoyl-sn-glycerol,True,False,False,1
+THG_chebi_75914_a_fdfbb216f7ff,"1-(9Z-octadecenoyl)-2-O-(5Z,8Z,11Z,14Z-eicosatetraenyl)-sn-glycerol",True,False,False,1
+THG_chebi_75937_a_bea32935ca7e,(9Z-octadecenoyl)-glycerol,True,True,False,1
+THG_chebi_75967_a_1bdad85205d6,nicotinate-adenine dinucleotide phosphate,True,False,False,1
+THG_chebi_76071_a_d53983d813a9,2-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine,False,True,False,2
+THG_chebi_76076_a_4e9adb54e631,2-octadecanoyl-sn-glycero-3-phosphocholine,True,True,False,1
+THG_chebi_76079_a_18e4f446c22d,"2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphocholine",True,False,False,1
+THG_chebi_76083_a_c8e5ea04782b,(9Z-octadecenoyl)-sn-glycero-3-phosphocholine,True,False,False,1
+THG_chebi_76084_a_090b00211684,"2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine",True,True,False,1
+THG_chebi_76091_a_8e72bb20db6c,"2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphoethanolamine",True,True,False,1
+THG_chebi_76478_a_52a18dca1d46,dibutanoylglycerol,True,False,False,1
+THG_chebi_76979_a_055a30a6e7da,"1,2-dioctanoyl-sn-glycerol",True,True,False,1
+THG_chebi_77091_a_2f83b88ffa90,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_77094_a_9c23da27f4fe,"1-eicosanoyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_77096_a_ffe892bc384d,"1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycerol",True,False,False,1
+THG_chebi_77097_a_004285285481,"1-octadecanoyl-2-(9Z,12Z)-octadecadienoyl-sn-glycerol",True,False,False,1
+THG_chebi_77098_a_40c9cb1a605d,"1-octadecanoyl-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_77125_a_1a5be109c26c,"1,2-di-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycerol",True,False,False,1
+THG_chebi_77126_a_e4850b7f4db7,"1,2-di-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_77129_a_f940b4a40421,"1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycerol",True,False,False,1
+THG_chebi_77130_a_fa949b6173c4,"1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_77136_a_57be8a854a7f,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phospho-1D-myo-inositol 4-phosphate",True,False,False,1
+THG_chebi_77137_a_8234d3e7208f,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phospho-1D-myo-inositol 4,5-bisphosphate",True,False,False,1
+THG_chebi_77139_a_a65d17b77a9e,1-octadecanoyl-2-(9Z)-octadecenoyl-sn-glycero-3-phospho-1D-myo-inositol 4-phosphate,True,False,False,1
+THG_chebi_77140_a_882e297217b0,"1-octadecanoyl-2-(9Z)-octadecenoyl-sn-glycero-3-phospho-1D-myo-inositol 4,5-bisphosphate",True,False,False,1
+THG_chebi_77158_a_fd48ddcce2db,"1-octadecanoyl-2-(9Z,12Z)-octadecadienoyl-sn-glycero-3-phospho-1D-myo-inositol",True,False,False,1
+THG_chebi_77159_a_3fdce1874fa1,"1-octadecanoyl-2-(9Z,12Z)-octadecadienoyl-sn-glycero-3-phospho-1D-myo-inositol 5-phosphate",True,False,False,1
+THG_chebi_77160_a_23dc55cb3de3,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phospho-1D-myo-inositol 5-phosphate",True,False,False,1
+THG_chebi_77163_a_ea4188b68dce,1-octadecanoyl-2-(9Z)-octadecenoyl-sn-glycero-3-phospho-1D-myo-inositol,True,False,False,1
+THG_chebi_77164_a_ec094f45a7e2,1-octadecanoyl-2-(9Z)-octadecenoyl-sn-glycero-3-phospho-1D-myo-inositol 5-phosphate,True,False,False,1
+THG_chebi_77165_a_4222282bec7c,"1,2-di-(9Z,12Z)-octadecadienoyl-sn-glycero-3-phospho-1D-myo-inositol",True,False,False,1
+THG_chebi_77167_a_86450c8e0e93,"1,2-di(9Z,12Z)-octadecadienoyl-sn-glycero-3-phospho-1D-myo-inositol 5-phosphate",True,False,False,1
+THG_chebi_77184_a_9a9df38ebe3f,"1-O-hexadecyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycerol",True,False,False,1
+THG_chebi_77185_a_d1964ff2ae63,1-O-hexadecyl-2-(9Z-octadecenoyl)-sn-glycerol,True,False,False,1
+THG_chebi_77186_a_4befb270adc1,"1-O-hexadecyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_77187_a_c1d1f37f1244,1-O-hexadecyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_77253_a_6a6c6a6676d9,"1',3'-bis[1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phospho]-glycerol",True,False,False,1
+THG_chebi_77256_a_9ad3b2444478,"1',3'-bis-[1-(9Z-octadecenoyl)-sn-glycero-3-phospho]-glycerol",True,False,False,1
+THG_chebi_77593_a_8276fc679082,2-(9Z-octadecenoyl)-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_77786_a_6cf8514504b9,1-O-hexadecyl-2-amino-sn-glycerol,True,False,True,1
+THG_chebi_77787_a_c4bcbb6fc1e8,1-O-hexadecyl-2-desoxy-2-amino-sn-glycero-3-phosphate,True,True,False,1
+THG_chebi_78048_a_0cd4f0ddd285,"(14S)-hydroperoxy-(4Z,7Z,10Z,12E,16Z,19Z)-docosahexaenoate",True,True,False,1
+THG_chebi_78227_a_4ebbd59ff49e,"1,2-didecanoyl-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_78277_a_bca7c03b92d9,menaquinone-4,True,False,True,1
+THG_chebi_78385_a_c996c726c360,1-O-hexadecyl-2-acetyl-sn-glycero-3-phosphate,True,False,False,1
+THG_chebi_78911_a_94c4f83ba515,"1,2-dioctanoyl-sn-glycero-3-phospho-(1D-myo-inositol-5-phosphate)",True,True,False,1
+THG_chebi_78934_a_67145d16e694,"1,2-dioctanoyl-sn-glycero-3-phospho-(1-D-myo-inositol-3-phosphate)",True,False,True,1
+THG_chebi_78994_a_a96f8e5b2e4c,"1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,5-phosphate)",True,False,True,1
+THG_chebi_80651_a_5e5eb1744a58,"1,2-ditetradecanoyl-sn-glycerol",True,False,False,1
+THG_chebi_8113_a_0a211630fdf8,phlorizin,True,False,False,1
+THG_chebi_82626_a_e83f2a46177c,"(15R)-hydroperoxy-(5Z,8Z,11Z,13E)-eicosatetraenoate",True,False,False,1
+THG_chebi_82765_a_0c5da91d166f,"1,2-dioctanoyl-sn-glycero-3-diphosphate",True,False,True,1
+THG_chebi_82959_a_687fb8e90b68,N-hexanoylsphing-4-enine 1-phosphate,True,False,False,1
+THG_chebi_83360_a_55c4bebd6496,N-(tetracosanoyl)-sphing-4-enine-1-phosphocholine,True,False,False,1
+THG_chebi_83416_a_6daff3d9a892,"1,2-dioctanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,4,5-trisphosphate)",True,False,True,1
+THG_chebi_83417_a_9ce9cd38ab55,"1,2-dioctanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,4-bisphosphate)",True,True,False,1
+THG_chebi_83420_a_250e09c9bf58,"1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,4,5-trisphosphate)",True,False,True,1
+THG_chebi_83422_a_bb050c30a628,"1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,4-bisphosphate)",True,True,False,1
+THG_chebi_83436_a_57be8dda874b,"1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-4-phosphate)",True,False,False,1
+THG_chebi_83550_a_bf613bfcede2,"1,2-ditetradecanoyl-sn-glycero-3-phosphate",True,False,False,1
+THG_chebi_83677_a_675c964a90f2,12-hexadecanoyloxy-octadecanoate,True,False,False,1
+THG_chebi_84472_a_614d1ebdcb74,1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phospho-glycerol,True,False,False,1
+THG_chebi_84475_a_880b2581f328,1-hexadecanoyl-sn-glycero-3-phospho-glycerol,True,False,False,1
+THG_chebi_84973_a_336b3c6ac59f,(9Z)-octadecenoyl-sn-glycero-3-phosphate,True,False,True,1
+THG_chebi_85217_a_264165e0b01d,N-hexadecanoyl-1-(9Z-octadecenoyl)-sn-glycero-3-phosphoethanolamine,True,False,False,1
+THG_chebi_85342_a_57253e0571ef,"1,2-dioctanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,5-bisphosphate)",True,False,True,1
+THG_chebi_85375_a_c93d561b9cb7,N-(acetyl)-sphing-4-enine-1-phosphate,True,False,False,1
+THG_chebi_85376_a_54cb4d4e8e52,N-(octanoyl)-sphing-4-enine-1-phosphate,True,False,True,1
+THG_chebi_87223_a_ab323ae214c5,"1-eicosanoyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycerol",True,False,False,1
+THG_chebi_87438_a_81224a839c00,lithocholoyl-CoA,True,False,False,1
+THG_chebi_87602_a_183824f021c5,4-hydroxyestrone,True,False,False,1
+THG_chebi_88095_a_64e35b5918c4,N-hexanoyl-(4R)-hydroxysphinganine,True,False,False,1
+THG_chebi_88096_a_135c87904cc3,N-hexanoyl-(4R)-hydroxysphinganine-1-phosphate,True,False,False,1
+THG_chebi_89268_a_b5d422a2a910,2-hydroxy-3-methoxy-17beta-estradiol,True,False,False,1
+THG_chebi_90821_a_7d5f39d62c7c,"15-hydroperoxy-(5Z,8Z,11Z,13E)-eicosatetraenoate",True,True,False,1
+THG_chebi_90823_a_00e5ebaf7239,"13-hydroperoxy-(9Z,11E)-octadecadienoate",True,True,False,1
+THG_mam00007_a_33c60587da13,(11Z)-eicosenoyl-CoA,True,True,False,1
+THG_mam00008_a_bea710297aa8,"(11Z,14Z)-eicosadienoic acid",True,False,True,1
+THG_mam00009_a_5e444834c72e,"(11Z,14Z)-eicosadienoyl-CoA",True,True,False,1
+THG_mam00010_a_c86cb67aa196,"(11Z,14Z,17Z)-eicosatrienoic acid",True,False,True,1
+THG_mam00012_a_eeb1cf9da003,"(11Z,14Z,17Z)-eicosatrienoyl-CoA",True,True,False,1
+THG_mam00016_a_8010330bd150,(13Z)-docosenoyl-CoA,True,True,False,1
+THG_mam00017_a_22c7d4a69fe0,(13Z)-eicosenoic acid,True,False,True,1
+THG_mam00018_a_8196422ee11e,(13Z)-eicosenoyl-CoA,True,True,False,1
+THG_mam00021_a_376405274544,"(13Z,16Z)-docosadienoic acid",True,False,True,1
+THG_mam00023_a_5ef71135623d,"(13Z,16Z)-docosadienoyl-CoA",True,True,False,1
+THG_mam00025_a_41d87fcc2f09,(15Z)-tetracosenoyl-CoA,True,True,False,1
+THG_mam00075_a_6132b0b89c79,(2R)-pristanoyl-CoA,True,True,False,1
+THG_mam00077_a_8b15968e53a6,(2R)-pristanic acid,True,False,True,1
+THG_mam00078_a_5db26357d947,(2S)-pristanoyl-CoA,True,True,False,1
+THG_mam00095_a_45a807abb4b5,"(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl-CoA",True,True,False,1
+THG_mam00101_a_11823d0c1acf,"(5Z,8Z,11Z)-eicosatrienoyl-CoA",True,True,False,1
+THG_mam00103_a_79387169cc3e,"(5Z,8Z,11Z,14Z,17Z)-eicosapentaenoyl-CoA",True,True,False,1
+THG_mam00110_a_fe1ea10653df,"(6Z,9Z,12Z,15Z,18Z)-tetracosapentaenoyl-CoA",True,True,False,1
+THG_mam00111_a_b5056f9b827d,"(6Z,9Z,12Z,15Z,18Z)-TPA",True,False,True,1
+THG_mam00113_a_4c5e0463cd45,"(6Z,9Z,12Z,15Z,18Z,21Z)-tetracosahexaenoyl-CoA",True,True,False,1
+THG_mam00114_a_494ac6bd962b,"(6Z,9Z,12Z,15Z,18Z,21Z)-THA",True,False,True,1
+THG_mam00116_a_3194c8cc0904,(7Z)-octadecenoyl-CoA,True,False,True,1
+THG_mam00119_a_21d4cc8014b7,"(7Z,10Z,13Z,16Z)-docosatetraenoyl-CoA",True,True,False,1
+THG_mam00121_a_4058a94c9acd,"(7Z,10Z,13Z,16Z,19Z)-docosapentaenoyl-CoA",True,True,False,1
+THG_mam00123_a_5fcc908f4c3e,"(8Z,11Z)-eicosadienoyl-CoA",True,True,False,1
+THG_mam00125_a_91949f0dcbc4,"(8Z,11Z,14Z,17Z)-eicosatetraenoyl-CoA",True,True,False,1
+THG_mam00131_a_c30190eb5d93,"(9Z,12Z,15Z,18Z)-tetracosatetraenoyl-CoA",True,True,False,1
+THG_mam00132_a_3c80614b0f97,"(9Z,12Z,15Z,18Z)-TTA",True,False,True,1
+THG_mam00134_a_38b70dd35fa8,"(9Z,12Z,15Z,18Z,21Z)-tetracosapentaenoyl-CoA",True,True,False,1
+THG_mam00135_a_b4afd34bc3eb,"(9Z,12Z,15Z,18Z,21Z)-TPA",True,False,True,1
+THG_mam00187_a_c195ce3543c0,[beta-adrenergic-receptor],True,False,True,1
+THG_mam00190_a_23e8e6b2f553,[myosin light chain],True,False,True,1
+THG_mam00191_a_45b9cbbad838,[myosin light chain]-phosphate,True,True,False,1
+THG_mam00192_a_f4221ef5f092,[phosphorylase A],True,True,False,1
+THG_mam00193_a_39137f87844a,[phosphorylase B],True,False,True,1
+THG_mam00197_a_4989a7d2d5df,[protein]-L-arginine,True,False,True,1
+THG_mam00201_a_b1cc69317b07,[protein]-L-glutamine,True,False,True,1
+THG_mam00204_a_65cf116363f6,[protein]-L-lysine,False,False,True,2
+THG_mam00207_a_54b4c8536411,[protein]-N5-alkylglutamine,True,True,False,1
+THG_mam00211_a_1a9f2eb3baa8,"[protein]-N6,N6,N6-trimethyl-L-lysine",True,True,False,1
+THG_mam00215_a_efc84dfd4728,[protein]-omega-N-(ADP-D-ribosyl)-L-arginine,True,True,False,1
+THG_mam00233_a_8c1995f0e99a,"1,2-diacylglycerol-bile-PC pool",True,True,False,1
+THG_mam00245_a_208a47a88fcb,"1,2-dihydroxy-5-(methylthio)pent-1-en-3-one",False,False,True,2
+THG_mam00248_a_769dfd0b65a3,"1,3-diaminopropane",True,False,True,1
+THG_mam00252_a_2f30dbbb6b70,"10,11-dihydro-12-epi-LTB4",True,False,True,1
+THG_mam00257_a_31b4e45df12c,"10,11-dihydro-LTB4",True,False,True,1
+THG_mam00258_a_301870400ee1,"10,11-dihydro-LTB4-CoA",False,True,False,2
+THG_mam00260_a_6ad7d9cb83b6,"10,13,16,19-docosatetraenoic acid",True,False,True,1
+THG_mam00262_a_863dec85a444,"10,13,16,19-docosatetraenoyl-CoA",True,True,False,1
+THG_mam00309c_a_48b58349747b,12(S)-HPETE,True,True,False,1
+THG_mam00310_a_2f797fd95686,"12,13-epoxy-(6Z,9Z)-octadecadienoic acid",True,False,True,1
+THG_mam00315_a_917a628ec637,"12,15,18,21-tetracosatetraenoic acid",True,False,True,1
+THG_mam00317_a_c0166cb75a6f,"12,15,18,21-tetracosatetraenoyl-CoA",True,True,False,1
+THG_mam00337_a_b5858d397c6f,13(S)-HPODE,True,True,False,1
+THG_mam00341_a_2d124e556e7e,"13,16,19-docosatrienoic acid",True,False,True,1
+THG_mam00343_a_b04f45cec226,"13,16,19-docosatrienoyl-CoA",True,True,False,1
+THG_mam00391_a_885c2cee8955,15-HpETrE,True,True,False,1
+THG_mam00393c_a_d5e34b30dfc6,15-oxoETE,True,False,False,1
+THG_mam00496c_a_6a0813838ea6,1-acylglycerol-3P-palm,True,False,False,1
+THG_mam00499c_a_7b9cbe10950a,1-acylglycerol-3P-stea,True,False,False,1
+THG_mam00503_a_5d466a6de1af,1-acylglycerol-chylomicron pool,True,True,False,1
+THG_mam00504_a_7ef847b42150,1-acylglycerol-LD-PC pool,True,True,False,1
+THG_mam00505_a_c440628fade4,1-acylglycerol-LD-PE pool,True,True,False,1
+THG_mam00506_a_2aec5c6c1c84,1-acylglycerol-LD-PI pool,True,True,False,1
+THG_mam00507_a_8ff3dedbe8d3,1-acylglycerol-LD-PS pool,True,True,False,1
+THG_mam00508_a_b26f55cad978,1-acylglycerol-LD-SM pool,True,True,False,1
+THG_mam00509_a_b229261c427f,1-acylglycerol-LD-TG1 pool,True,True,False,1
+THG_mam00510_a_6eb7e89438fb,1-acylglycerol-VLDL pool,True,True,False,1
+THG_mam00516_a_260e267b45a3,1-alkyl-2-lysoglycerol-3-phosphocholine,True,False,True,1
+THG_mam00522_a_5db71fd8a505,"1D-myo-inositol-1,3,4,5-tetrakisphosphate",False,False,True,2
+THG_mam00524_a_057c90dede02,"1D-myo-inositol-1,3,4-trisphosphate",True,True,False,1
+THG_mam00526_a_d04e652d4be8,"1D-myo-inositol-1,4-bisphosphate",False,True,False,2
+THG_mam00528_a_6f733da3bdef,"1D-myo-inositol-3,4-bisphosphate",True,False,True,1
+THG_mam00529_a_6ddf11fa3093,1D-myo-inositol-3-phosphate,True,True,False,1
+THG_mam00532c_a_cda2e65cec71,1-hexadecylglycerol-3-phosphate,True,False,False,1
+THG_mam00534_a_320d7bd42641,1-lyso-2-arachidonoyl-phosphatidate,True,False,True,1
+THG_mam00537_a_c04b2f1b7935,1-methylpyrrolinium,True,True,False,1
+THG_mam00555_a_5a2a5d8e8301,"1-phosphatidyl-myo-inositol-3,5-bisphosphate",True,False,True,1
+THG_mam00569c_a_30bb1a5ce32c,"2,3-bisphospho-D-glycerate",True,False,True,1
+THG_mam00582_a_ab7e39125ba5,20-CoA-20-oxo-LTB4,True,True,False,1
+THG_mam00587_a_5c8fcb932a5c,20-COOH-LTE4-CoA,True,True,False,1
+THG_mam00600_a_457833752166,20-oxo-LTB4,True,False,False,1
+THG_mam00601_a_3cc0c0ec2be7,20-oxo-LTE4,True,False,True,1
+THG_mam00614_a_9824e1ff50cc,25(R)DHCA-CoA,True,True,False,1
+THG_mam00615_a_97205ad59baf,25(R)TetraHCA-CoA,True,True,False,1
+THG_mam00616_a_76d30badc154,25(R)THCA-CoA,True,True,False,1
+THG_mam00626_a_05c539edf5ab,2-acetyl-1-alkyl-sn-glycero-3-phosphocholine,False,True,False,2
+THG_mam00627_a_c5ab09892a37,2-acyl-1-(1-alkenyl)-sn-glycero-3-phosphate,True,True,False,1
+THG_mam00631_a_e88dbdeea26e,2-aminoadipate 6-semialdehyde,True,False,True,1
+THG_mam00644_a_eacda53e1d95,2-hydroxy-3-methoxy-17beta-estradiol,True,False,False,1
+THG_mam00645_a_f7cfecfa62e5,2-hydroxy-3-methoxyestrone,True,False,False,1
+THG_mam00659_a_c8140263fd65,2-methoxyestradiol-17beta,True,False,False,1
+THG_mam00660_a_5da648db7c1a,2-methoxyestrone,True,False,False,1
+THG_mam00661_a_970d017bd625,2-methyl-3-oxopropanoate,True,False,True,1
+THG_mam00684_a_2aa9d73e0f96,3-(methylthio)propionic acid,True,True,False,1
+THG_mam00730_a_e00c44c4a94a,"3,4-dihydroxyphenylethyleneglycol",True,False,True,1
+THG_mam00742_a_fb2faeaafa6a,"3,7,24THCA",True,False,True,1
+THG_mam00743_a_e8d26d04f35a,"3,7,24THCA-CoA",True,True,False,1
+THG_mam00745_a_df420aac3c7e,"3alpha,12alpha-dihydroxy-5beta-cholanate",True,False,True,1
+THG_mam00752_a_ce54abd01a60,"3alpha,7alpha,12alpha-trihydroxy-5beta-cholestanate",False,False,True,2
+THG_mam00756_a_765a689c457d,"3alpha,7alpha-dihydroxy-5beta-cholestan-26-al",True,False,False,1
+THG_mam00762_a_c88b59fedeb1,3-beta-D-glucuronosyl-3-beta-D-galactosyl-4-beta-D-galactosyl-O-beta-D-xylosylprotein,True,False,True,1
+THG_mam00807c_a_9ab8d802484a,3-iodo-L-tyrosine,True,False,True,1
+THG_mam00819_a_65bb486564fc,3-methoxy-4-hydroxyphenylethyleneglycol,True,True,False,1
+THG_mam00821_a_3eaa37b19ae7,3-methoxytyramine,True,True,False,1
+THG_mam00828_a_8488cba97c58,3-monoiodo-L-thyronine,True,False,False,1
+THG_mam00830_a_f9b40a45395a,3-O-methyldopa,True,True,False,1
+THG_mam00918_a_efb0be6548b5,3-sulfinoalanine,True,False,True,1
+THG_mam00919_a_0495dc0b6d90,3-sulfinylpyruvic acid,True,True,False,1
+THG_mam00920_a_c5c4f3d59012,3-sulfopyruvate,True,False,False,1
+THG_mam00952_a_2d56b7f1976a,4-acetamidobutanoate,True,True,False,1
+THG_mam00970_a_9072b68b8d9e,4-aminobutyrate,False,True,False,3
+THG_mam00989_a_4eea04313668,4-hydroxy-2-oxoglutarate,False,True,False,2
+THG_mam01000_a_98ca017bc387,4-hydroxyestrone,True,False,False,1
+THG_mam01003_a_f94d011455e0,4-hydroxyphenylacetate,False,True,False,2
+THG_mam01005_a_255b7a4e1401,4-hydroxyphenylpyruvate,True,True,False,1
+THG_mam01011_a_e945f94456bb,4-methoxy-17beta-estradiol,True,False,False,1
+THG_mam01016_a_1210272fc784,4-methylthio-2-oxobutanoic acid,True,True,False,1
+THG_mam01020_a_8e5d1d17ce9e,4-nitrophenyl-phosphate,True,False,True,1
+THG_mam01040c_a_7f273631d498,5(S)-HETE,True,False,True,1
+THG_mam01074_a_f75027ff52ce,5-aminolevulinate,False,True,False,2
+THG_mam01102_a_d4c73d19c531,5-hydroxyindoleacetaldehyde,True,False,True,1
+THG_mam01103_a_7d9d3f353f6f,5-hydroxyindoleacetate,True,True,False,1
+THG_mam01110_a_67e211ade5b0,5-hydroxytryptophol,True,False,True,1
+THG_mam01111_a_bcf5d0254453,5-L-gamma-glutamyl,True,True,False,1
+THG_mam01113_a_ef214f596999,5-methoxytryptophol,True,True,False,1
+THG_mam01120_a_36d3e3ea0955,"5-oxo-12(R)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA",False,True,False,2
+THG_mam01122_a_35c9e5d42d33,"5-oxo-12(S)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA",True,True,False,1
+THG_mam01151_a_5587d687d6da,"6,7-dihydro-5-oxo-12-epi-LTB4",False,False,True,2
+THG_mam01152_a_4e1cf77bec5e,"6,7-dihydro-5-oxo-LTB4",True,False,True,1
+THG_mam01155_a_229a14b283e5,"6-[(1S,2R)-1,2-dihydroxy-3-triphosphooxypropyl]-7,8-dihydropterin",True,False,True,1
+THG_mam01176_a_82f32383f3e6,"7,8-epoxy-(4Z,10Z)-hexadecadienoic acid",True,True,False,1
+THG_mam01207_a_5c0db1cf8018,"8,11-eicosadienoic acid",True,False,True,1
+THG_mam01210_a_06e7629dd7e3,"8,9-epoxy-(5Z)-tetradecenoic acid",True,True,False,1
+THG_mam01219_a_2504d72736d5,"9,10-epoxy-(6Z,12Z)-octadecadienoic acid",True,False,True,1
+THG_mam01235_a_b88aae7fbfdf,9-eicosenoic acid,True,False,True,1
+THG_mam01236_a_04c076968224,9-eicosenoyl-CoA,True,True,False,1
+THG_mam01260_a_e933dce923e1,acetylcholine,True,False,True,1
+THG_mam01278_a_eca7255f26e1,acylglycerone-phosphate,True,False,False,1
+THG_mam01281_a_ff81cce217ca,adenylated molybdopterin,True,True,False,1
+THG_mam01289_a_c5b8ec97f5a3,ADP-ribose-2-phosphate,True,True,False,1
+THG_mam01290_a_4181c09ae6a6,adrenaline,True,False,True,1
+THG_mam01291_a_1a220ec2303d,adrenic acid,True,False,True,1
+THG_mam01308_a_3dc1236acced,albumin,True,False,True,1
+THG_mam01310_a_ff65590f3999,alkylamine,True,False,True,1
+THG_mam01311_a_78dd08c91165,alkyl-glycerone-3-phosphate,True,False,True,1
+THG_mam01332_a_d1e5e506e0c0,aminoacetone,True,False,True,1
+THG_mam01343_a_f31a796b2fef,antichymotrypsin,True,False,True,1
+THG_mam01345_a_14c9a4e53693,antitrypsin,True,False,True,1
+THG_mam01350_a_938eb672f9f1,apoA1,True,False,True,1
+THG_mam01351_a_fd1b28c3c693,apoB100,True,False,True,1
+THG_mam01352_a_1542e4118465,apoB48,True,False,True,1
+THG_mam01358_a_028dfd6da2ab,apocytochrome-C,True,False,True,1
+THG_mam01359_a_182ba9cd6674,apoE,True,False,True,1
+THG_mam01360c_a_94310715687a,apppA,True,False,False,1
+THG_mam01373_a_7044054e7abe,behenic acid,True,False,True,1
+THG_mam01380_a_80dead1a4f7b,benzoate,False,True,False,2
+THG_mam01383_a_4e5fd02d0e5b,beta-alanine,False,True,False,3
+THG_mam01393_a_a3ba31af8512,betaine,True,True,False,1
+THG_mam01394_a_7dd2148d5cc7,betaine aldehyde,True,False,True,1
+THG_mam01410c_a_58c627606cf2,butyrate,True,False,False,1
+THG_mam01420_a_44d0e5eba669,carbamoyl-phosphate,False,True,False,2
+THG_mam01427_a_cf6282f73552,CDP-diacylglycerol-LD-PI pool,True,False,True,1
+THG_mam01432_a_6a0081fc4fd2,cerotic acid,True,False,True,1
+THG_mam01434_a_7d92fa99c926,chenodeoxycholoyl-CoA,True,True,False,1
+THG_mam01435_a_640ed21ec947,chenodiol,True,False,True,1
+THG_mam01440_a_0782f28e6e63,chloral hydrate,True,False,True,1
+THG_mam01445_a_22fa4f3d918b,cholate,True,False,True,1
+THG_mam01451_a_05ffed133e93,cholesterol-ester pool,False,True,False,2
+THG_mam01503l_a_1ca3f6fedffb,cholesterol-ester-ol,True,False,False,1
+THG_mam01514_a_7dccc6c37f87,choloyl-CoA,True,True,False,1
+THG_mam01521_a_5354bdb1fab8,"chondroitin sulfate A (GalNAc4S-GlcA), degradation product 3",True,True,False,1
+THG_mam01522_a_81dbbfe08a31,"chondroitin sulfate A (GalNAc4S-GlcA), degradation product 4",True,False,True,1
+THG_mam01523_a_2ebbc73ce600,"chondroitin sulfate A (GalNAc4S-GlcA), degradation product 5",True,True,False,1
+THG_mam01524_a_64d5765f45c3,"chondroitin sulfate A (GalNAc4S-GlcA), free chain",True,False,True,1
+THG_mam01527_a_a81cd7d191ed,"chondroitin sulfate B - dermatan sulfate (IdoA2S-GalNAc4S), degradation product 2",True,True,False,1
+THG_mam01529_a_8314925b3959,"chondroitin sulfate B - dermatan sulfate (IdoA2S-GalNAc4S), free chain",True,False,True,1
+THG_mam01535_a_f933713baaff,"chondroitin sulfate C (GalNAc6S-GlcA), degradation product 2",True,False,True,1
+THG_mam01536_a_928be5fccf8a,"chondroitin sulfate C (GalNAc6S-GlcA), degradation product 3",True,True,False,1
+THG_mam01546_a_b32e5975db3a,"chondroitin sulfate D (GlcNAc6S-GlcA2S), degradation product 3",True,False,True,1
+THG_mam01547_a_9d18b6ac4592,"chondroitin sulfate D (GlcNAc6S-GlcA2S), degradation product 4",True,True,False,1
+THG_mam01558_a_257b923facf5,"chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 4",True,True,False,1
+THG_mam01559_a_6e3e4011e1c0,"chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 5",True,False,True,1
+THG_mam01560_a_b865f9c24d60,"chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 6",True,True,False,1
+THG_mam01562_a_9f71666c002d,"chondroitin sulfate E (GalNAc4,6diS-GlcA), free chain",True,False,True,1
+THG_mam01569_a_448a1de17d88,chylomicron remnant,True,True,False,1
+THG_mam01570_a_6e8561700ab5,chylomicron,True,False,True,1
+THG_mam01583_a_5d58eb9bbf2f,cis-erucic acid,True,False,True,1
+THG_mam01584_a_e247b70e27ef,cis-gondoic acid,True,False,True,1
+THG_mam01588_a_438e9b102763,citrulline,False,True,False,2
+THG_mam01595_a_35cffc8bce64,CO,True,True,False,1
+THG_mam01609_a_726e612b3a12,core 4,True,False,True,1
+THG_mam01627_a_378eada3bd35,cysteamine,True,False,False,1
+THG_mam01629c_a_023f2beab841,cystine,True,False,False,1
+THG_mam01630_a_fb7bf35a93ee,cytidine,True,True,False,1
+THG_mam01639_a_108b2e89f811,dAMP,True,False,True,1
+THG_mam01643_a_61b12e1d0c27,dCDP,True,False,False,1
+THG_mam01644_a_bef104b30fc8,dCMP,True,False,True,1
+THG_mam01645_a_a1eb6d14bd0e,dCTP,True,False,False,1
+THG_mam01646_a_a371fea4dccd,deamido-NAD,True,False,True,1
+THG_mam01648c_a_eebe3844380f,decanoic acid,True,False,False,1
+THG_mam01650c_a_a83b504041d0,decanoyl-CoA,True,False,False,1
+THG_mam01653_a_502288005e5a,"de-Fuc, GlcNAc removed PA6 (wo peptide linkage)",True,False,True,1
+THG_mam01667_a_ecd52a2f8e58,deoxycholoyl-CoA,True,True,False,1
+THG_mam01668_a_ad4395eec72a,deoxycytidine,True,True,False,1
+THG_mam01669_a_22b02ca903f6,deoxyguanosine,True,True,False,1
+THG_mam01671_a_81d2b4b57081,deoxyinosine,True,True,False,1
+THG_mam01674_a_bc0d3f4bef36,dephospho-CoA,True,False,True,1
+THG_mam01677_a_30577bd0b6e3,dextrin(n-1),True,True,False,1
+THG_mam01678_a_3a14025db1a2,dextrin,True,False,True,1
+THG_mam01681_a_9ab88c768685,D-glucarate,True,True,False,1
+THG_mam01685_a_131491adb42e,"D-glucurono-6,3-lactone",True,False,True,1
+THG_mam01686_a_8ea2de719791,dGMP,True,False,True,1
+THG_mam01690_a_cedb163c17cd,DHAP,True,False,True,1
+THG_mam01693_a_9ab92b50ce8c,dIDP,True,False,False,1
+THG_mam01694_a_6b212cee38ff,digalactosylceramide,True,True,False,1
+THG_mam01699_a_e1dc82bc13bb,dihydroceramide pool,True,False,False,1
+THG_mam01704_a_c2ccfb74cdd7,dihydroneopterin,True,True,False,1
+THG_mam01714_a_bf3ef774bc19,dITP,True,False,False,1
+THG_mam01715_a_e55928d0373c,D-lactaldehyde,False,False,True,2
+THG_mam01716_a_a5e3e0079e40,D-lactate,True,True,False,1
+THG_mam01725_a_30fd71a8d5b8,docosanoyl-CoA,True,True,False,1
+THG_mam01736_a_ac0d896c1f59,dopamine,False,False,True,2
+THG_mam01741_a_6016f440c7c1,DPA,True,False,True,1
+THG_mam01771_a_c0fdd3703626,eicosanoate,True,False,True,1
+THG_mam01773_a_6ae91c4dfd6f,eicosanoyl-CoA,True,True,False,1
+THG_mam01784_a_1ce512b54d63,EPA,True,False,True,1
+THG_mam01796_a_16c05a477a8e,ethanol,True,False,True,1
+THG_mam01797_a_ebca928f1173,ethanolamine,False,True,False,3
+THG_mam01802_a_887324edf910,FAD,False,False,True,7
+THG_mam01803_a_96f5f76f4da6,FADH2,False,True,False,6
+THG_mam01806c_a_35d07592adea,farnesyl-PP,True,False,True,1
+THG_mam01807_a_a2e0000c7e97,fatty acid-chylomicron pool,False,True,False,2
+THG_mam01820_a_889a4c1b7a8b,fatty acid-VLDL pool,False,True,False,2
+THG_mam01827_a_6a9d727ea751,fibrinogen,True,False,True,1
+THG_mam01829_a_31defd2a136c,fn2m2masn,True,False,True,1
+THG_mam01831_a_48327bb34f2e,formaldehyde,True,True,False,1
+THG_mam01833_a_9529462da481,formate,False,True,False,2
+THG_mam01880_a_2c8ae789eaef,G00077,True,False,True,1
+THG_mam01905_a_0d887c71a659,GA2,False,True,False,2
+THG_mam01910_a_9830d4f55ec7,galactose,False,True,False,3
+THG_mam01923_a_b6caa24da7ee,gamma-carboxyethyl-hydroxychroman,True,False,False,1
+THG_mam01924_a_e3ee70e50165,gamma-CEHC-glucuronide,True,False,False,1
+THG_mam01925_a_7a83241bcc68,gamma-glutamyl-3-aminopropiononitrile,True,True,False,1
+THG_mam01926_a_77607814ba91,gamma-glutamyl-beta-cyanoalanine,True,False,True,1
+THG_mam01930_a_29838684dff0,gamma-L-glutamyl-L-alanine,True,False,False,1
+THG_mam01941_a_376aa53a7df3,GD1a,False,False,True,2
+THG_mam01946_a_b9eb2839a9ad,GD2,True,False,True,1
+THG_mam01947_a_6aeb0ea96bb3,GD3,True,False,True,1
+THG_mam01967_a_face42c9e929,glucose-1-phosphate,True,True,False,1
+THG_mam01972_a_219420d18eb5,glucosylceramide pool,True,False,True,1
+THG_mam01975_a_1ad73dd52805,glutamine,False,True,False,16
+THG_mam01982_a_0748fc03059e,glycerate,True,True,False,1
+THG_mam01984_a_884954a905e0,glycerone,True,True,False,1
+THG_mam01992_a_20fb5568c326,glycogenin G4G7,True,False,True,1
+THG_mam01997_a_6c8392333fc0,glycolaldehyde,True,False,True,1
+THG_mam02006_a_da677d4792bc,glycyl-tRNA(gly),True,False,True,1
+THG_mam02008_a_b35d91463e80,GM1,True,True,False,1
+THG_mam02010_a_0566c2eb208c,GM1b,True,False,True,1
+THG_mam02012_a_7a2c99592ec8,GM2A,True,False,True,1
+THG_mam02023_a_7d2f375d529b,GQ1b,True,False,True,1
+THG_mam02038_a_2adaf4d91e77,guanosine,True,True,False,1
+THG_mam02041_a_61ec3b47a461,H2O2,False,True,False,23
+THG_mam02044_a_dd1e5b87759d,haptoglobin,True,False,True,1
+THG_mam02047_a_00ccf7a405e0,HDL remnant,True,True,False,1
+THG_mam02048_a_da63af1a9e4c,HDL,True,False,True,1
+THG_mam02052_a_8ead81ce236b,heneicosanoyl-CoA,True,True,False,1
+THG_mam02053_a_0a2831a26c4f,heneicosanoic acid,True,False,True,1
+THG_mam02056_a_70f821f5e973,"heparan sulfate, degradation product 10",True,True,False,1
+THG_mam02079_a_864835e8f348,"heparan sulfate, degradation product 9",True,False,True,1
+THG_mam02081_a_3360c1ada5a0,"heparan sulfate, precursor 1",True,True,False,1
+THG_mam02088_a_9373df19b6a7,"heparan sulfate, precursor 2",True,False,True,1
+THG_mam02089_a_e509a0e70e8f,"heparan sulfate, precursor 3",True,True,False,1
+THG_mam02090_a_d152bc6e4ddb,"heparan sulfate, precursor 4",True,False,True,1
+THG_mam02091_a_c666930b7dfe,"heparan sulfate, precursor 5",True,True,False,1
+THG_mam02092_a_7bd59306db81,"heparan sulfate, precursor 6",True,False,True,1
+THG_mam02093_a_fa66c9e34c9c,"heparan sulfate, precursor 7",True,True,False,1
+THG_mam02094_a_3ba75fc6b345,"heparan sulfate, precursor 8",True,False,True,1
+THG_mam02095_a_c4be34dda59f,"heparan sulfate, precursor 9",True,True,False,1
+THG_mam02110_a_fda48d83cbad,hexacosanoyl-CoA,True,True,False,1
+THG_mam02112_a_fb63800839ec,hexacosenoyl-CoA,True,True,False,1
+THG_mam02113_a_855875c4c316,hexadecanal,True,True,False,1
+THG_mam02116c_a_98330611d6f8,hexadecenal,True,False,True,1
+THG_mam02123_a_8d467562e575,hippurate,True,False,True,1
+THG_mam02124_a_72a5167ca4b6,histamine,True,False,True,1
+THG_mam02125_a_1d211eab42a9,histidine,False,True,False,15
+THG_mam02127_a_36486ee40f30,histone-L-lysine,True,False,False,1
+THG_mam02140_a_1b953cb1436f,hyaluronan degradation product 1,True,True,False,1
+THG_mam02141_a_3e3a9cdeae7c,hyaluronate,True,False,True,1
+THG_mam02166_a_9161ad83bd06,imidazole-4-acetate,True,True,False,1
+THG_mam02170_a_571169f79e6a,inosine,False,True,False,2
+THG_mam02172_a_7e5d7bb8b725,"inositol-1,3-bisphosphate",True,False,True,1
+THG_mam02173_a_7c9e59b2e788,inositol-1-phosphate,False,True,False,4
+THG_mam02186_a_7db505f25b82,iso-nLc8Cer,True,True,False,1
+THG_mam02203_a_542b18f00f2e,"keratan sulfate I biosynthesis, precursor 11",True,False,True,1
+THG_mam02204_a_f2436d7e3dee,"keratan sulfate I biosynthesis, precursor 12",True,True,False,1
+THG_mam02206_a_32a82d38bfdf,"keratan sulfate I biosynthesis, precursor 14",True,False,True,1
+THG_mam02207_a_a515a558789f,"keratan sulfate I biosynthesis, precursor 15",True,True,False,1
+THG_mam02209_a_865b742424e5,"keratan sulfate I biosynthesis, precursor 17",True,False,True,1
+THG_mam02210_a_163ce45cd14f,"keratan sulfate I biosynthesis, precursor 18",True,True,False,1
+THG_mam02212_a_741ec0fef5a0,"keratan sulfate I biosynthesis, precursor 2",True,False,True,1
+THG_mam02213_a_c55f18b1655c,"keratan sulfate I biosynthesis, precursor 20",True,False,True,1
+THG_mam02214_a_422b6dde80e3,"keratan sulfate I biosynthesis, precursor 21",True,True,False,1
+THG_mam02216_a_8d1adaac9405,"keratan sulfate I biosynthesis, precursor 23",True,False,True,1
+THG_mam02217_a_5c36972618b2,"keratan sulfate I biosynthesis, precursor 24",True,True,False,1
+THG_mam02219_a_0273a019bc53,"keratan sulfate I biosynthesis, precursor 26",True,False,True,1
+THG_mam02220_a_64af76fac32a,"keratan sulfate I biosynthesis, precursor 27",True,True,False,1
+THG_mam02222_a_0c5036c9d1cb,"keratan sulfate I biosynthesis, precursor 29",True,False,True,1
+THG_mam02223_a_aed8e43abcb2,"keratan sulfate I biosynthesis, precursor 3",True,True,False,1
+THG_mam02224_a_7ef3f9fb9eab,"keratan sulfate I biosynthesis, precursor 30",True,True,False,1
+THG_mam02226_a_e06f0c6dd5ea,"keratan sulfate I biosynthesis, precursor 32",True,False,True,1
+THG_mam02227_a_6bac7075802c,"keratan sulfate I biosynthesis, precursor 33",True,True,False,1
+THG_mam02229_a_40becc828344,"keratan sulfate I biosynthesis, precursor 35",True,False,True,1
+THG_mam02230_a_12989c8b76c4,"keratan sulfate I biosynthesis, precursor 36",True,True,False,1
+THG_mam02232_a_66940815b112,"keratan sulfate I biosynthesis, precursor 5",True,False,True,1
+THG_mam02233_a_9aba25f623eb,"keratan sulfate I biosynthesis, precursor 6",True,True,False,1
+THG_mam02235_a_3c58aa24cafa,"keratan sulfate I biosynthesis, precursor 8",True,False,True,1
+THG_mam02236_a_fb06cd3df347,"keratan sulfate I biosynthesis, precursor 9",True,True,False,1
+THG_mam02289_a_680b83073ee8,"keratan sulfate II (core 4-linked), biosynthesis, precursor 1",True,True,False,1
+THG_mam02290_a_4293c791a8c5,"keratan sulfate II (core 4-linked), biosynthesis, precursor 10",True,True,False,1
+THG_mam02292_a_b2dc2c410dbe,"keratan sulfate II (core 4-linked), biosynthesis, precursor 3",True,False,True,1
+THG_mam02293_a_21c0ddd951ab,"keratan sulfate II (core 4-linked), biosynthesis, precursor 4",True,True,False,1
+THG_mam02295_a_df14d78f010f,"keratan sulfate II (core 4-linked), biosynthesis, precursor 6",True,False,True,1
+THG_mam02296_a_3b8b74b28a83,"keratan sulfate II (core 4-linked), biosynthesis, precursor 7",True,True,False,1
+THG_mam02298_a_49abcafa2a20,"keratan sulfate II (core 4-linked), biosynthesis, precursor 9",True,False,True,1
+THG_mam02304_a_aac359cff089,"keratan sulfate II biosynthesis, precursor 1",True,False,True,1
+THG_mam02305_a_fcaf89100f3b,"keratan sulfate II biosynthesis, precursor 10",True,True,False,1
+THG_mam02306_a_f7a7b2c930b6,"keratan sulfate II biosynthesis, precursor 2",True,True,False,1
+THG_mam02307_a_a9c708260e33,"keratan sulfate II biosynthesis, precursor 3",True,False,True,1
+THG_mam02308_a_585200ff8f83,"keratan sulfate II biosynthesis, precursor 4",True,True,False,1
+THG_mam02310_a_67bb807554dc,"keratan sulfate II biosynthesis, precursor 6",True,False,True,1
+THG_mam02311_a_cfcc5a5b61b7,"keratan sulfate II biosynthesis, precursor 7",True,True,False,1
+THG_mam02313_a_2fe225a52ec8,"keratan sulfate II biosynthesis, precursor 9",True,False,True,1
+THG_mam02318c_a_cb3ca51bcc18,kinetensin,True,False,False,1
+THG_mam02322_a_97e37848251d,L-2-aminoadipate,False,True,False,2
+THG_mam02323_a_a17fbf8f9b4d,l2fn2m2masn,True,True,False,1
+THG_mam02324_a_fc3b30bbbec8,l2n2m2mn,True,True,False,1
+THG_mam02328_a_cfc5b92b078c,LacCer pool,False,True,False,2
+THG_mam02329_a_b36f25454ae5,lactaldehyde,True,False,True,1
+THG_mam02335_a_e3adc8e70885,L-alanyl-tRNA(ala),True,False,True,1
+THG_mam02337_a_0ac2100937e5,L-arabinose,True,False,True,1
+THG_mam02338_a_1d9f1a2f4caa,L-arabitol,True,True,False,1
+THG_mam02340_a_7ea3247d058f,L-arginyl-tRNA(arg),True,False,True,1
+THG_mam02341_a_61f80960a153,L-asparaginyl-tRNA(asn),True,False,True,1
+THG_mam02342_a_424fa34ddbc7,L-aspartyl-tRNA(asp),True,False,True,1
+THG_mam02346_a_5a35c5582850,lc3Cer,True,False,True,1
+THG_mam02350_a_fcfc3347d4d1,L-cysteate,True,False,False,1
+THG_mam02351_a_8643f09f2f9d,L-cysteinyl-tRNA(cys),True,False,True,1
+THG_mam02352_a_cce3cbfb4372,LDL remnant,True,True,False,1
+THG_mam02353_a_0809d963ecae,LDL,True,False,True,1
+THG_mam02354_a_1077b3cc5389,L-dopa,True,False,True,1
+THG_mam02358_a_65363cea0ff4,L-erythro-4-hydroxyglutamate,False,False,True,2
+THG_mam02367_a_b49febb1c758,leukotriene C5,True,False,False,1
+THG_mam02368_a_3f79087ae366,leukotriene D5,True,False,False,1
+THG_mam02376_a_b22abdee5820,L-glutaminyl-tRNA(gln),True,False,True,1
+THG_mam02377_a_03d6d9f2b247,L-glutamyl-tRNA(glu),True,False,True,1
+THG_mam02380_a_e49d5f5da5d0,L-histidyl-tRNA(his),True,False,True,1
+THG_mam02389_a_8f45d6dc81d9,linolenate,False,False,True,2
+THG_mam02390_a_d329c054cf21,linolenoyl-CoA,True,True,False,1
+THG_mam02401_a_08a1a9288282,L-isoleucyl-tRNA(ile),True,False,True,1
+THG_mam02402c_a_a7c9213e8ab6,lithocholate,True,False,False,1
+THG_mam02403_a_2b4f8cc5c218,L-lactate,True,True,False,1
+THG_mam02404_a_2c26537ee3e1,L-leucyl-tRNA(leu),True,False,True,1
+THG_mam02407_a_8354425fa5ac,L-metanephrine,True,True,False,1
+THG_mam02408_a_4527af8381ad,L-methionyl-tRNA(met),True,False,True,1
+THG_mam02412_a_604b75ebc3b0,L-phenylalanyl-tRNA(phe),True,False,True,1
+THG_mam02415_a_22f5aa94aa3b,L-prolyl-tRNA(pro),True,False,True,1
+THG_mam02416_a_b614da3efe0c,L-seryl-tRNA(ser),True,False,True,1
+THG_mam02419_a_70900991cfb0,L-threonyl-tRNA(thr),True,False,True,1
+THG_mam02420_a_af41b7b81acd,L-tryptophanyl-tRNA(trp),True,False,True,1
+THG_mam02421_a_2ae73d078b9d,L-tyrosyl-tRNA(tyr),True,False,True,1
+THG_mam02423_a_4f69f237dcd4,L-valyl-tRNA(val),True,False,True,1
+THG_mam02425_a_f0ca1bf980c0,L-xylulose,True,False,True,1
+THG_mam02457_a_d037b95adc80,mead acid,True,False,True,1
+THG_mam02464_a_1acd9d44a045,mercaptopyruvate,True,False,False,1
+THG_mam02471_a_27ccac6857ba,methionine,False,True,False,15
+THG_mam02473_a_c31c040ee018,methylamine,True,False,True,1
+THG_mam02477_a_cadc33be9d61,methylimidazoleacetic acid,True,True,False,1
+THG_mam02478_a_02d8d865ffab,methyl-indole-3-acetate,True,True,False,1
+THG_mam02479_a_136a0d24fdad,methylmalonate,True,True,False,1
+THG_mam02488_a_e3bb420e1f3e,molybdopterin,True,False,True,1
+THG_mam02525_a_0263c89ffc90,N-acetylgalactosamine,False,True,False,4
+THG_mam02527c_a_3944790b965e,N-acetylglucosamine,True,False,True,1
+THG_mam02531_a_af9d967b93ea,N-acetyl-L-asparagine,True,False,False,1
+THG_mam02532_a_bde82c0d88b9,N-acetyl-L-aspartate,True,False,True,1
+THG_mam02538_a_715fd1d92581,N-acetyl-LTE4,True,False,False,1
+THG_mam02543_a_0ad6977f42ed,N-acetylneuraminate,False,True,False,12
+THG_mam02547_a_d2b23a138c8a,N-acetylputrescine,True,False,True,1
+THG_mam02548_a_2ef90de693e2,N-acetyl-S-[2-carboxy-1-(1H-imidazol-4-yl)ethyl]-L-cysteine,True,False,False,1
+THG_mam02564_a_87ecf80ed918,nervonic acid,True,False,True,1
+THG_mam02573c_a_bea65c2e62f4,neurotensin,True,False,False,1
+THG_mam02579_a_c6a0936653b5,NH4+,False,True,False,2
+THG_mam02581_a_bd635dee7e91,nicotinamide D-ribonucleotide,True,False,True,1
+THG_mam02582_a_830a526449e4,nicotinamide ribonucleoside,True,True,False,1
+THG_mam02584_a_eb8b01eea790,nicotinate D-ribonucleoside,True,True,False,1
+THG_mam02586c_a_8608e64b3f4f,nicotinate,True,False,False,1
+THG_mam02593_a_0a38c0867c14,nLc5Cer,True,False,True,1
+THG_mam02594_a_179e2855b9e5,nLc6Cer,True,True,False,1
+THG_mam02601_a_9174e677a2ce,N-methylhistamine,True,False,True,1
+THG_mam02602_a_85179e0928a4,N-methylputrescine,True,False,True,1
+THG_mam02603_a_4d033a2d138b,N-methylsalsolinol,True,True,False,1
+THG_mam02606_a_87dc32bd3ac1,N-methyltyramine,True,True,False,1
+THG_mam02609_a_6553a262c17c,NO,False,True,False,2
+THG_mam02610c_a_596c0f3b1de4,noladin-ether,True,False,False,1
+THG_mam02613_a_88f4f5ab16d7,nonadecylic acid,True,False,True,1
+THG_mam02617_a_5c71fd1e43ff,noradrenaline,True,False,True,1
+THG_mam02622_a_bbbcb3c196f7,normetanephrine,True,True,False,1
+THG_mam02630_a_c8a5a6f7cced,O2,False,False,True,61
+THG_mam02631c_a_2b8f691c87b7,O2-,True,True,False,1
+THG_mam02644c_a_c7d9b9f04bf5,octanoyl-CoA,True,False,False,1
+THG_mam02648_a_a8408bee072e,omega-3-arachidonic acid,True,False,True,1
+THG_mam02654_a_980f13d346bc,O-methylhippurate,True,True,False,1
+THG_mam02670c_a_73f249d15300,"P1,P4-bis(5-adenosyl)-tetraphosphate",True,False,False,1
+THG_mam02671c_a_18168525ff53,"P1,P4-bis(5-guanosyl)-tetraphosphate",True,False,False,1
+THG_mam02679_a_766839a95f0d,pantetheine,True,False,False,1
+THG_mam02680_a_5254da15f155,pantothenate,True,False,False,1
+THG_mam02683_a_c8b469912a02,paragloboside,True,True,False,1
+THG_mam02696_a_58430c3834fc,PEP,True,False,False,1
+THG_mam02709_a_e0fc236bab2e,peptidylproline-(omega=0),True,False,False,1
+THG_mam02710_a_e4a4993a2d48,peptidylproline-(omega=180),True,False,False,1
+THG_mam02711_a_4640af05fb7f,perillic acid,True,True,False,1
+THG_mam02713_a_9cf39b6111b8,perillyl aldehyde,True,False,True,1
+THG_mam02718_a_e2a3d0e5f107,phenethylamine,True,False,True,1
+THG_mam02725_a_29aa461bd1e2,phenylpyruvate,True,False,False,1
+THG_mam02726_a_49bff66d2ecb,phosphatidate-bile-PC pool,True,False,True,1
+THG_mam02732_a_7f992695a2ee,phosphatidate-LD-SM pool,True,False,True,1
+THG_mam02737_a_d91cf7ecc2a3,phospho-[beta adrenergic receptor],True,True,False,1
+THG_mam02741_a_5693a77685fb,phosphopantetheine,True,True,False,1
+THG_mam02743_a_d2375600c78d,phosphorhodopsin,True,True,False,1
+THG_mam02744c_a_88e73daa5954,phylloquinone,True,False,True,1
+THG_mam02746_a_15ffe3a7d240,(3R)-phytanic acid,True,False,True,1
+THG_mam02747_a_9a5f4023b2ef,(3R)-phytanoyl-CoA,True,True,False,1
+THG_mam02748_a_da6c3045a2e4,phytoceramide pool,True,False,True,1
+THG_mam02751_a_e63dec20da1d,Pi,False,True,False,110
+THG_mam02753_a_2d7334b88f0b,plasminogen,True,False,True,1
+THG_mam02754_a_6fe41d59cb3c,PNP,True,True,False,1
+THG_mam02766_a_e1ae5db591fe,(2S)-pristanic acid,False,False,True,2
+THG_mam02770_a_813fdfada324,proline,False,True,False,15
+THG_mam02771_a_d7822b439a53,"propane-1,2-diol",False,True,False,2
+THG_mam02802_a_b1e8de7c98fb,prothrombin,True,False,True,1
+THG_mam02808_a_3240380a2ff7,PS-LD pool,True,False,True,1
+THG_mam02812_a_42d359ad28e1,putrescine,True,False,True,1
+THG_mam02813_a_0916e8a67810,pyridoxal,True,True,False,1
+THG_mam02814_a_603ebc9712ba,pyridoxal-phosphate,True,False,True,1
+THG_mam02815_a_cfb37e479301,pyridoxamine,True,True,False,1
+THG_mam02816_a_169971a93fca,pyridoxamine-phosphate,True,False,True,1
+THG_mam02817_a_51fd5bcf1697,pyridoxine,True,True,False,1
+THG_mam02818_a_a4e08f869cce,pyridoxine-phosphate,True,False,True,1
+THG_mam02838_a_15522f55d3d4,retinyl-ester,False,False,True,2
+THG_mam02839_a_81b6c227d26b,reverse triiodthyronine,True,False,False,1
+THG_mam02840_a_75c3d2ceef73,rhodopsin,True,False,True,1
+THG_mam02841_a_018fc2874290,ribitol,True,False,False,1
+THG_mam02842_a_0452947809e8,riboflavin,True,True,False,1
+THG_mam02843_a_76509956f068,ribose,True,False,False,1
+THG_mam02865_a_61b1f1b05655,S-[2-carboxy-1-(1H-imidazol-4-yl)ethyl]-3-thiolactate,True,True,False,1
+THG_mam02866_a_416dad8d52cd,S-[2-carboxy-1-(1H-imidazol-4-yl)ethyl]glutathione,True,False,False,1
+THG_mam02873_a_30696c7256dd,salsoline,True,True,False,1
+THG_mam02874_a_6de5272d1356,salsoline-1-carboxylate,True,True,False,1
+THG_mam02875_a_a863c89b9065,salsolinol,False,False,True,2
+THG_mam02876_a_ea470cae61c4,salsolinol-1-carboxylate,True,False,True,1
+THG_mam02886_a_01ac4db4b42c,selenide,True,False,True,1
+THG_mam02894_a_9f32b304f890,selenophosphate,True,True,False,1
+THG_mam02896_a_a3b6cdb8662a,serine,False,True,False,16
+THG_mam02911_a_308040d221ca,sn-glycero-3-phospho-1-inositol,False,False,True,2
+THG_mam02913_a_ecce4ce86303,sn-glycerol-3-PE,True,True,False,1
+THG_mam02914_a_bfcbd1784697,sn-glycerol-3-phosphate,True,True,False,1
+THG_mam02920_a_f0af66a4f5de,spermidine dialdehyde,False,True,False,4
+THG_mam02923_a_fc7bba9f0e97,spermidine,False,False,True,4
+THG_mam02924_a_268d93d20e53,spermine dialdehyde,False,True,False,2
+THG_mam02926_a_efcab100ba02,spermine,False,False,True,2
+THG_mam02931_a_4d91c5ea65cd,sphingosylphosphorylcholine,True,False,True,1
+THG_mam02935_a_77c793a6f70d,STAR,True,False,True,1
+THG_mam02936_a_94cbd4aa5d7b,starch structure 1,True,False,True,1
+THG_mam02946_a_a8b73fde1ca4,sulfate,False,True,False,4
+THG_mam02958_a_6ca931f39869,TAG-LD pool,True,False,True,1
+THG_mam02977_a_53cbe1eb5b0d,tetraHCA,True,False,True,1
+THG_mam02988_a_f5e918f93662,thiol,True,True,False,1
+THG_mam02993_a_f0240f346def,threonine,False,True,False,15
+THG_mam02996_a_e1b58dbf5c4b,thymidine,True,True,False,1
+THG_mam02998_a_bf4f4b91e6bb,thyroxine,True,False,False,1
+THG_mam03041_a_7414580f466c,trichloroacetate,True,True,False,1
+THG_mam03045_a_3ecf20685736,tricosanoic acid,True,False,True,1
+THG_mam03047_a_072d50e64c5e,tricosanoyl-CoA,True,True,False,1
+THG_mam03050_a_8b1cb9224cac,tridecanoyl-CoA,True,True,False,1
+THG_mam03051_a_495716a32629,tridecylic acid,True,False,True,1
+THG_mam03063_a_d1ad21dff0fb,tRNA(ala),True,True,False,1
+THG_mam03064_a_eea770531b47,tRNA(arg),True,True,False,1
+THG_mam03065_a_8ad8b7b79bc2,tRNA(asn),True,True,False,1
+THG_mam03066_a_03c1c9667434,tRNA(asp),True,True,False,1
+THG_mam03067_a_4283847d0830,tRNA(cys),True,True,False,1
+THG_mam03068_a_d2a7fe23ed4d,tRNA(gln),True,True,False,1
+THG_mam03069_a_85a6e06a8bc7,tRNA(glu),True,True,False,1
+THG_mam03070_a_1ff11b9ce7f5,tRNA(gly),True,True,False,1
+THG_mam03071_a_63a6f62c3ec6,tRNA(his),True,True,False,1
+THG_mam03072_a_8f30b1b6ed19,tRNA(ile),True,True,False,1
+THG_mam03073_a_3d0c99acd591,tRNA(leu),True,True,False,1
+THG_mam03075_a_080ac86b7ecd,tRNA(met),True,True,False,1
+THG_mam03076_a_18461e5be11c,tRNA(phe),True,True,False,1
+THG_mam03077_a_4889f30f7a5b,tRNA(pro),True,True,False,1
+THG_mam03078_a_6eaf1c868b64,tRNA(ser),True,True,False,1
+THG_mam03079_a_4242e4d157e5,tRNA(thr),True,True,False,1
+THG_mam03080_a_449b64d01ac0,tRNA(trp),True,True,False,1
+THG_mam03081_a_efb5f64e9ea9,tRNA(tyr),True,True,False,1
+THG_mam03082_a_5dc37f6ba106,tRNA(val),True,True,False,1
+THG_mam03088_a_8f392a6d6dec,tryptamine,True,False,True,1
+THG_mam03089_a_99342e0fb55c,tryptophan,False,True,False,15
+THG_mam03099_a_836e40e77265,tyramine,False,False,True,2
+THG_mam03104_a_becaea63d0ad,ubiquitin C terminal thiolester,True,False,True,1
+THG_mam03105_a_b35358f59bd6,ubiquitin,True,True,False,1
+THG_mam03107_a_110e25ecda80,UDP-galactose,False,False,True,29
+THG_mam03108_a_a05dd914560c,UDP-glucose,True,False,True,1
+THG_mam03111_a_34611313870c,UDP-N-acetylglucosamine,False,False,True,5
+THG_mam03121c_a_a0e791a8f08e,urea,True,False,False,1
+THG_mam03123_a_0a7841cfa149,uridine,True,True,False,1
+THG_mam03135_a_1be1c9ff02a2,valine,False,True,False,15
+THG_mam03147_a_ab3c6517effd,VLDL,True,False,True,1
+THG_mam03149_a_01706eac2d47,xanthosine,True,True,False,1
+THG_mam03150_a_35ef08e671c2,xanthosine-5-phosphate,True,False,True,1
+THG_mam03153_a_8906db4af194,ximenic acid,True,False,True,1
+THG_mam03155_a_72b8c13195c5,xylitol,True,True,False,1
+THG_mam03159c_a_ab46271f47c8,phylloquinol,True,True,False,1
+THG_mam03160_a_3834293db38a,GM4,True,False,True,1
+THG_mam03169_a_31ee3963d32e,insulin-(SS),True,False,True,1
+THG_mam03170_a_12b04e077aaf,Insulin-(SH)2,True,True,False,1
+THG_mam03197_a_aa50cc70a59b,"3,4-Dihydroxyphenylethanol",True,True,False,1
+THG_mam03200_a_0808c9824f06,3-Adenosine Monophosphate,True,False,True,1
+THG_mam03319_a_f9ac9ccebea8,1-Acylglycerone 3-Phosphate,True,False,True,1
+THG_mam03320_a_bb4dccef9ff7,1-Alkyl-Sn-Glycerol 3-Phosphate,True,True,False,1
+THG_mam03362_a_6498cd2682bc,3(S)-phytanoyl-CoA,True,True,False,1
+THG_mam03419_a_03441277d018,lysophosphatidic acid,True,True,False,1
+THG_mam03623_a_11c78b2e53f0,"Glycogen, Structure 5 (Glycogenin-2[1,4-Glc])",True,True,False,1
+THG_mam03626_a_4d635bf671de,Glycylleucine,True,False,True,1
+THG_mam03654_a_00e2a3bb7ca3,Hexadecanediocacid,True,False,True,1
+THG_mam03655_a_8e30978bd44d,hexadecanedioyl-CoA,True,True,False,1
+THG_mam03796e_a_de5d64bf66b7,Oleoyl Ethanolamide,True,True,False,1
+THG_mam03803c_a_7374f4546b93,1-Palmitoylglycerophosphoinositol,True,False,True,1
+THG_mam03804c_a_45b954a6f185,1-Stearoylglycerophosphoinositol,True,False,False,1
+THG_mam03847c_a_4a0909a562b0,2-Linoleoylglycerophosphoethanolamine,True,True,False,1
+THG_mam03883_a_d5ff530d5164,Phytosphingosine-1-Phosphate,True,True,False,1
+THG_mam03884_a_9d8d6adb9210,(3S)-phytanic acid,True,False,True,1
+THG_mam03887_a_1b42018dc561,pristanoyl-CoA,True,True,False,1
+THG_mam10006_a_76f72e8f524b,1-acylglycerol-3P pool,True,False,False,1
+THG_mam20013_a_d3257d9ef558,octanal,False,False,True,2
+THG_mam20032c_a_185a2f212847,beta-D-galactose,True,True,False,1
+THG_mam20036_a_f2aeedcd2cf5,benzaldehyde,False,False,True,2
+THG_mam20039_a_a91dccb571d6,(2E)-octenoate,False,True,False,2
+THG_mam20040_a_e958ffa21b81,(2E)-octenal,False,False,True,2
+THG_mam20065c_a_ffed3df7f7b6,menadiol,True,True,False,1
+THG_mam20066c_a_692dbc32485a,menaquinol-4,True,True,False,1
+THG_mam20073g_a_8dec719cceb7,N-(9Z-octadecenoyl)-sphing-4-enine,True,False,True,1
+THG_mam20075_a_fea033a2a27a,N-dodecanoylsphing-4-enine,True,False,True,1
+THG_mam20076_a_f161cdbbc40a,N-hexadecanoylsphing-4-enine,False,False,True,2

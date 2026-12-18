@@ -1,0 +1,73 @@
+compartment,origin,total,fc_base,fc_all_singleton_sinks,fc_all_dead_end_sinks
+Cell membrane,copies (id letter),546,45,214,433
+Cell membrane,all reactions touching,842,82,406,697
+Cell membrane,copy,546,45,214,433
+Cell membrane,human_db,292,33,188,260
+Cell membrane,ptr,4,4,4,4
+Cytosol,copies (id letter),166,59,111,166
+Cytosol,all reactions touching,8628,7532,8422,8582
+Cytosol,copy,166,59,111,166
+Cytosol,native,7785,7170,7669,7743
+Cytosol,human_db,353,84,323,350
+Cytosol,rhea_transport,272,167,267,271
+Cytosol,ptr,52,52,52,52
+Extracellular,copies (id letter),366,132,311,366
+Extracellular,all reactions touching,5384,4847,5189,5262
+Extracellular,copy,366,132,311,366
+Extracellular,native,3160,3113,3144,3153
+Extracellular,human_db,71,4,64,64
+Extracellular,rhea_transport,132,99,131,132
+Extracellular,ptr,1,1,1,1
+Extracellular,exchange,1654,1498,1538,1546
+Golgi,copies (id letter),180,55,149,176
+Golgi,all reactions touching,758,467,709,752
+Golgi,copy,180,55,149,176
+Golgi,native,447,400,435,446
+Golgi,human_db,115,8,110,114
+Golgi,rhea_transport,14,2,13,14
+Golgi,ptr,2,2,2,2
+Inner mitochondria,copies (id letter),491,50,183,200
+Inner mitochondria,all reactions touching,596,100,271,293
+Inner mitochondria,copy,491,50,183,200
+Inner mitochondria,native,56,48,51,53
+Inner mitochondria,human_db,49,2,37,40
+Lysosome,copies (id letter),100,14,87,98
+Lysosome,all reactions touching,851,586,811,847
+Lysosome,copy,100,14,87,98
+Lysosome,native,564,528,560,563
+Lysosome,human_db,129,14,107,129
+Lysosome,rhea_transport,58,30,57,57
+Mitochondria,copies (id letter),572,164,431,563
+Mitochondria,all reactions touching,2251,1609,2058,2229
+Mitochondria,copy,572,164,431,563
+Mitochondria,native,1485,1368,1449,1474
+Mitochondria,human_db,143,35,128,141
+Mitochondria,rhea_transport,26,17,25,26
+Mitochondria,ptr,25,25,25,25
+Nucleus,copies (id letter),467,70,290,434
+Nucleus,all reactions touching,998,309,743,954
+Nucleus,copy,467,70,290,434
+Nucleus,native,253,197,239,249
+Nucleus,human_db,277,41,213,270
+Nucleus,ptr,1,1,1,1
+Endoplasmic reticulum,copies (id letter),738,306,597,707
+Endoplasmic reticulum,all reactions touching,2626,1670,2407,2580
+Endoplasmic reticulum,copy,738,306,597,707
+Endoplasmic reticulum,native,1368,1238,1332,1360
+Endoplasmic reticulum,human_db,478,100,437,471
+Endoplasmic reticulum,rhea_transport,26,10,25,26
+Endoplasmic reticulum,ptr,16,16,16,16
+Vesicle,copies (id letter),386,12,116,302
+Vesicle,all reactions touching,489,17,194,400
+Vesicle,copy,386,12,116,302
+Vesicle,human_db,91,0,66,86
+Vesicle,rhea_transport,10,3,10,10
+Vesicle,ptr,2,2,2,2
+Peroxisome,copies (id letter),302,160,274,292
+Peroxisome,all reactions touching,1125,822,1052,1103
+Peroxisome,copy,302,160,274,292
+Peroxisome,native,681,622,664,675
+Peroxisome,human_db,125,23,97,119
+Peroxisome,rhea_transport,6,6,6,6
+Peroxisome,ptr,11,11,11,11
+Whole model,all reactions (excl. sinks),,13276,17287,18696

@@ -1,0 +1,301 @@
+compartment,variant,origin,total,flux_capable
+Cell membrane,base,copies (id letter),546,45
+Cell membrane,base,copy,546,45
+Cell membrane,base,human_db,292,33
+Cell membrane,base,ptr,4,4
+Cell membrane,singletons,copies (id letter),546,214
+Cell membrane,singletons,copy,546,214
+Cell membrane,singletons,human_db,292,188
+Cell membrane,singletons,ptr,4,4
+Cell membrane,dead_ends,copies (id letter),546,433
+Cell membrane,dead_ends,copy,546,433
+Cell membrane,dead_ends,human_db,292,260
+Cell membrane,dead_ends,ptr,4,4
+Cell membrane,ceiling,copies (id letter),546,546
+Cell membrane,ceiling,copy,546,546
+Cell membrane,ceiling,human_db,292,292
+Cell membrane,ceiling,ptr,4,4
+Cell membrane,minimum,copies (id letter),546,546
+Cell membrane,minimum,copy,546,546
+Cell membrane,minimum,human_db,292,292
+Cell membrane,minimum,ptr,4,4
+Cytosol,base,copies (id letter),166,59
+Cytosol,base,copy,166,59
+Cytosol,base,native,7785,7170
+Cytosol,base,human_db,353,84
+Cytosol,base,rhea_transport,272,167
+Cytosol,base,ptr,52,52
+Cytosol,singletons,copies (id letter),166,109
+Cytosol,singletons,copy,166,109
+Cytosol,singletons,native,7785,7595
+Cytosol,singletons,human_db,353,317
+Cytosol,singletons,rhea_transport,272,167
+Cytosol,singletons,ptr,52,52
+Cytosol,dead_ends,copies (id letter),166,164
+Cytosol,dead_ends,copy,166,164
+Cytosol,dead_ends,native,7785,7656
+Cytosol,dead_ends,human_db,353,344
+Cytosol,dead_ends,rhea_transport,272,167
+Cytosol,dead_ends,ptr,52,52
+Cytosol,ceiling,copies (id letter),166,166
+Cytosol,ceiling,copy,166,166
+Cytosol,ceiling,native,7785,7686
+Cytosol,ceiling,human_db,353,353
+Cytosol,ceiling,rhea_transport,272,168
+Cytosol,ceiling,ptr,52,52
+Cytosol,minimum,copies (id letter),166,166
+Cytosol,minimum,copy,166,166
+Cytosol,minimum,native,7785,7686
+Cytosol,minimum,human_db,353,353
+Cytosol,minimum,rhea_transport,272,168
+Cytosol,minimum,ptr,52,52
+Extracellular,base,copies (id letter),366,132
+Extracellular,base,copy,366,132
+Extracellular,base,native,3160,3113
+Extracellular,base,human_db,71,4
+Extracellular,base,rhea_transport,132,99
+Extracellular,base,ptr,1,1
+Extracellular,base,exchange,1654,1498
+Extracellular,singletons,copies (id letter),366,311
+Extracellular,singletons,copy,366,311
+Extracellular,singletons,native,3160,3113
+Extracellular,singletons,human_db,71,64
+Extracellular,singletons,rhea_transport,132,105
+Extracellular,singletons,ptr,1,1
+Extracellular,singletons,exchange,1654,1499
+Extracellular,dead_ends,copies (id letter),366,366
+Extracellular,dead_ends,copy,366,366
+Extracellular,dead_ends,native,3160,3113
+Extracellular,dead_ends,human_db,71,64
+Extracellular,dead_ends,rhea_transport,132,105
+Extracellular,dead_ends,ptr,1,1
+Extracellular,dead_ends,exchange,1654,1500
+Extracellular,ceiling,copies (id letter),366,366
+Extracellular,ceiling,copy,366,366
+Extracellular,ceiling,native,3160,3113
+Extracellular,ceiling,human_db,71,71
+Extracellular,ceiling,rhea_transport,132,105
+Extracellular,ceiling,ptr,1,1
+Extracellular,ceiling,exchange,1654,1654
+Extracellular,minimum,copies (id letter),366,366
+Extracellular,minimum,copy,366,366
+Extracellular,minimum,native,3160,3113
+Extracellular,minimum,human_db,71,71
+Extracellular,minimum,rhea_transport,132,105
+Extracellular,minimum,ptr,1,1
+Extracellular,minimum,exchange,1654,1654
+Golgi,base,copies (id letter),180,55
+Golgi,base,copy,180,55
+Golgi,base,native,447,400
+Golgi,base,human_db,115,8
+Golgi,base,rhea_transport,14,2
+Golgi,base,ptr,2,2
+Golgi,singletons,copies (id letter),180,148
+Golgi,singletons,copy,180,148
+Golgi,singletons,native,447,433
+Golgi,singletons,human_db,115,109
+Golgi,singletons,rhea_transport,14,5
+Golgi,singletons,ptr,2,2
+Golgi,dead_ends,copies (id letter),180,174
+Golgi,dead_ends,copy,180,174
+Golgi,dead_ends,native,447,442
+Golgi,dead_ends,human_db,115,112
+Golgi,dead_ends,rhea_transport,14,5
+Golgi,dead_ends,ptr,2,2
+Golgi,ceiling,copies (id letter),180,180
+Golgi,ceiling,copy,180,180
+Golgi,ceiling,native,447,446
+Golgi,ceiling,human_db,115,115
+Golgi,ceiling,rhea_transport,14,5
+Golgi,ceiling,ptr,2,2
+Golgi,minimum,copies (id letter),180,180
+Golgi,minimum,copy,180,180
+Golgi,minimum,native,447,446
+Golgi,minimum,human_db,115,115
+Golgi,minimum,rhea_transport,14,5
+Golgi,minimum,ptr,2,2
+Inner mitochondria,base,copies (id letter),491,50
+Inner mitochondria,base,copy,491,50
+Inner mitochondria,base,native,56,48
+Inner mitochondria,base,human_db,49,2
+Inner mitochondria,singletons,copies (id letter),491,183
+Inner mitochondria,singletons,copy,491,183
+Inner mitochondria,singletons,native,56,49
+Inner mitochondria,singletons,human_db,49,37
+Inner mitochondria,dead_ends,copies (id letter),491,200
+Inner mitochondria,dead_ends,copy,491,200
+Inner mitochondria,dead_ends,native,56,49
+Inner mitochondria,dead_ends,human_db,49,40
+Inner mitochondria,ceiling,copies (id letter),491,491
+Inner mitochondria,ceiling,copy,491,491
+Inner mitochondria,ceiling,native,56,49
+Inner mitochondria,ceiling,human_db,49,49
+Inner mitochondria,minimum,copies (id letter),491,491
+Inner mitochondria,minimum,copy,491,491
+Inner mitochondria,minimum,native,56,49
+Inner mitochondria,minimum,human_db,49,49
+Lysosome,base,copies (id letter),100,14
+Lysosome,base,copy,100,14
+Lysosome,base,native,564,528
+Lysosome,base,human_db,129,14
+Lysosome,base,rhea_transport,58,30
+Lysosome,singletons,copies (id letter),100,87
+Lysosome,singletons,copy,100,87
+Lysosome,singletons,native,564,560
+Lysosome,singletons,human_db,129,107
+Lysosome,singletons,rhea_transport,58,52
+Lysosome,dead_ends,copies (id letter),100,98
+Lysosome,dead_ends,copy,100,98
+Lysosome,dead_ends,native,564,563
+Lysosome,dead_ends,human_db,129,129
+Lysosome,dead_ends,rhea_transport,58,52
+Lysosome,ceiling,copies (id letter),100,100
+Lysosome,ceiling,copy,100,100
+Lysosome,ceiling,native,564,564
+Lysosome,ceiling,human_db,129,129
+Lysosome,ceiling,rhea_transport,58,52
+Lysosome,minimum,copies (id letter),100,100
+Lysosome,minimum,copy,100,100
+Lysosome,minimum,native,564,564
+Lysosome,minimum,human_db,129,129
+Lysosome,minimum,rhea_transport,58,52
+Mitochondria,base,copies (id letter),572,164
+Mitochondria,base,copy,572,164
+Mitochondria,base,native,1485,1368
+Mitochondria,base,human_db,143,35
+Mitochondria,base,rhea_transport,26,17
+Mitochondria,base,ptr,25,25
+Mitochondria,singletons,copies (id letter),572,431
+Mitochondria,singletons,copy,572,431
+Mitochondria,singletons,native,1485,1445
+Mitochondria,singletons,human_db,143,128
+Mitochondria,singletons,rhea_transport,26,21
+Mitochondria,singletons,ptr,25,25
+Mitochondria,dead_ends,copies (id letter),572,563
+Mitochondria,dead_ends,copy,572,563
+Mitochondria,dead_ends,native,1485,1468
+Mitochondria,dead_ends,human_db,143,141
+Mitochondria,dead_ends,rhea_transport,26,22
+Mitochondria,dead_ends,ptr,25,25
+Mitochondria,ceiling,copies (id letter),572,572
+Mitochondria,ceiling,copy,572,572
+Mitochondria,ceiling,native,1485,1477
+Mitochondria,ceiling,human_db,143,143
+Mitochondria,ceiling,rhea_transport,26,22
+Mitochondria,ceiling,ptr,25,25
+Mitochondria,minimum,copies (id letter),572,572
+Mitochondria,minimum,copy,572,572
+Mitochondria,minimum,native,1485,1477
+Mitochondria,minimum,human_db,143,143
+Mitochondria,minimum,rhea_transport,26,22
+Mitochondria,minimum,ptr,25,25
+Nucleus,base,copies (id letter),467,70
+Nucleus,base,copy,467,70
+Nucleus,base,native,253,197
+Nucleus,base,human_db,277,41
+Nucleus,base,ptr,1,1
+Nucleus,singletons,copies (id letter),467,284
+Nucleus,singletons,copy,467,284
+Nucleus,singletons,native,253,238
+Nucleus,singletons,human_db,277,213
+Nucleus,singletons,ptr,1,1
+Nucleus,dead_ends,copies (id letter),467,432
+Nucleus,dead_ends,copy,467,432
+Nucleus,dead_ends,native,253,246
+Nucleus,dead_ends,human_db,277,270
+Nucleus,dead_ends,ptr,1,1
+Nucleus,ceiling,copies (id letter),467,467
+Nucleus,ceiling,copy,467,467
+Nucleus,ceiling,native,253,250
+Nucleus,ceiling,human_db,277,277
+Nucleus,ceiling,ptr,1,1
+Nucleus,minimum,copies (id letter),467,467
+Nucleus,minimum,copy,467,467
+Nucleus,minimum,native,253,250
+Nucleus,minimum,human_db,277,277
+Nucleus,minimum,ptr,1,1
+Endoplasmic reticulum,base,copies (id letter),738,306
+Endoplasmic reticulum,base,copy,738,306
+Endoplasmic reticulum,base,native,1368,1238
+Endoplasmic reticulum,base,human_db,478,100
+Endoplasmic reticulum,base,rhea_transport,26,10
+Endoplasmic reticulum,base,ptr,16,16
+Endoplasmic reticulum,singletons,copies (id letter),738,597
+Endoplasmic reticulum,singletons,copy,738,597
+Endoplasmic reticulum,singletons,native,1368,1328
+Endoplasmic reticulum,singletons,human_db,478,436
+Endoplasmic reticulum,singletons,rhea_transport,26,18
+Endoplasmic reticulum,singletons,ptr,16,16
+Endoplasmic reticulum,dead_ends,copies (id letter),738,707
+Endoplasmic reticulum,dead_ends,copy,738,707
+Endoplasmic reticulum,dead_ends,native,1368,1356
+Endoplasmic reticulum,dead_ends,human_db,478,470
+Endoplasmic reticulum,dead_ends,rhea_transport,26,19
+Endoplasmic reticulum,dead_ends,ptr,16,16
+Endoplasmic reticulum,ceiling,copies (id letter),738,738
+Endoplasmic reticulum,ceiling,copy,738,738
+Endoplasmic reticulum,ceiling,native,1368,1361
+Endoplasmic reticulum,ceiling,human_db,478,478
+Endoplasmic reticulum,ceiling,rhea_transport,26,19
+Endoplasmic reticulum,ceiling,ptr,16,16
+Endoplasmic reticulum,minimum,copies (id letter),738,738
+Endoplasmic reticulum,minimum,copy,738,738
+Endoplasmic reticulum,minimum,native,1368,1361
+Endoplasmic reticulum,minimum,human_db,478,478
+Endoplasmic reticulum,minimum,rhea_transport,26,19
+Endoplasmic reticulum,minimum,ptr,16,16
+Vesicle,base,copies (id letter),386,12
+Vesicle,base,copy,386,12
+Vesicle,base,human_db,91,0
+Vesicle,base,rhea_transport,10,3
+Vesicle,base,ptr,2,2
+Vesicle,singletons,copies (id letter),386,116
+Vesicle,singletons,copy,386,116
+Vesicle,singletons,human_db,91,66
+Vesicle,singletons,rhea_transport,10,10
+Vesicle,singletons,ptr,2,2
+Vesicle,dead_ends,copies (id letter),386,302
+Vesicle,dead_ends,copy,386,302
+Vesicle,dead_ends,human_db,91,86
+Vesicle,dead_ends,rhea_transport,10,10
+Vesicle,dead_ends,ptr,2,2
+Vesicle,ceiling,copies (id letter),386,386
+Vesicle,ceiling,copy,386,386
+Vesicle,ceiling,human_db,91,91
+Vesicle,ceiling,rhea_transport,10,10
+Vesicle,ceiling,ptr,2,2
+Vesicle,minimum,copies (id letter),386,386
+Vesicle,minimum,copy,386,386
+Vesicle,minimum,human_db,91,91
+Vesicle,minimum,rhea_transport,10,10
+Vesicle,minimum,ptr,2,2
+Peroxisome,base,copies (id letter),302,160
+Peroxisome,base,copy,302,160
+Peroxisome,base,native,681,622
+Peroxisome,base,human_db,125,23
+Peroxisome,base,rhea_transport,6,6
+Peroxisome,base,ptr,11,11
+Peroxisome,singletons,copies (id letter),302,274
+Peroxisome,singletons,copy,302,274
+Peroxisome,singletons,native,681,663
+Peroxisome,singletons,human_db,125,97
+Peroxisome,singletons,rhea_transport,6,6
+Peroxisome,singletons,ptr,11,11
+Peroxisome,dead_ends,copies (id letter),302,292
+Peroxisome,dead_ends,copy,302,292
+Peroxisome,dead_ends,native,681,674
+Peroxisome,dead_ends,human_db,125,119
+Peroxisome,dead_ends,rhea_transport,6,6
+Peroxisome,dead_ends,ptr,11,11
+Peroxisome,ceiling,copies (id letter),302,302
+Peroxisome,ceiling,copy,302,302
+Peroxisome,ceiling,native,681,679
+Peroxisome,ceiling,human_db,125,125
+Peroxisome,ceiling,rhea_transport,6,6
+Peroxisome,ceiling,ptr,11,11
+Peroxisome,minimum,copies (id letter),302,302
+Peroxisome,minimum,copy,302,302
+Peroxisome,minimum,native,681,679
+Peroxisome,minimum,human_db,125,125
+Peroxisome,minimum,rhea_transport,6,6
+Peroxisome,minimum,ptr,11,11

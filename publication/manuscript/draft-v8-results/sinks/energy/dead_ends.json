@@ -1,0 +1,42 @@
+{
+  "sinks": 787,
+  "biomass_default": 168.27195371971715,
+  "biomass_exchanges_closed_sinks_open": 0.0,
+  "protocol_assay": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 99,
+    "cycles": [],
+    "positive_assays": []
+  },
+  "sink_aware_assay": {
+    "passed": false,
+    "status": "evaluated",
+    "tested": 99,
+    "cycles": [
+      "MNXM10@a",
+      "MNXM121@a",
+      "MNXM21@a",
+      "MNXM38@a",
+      "MNXM3@a",
+      "MNXM423@a",
+      "MNXM51@a",
+      "MNXM63@a",
+      "MNXM6@a",
+      "MNXM89557@a"
+    ],
+    "positive_assays": [
+      "MNXM10@a",
+      "MNXM121@a",
+      "MNXM21@a",
+      "MNXM38@a",
+      "MNXM3@a",
+      "MNXM423@a",
+      "MNXM51@a",
+      "MNXM63@a",
+      "MNXM6@a",
+      "MNXM89557@a"
+    ]
+  },
+  "seconds": 124.0
+}

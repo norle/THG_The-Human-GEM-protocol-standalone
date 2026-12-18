@@ -1,0 +1,28 @@
+{
+  "sinks": 710,
+  "biomass_default": 168.27195371971712,
+  "biomass_exchanges_closed_sinks_open": 0.0,
+  "protocol_assay": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 99,
+    "cycles": [],
+    "positive_assays": []
+  },
+  "sink_aware_assay": {
+    "passed": false,
+    "status": "evaluated",
+    "tested": 99,
+    "cycles": [
+      "MNXM10@a",
+      "MNXM21@a",
+      "MNXM6@a"
+    ],
+    "positive_assays": [
+      "MNXM10@a",
+      "MNXM21@a",
+      "MNXM6@a"
+    ]
+  },
+  "seconds": 116.8
+}

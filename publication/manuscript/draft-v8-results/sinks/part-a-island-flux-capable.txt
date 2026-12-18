@@ -1,0 +1,78 @@
+THG_mar20041_a_dc2e18d6d6a5	4-hydroxy-2-nonenal + H2O + NADP+ --> 2.0 H+ + NADPH + (E)-4-hydroxynon-2-enoate
+THG_mar20040_a_c0da163ba712	H2O + NADP+ + hexanal --> 2.0 H+ + hexanoic acid + NADPH
+THG_mar09480_a_bd026a1cfc5f	apelin-13 + H2O --> apelin-(1-12) + phenylalanine
+THG_mar09479_a_75ca01c15017	H2O + neocasomorphin --> isoleucine + neocasomorphin (1-5)
+THG_mar09478_a_62bc61f9626d	beta-casomorphin + H2O --> beta-casomorphin (1-6) + isoleucine
+THG_mar09477_a_d419431be2a3	H2O + N-acetyl-seryl-aspartyl-lysyl-proline --> lysyl-proline + N-acetyl-seryl-aspartate
+THG_mar09471_a_dfe8021f2210	2,3-cyclic-UMP + H2O --> 3-UMP + H+
+THG_mar08548_a_6cb1f6323bb7	H2O + leukotriene C4 <=> glutamate + LTD4
+THG_mar08427_a_bf81ca423863	ADP + creatine-phosphate + H+ <=> ATP + creatine
+THG_mar07142_a_cc8696eb3b4b	H2O + NAD+ --> ADP-ribose + H+ + nicotinamide
+THG_mar06766_a_3f5c8da0d4b5	3-methoxy-4-hydroxyphenylacetaldehyde + H2O + NAD+ --> 2.0 H+ + homovanillate + NADH
+THG_mar06753_a_67dcd6ceece4	3,4-dihydroxymandelaldehyde + H2O + NAD+ --> 3,4-dihydroxymandelate + 2.0 H+ + NADH
+THG_mar06748_a_4b08185173eb	3-methoxy-4-hydroxyphenylglycolaldehyde + H2O + NAD+ --> 2.0 H+ + NADH + vanillylmandelate
+THG_mar06614_a_fe17ff44787d	dADP + dTTP <=> dATP + dTDP
+THG_mar06496_a_da32cf2b1b8f	alpha-CEHC-glucuronide + H2O --> 3-carboxy-alpha-chromanol + glucuronate + H+
+THG_mar04796_a_7222cb90315f	H2O + leukotriene C4 --> glutamate + LTD4
+THG_mar04686_a_848952e8c259	2.0 H+ + NADPH + phenylacetate <=> H2O + NADP+ + phenylacetaldehyde
+THG_mar04683_a_fbac32419b86	H2O + NAD+ + phenylacetaldehyde --> 2.0 H+ + NADH + phenylacetate
+THG_mar04675_a_684e5f2bf14a	ATP + dUDP --> ADP + dUTP
+THG_mar04673_a_987f4f899e59	ADP + dUTP <=> ATP + dUDP
+THG_mar04635_a_688b6ada734f	ADP + dTTP <=> ATP + dTDP
+THG_mar04584_a_7ed420b8f663	ATP + creatine <=> ADP + creatine-phosphate + H+
+THG_mar04572_a_008c621902df	ADP + dGTP --> ATP + dGDP
+THG_mar04570_a_9ab1673e6afc	ADP + dGTP <=> ATP + dGDP
+THG_mar04420_a_f98d918d9e83	ADP + dATP --> ATP + dADP
+THG_mar04044_a_ffde1afdec58	ADP + dATP <=> ATP + dADP
+THG_mar04016_a_34af70233c22	ADP + GTP <=> ATP + GDP
+THG_mar03826_a_ff488370b121	alpha-CEHC-glucuronide + H2O <=> 3-carboxy-alpha-chromanol + glucuronate + H+
+THG_mar03127_a_064e3c557761	H2O + N-acetyl-seryl-aspartyl-lysyl-proline <=> lysyl-proline + N-acetyl-seryl-aspartate
+THG_mar02958_a_5cd532ac4ac8	2,3-cyclic-UMP + H2O <=> 3-UMP + H+
+THG_mar02643_a_3640136cb941	apelin-13 + H2O <=> apelin-(1-12) + phenylalanine
+THG_mar02641_a_eeac6a87bcf6	H2O + neocasomorphin <=> isoleucine + neocasomorphin (1-5)
+THG_mar02639_a_53a53e54699c	beta-casomorphin + H2O <=> beta-casomorphin (1-6) + isoleucine
+THG_mar02197_a_73d2aab3d682	3-methoxy-4-hydroxyphenylglycolaldehyde + H2O + NADP+ --> 2.0 H+ + NADPH + vanillylmandelate
+THG_mar02196_a_41ff049fd752	3-methoxy-4-hydroxyphenylglycolaldehyde + H2O + NAD+ <=> 2.0 H+ + NADH + vanillylmandelate
+THG_mar02195_a_7a78d1d083e3	3-methoxy-4-hydroxyphenylacetaldehyde + H2O + NADP+ --> 2.0 H+ + homovanillate + NADPH
+THG_mar02192_a_1fabc944289d	3-methoxy-4-hydroxyphenylacetaldehyde + H2O + NAD+ <=> 2.0 H+ + homovanillate + NADH
+THG_mar02189_a_42a0084c85a3	3,4-dihydroxymandelaldehyde + H2O + NADP+ --> 3,4-dihydroxymandelate + 2.0 H+ + NADPH
+THG_mar02188_a_03a147808bb8	3,4-dihydroxymandelaldehyde + H2O + NAD+ <=> 3,4-dihydroxymandelate + 2.0 H+ + NADH
+THG_mar00795_a_5b6b5ea257d4	H2O + SM pool --> ceramide pool + H+ + phosphocholine
+THG_mar00604_a_702140b45896	1,2-diacylglycerol-LD-TAG pool + ATP --> ADP + H+ + phosphatidate-LD-TAG pool
+THG_mar00458_a_718a058a1104	glycerol + NADP+ --> glyceraldehyde + H+ + NADPH
+THG_mar00453_a_f64e7f0483a1	glyceraldehyde + H+ + NADPH <=> glycerol + NADP+
+THG_mar00264_a_4a901fa8eff6	H2O + oleoyl-CoA --> CoA + H+ + oleate
+THG_mar00141_a_8eb1d6ff0066	1,2-diacylglycerol-LD-TAG pool + ATP <=> ADP + H+ + phosphatidate-LD-TAG pool
+THG_RHEA_80819_a	nonanal + H2O + NADP+ <=> 2 H+ + NADPH + nonanoic acid
+THG_RHEA_75031_a	9-hydroxy-octadecanoate + 1,2-di-(9Z-octadecenoyl)-sn-glycerol <=> 9-(9Z-octadecenoyloxy)-octadecanoate + 2-(9Z-octadecenoyl)-glycerol
+THG_RHEA_69767_a	(E)-non-2-enal + H2O + NAD+ <=> (E)-non-2-enoate + 2 H+ + NADH
+THG_RHEA_69759_a	nonanal + H2O + NAD+ <=> 2 H+ + NADH + nonanoic acid
+THG_RHEA_67276_a	H2O + NAD+ + hexanal <=> 2 H+ + hexanoic acid + NADH
+THG_RHEA_67248_a	4-hydroxy-2-nonenal + H2O + NAD+ <=> 2 H+ + NADH + (E)-4-hydroxynon-2-enoate
+THG_RHEA_63788_a	1-octadecanoyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphoethanolamine + 1-Palmitoylglycerophosphocholine <=> 1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine + 1-Stearoylglycerophosphoethanolamine
+THG_RHEA_63776_a	1-O-hexadecyl-sn-glycero-3-phosphocholine + 1-octadecanoyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphoethanolamine <=> 1-O-hexadecyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphocholine + 1-Stearoylglycerophosphoethanolamine
+THG_RHEA_63768_a	2 1-hexadecanoyl-sn-glycero-3-phosphoethanolamine <=> sn-glycero-3-phosphoethanolamine + 1,2-dihexadecanoyl-sn-glycero-3-phosphoethanolamine
+THG_RHEA_63764_a	1-hexadecanoyl-sn-glycero-3-phosphoethanolamine + 1-Palmitoylglycerophosphocholine <=> sn-glycero-3-phosphoethanolamine + 1,2-dihexadecanoyl-sn-glycero-3-phosphocholine
+THG_RHEA_63760_a	1-O-hexadecyl-sn-glycero-3-phosphocholine + 1-hexadecanoyl-sn-glycero-3-phosphoethanolamine <=> sn-glycero-3-phosphoethanolamine + 1-O-hexadecyl-2-hexadecanoyl-sn-glycero-3-phosphocholine
+THG_RHEA_63656_a	1-O-hexadecyl-sn-glycero-3-phosphocholine + 1-Palmitoylglycerophosphocholine <=> 1-O-hexadecyl-2-hexadecanoyl-sn-glycero-3-phosphocholine + sn-glycerol-3-PC
+THG_RHEA_60692_a	(E)-non-2-enal + H2O + NADP+ <=> (E)-non-2-enoate + 2 H+ + NADPH
+THG_RHEA_55992_a	1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-5-phosphate) + ATP <=> 1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-4,5-bisphosphate) + ADP + H+
+THG_RHEA_55964_a	1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-5-phosphate) + GTP <=> 1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-4,5-bisphosphate) + GDP + H+
+THG_RHEA_52048_a	9-(9Z-octadecenoyloxy)-octadecanoate + H2O <=> 9-hydroxy-octadecanoate + H+ + oleate
+THG_RHEA_45304_a	1,2-dihexadecanoyl-sn-glycero-3-phosphocholine + H2O <=> 1,2-dihexadecanoyl-sn-glycerol + H+ + phosphocholine
+THG_RHEA_43324_a	1,2-dihexadecanoyl-sn-glycero-3-phosphocholine + ceramide pool <=> 1,2-dihexadecanoyl-sn-glycerol + SM pool
+THG_RHEA_41223_a	1,2-dihexadecanoyl-sn-glycero-3-phosphocholine + H2O <=> H+ + palmitate + 1-Palmitoylglycerophosphocholine
+THG_RHEA_41067_a	1-O-hexadecyl-2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphocholine + H2O <=> 1-O-hexadecyl-sn-glycero-3-phosphocholine + arachidonate + H+
+THG_RHEA_40899_a	1-hexadecanoyl-sn-glycero-3-phosphoethanolamine + 1-Palmitoylglycerophosphocholine <=> 1,2-dihexadecanoyl-sn-glycero-3-phosphoethanolamine + sn-glycerol-3-PC
+THG_RHEA_40879_a	2 1-Palmitoylglycerophosphocholine <=> 1,2-dihexadecanoyl-sn-glycero-3-phosphocholine + sn-glycerol-3-PC
+THG_RHEA_40435_a	H2O + 1-Palmitoylglycerophosphocholine <=> H+ + palmitate + sn-glycerol-3-PC
+THG_RHEA_40427_a	1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine + H2O <=> arachidonate + H+ + 1-Palmitoylglycerophosphocholine
+THG_RHEA_38779_a	1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine + H2O <=> H+ + oleate + 1-Palmitoylglycerophosphocholine
+THG_RHEA_38615_a	cyclic ADP-ribose + H2O <=> ADP-ribose
+THG_RHEA_38611_a	NAD+ <=> cyclic ADP-ribose + H+ + nicotinamide
+THG_RHEA_38511_a	1,2-di-(9Z-octadecenoyl)-sn-glycerol + H2O <=> 2-(9Z-octadecenoyl)-glycerol + H+ + oleate
+THG_RHEA_38387_a	1,2,3-tri-(9Z-octadecenoyl)-glycerol + H2O <=> 1,3-di-(9Z-octadecenoyl)-glycerol + H+ + oleate
+THG_RHEA_38379_a	1,2-di-(9Z-octadecenoyl)-glycerol + H+ + oleate <=> 1,2,3-tri-(9Z-octadecenoyl)-glycerol + H2O
+THG_RHEA_38331_a	1,3-di-(9Z-octadecenoyl)-glycerol + 1-Oleoylglycerol <=> 1,2,3-tri-(9Z-octadecenoyl)-glycerol + glycerol
+THG_RHEA_38327_a	1,2-di-(9Z-octadecenoyl)-glycerol + 1-Oleoylglycerol <=> 1,2,3-tri-(9Z-octadecenoyl)-glycerol + glycerol
+THG_RHEA_35991_a	oleoyl-CoA + 1-Palmitoylglycerophosphocholine <=> 1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine + CoA

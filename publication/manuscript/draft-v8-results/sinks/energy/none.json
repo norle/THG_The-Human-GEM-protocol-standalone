@@ -1,0 +1,13 @@
+{
+  "sinks": 0,
+  "biomass_default": 168.27195371971712,
+  "biomass_exchanges_closed_sinks_open": 0.0,
+  "protocol_assay": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 99,
+    "cycles": [],
+    "positive_assays": []
+  },
+  "seconds": 63.9
+}

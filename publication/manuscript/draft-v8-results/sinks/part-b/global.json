@@ -1,0 +1,1003 @@
+{
+  "singletons": {
+    "sinks": 6259,
+    "model_flux_capable": 17287,
+    "by_compartment": {
+      "a": {
+        "copies": {
+          "total": 546,
+          "flux_capable": 214
+        },
+        "all": {
+          "copy": {
+            "total": 546,
+            "flux_capable": 214
+          },
+          "human_db": {
+            "total": 292,
+            "flux_capable": 188
+          },
+          "ptr": {
+            "total": 4,
+            "flux_capable": 4
+          }
+        },
+        "all_total": {
+          "total": 842,
+          "flux_capable": 406
+        }
+      },
+      "c": {
+        "copies": {
+          "total": 166,
+          "flux_capable": 111
+        },
+        "all": {
+          "copy": {
+            "total": 166,
+            "flux_capable": 111
+          },
+          "native": {
+            "total": 7785,
+            "flux_capable": 7669
+          },
+          "human_db": {
+            "total": 353,
+            "flux_capable": 323
+          },
+          "rhea_transport": {
+            "total": 272,
+            "flux_capable": 267
+          },
+          "ptr": {
+            "total": 52,
+            "flux_capable": 52
+          }
+        },
+        "all_total": {
+          "total": 8628,
+          "flux_capable": 8422
+        }
+      },
+      "e": {
+        "copies": {
+          "total": 366,
+          "flux_capable": 311
+        },
+        "all": {
+          "copy": {
+            "total": 366,
+            "flux_capable": 311
+          },
+          "native": {
+            "total": 3160,
+            "flux_capable": 3144
+          },
+          "human_db": {
+            "total": 71,
+            "flux_capable": 64
+          },
+          "rhea_transport": {
+            "total": 132,
+            "flux_capable": 131
+          },
+          "ptr": {
+            "total": 1,
+            "flux_capable": 1
+          },
+          "exchange": {
+            "total": 1654,
+            "flux_capable": 1538
+          }
+        },
+        "all_total": {
+          "total": 5384,
+          "flux_capable": 5189
+        }
+      },
+      "g": {
+        "copies": {
+          "total": 180,
+          "flux_capable": 149
+        },
+        "all": {
+          "copy": {
+            "total": 180,
+            "flux_capable": 149
+          },
+          "native": {
+            "total": 447,
+            "flux_capable": 435
+          },
+          "human_db": {
+            "total": 115,
+            "flux_capable": 110
+          },
+          "rhea_transport": {
+            "total": 14,
+            "flux_capable": 13
+          },
+          "ptr": {
+            "total": 2,
+            "flux_capable": 2
+          }
+        },
+        "all_total": {
+          "total": 758,
+          "flux_capable": 709
+        }
+      },
+      "i": {
+        "copies": {
+          "total": 491,
+          "flux_capable": 183
+        },
+        "all": {
+          "copy": {
+            "total": 491,
+            "flux_capable": 183
+          },
+          "native": {
+            "total": 56,
+            "flux_capable": 51
+          },
+          "human_db": {
+            "total": 49,
+            "flux_capable": 37
+          }
+        },
+        "all_total": {
+          "total": 596,
+          "flux_capable": 271
+        }
+      },
+      "l": {
+        "copies": {
+          "total": 100,
+          "flux_capable": 87
+        },
+        "all": {
+          "copy": {
+            "total": 100,
+            "flux_capable": 87
+          },
+          "native": {
+            "total": 564,
+            "flux_capable": 560
+          },
+          "human_db": {
+            "total": 129,
+            "flux_capable": 107
+          },
+          "rhea_transport": {
+            "total": 58,
+            "flux_capable": 57
+          }
+        },
+        "all_total": {
+          "total": 851,
+          "flux_capable": 811
+        }
+      },
+      "m": {
+        "copies": {
+          "total": 572,
+          "flux_capable": 431
+        },
+        "all": {
+          "copy": {
+            "total": 572,
+            "flux_capable": 431
+          },
+          "native": {
+            "total": 1485,
+            "flux_capable": 1449
+          },
+          "human_db": {
+            "total": 143,
+            "flux_capable": 128
+          },
+          "rhea_transport": {
+            "total": 26,
+            "flux_capable": 25
+          },
+          "ptr": {
+            "total": 25,
+            "flux_capable": 25
+          }
+        },
+        "all_total": {
+          "total": 2251,
+          "flux_capable": 2058
+        }
+      },
+      "n": {
+        "copies": {
+          "total": 467,
+          "flux_capable": 290
+        },
+        "all": {
+          "copy": {
+            "total": 467,
+            "flux_capable": 290
+          },
+          "native": {
+            "total": 253,
+            "flux_capable": 239
+          },
+          "human_db": {
+            "total": 277,
+            "flux_capable": 213
+          },
+          "ptr": {
+            "total": 1,
+            "flux_capable": 1
+          }
+        },
+        "all_total": {
+          "total": 998,
+          "flux_capable": 743
+        }
+      },
+      "r": {
+        "copies": {
+          "total": 738,
+          "flux_capable": 597
+        },
+        "all": {
+          "copy": {
+            "total": 738,
+            "flux_capable": 597
+          },
+          "native": {
+            "total": 1368,
+            "flux_capable": 1332
+          },
+          "human_db": {
+            "total": 478,
+            "flux_capable": 437
+          },
+          "rhea_transport": {
+            "total": 26,
+            "flux_capable": 25
+          },
+          "ptr": {
+            "total": 16,
+            "flux_capable": 16
+          }
+        },
+        "all_total": {
+          "total": 2626,
+          "flux_capable": 2407
+        }
+      },
+      "v": {
+        "copies": {
+          "total": 386,
+          "flux_capable": 116
+        },
+        "all": {
+          "copy": {
+            "total": 386,
+            "flux_capable": 116
+          },
+          "human_db": {
+            "total": 91,
+            "flux_capable": 66
+          },
+          "rhea_transport": {
+            "total": 10,
+            "flux_capable": 10
+          },
+          "ptr": {
+            "total": 2,
+            "flux_capable": 2
+          }
+        },
+        "all_total": {
+          "total": 489,
+          "flux_capable": 194
+        }
+      },
+      "x": {
+        "copies": {
+          "total": 302,
+          "flux_capable": 274
+        },
+        "all": {
+          "copy": {
+            "total": 302,
+            "flux_capable": 274
+          },
+          "native": {
+            "total": 681,
+            "flux_capable": 664
+          },
+          "human_db": {
+            "total": 125,
+            "flux_capable": 97
+          },
+          "rhea_transport": {
+            "total": 6,
+            "flux_capable": 6
+          },
+          "ptr": {
+            "total": 11,
+            "flux_capable": 11
+          }
+        },
+        "all_total": {
+          "total": 1125,
+          "flux_capable": 1052
+        }
+      }
+    }
+  },
+  "dead_ends": {
+    "sinks": 6853,
+    "model_flux_capable": 18696,
+    "by_compartment": {
+      "a": {
+        "copies": {
+          "total": 546,
+          "flux_capable": 433
+        },
+        "all": {
+          "copy": {
+            "total": 546,
+            "flux_capable": 433
+          },
+          "human_db": {
+            "total": 292,
+            "flux_capable": 260
+          },
+          "ptr": {
+            "total": 4,
+            "flux_capable": 4
+          }
+        },
+        "all_total": {
+          "total": 842,
+          "flux_capable": 697
+        }
+      },
+      "c": {
+        "copies": {
+          "total": 166,
+          "flux_capable": 166
+        },
+        "all": {
+          "copy": {
+            "total": 166,
+            "flux_capable": 166
+          },
+          "native": {
+            "total": 7785,
+            "flux_capable": 7743
+          },
+          "human_db": {
+            "total": 353,
+            "flux_capable": 350
+          },
+          "rhea_transport": {
+            "total": 272,
+            "flux_capable": 271
+          },
+          "ptr": {
+            "total": 52,
+            "flux_capable": 52
+          }
+        },
+        "all_total": {
+          "total": 8628,
+          "flux_capable": 8582
+        }
+      },
+      "e": {
+        "copies": {
+          "total": 366,
+          "flux_capable": 366
+        },
+        "all": {
+          "copy": {
+            "total": 366,
+            "flux_capable": 366
+          },
+          "native": {
+            "total": 3160,
+            "flux_capable": 3153
+          },
+          "human_db": {
+            "total": 71,
+            "flux_capable": 64
+          },
+          "rhea_transport": {
+            "total": 132,
+            "flux_capable": 132
+          },
+          "ptr": {
+            "total": 1,
+            "flux_capable": 1
+          },
+          "exchange": {
+            "total": 1654,
+            "flux_capable": 1546
+          }
+        },
+        "all_total": {
+          "total": 5384,
+          "flux_capable": 5262
+        }
+      },
+      "g": {
+        "copies": {
+          "total": 180,
+          "flux_capable": 176
+        },
+        "all": {
+          "copy": {
+            "total": 180,
+            "flux_capable": 176
+          },
+          "native": {
+            "total": 447,
+            "flux_capable": 446
+          },
+          "human_db": {
+            "total": 115,
+            "flux_capable": 114
+          },
+          "rhea_transport": {
+            "total": 14,
+            "flux_capable": 14
+          },
+          "ptr": {
+            "total": 2,
+            "flux_capable": 2
+          }
+        },
+        "all_total": {
+          "total": 758,
+          "flux_capable": 752
+        }
+      },
+      "i": {
+        "copies": {
+          "total": 491,
+          "flux_capable": 200
+        },
+        "all": {
+          "copy": {
+            "total": 491,
+            "flux_capable": 200
+          },
+          "native": {
+            "total": 56,
+            "flux_capable": 53
+          },
+          "human_db": {
+            "total": 49,
+            "flux_capable": 40
+          }
+        },
+        "all_total": {
+          "total": 596,
+          "flux_capable": 293
+        }
+      },
+      "l": {
+        "copies": {
+          "total": 100,
+          "flux_capable": 98
+        },
+        "all": {
+          "copy": {
+            "total": 100,
+            "flux_capable": 98
+          },
+          "native": {
+            "total": 564,
+            "flux_capable": 563
+          },
+          "human_db": {
+            "total": 129,
+            "flux_capable": 129
+          },
+          "rhea_transport": {
+            "total": 58,
+            "flux_capable": 57
+          }
+        },
+        "all_total": {
+          "total": 851,
+          "flux_capable": 847
+        }
+      },
+      "m": {
+        "copies": {
+          "total": 572,
+          "flux_capable": 563
+        },
+        "all": {
+          "copy": {
+            "total": 572,
+            "flux_capable": 563
+          },
+          "native": {
+            "total": 1485,
+            "flux_capable": 1474
+          },
+          "human_db": {
+            "total": 143,
+            "flux_capable": 141
+          },
+          "rhea_transport": {
+            "total": 26,
+            "flux_capable": 26
+          },
+          "ptr": {
+            "total": 25,
+            "flux_capable": 25
+          }
+        },
+        "all_total": {
+          "total": 2251,
+          "flux_capable": 2229
+        }
+      },
+      "n": {
+        "copies": {
+          "total": 467,
+          "flux_capable": 434
+        },
+        "all": {
+          "copy": {
+            "total": 467,
+            "flux_capable": 434
+          },
+          "native": {
+            "total": 253,
+            "flux_capable": 249
+          },
+          "human_db": {
+            "total": 277,
+            "flux_capable": 270
+          },
+          "ptr": {
+            "total": 1,
+            "flux_capable": 1
+          }
+        },
+        "all_total": {
+          "total": 998,
+          "flux_capable": 954
+        }
+      },
+      "r": {
+        "copies": {
+          "total": 738,
+          "flux_capable": 707
+        },
+        "all": {
+          "copy": {
+            "total": 738,
+            "flux_capable": 707
+          },
+          "native": {
+            "total": 1368,
+            "flux_capable": 1360
+          },
+          "human_db": {
+            "total": 478,
+            "flux_capable": 471
+          },
+          "rhea_transport": {
+            "total": 26,
+            "flux_capable": 26
+          },
+          "ptr": {
+            "total": 16,
+            "flux_capable": 16
+          }
+        },
+        "all_total": {
+          "total": 2626,
+          "flux_capable": 2580
+        }
+      },
+      "v": {
+        "copies": {
+          "total": 386,
+          "flux_capable": 302
+        },
+        "all": {
+          "copy": {
+            "total": 386,
+            "flux_capable": 302
+          },
+          "human_db": {
+            "total": 91,
+            "flux_capable": 86
+          },
+          "rhea_transport": {
+            "total": 10,
+            "flux_capable": 10
+          },
+          "ptr": {
+            "total": 2,
+            "flux_capable": 2
+          }
+        },
+        "all_total": {
+          "total": 489,
+          "flux_capable": 400
+        }
+      },
+      "x": {
+        "copies": {
+          "total": 302,
+          "flux_capable": 292
+        },
+        "all": {
+          "copy": {
+            "total": 302,
+            "flux_capable": 292
+          },
+          "native": {
+            "total": 681,
+            "flux_capable": 675
+          },
+          "human_db": {
+            "total": 125,
+            "flux_capable": 119
+          },
+          "rhea_transport": {
+            "total": 6,
+            "flux_capable": 6
+          },
+          "ptr": {
+            "total": 11,
+            "flux_capable": 11
+          }
+        },
+        "all_total": {
+          "total": 1125,
+          "flux_capable": 1103
+        }
+      }
+    }
+  },
+  "base": {
+    "model_flux_capable": 13276,
+    "by_compartment": {
+      "a": {
+        "copies": {
+          "total": 546,
+          "flux_capable": 45
+        },
+        "all": {
+          "copy": {
+            "total": 546,
+            "flux_capable": 45
+          },
+          "human_db": {
+            "total": 292,
+            "flux_capable": 33
+          },
+          "ptr": {
+            "total": 4,
+            "flux_capable": 4
+          }
+        },
+        "all_total": {
+          "total": 842,
+          "flux_capable": 82
+        }
+      },
+      "c": {
+        "copies": {
+          "total": 166,
+          "flux_capable": 59
+        },
+        "all": {
+          "copy": {
+            "total": 166,
+            "flux_capable": 59
+          },
+          "native": {
+            "total": 7785,
+            "flux_capable": 7170
+          },
+          "human_db": {
+            "total": 353,
+            "flux_capable": 84
+          },
+          "rhea_transport": {
+            "total": 272,
+            "flux_capable": 167
+          },
+          "ptr": {
+            "total": 52,
+            "flux_capable": 52
+          }
+        },
+        "all_total": {
+          "total": 8628,
+          "flux_capable": 7532
+        }
+      },
+      "e": {
+        "copies": {
+          "total": 366,
+          "flux_capable": 132
+        },
+        "all": {
+          "copy": {
+            "total": 366,
+            "flux_capable": 132
+          },
+          "native": {
+            "total": 3160,
+            "flux_capable": 3113
+          },
+          "human_db": {
+            "total": 71,
+            "flux_capable": 4
+          },
+          "rhea_transport": {
+            "total": 132,
+            "flux_capable": 99
+          },
+          "ptr": {
+            "total": 1,
+            "flux_capable": 1
+          },
+          "exchange": {
+            "total": 1654,
+            "flux_capable": 1498
+          }
+        },
+        "all_total": {
+          "total": 5384,
+          "flux_capable": 4847
+        }
+      },
+      "g": {
+        "copies": {
+          "total": 180,
+          "flux_capable": 55
+        },
+        "all": {
+          "copy": {
+            "total": 180,
+            "flux_capable": 55
+          },
+          "native": {
+            "total": 447,
+            "flux_capable": 400
+          },
+          "human_db": {
+            "total": 115,
+            "flux_capable": 8
+          },
+          "rhea_transport": {
+            "total": 14,
+            "flux_capable": 2
+          },
+          "ptr": {
+            "total": 2,
+            "flux_capable": 2
+          }
+        },
+        "all_total": {
+          "total": 758,
+          "flux_capable": 467
+        }
+      },
+      "i": {
+        "copies": {
+          "total": 491,
+          "flux_capable": 50
+        },
+        "all": {
+          "copy": {
+            "total": 491,
+            "flux_capable": 50
+          },
+          "native": {
+            "total": 56,
+            "flux_capable": 48
+          },
+          "human_db": {
+            "total": 49,
+            "flux_capable": 2
+          }
+        },
+        "all_total": {
+          "total": 596,
+          "flux_capable": 100
+        }
+      },
+      "l": {
+        "copies": {
+          "total": 100,
+          "flux_capable": 14
+        },
+        "all": {
+          "copy": {
+            "total": 100,
+            "flux_capable": 14
+          },
+          "native": {
+            "total": 564,
+            "flux_capable": 528
+          },
+          "human_db": {
+            "total": 129,
+            "flux_capable": 14
+          },
+          "rhea_transport": {
+            "total": 58,
+            "flux_capable": 30
+          }
+        },
+        "all_total": {
+          "total": 851,
+          "flux_capable": 586
+        }
+      },
+      "m": {
+        "copies": {
+          "total": 572,
+          "flux_capable": 164
+        },
+        "all": {
+          "copy": {
+            "total": 572,
+            "flux_capable": 164
+          },
+          "native": {
+            "total": 1485,
+            "flux_capable": 1368
+          },
+          "human_db": {
+            "total": 143,
+            "flux_capable": 35
+          },
+          "rhea_transport": {
+            "total": 26,
+            "flux_capable": 17
+          },
+          "ptr": {
+            "total": 25,
+            "flux_capable": 25
+          }
+        },
+        "all_total": {
+          "total": 2251,
+          "flux_capable": 1609
+        }
+      },
+      "n": {
+        "copies": {
+          "total": 467,
+          "flux_capable": 70
+        },
+        "all": {
+          "copy": {
+            "total": 467,
+            "flux_capable": 70
+          },
+          "native": {
+            "total": 253,
+            "flux_capable": 197
+          },
+          "human_db": {
+            "total": 277,
+            "flux_capable": 41
+          },
+          "ptr": {
+            "total": 1,
+            "flux_capable": 1
+          }
+        },
+        "all_total": {
+          "total": 998,
+          "flux_capable": 309
+        }
+      },
+      "r": {
+        "copies": {
+          "total": 738,
+          "flux_capable": 306
+        },
+        "all": {
+          "copy": {
+            "total": 738,
+            "flux_capable": 306
+          },
+          "native": {
+            "total": 1368,
+            "flux_capable": 1238
+          },
+          "human_db": {
+            "total": 478,
+            "flux_capable": 100
+          },
+          "rhea_transport": {
+            "total": 26,
+            "flux_capable": 10
+          },
+          "ptr": {
+            "total": 16,
+            "flux_capable": 16
+          }
+        },
+        "all_total": {
+          "total": 2626,
+          "flux_capable": 1670
+        }
+      },
+      "v": {
+        "copies": {
+          "total": 386,
+          "flux_capable": 12
+        },
+        "all": {
+          "copy": {
+            "total": 386,
+            "flux_capable": 12
+          },
+          "human_db": {
+            "total": 91,
+            "flux_capable": 0
+          },
+          "rhea_transport": {
+            "total": 10,
+            "flux_capable": 3
+          },
+          "ptr": {
+            "total": 2,
+            "flux_capable": 2
+          }
+        },
+        "all_total": {
+          "total": 489,
+          "flux_capable": 17
+        }
+      },
+      "x": {
+        "copies": {
+          "total": 302,
+          "flux_capable": 160
+        },
+        "all": {
+          "copy": {
+            "total": 302,
+            "flux_capable": 160
+          },
+          "native": {
+            "total": 681,
+            "flux_capable": 622
+          },
+          "human_db": {
+            "total": 125,
+            "flux_capable": 23
+          },
+          "rhea_transport": {
+            "total": 6,
+            "flux_capable": 6
+          },
+          "ptr": {
+            "total": 11,
+            "flux_capable": 11
+          }
+        },
+        "all_total": {
+          "total": 1125,
+          "flux_capable": 822
+        }
+      }
+    }
+  }
+}
