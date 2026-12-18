@@ -85,3 +85,6 @@ tests/fixtures/legacy_characterization/mass_balance/files/
 site/
 /.vscode/settings.json
 /publication/ws4/matched-refresh/memote-*/snapshot.html
+
+# Raw API responses cached by publication analyses (re-downloadable, ~43 MB).
+/publication/manuscript/draft-v8-results/membrane-sidedness/cache/
