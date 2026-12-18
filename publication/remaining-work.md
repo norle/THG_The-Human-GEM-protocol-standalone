@@ -1,29 +1,45 @@
-# Publication checklist — 15 December 2026
+# Publication checklist — 16 December 2026
 
-Draft v6 is written on the v8 reference (release build plus the Human
-Database): text, Abstract, Author Summary, Figures 1–7 and Table 1. The v8
-reference has no energy cycle in 99 pools, passes conservation and leak
-checks, VerifyModel 21/21, Essential 57/57 and Full 255/257 (255/255 mapped
-under Gurobi). Its biomass optimum is 168.27 (107.09 without the Human
-Database), disclosed in R3 and Limitations.
-[Draft v6](manuscript/draft-v6.md) · [v8 results](manuscript/draft-v8-results/README.md) ·
+Current manuscript: [draft 8](manuscript/draft-v8.md), draft 7 with the text
+corrections of the [draft 7 review](manuscript/draft-v7-review.md) applied
+(interpretation of the Human Database flux classes, GIMME "selected" wording,
+module counts, earlier-build comparisons kept descriptive, benchmark solver and
+thresholds, placement/transport/gap-filling accounting, Methods details,
+references 35–37). Five main figures, Table 1 and S11–S12. Built on the v8
+reference: 0/99 positive energy tests, 255/255 mapped tasks, biomass 168.27
+(107.09 without the Human Database).
+[v8 results](manuscript/draft-v8-results/README.md) ·
 [Claim audit](manuscript/evidence-audit.md#draft-v6-v8-reference)
 
 ## Open items
 
+- [ ] **Figures (review, Visual review).** Relabel Figure 5B "selected" and
+  Figure 5C "Non-lumped"/"Lumped"; Figure 1 input "Patched Human-GEM 2.1.1",
+  numbered stages, outputs "Lung, 19,209" and "Lung + endothelial module,
+  19,516"; Figure 2A gray = "No complete assay"; "Mitochondrial inner
+  membrane" in Figures 2–3 and S12; Figure 4C labels outside the bars, +54 and
+  +860; Figure 5 core/union beside the medians, +1/+2. TIFF/EPS copies in PLOS
+  fonts at 8–12 pt.
+- [ ] **Tables.** Split Table 1 (main: size, blocked, energy tests, biomass,
+  tasks; companion: chemistry and software scores); move Table 2 to Methods or
+  the supplement.
+- [ ] **Flow edits (review, Wording and flow).** Merge Introduction paragraphs
+  on evidence resources, move the algorithm inventory to Methods, compress the
+  two catalogue sections, gather the italic 2023 comparisons into one paragraph.
+- [ ] **Three new citations** `[REF PMID 20097752]`, `[REF PMID 22031603]`,
+  `[REF PMID 30417250]` to complete from PubMed.
+
 - [ ] **Title.** Pick one of the three candidates under `# [Title TBD]` in
-  draft v6, or another.
+  draft 8, or another.
 - [ ] **Thesis reference.** Author, title and year for `[REF thesis]` (R6 and
   Methods); then renumber references 1–42 by first citation.
-- [ ] **Supplement S1–S12** (list at the end of draft v6) and the **cover
+- [ ] **Supplement S1–S12** (list at the end of draft 8) and the **cover
   letter**.
 - [ ] **Release decisions:** public repository and Zenodo deposit (the
   `[TODO before submission]` in Data and Code Availability); nothing is public
   yet.
 - [ ] **Full legacy gap-filling rerun on the same input (spec N2).** Draft v6
   reports only the `sink_only` summary (2,593 of 6,263 targets).
-- [ ] **Reference list checks:** authors of refs 40–42 are marked
-  `[check author list]`.
 
 - [x] **Draft v6 on v8 (Tasks 8–12, 2026-12-15).** v8 results copied back and
   verified (`e0c34bd`), gap-filling and comparison tables (`c9b33ff`),
