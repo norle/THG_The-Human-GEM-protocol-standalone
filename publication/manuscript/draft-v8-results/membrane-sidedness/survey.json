@@ -1,0 +1,246 @@
+{
+ "uniprot_reviewed_human": {
+  "reviewed human entries": 20429,
+  "orientation: Cytoplasmic side (SL-9910)": 502,
+  "orientation: Extracellular side (SL-9911)": 51,
+  "orientation: Intermembrane side (SL-9912)": 19,
+  "orientation: Matrix side (SL-9913)": 69,
+  "orientation: Lumenal side (SL-9914)": 19,
+  "topology: Peripheral membrane protein (SL-9903)": 1074,
+  "topology: Multi-pass membrane protein (SL-9909)": 2839,
+  "topology: Single-pass type I (SL-9905)": 1165,
+  "topology: Single-pass type II (SL-9906)": 428,
+  "topology: GPI-anchor (SL-9902)": 142,
+  "any Topological domain feature": 4052,
+  "Topological domain 'Cytoplasmic'": 3928,
+  "Topological domain 'Extracellular'": 2999,
+  "Topological domain 'Lumenal'": 703,
+  "Topological domain 'Mitochondrial matrix'": 102,
+  "Topological domain 'Mitochondrial intermembrane'": 150,
+  "any Transmembrane feature": 5230,
+  "any Active site feature": 2322,
+  "Topological domain AND Active site": 407,
+  "Topological domain AND EC number": 765
+ },
+ "quickgo_human": {
+  "GO:0098562 cytoplasmic side of membrane": {
+   "annotations": 674,
+   "gene_products": 493
+  },
+  "GO:0009898 cytoplasmic side of plasma membrane": {
+   "annotations": 498,
+   "gene_products": 348
+  },
+  "GO:0031234 extrinsic component of cytoplasmic side of plasma membrane": {
+   "annotations": 224,
+   "gene_products": 168
+  },
+  "GO:0009897 external side of plasma membrane": {
+   "annotations": 692,
+   "gene_products": 544
+  },
+  "GO:0031232 extrinsic component of external side of plasma membrane": {
+   "annotations": 13,
+   "gene_products": 13
+  },
+  "GO:0098576 lumenal side of membrane": {
+   "annotations": 1393,
+   "gene_products": 1234
+  },
+  "GO:0098554 cytoplasmic side of endoplasmic reticulum membrane": {
+   "annotations": 115,
+   "gene_products": 100
+  },
+  "GO:0098553 lumenal side of endoplasmic reticulum membrane": {
+   "annotations": 1380,
+   "gene_products": 1222
+  },
+  "GO:0098548 cytoplasmic side of Golgi membrane": {
+   "annotations": 5,
+   "gene_products": 4
+  },
+  "GO:0098547 lumenal side of Golgi membrane": {
+   "annotations": 0,
+   "gene_products": 0
+  },
+  "GO:0010009 cytoplasmic side of endosome membrane": {
+   "annotations": 11,
+   "gene_products": 8
+  },
+  "GO:0098574 cytoplasmic side of lysosomal membrane": {
+   "annotations": 20,
+   "gene_products": 16
+  },
+  "GO:0099617 matrix side of mitochondrial inner membrane": {
+   "annotations": 9,
+   "gene_products": 8
+  },
+  "GO:0099616 extrinsic component of matrix side of mitochondrial inner membrane": {
+   "annotations": 0,
+   "gene_products": 0
+  },
+  "GO:0031314 extrinsic component of mitochondrial inner membrane": {
+   "annotations": 32,
+   "gene_products": 32
+  },
+  "GO:0005758 mitochondrial intermembrane space": {
+   "annotations": 517,
+   "gene_products": 359
+  },
+  "GO:0005743 mitochondrial inner membrane (for scale)": {
+   "annotations": 8239,
+   "gene_products": null
+  },
+  "GO:0005886 plasma membrane (for scale)": {
+   "annotations": 75796,
+   "gene_products": null
+  }
+ },
+ "examples": {
+  "rhea SLC25A20 (transporter)": [
+   "Reaction identifier\tEquation",
+   "RHEA:34959\t(R)-carnitine(in) = (R)-carnitine(out)",
+   "RHEA:49908\tO-acetyl-(R)-carnitine(in) + (R)-carnitine(out) = O-acetyl-(R)-carnitine(out) + (R)-carnitine(in)",
+   "RHEA:49912\tO-propanoyl-(R)-carnitine(in) + (R)-carnitine(out) = O-propanoyl-(R)-carnitine(out) + (R)-carnitine(in)",
+   "RHEA:49916\tO-hexadecanoyl-(R)-carnitine(in) + (R)-carnitine(out) = O-hexadecanoyl-(R)-carnitine(out) + (R)-carnitine(in)",
+   "RHEA:49920\tO-octanoyl-(R)-carnitine(in) + (R)-carnitine(out) = O-octanoyl-(R)-carnitine(out) + (R)-carnitine(in)"
+  ],
+  "rhea NT5E (ectoenzyme)": [
+   "Reaction identifier\tEquation",
+   "RHEA:11080\tdTMP + H2O = thymidine + phosphate",
+   "RHEA:12484\ta ribonucleoside 5'-phosphate + H2O = a ribonucleoside + phosphate",
+   "RHEA:27714\tGMP + H2O = guanosine + phosphate",
+   "RHEA:27718\tIMP + H2O = inosine + phosphate",
+   "RHEA:29359\tUMP + H2O = uridine + phosphate"
+  ],
+  "hpa NT5E": [
+   {
+    "Gene": "NT5E",
+    "Subcellular location": [
+     "Nucleoplasm",
+     "Plasma membrane",
+     "Cytosol"
+    ],
+    "Subcellular main location": [
+     "Plasma membrane"
+    ],
+    "Subcellular additional location": [
+     "Nucleoplasm",
+     "Cytosol"
+    ]
+   }
+  ],
+  "opm dihydroorotate dehydrogenase": [
+   {
+    "pdbid": "1uum",
+    "name": "Dihydroorotate dehydrogenase",
+    "species_name_cache": "Rattus norvegicus",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "PYRD_RAT"
+    ]
+   },
+   {
+    "pdbid": "1f76",
+    "name": "Dihydroorotate dehydrogenase",
+    "species_name_cache": "Escherichia coli",
+    "membrane_name_cache": "Gram-neg. outer",
+    "topology_show_in": true,
+    "uniprotcodes": [
+     "PYRD_ECOLI"
+    ]
+   },
+   {
+    "pdbid": "1d3h",
+    "name": "Dihydroorotate dehydrogenase",
+    "species_name_cache": "Homo sapiens",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "PYRD_HUMAN"
+    ]
+   },
+   {
+    "pdbid": "6b8s",
+    "name": "Dihydroorotate dehydrogenase",
+    "species_name_cache": "Helicobacter pylori",
+    "membrane_name_cache": "Gram-neg. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "PYRD_HELPG"
+    ]
+   },
+   {
+    "pdbid": "5tce",
+    "name": "Dihydroorotate dehydrogenase, 32-65 peptide",
+    "species_name_cache": "Homo sapiens",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "PYRD_HUMAN"
+    ]
+   },
+   {
+    "pdbid": "6aj5",
+    "name": "Dihydroorotate dehydrogenase, ligand-free",
+    "species_name_cache": "Eimeria tenella",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "U6KL66_EIMTE"
+    ]
+   },
+   {
+    "pdbid": "6e0b",
+    "name": "Dihydroorotate dehydrogenase, structure 1",
+    "species_name_cache": "Plasmodium falciparum",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "PYRD_PLAF7"
+    ]
+   },
+   {
+    "pdbid": "4cq8",
+    "name": "Dihydroorotate dehydrogenase, structure 2",
+    "species_name_cache": "Plasmodium falciparum",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "PYRD_PLAF7"
+    ]
+   },
+   {
+    "pdbid": "6i4b",
+    "name": "Dihydroorotate dehydrogenase, structure 3",
+    "species_name_cache": "Plasmodium falciparum",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "PYRD_PLAF7"
+    ]
+   },
+   {
+    "pdbid": "6aje",
+    "name": "Dihydroorotate dehydrogenase, with ferulenol",
+    "species_name_cache": "Eimeria tenella",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "U6KL66_EIMTE"
+    ]
+   },
+   {
+    "pdbid": "7s87",
+    "name": "Dihydroorotate dehydrogenase, with Orotate, FMN, and inhibitor",
+    "species_name_cache": "Plasmodium falciparum",
+    "membrane_name_cache": "Mitochon. inner",
+    "topology_show_in": false,
+    "uniprotcodes": [
+     "PYRD_PLAF7"
+    ]
+   }
+  ]
+ }
+}

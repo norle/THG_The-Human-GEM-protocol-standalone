@@ -1,0 +1,368 @@
+{
+ "sources": {
+  "plan": "runs/v8-reference/artifacts/generate-expansion-plan/attempt-0001/beta2-expansion-plan.jsonl",
+  "resolution": "runs/v8-reference/artifacts/resolve-compartment-evidence/attempt-0001/beta2-compartment-resolution-evidence.json",
+  "blocked": "runs/v8-rigs/compare/v8.json",
+  "uniprot": "rest.uniprot.org (reviewed, organism 9606), downloaded 2026-12-18",
+  "quickgo": "www.ebi.ac.uk/QuickGO annotation/search, downloaded 2026-12-18",
+  "reactome": "reactome.org/ContentService, downloaded 2026-12-18"
+ },
+ "a_driver_genes": {
+  "genes": 214,
+  "with_reviewed_uniprot": 213,
+  "uniprot_orientation_qualifier": 32,
+  "uniprot_topological_domains": 70,
+  "uniprot_active_site_in_domain": 38,
+  "uniprot_strong_call": 121,
+  "uniprot_any_call_incl_heuristic": 199,
+  "go_side_call": 25,
+  "go_strong_side_term": 25,
+  "reactome_catalysed_reactions_any": 190,
+  "reactome_call": 158,
+  "predicted_side": {
+   "cyto": 131,
+   "exo": 77,
+   "unknown": 6
+  },
+  "predicted_source": {
+   "UniProt heuristic: no TM, no signal peptide": 45,
+   "UniProt: active site in topological domain": 37,
+   "UniProt: orientation qualifier": 32,
+   "Reactome small molecules, catalyst in this membrane": 21,
+   "UniProt: binding sites in topological domain": 17,
+   "UniProt: GPI anchor": 16,
+   "UniProt: cytosolic lipid anchor": 10,
+   "UniProt: dominant topological domain": 9,
+   "UniProt heuristic: signal peptide, no TM": 9,
+   "": 6,
+   "GO side term": 6,
+   "Reactome small molecules, catalyst elsewhere": 6
+  },
+  "agreement_when_2plus_sources": {
+   "True": 136,
+   "False": 18
+  },
+  "source_combinations": {
+   "reactome+uniprot": 129,
+   "uniprot": 45,
+   "go+reactome+uniprot": 20,
+   "reactome": 9,
+   "none": 6,
+   "go+uniprot": 5
+  },
+  "copies": 546,
+  "copies_by_predicted_compartment": {
+   "c": 298,
+   "e": 219,
+   "?conflict:cyto/exo": 26,
+   "unknown": 3
+  },
+  "copies_by_fate": {
+   "same as parent (copy redundant)": 292,
+   "moves to existing e": 175,
+   "moves to existing c": 50,
+   "split: driver genes act on different sides": 26,
+   "unresolved": 3
+  },
+  "copies_parent_vs_predicted": {
+   "c->c": 248,
+   "c->e": 105,
+   "e->e": 44,
+   "g->e": 30,
+   "l->e": 29,
+   "m->c": 26,
+   "c->?conflict:cyto/exo": 22,
+   "r->c": 8,
+   "n->c": 6,
+   "x->e": 6,
+   "x->c": 5,
+   "g->c": 4,
+   "r->e": 3,
+   "e->?conflict:cyto/exo": 2,
+   "m->e": 2
+  }
+ },
+ "a_all_resolved_genes": {
+  "genes": 547,
+  "with_reviewed_uniprot": 546,
+  "uniprot_orientation_qualifier": 37,
+  "uniprot_topological_domains": 330,
+  "uniprot_active_site_in_domain": 58,
+  "uniprot_strong_call": 256,
+  "uniprot_any_call_incl_heuristic": 354,
+  "go_side_call": 50,
+  "go_strong_side_term": 50,
+  "reactome_catalysed_reactions_any": 190,
+  "reactome_call": 158,
+  "predicted_side": {
+   "cyto": 253,
+   "unknown": 178,
+   "exo": 116
+  },
+  "predicted_source": {
+   "": 178,
+   "UniProt: dominant topological domain": 80,
+   "UniProt heuristic: no TM, no signal peptide": 64,
+   "UniProt: active site in topological domain": 57,
+   "UniProt: binding sites in topological domain": 50,
+   "UniProt: orientation qualifier": 37,
+   "Reactome small molecules, catalyst in this membrane": 21,
+   "UniProt: GPI anchor": 19,
+   "UniProt: cytosolic lipid anchor": 13,
+   "GO side term": 13,
+   "UniProt heuristic: signal peptide, no TM": 9,
+   "Reactome small molecules, catalyst elsewhere": 6
+  },
+  "agreement_when_2plus_sources": {
+   "True": 148,
+   "False": 25
+  },
+  "source_combinations": {
+   "uniprot": 181,
+   "none": 178,
+   "reactome+uniprot": 129,
+   "go+uniprot": 24,
+   "go+reactome+uniprot": 20,
+   "reactome": 9,
+   "go": 6
+  }
+ },
+ "i_driver_genes": {
+  "genes": 54,
+  "with_reviewed_uniprot": 54,
+  "uniprot_orientation_qualifier": 20,
+  "uniprot_topological_domains": 7,
+  "uniprot_active_site_in_domain": 3,
+  "uniprot_strong_call": 21,
+  "uniprot_any_call_incl_heuristic": 37,
+  "go_side_call": 27,
+  "go_strong_side_term": 1,
+  "reactome_catalysed_reactions_any": 50,
+  "reactome_call": 40,
+  "predicted_side": {
+   "matrix": 36,
+   "ims": 10,
+   "unknown": 8
+  },
+  "predicted_source": {
+   "UniProt: orientation qualifier": 20,
+   "GO mitochondrial matrix co-annotation": 17,
+   "": 8,
+   "Reactome small molecules, catalyst in this membrane": 5,
+   "UniProt heuristic: no TM, transit peptide": 1,
+   "GO intermembrane space co-annotation": 1,
+   "GO side term": 1,
+   "UniProt: active site in topological domain": 1
+  },
+  "agreement_when_2plus_sources": {
+   "True": 38,
+   "False": 1
+  },
+  "source_combinations": {
+   "go+reactome+uniprot": 19,
+   "reactome+uniprot": 15,
+   "none": 8,
+   "go+reactome": 4,
+   "go": 3,
+   "uniprot": 2,
+   "reactome": 2,
+   "go+uniprot": 1
+  },
+  "copies": 491,
+  "copies_by_predicted_compartment": {
+   "m": 357,
+   "unknown": 116,
+   "IMS": 18
+  },
+  "copies_by_fate": {
+   "same as parent (copy redundant)": 274,
+   "unresolved": 116,
+   "moves to existing m": 83,
+   "stays in a new pool (IMS)": 18
+  },
+  "copies_parent_vs_predicted": {
+   "m->m": 274,
+   "c->unknown": 104,
+   "c->m": 70,
+   "c->IMS": 14,
+   "r->m": 12,
+   "r->unknown": 9,
+   "m->IMS": 3,
+   "m->unknown": 2,
+   "x->m": 1,
+   "l->unknown": 1,
+   "e->IMS": 1
+  }
+ },
+ "i_all_resolved_genes": {
+  "genes": 179,
+  "with_reviewed_uniprot": 179,
+  "uniprot_orientation_qualifier": 61,
+  "uniprot_topological_domains": 46,
+  "uniprot_active_site_in_domain": 3,
+  "uniprot_strong_call": 74,
+  "uniprot_any_call_incl_heuristic": 96,
+  "go_side_call": 50,
+  "go_strong_side_term": 1,
+  "reactome_catalysed_reactions_any": 50,
+  "reactome_call": 40,
+  "predicted_side": {
+   "matrix": 87,
+   "unknown": 67,
+   "ims": 25
+  },
+  "predicted_source": {
+   "": 67,
+   "UniProt: orientation qualifier": 61,
+   "GO mitochondrial matrix co-annotation": 21,
+   "GO intermembrane space co-annotation": 7,
+   "UniProt: binding sites in topological domain": 7,
+   "Reactome small molecules, catalyst in this membrane": 5,
+   "UniProt: dominant topological domain": 5,
+   "UniProt heuristic: no TM, transit peptide": 4,
+   "GO side term": 1,
+   "UniProt: active site in topological domain": 1
+  },
+  "agreement_when_2plus_sources": {
+   "True": 51,
+   "False": 4
+  },
+  "source_combinations": {
+   "none": 67,
+   "uniprot": 45,
+   "go+reactome+uniprot": 19,
+   "go+uniprot": 17,
+   "reactome+uniprot": 15,
+   "go": 10,
+   "go+reactome": 4,
+   "reactome": 2
+  }
+ },
+ "v_driver_genes": {
+  "genes": 93,
+  "with_reviewed_uniprot": 93,
+  "uniprot_orientation_qualifier": 9,
+  "uniprot_topological_domains": 21,
+  "uniprot_active_site_in_domain": 12,
+  "uniprot_strong_call": 32,
+  "uniprot_any_call_incl_heuristic": 90,
+  "go_side_call": 6,
+  "go_strong_side_term": 6,
+  "reactome_catalysed_reactions_any": 78,
+  "reactome_call": 61,
+  "predicted_side": {
+   "cyto": 50,
+   "exo": 41,
+   "unknown": 2
+  },
+  "predicted_source": {
+   "UniProt heuristic: no TM, no signal peptide": 26,
+   "UniProt heuristic: signal peptide, no TM": 21,
+   "UniProt: active site in topological domain": 12,
+   "UniProt: orientation qualifier": 9,
+   "Reactome small molecules, catalyst in this membrane": 8,
+   "UniProt: binding sites in topological domain": 6,
+   "GO side term": 3,
+   "UniProt: dominant topological domain": 3,
+   "": 2,
+   "UniProt: cytosolic lipid anchor": 2,
+   "Reactome small molecules, catalyst elsewhere": 1
+  },
+  "agreement_when_2plus_sources": {
+   "True": 53,
+   "False": 8
+  },
+  "source_combinations": {
+   "reactome+uniprot": 55,
+   "uniprot": 29,
+   "go+reactome+uniprot": 5,
+   "none": 2,
+   "go+uniprot": 1,
+   "reactome": 1
+  },
+  "copies": 386,
+  "copies_by_predicted_compartment": {
+   "c": 212,
+   "v-lumen": 109,
+   "?conflict:cyto/exo": 62,
+   "unknown": 3
+  },
+  "copies_by_fate": {
+   "same as parent (copy redundant)": 202,
+   "stays in a new pool (v-lumen)": 109,
+   "split: driver genes act on different sides": 62,
+   "moves to existing c": 10,
+   "unresolved": 3
+  },
+  "copies_parent_vs_predicted": {
+   "c->c": 202,
+   "c->v-lumen": 58,
+   "l->?conflict:cyto/exo": 53,
+   "l->v-lumen": 27,
+   "e->v-lumen": 16,
+   "c->?conflict:cyto/exo": 7,
+   "r->v-lumen": 5,
+   "e->c": 4,
+   "n->c": 2,
+   "r->unknown": 2,
+   "g->v-lumen": 2,
+   "m->c": 2,
+   "r->?conflict:cyto/exo": 1,
+   "x->c": 1,
+   "c->unknown": 1
+  }
+ },
+ "v_all_resolved_genes": {
+  "genes": 217,
+  "with_reviewed_uniprot": 217,
+  "uniprot_orientation_qualifier": 19,
+  "uniprot_topological_domains": 101,
+  "uniprot_active_site_in_domain": 18,
+  "uniprot_strong_call": 89,
+  "uniprot_any_call_incl_heuristic": 166,
+  "go_side_call": 18,
+  "go_strong_side_term": 18,
+  "reactome_catalysed_reactions_any": 78,
+  "reactome_call": 61,
+  "predicted_side": {
+   "cyto": 112,
+   "exo": 57,
+   "unknown": 48
+  },
+  "predicted_source": {
+   "": 48,
+   "UniProt heuristic: no TM, no signal peptide": 44,
+   "UniProt: dominant topological domain": 25,
+   "UniProt heuristic: signal peptide, no TM": 21,
+   "UniProt: binding sites in topological domain": 20,
+   "UniProt: orientation qualifier": 19,
+   "UniProt: active site in topological domain": 18,
+   "Reactome small molecules, catalyst in this membrane": 8,
+   "GO side term": 6,
+   "UniProt: cytosolic lipid anchor": 6,
+   "Reactome small molecules, catalyst elsewhere": 1,
+   "UniProt: GPI anchor": 1
+  },
+  "agreement_when_2plus_sources": {
+   "True": 61,
+   "False": 10
+  },
+  "source_combinations": {
+   "uniprot": 95,
+   "reactome+uniprot": 55,
+   "none": 48,
+   "go+uniprot": 11,
+   "go+reactome+uniprot": 5,
+   "go": 2,
+   "reactome": 1
+  }
+ },
+ "pairwise_agreement_driver_genes": {
+  "go-reactome agree": 42,
+  "go-reactome disagree": 6,
+  "go-uniprot agree": 49,
+  "go-uniprot disagree": 2,
+  "reactome-uniprot agree": 218,
+  "reactome-uniprot disagree": 25
+ }
+}
