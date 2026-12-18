@@ -1,0 +1,386 @@
+arm,k,compartment,copies,flux_capable_copies,baseline
+all-addable,all,Cell membrane,546,465,45
+all-addable,all,Cytosol,166,70,57
+all-addable,all,Extracellular,366,195,131
+all-addable,all,Golgi,180,59,54
+all-addable,all,Inner mitochondria,491,58,50
+all-addable,all,Lysosome,100,26,14
+all-addable,all,Mitochondria,572,188,141
+all-addable,all,Nucleus,467,91,69
+all-addable,all,Endoplasmic reticulum,738,416,297
+all-addable,all,Vesicle,386,196,12
+all-addable,all,Peroxisome,302,161,143
+bundle,5,Cell membrane,546,45,45
+bundle,5,Cytosol,166,57,57
+bundle,5,Extracellular,366,131,131
+bundle,5,Golgi,180,54,54
+bundle,5,Inner mitochondria,491,50,50
+bundle,5,Lysosome,100,14,14
+bundle,5,Mitochondria,572,141,141
+bundle,5,Nucleus,467,69,69
+bundle,5,Endoplasmic reticulum,738,304,297
+bundle,5,Vesicle,386,12,12
+bundle,5,Peroxisome,302,148,143
+bundle,10,Cell membrane,546,45,45
+bundle,10,Cytosol,166,57,57
+bundle,10,Extracellular,366,131,131
+bundle,10,Golgi,180,54,54
+bundle,10,Inner mitochondria,491,54,50
+bundle,10,Lysosome,100,14,14
+bundle,10,Mitochondria,572,145,141
+bundle,10,Nucleus,467,69,69
+bundle,10,Endoplasmic reticulum,738,305,297
+bundle,10,Vesicle,386,12,12
+bundle,10,Peroxisome,302,148,143
+bundle,25,Cell membrane,546,45,45
+bundle,25,Cytosol,166,61,57
+bundle,25,Extracellular,366,131,131
+bundle,25,Golgi,180,54,54
+bundle,25,Inner mitochondria,491,54,50
+bundle,25,Lysosome,100,16,14
+bundle,25,Mitochondria,572,147,141
+bundle,25,Nucleus,467,70,69
+bundle,25,Endoplasmic reticulum,738,305,297
+bundle,25,Vesicle,386,12,12
+bundle,25,Peroxisome,302,154,143
+bundle,40,Cell membrane,546,45,45
+bundle,40,Cytosol,166,62,57
+bundle,40,Extracellular,366,131,131
+bundle,40,Golgi,180,54,54
+bundle,40,Inner mitochondria,491,54,50
+bundle,40,Lysosome,100,16,14
+bundle,40,Mitochondria,572,148,141
+bundle,40,Nucleus,467,71,69
+bundle,40,Endoplasmic reticulum,738,315,297
+bundle,40,Vesicle,386,12,12
+bundle,40,Peroxisome,302,155,143
+bundle,57,Cell membrane,546,45,45
+bundle,57,Cytosol,166,64,57
+bundle,57,Extracellular,366,131,131
+bundle,57,Golgi,180,54,54
+bundle,57,Inner mitochondria,491,54,50
+bundle,57,Lysosome,100,17,14
+bundle,57,Mitochondria,572,148,141
+bundle,57,Nucleus,467,77,69
+bundle,57,Endoplasmic reticulum,738,317,297
+bundle,57,Vesicle,386,12,12
+bundle,57,Peroxisome,302,156,143
+bundle,75,Cell membrane,546,140,45
+bundle,75,Cytosol,166,64,57
+bundle,75,Extracellular,366,132,131
+bundle,75,Golgi,180,54,54
+bundle,75,Inner mitochondria,491,54,50
+bundle,75,Lysosome,100,17,14
+bundle,75,Mitochondria,572,148,141
+bundle,75,Nucleus,467,71,69
+bundle,75,Endoplasmic reticulum,738,317,297
+bundle,75,Vesicle,386,12,12
+bundle,75,Peroxisome,302,156,143
+bundle,100,Cell membrane,546,141,45
+bundle,100,Cytosol,166,64,57
+bundle,100,Extracellular,366,131,131
+bundle,100,Golgi,180,54,54
+bundle,100,Inner mitochondria,491,54,50
+bundle,100,Lysosome,100,17,14
+bundle,100,Mitochondria,572,148,141
+bundle,100,Nucleus,467,79,69
+bundle,100,Endoplasmic reticulum,738,317,297
+bundle,100,Vesicle,386,28,12
+bundle,100,Peroxisome,302,156,143
+bundle,126,Cell membrane,546,153,45
+bundle,126,Cytosol,166,65,57
+bundle,126,Extracellular,366,134,131
+bundle,126,Golgi,180,54,54
+bundle,126,Inner mitochondria,491,54,50
+bundle,126,Lysosome,100,19,14
+bundle,126,Mitochondria,572,149,141
+bundle,126,Nucleus,467,80,69
+bundle,126,Endoplasmic reticulum,738,318,297
+bundle,126,Vesicle,386,29,12
+bundle,126,Peroxisome,302,156,143
+bundle,150,Cell membrane,546,160,45
+bundle,150,Cytosol,166,65,57
+bundle,150,Extracellular,366,135,131
+bundle,150,Golgi,180,54,54
+bundle,150,Inner mitochondria,491,54,50
+bundle,150,Lysosome,100,19,14
+bundle,150,Mitochondria,572,148,141
+bundle,150,Nucleus,467,80,69
+bundle,150,Endoplasmic reticulum,738,326,297
+bundle,150,Vesicle,386,29,12
+bundle,150,Peroxisome,302,156,143
+bundle,200,Cell membrane,546,161,45
+bundle,200,Cytosol,166,65,57
+bundle,200,Extracellular,366,139,131
+bundle,200,Golgi,180,55,54
+bundle,200,Inner mitochondria,491,54,50
+bundle,200,Lysosome,100,22,14
+bundle,200,Mitochondria,572,168,141
+bundle,200,Nucleus,467,81,69
+bundle,200,Endoplasmic reticulum,738,324,297
+bundle,200,Vesicle,386,29,12
+bundle,200,Peroxisome,302,160,143
+bundle,300,Cell membrane,546,191,45
+bundle,300,Cytosol,166,67,57
+bundle,300,Extracellular,366,142,131
+bundle,300,Golgi,180,56,54
+bundle,300,Inner mitochondria,491,57,50
+bundle,300,Lysosome,100,23,14
+bundle,300,Mitochondria,572,177,141
+bundle,300,Nucleus,467,85,69
+bundle,300,Endoplasmic reticulum,738,333,297
+bundle,300,Vesicle,386,29,12
+bundle,300,Peroxisome,302,161,143
+bundle,400,Cell membrane,546,231,45
+bundle,400,Cytosol,166,68,57
+bundle,400,Extracellular,366,148,131
+bundle,400,Golgi,180,57,54
+bundle,400,Inner mitochondria,491,57,50
+bundle,400,Lysosome,100,23,14
+bundle,400,Mitochondria,572,178,141
+bundle,400,Nucleus,467,85,69
+bundle,400,Endoplasmic reticulum,738,340,297
+bundle,400,Vesicle,386,41,12
+bundle,400,Peroxisome,302,161,143
+bundle,600,Cell membrane,546,284,45
+bundle,600,Cytosol,166,68,57
+bundle,600,Extracellular,366,162,131
+bundle,600,Golgi,180,57,54
+bundle,600,Inner mitochondria,491,57,50
+bundle,600,Lysosome,100,24,14
+bundle,600,Mitochondria,572,178,141
+bundle,600,Nucleus,467,87,69
+bundle,600,Endoplasmic reticulum,738,360,297
+bundle,600,Vesicle,386,55,12
+bundle,600,Peroxisome,302,161,143
+bundle,800,Cell membrane,546,329,45
+bundle,800,Cytosol,166,68,57
+bundle,800,Extracellular,366,168,131
+bundle,800,Golgi,180,57,54
+bundle,800,Inner mitochondria,491,58,50
+bundle,800,Lysosome,100,24,14
+bundle,800,Mitochondria,572,184,141
+bundle,800,Nucleus,467,88,69
+bundle,800,Endoplasmic reticulum,738,381,297
+bundle,800,Vesicle,386,61,12
+bundle,800,Peroxisome,302,161,143
+bundle,1200,Cell membrane,546,403,45
+bundle,1200,Cytosol,166,68,57
+bundle,1200,Extracellular,366,171,131
+bundle,1200,Golgi,180,57,54
+bundle,1200,Inner mitochondria,491,58,50
+bundle,1200,Lysosome,100,25,14
+bundle,1200,Mitochondria,572,184,141
+bundle,1200,Nucleus,467,88,69
+bundle,1200,Endoplasmic reticulum,738,402,297
+bundle,1200,Vesicle,386,130,12
+bundle,1200,Peroxisome,302,161,143
+bundle,1600,Cell membrane,546,455,45
+bundle,1600,Cytosol,166,69,57
+bundle,1600,Extracellular,366,191,131
+bundle,1600,Golgi,180,57,54
+bundle,1600,Inner mitochondria,491,58,50
+bundle,1600,Lysosome,100,25,14
+bundle,1600,Mitochondria,572,184,141
+bundle,1600,Nucleus,467,88,69
+bundle,1600,Endoplasmic reticulum,738,403,297
+bundle,1600,Vesicle,386,167,12
+bundle,1600,Peroxisome,302,161,143
+bundle,all,Cell membrane,546,464,45
+bundle,all,Cytosol,166,70,57
+bundle,all,Extracellular,366,194,131
+bundle,all,Golgi,180,57,54
+bundle,all,Inner mitochondria,491,58,50
+bundle,all,Lysosome,100,25,14
+bundle,all,Mitochondria,572,186,141
+bundle,all,Nucleus,467,88,69
+bundle,all,Endoplasmic reticulum,738,408,297
+bundle,all,Vesicle,386,193,12
+bundle,all,Peroxisome,302,161,143
+protocol,5,Cell membrane,546,45,45
+protocol,5,Cytosol,166,57,57
+protocol,5,Extracellular,366,131,131
+protocol,5,Golgi,180,54,54
+protocol,5,Inner mitochondria,491,50,50
+protocol,5,Lysosome,100,14,14
+protocol,5,Mitochondria,572,141,141
+protocol,5,Nucleus,467,69,69
+protocol,5,Endoplasmic reticulum,738,297,297
+protocol,5,Vesicle,386,12,12
+protocol,5,Peroxisome,302,143,143
+protocol,10,Cell membrane,546,45,45
+protocol,10,Cytosol,166,57,57
+protocol,10,Extracellular,366,131,131
+protocol,10,Golgi,180,54,54
+protocol,10,Inner mitochondria,491,50,50
+protocol,10,Lysosome,100,14,14
+protocol,10,Mitochondria,572,141,141
+protocol,10,Nucleus,467,69,69
+protocol,10,Endoplasmic reticulum,738,297,297
+protocol,10,Vesicle,386,12,12
+protocol,10,Peroxisome,302,143,143
+protocol,25,Cell membrane,546,45,45
+protocol,25,Cytosol,166,58,57
+protocol,25,Extracellular,366,131,131
+protocol,25,Golgi,180,54,54
+protocol,25,Inner mitochondria,491,50,50
+protocol,25,Lysosome,100,14,14
+protocol,25,Mitochondria,572,143,141
+protocol,25,Nucleus,467,70,69
+protocol,25,Endoplasmic reticulum,738,297,297
+protocol,25,Vesicle,386,12,12
+protocol,25,Peroxisome,302,148,143
+protocol,40,Cell membrane,546,45,45
+protocol,40,Cytosol,166,58,57
+protocol,40,Extracellular,366,131,131
+protocol,40,Golgi,180,54,54
+protocol,40,Inner mitochondria,491,50,50
+protocol,40,Lysosome,100,14,14
+protocol,40,Mitochondria,572,143,141
+protocol,40,Nucleus,467,70,69
+protocol,40,Endoplasmic reticulum,738,302,297
+protocol,40,Vesicle,386,12,12
+protocol,40,Peroxisome,302,148,143
+protocol,57,Cell membrane,546,45,45
+protocol,57,Cytosol,166,59,57
+protocol,57,Extracellular,366,131,131
+protocol,57,Golgi,180,54,54
+protocol,57,Inner mitochondria,491,50,50
+protocol,57,Lysosome,100,14,14
+protocol,57,Mitochondria,572,144,141
+protocol,57,Nucleus,467,70,69
+protocol,57,Endoplasmic reticulum,738,304,297
+protocol,57,Vesicle,386,12,12
+protocol,57,Peroxisome,302,155,143
+protocol,75,Cell membrane,546,45,45
+protocol,75,Cytosol,166,59,57
+protocol,75,Extracellular,366,131,131
+protocol,75,Golgi,180,54,54
+protocol,75,Inner mitochondria,491,50,50
+protocol,75,Lysosome,100,14,14
+protocol,75,Mitochondria,572,145,141
+protocol,75,Nucleus,467,70,69
+protocol,75,Endoplasmic reticulum,738,305,297
+protocol,75,Vesicle,386,12,12
+protocol,75,Peroxisome,302,155,143
+protocol,100,Cell membrane,546,45,45
+protocol,100,Cytosol,166,59,57
+protocol,100,Extracellular,366,131,131
+protocol,100,Golgi,180,55,54
+protocol,100,Inner mitochondria,491,50,50
+protocol,100,Lysosome,100,14,14
+protocol,100,Mitochondria,572,155,141
+protocol,100,Nucleus,467,70,69
+protocol,100,Endoplasmic reticulum,738,305,297
+protocol,100,Vesicle,386,12,12
+protocol,100,Peroxisome,302,160,143
+protocol,126,Cell membrane,546,45,45
+protocol,126,Cytosol,166,59,57
+protocol,126,Extracellular,366,132,131
+protocol,126,Golgi,180,55,54
+protocol,126,Inner mitochondria,491,50,50
+protocol,126,Lysosome,100,14,14
+protocol,126,Mitochondria,572,164,141
+protocol,126,Nucleus,467,70,69
+protocol,126,Endoplasmic reticulum,738,306,297
+protocol,126,Vesicle,386,12,12
+protocol,126,Peroxisome,302,160,143
+protocol,150,Cell membrane,546,45,45
+protocol,150,Cytosol,166,59,57
+protocol,150,Extracellular,366,132,131
+protocol,150,Golgi,180,55,54
+protocol,150,Inner mitochondria,491,50,50
+protocol,150,Lysosome,100,14,14
+protocol,150,Mitochondria,572,164,141
+protocol,150,Nucleus,467,70,69
+protocol,150,Endoplasmic reticulum,738,306,297
+protocol,150,Vesicle,386,12,12
+protocol,150,Peroxisome,302,160,143
+protocol,200,Cell membrane,546,45,45
+protocol,200,Cytosol,166,59,57
+protocol,200,Extracellular,366,132,131
+protocol,200,Golgi,180,55,54
+protocol,200,Inner mitochondria,491,50,50
+protocol,200,Lysosome,100,14,14
+protocol,200,Mitochondria,572,164,141
+protocol,200,Nucleus,467,70,69
+protocol,200,Endoplasmic reticulum,738,306,297
+protocol,200,Vesicle,386,12,12
+protocol,200,Peroxisome,302,160,143
+protocol,300,Cell membrane,546,45,45
+protocol,300,Cytosol,166,59,57
+protocol,300,Extracellular,366,132,131
+protocol,300,Golgi,180,55,54
+protocol,300,Inner mitochondria,491,50,50
+protocol,300,Lysosome,100,14,14
+protocol,300,Mitochondria,572,164,141
+protocol,300,Nucleus,467,70,69
+protocol,300,Endoplasmic reticulum,738,306,297
+protocol,300,Vesicle,386,12,12
+protocol,300,Peroxisome,302,160,143
+protocol,400,Cell membrane,546,45,45
+protocol,400,Cytosol,166,59,57
+protocol,400,Extracellular,366,132,131
+protocol,400,Golgi,180,55,54
+protocol,400,Inner mitochondria,491,50,50
+protocol,400,Lysosome,100,14,14
+protocol,400,Mitochondria,572,164,141
+protocol,400,Nucleus,467,70,69
+protocol,400,Endoplasmic reticulum,738,306,297
+protocol,400,Vesicle,386,12,12
+protocol,400,Peroxisome,302,160,143
+protocol,600,Cell membrane,546,45,45
+protocol,600,Cytosol,166,59,57
+protocol,600,Extracellular,366,132,131
+protocol,600,Golgi,180,55,54
+protocol,600,Inner mitochondria,491,50,50
+protocol,600,Lysosome,100,14,14
+protocol,600,Mitochondria,572,164,141
+protocol,600,Nucleus,467,70,69
+protocol,600,Endoplasmic reticulum,738,306,297
+protocol,600,Vesicle,386,12,12
+protocol,600,Peroxisome,302,160,143
+protocol,800,Cell membrane,546,45,45
+protocol,800,Cytosol,166,59,57
+protocol,800,Extracellular,366,132,131
+protocol,800,Golgi,180,55,54
+protocol,800,Inner mitochondria,491,50,50
+protocol,800,Lysosome,100,14,14
+protocol,800,Mitochondria,572,164,141
+protocol,800,Nucleus,467,70,69
+protocol,800,Endoplasmic reticulum,738,306,297
+protocol,800,Vesicle,386,12,12
+protocol,800,Peroxisome,302,160,143
+protocol,1200,Cell membrane,546,45,45
+protocol,1200,Cytosol,166,59,57
+protocol,1200,Extracellular,366,132,131
+protocol,1200,Golgi,180,55,54
+protocol,1200,Inner mitochondria,491,50,50
+protocol,1200,Lysosome,100,14,14
+protocol,1200,Mitochondria,572,164,141
+protocol,1200,Nucleus,467,70,69
+protocol,1200,Endoplasmic reticulum,738,306,297
+protocol,1200,Vesicle,386,12,12
+protocol,1200,Peroxisome,302,160,143
+protocol,1600,Cell membrane,546,45,45
+protocol,1600,Cytosol,166,59,57
+protocol,1600,Extracellular,366,132,131
+protocol,1600,Golgi,180,55,54
+protocol,1600,Inner mitochondria,491,50,50
+protocol,1600,Lysosome,100,14,14
+protocol,1600,Mitochondria,572,164,141
+protocol,1600,Nucleus,467,70,69
+protocol,1600,Endoplasmic reticulum,738,306,297
+protocol,1600,Vesicle,386,12,12
+protocol,1600,Peroxisome,302,160,143
+protocol,all,Cell membrane,546,45,45
+protocol,all,Cytosol,166,59,57
+protocol,all,Extracellular,366,132,131
+protocol,all,Golgi,180,55,54
+protocol,all,Inner mitochondria,491,50,50
+protocol,all,Lysosome,100,14,14
+protocol,all,Mitochondria,572,164,141
+protocol,all,Nucleus,467,70,69
+protocol,all,Endoplasmic reticulum,738,306,297
+protocol,all,Vesicle,386,12,12
+protocol,all,Peroxisome,302,160,143
