@@ -1,0 +1,220 @@
+{
+ "variant": "a_to_e",
+ "reactions": 19270,
+ "metabolites": 15653,
+ "compartments": [
+  "c",
+  "e",
+  "g",
+  "i",
+  "l",
+  "m",
+  "n",
+  "r",
+  "v",
+  "x"
+ ],
+ "build_seconds": 33.3,
+ "blocked_seconds": 819.3,
+ "fast_engine_seconds": 11.7,
+ "fast_engine_agrees": true,
+ "fast_engine_diff": [],
+ "blocked": 5807,
+ "flux_capable": 13463,
+ "by_origin": {
+  "copy": {
+   "reactions": 4079,
+   "flux_capable": 1192
+  },
+  "exchange": {
+   "reactions": 1654,
+   "flux_capable": 1503
+  },
+  "human_db": {
+   "reactions": 2115,
+   "flux_capable": 400
+  },
+  "native": {
+   "reactions": 11094,
+   "flux_capable": 10143
+  },
+  "ptr": {
+   "reactions": 56,
+   "flux_capable": 56
+  },
+  "rhea_transport": {
+   "reactions": 272,
+   "flux_capable": 169
+  }
+ },
+ "copies_by_letter": {
+  "a": {
+   "reactions": 311,
+   "flux_capable": 154
+  },
+  "c": {
+   "reactions": 166,
+   "flux_capable": 59
+  },
+  "e": {
+   "reactions": 366,
+   "flux_capable": 147
+  },
+  "g": {
+   "reactions": 180,
+   "flux_capable": 55
+  },
+  "i": {
+   "reactions": 491,
+   "flux_capable": 50
+  },
+  "l": {
+   "reactions": 100,
+   "flux_capable": 14
+  },
+  "m": {
+   "reactions": 572,
+   "flux_capable": 164
+  },
+  "n": {
+   "reactions": 467,
+   "flux_capable": 70
+  },
+  "r": {
+   "reactions": 738,
+   "flux_capable": 307
+  },
+  "v": {
+   "reactions": 386,
+   "flux_capable": 12
+  },
+  "x": {
+   "reactions": 302,
+   "flux_capable": 160
+  }
+ },
+ "moved": {
+  "rows": 842,
+  "functional_after": 403,
+  "by_origin": {
+   "copy": {
+    "rows": 546,
+    "functional_after": 316
+   },
+   "human_db": {
+    "rows": 292,
+    "functional_after": 84
+   },
+   "ptr": {
+    "rows": 4,
+    "functional_after": 3
+   }
+  },
+  "by_origin_outcome_status": [
+   {
+    "origin": "copy",
+    "outcome": "duplicate",
+    "flux_capable": false,
+    "n": 2
+   },
+   {
+    "origin": "copy",
+    "outcome": "duplicate",
+    "flux_capable": true,
+    "n": 4
+   },
+   {
+    "origin": "copy",
+    "outcome": "merge-existing",
+    "flux_capable": false,
+    "n": 71
+   },
+   {
+    "origin": "copy",
+    "outcome": "merge-existing",
+    "flux_capable": true,
+    "n": 157
+   },
+   {
+    "origin": "copy",
+    "outcome": "merge-existing-narrower",
+    "flux_capable": true,
+    "n": 1
+   },
+   {
+    "origin": "copy",
+    "outcome": "new",
+    "flux_capable": false,
+    "n": 157
+   },
+   {
+    "origin": "copy",
+    "outcome": "new",
+    "flux_capable": true,
+    "n": 154
+   },
+   {
+    "origin": "human_db",
+    "outcome": "merge-existing",
+    "flux_capable": false,
+    "n": 4
+   },
+   {
+    "origin": "human_db",
+    "outcome": "merge-existing",
+    "flux_capable": true,
+    "n": 2
+   },
+   {
+    "origin": "human_db",
+    "outcome": "merge-existing-narrower",
+    "flux_capable": true,
+    "n": 2
+   },
+   {
+    "origin": "human_db",
+    "outcome": "new",
+    "flux_capable": false,
+    "n": 204
+   },
+   {
+    "origin": "human_db",
+    "outcome": "new",
+    "flux_capable": true,
+    "n": 80
+   },
+   {
+    "origin": "ptr",
+    "outcome": "new",
+    "flux_capable": true,
+    "n": 3
+   },
+   {
+    "origin": "ptr",
+    "outcome": "vanishes",
+    "flux_capable": null,
+    "n": 1
+   }
+  ],
+  "new_reactions": 598,
+  "new_reactions_flux_capable": 237
+ },
+ "biomass": 168.27195371971717,
+ "energy_cycles": {
+  "passed": true,
+  "status": "evaluated",
+  "tested": 89,
+  "cycles": [],
+  "positive_assays": []
+ },
+ "energy_seconds": 46.9,
+ "leaks": {
+  "produced": 0,
+  "consumed": 0
+ },
+ "leak_ids": {
+  "produced": [],
+  "consumed": []
+ },
+ "leak_seconds": 105.6
+}

@@ -1,0 +1,190 @@
+{
+ "variant": "v_parent",
+ "reactions": 19102,
+ "metabolites": 15604,
+ "compartments": [
+  "a",
+  "c",
+  "e",
+  "g",
+  "i",
+  "l",
+  "m",
+  "n",
+  "r",
+  "x"
+ ],
+ "build_seconds": 26.1,
+ "blocked_seconds": 795.3,
+ "fast_engine_seconds": 11.0,
+ "fast_engine_agrees": true,
+ "fast_engine_diff": [],
+ "blocked": 5807,
+ "flux_capable": 13295,
+ "by_origin": {
+  "copy": {
+   "reactions": 3928,
+   "flux_capable": 1055
+  },
+  "exchange": {
+   "reactions": 1654,
+   "flux_capable": 1498
+  },
+  "human_db": {
+   "reactions": 2107,
+   "flux_capable": 374
+  },
+  "native": {
+   "reactions": 11094,
+   "flux_capable": 10147
+  },
+  "ptr": {
+   "reactions": 57,
+   "flux_capable": 57
+  },
+  "rhea_transport": {
+   "reactions": 262,
+   "flux_capable": 164
+  }
+ },
+ "copies_by_letter": {
+  "a": {
+   "reactions": 546,
+   "flux_capable": 45
+  },
+  "c": {
+   "reactions": 166,
+   "flux_capable": 59
+  },
+  "e": {
+   "reactions": 366,
+   "flux_capable": 132
+  },
+  "g": {
+   "reactions": 180,
+   "flux_capable": 55
+  },
+  "i": {
+   "reactions": 491,
+   "flux_capable": 50
+  },
+  "l": {
+   "reactions": 100,
+   "flux_capable": 14
+  },
+  "m": {
+   "reactions": 572,
+   "flux_capable": 164
+  },
+  "n": {
+   "reactions": 467,
+   "flux_capable": 70
+  },
+  "r": {
+   "reactions": 738,
+   "flux_capable": 306
+  },
+  "x": {
+   "reactions": 302,
+   "flux_capable": 160
+  }
+ },
+ "moved": {
+  "rows": 489,
+  "functional_after": 394,
+  "by_origin": {
+   "copy": {
+    "rows": 386,
+    "functional_after": 358
+   },
+   "human_db": {
+    "rows": 91,
+    "functional_after": 34
+   },
+   "ptr": {
+    "rows": 2,
+    "functional_after": 2
+   },
+   "rhea_transport": {
+    "rows": 10,
+    "functional_after": 0
+   }
+  },
+  "by_origin_outcome_status": [
+   {
+    "origin": "copy",
+    "outcome": "merge-existing",
+    "flux_capable": false,
+    "n": 28
+   },
+   {
+    "origin": "copy",
+    "outcome": "merge-existing",
+    "flux_capable": true,
+    "n": 358
+   },
+   {
+    "origin": "human_db",
+    "outcome": "merge-existing",
+    "flux_capable": false,
+    "n": 4
+   },
+   {
+    "origin": "human_db",
+    "outcome": "merge-existing",
+    "flux_capable": true,
+    "n": 11
+   },
+   {
+    "origin": "human_db",
+    "outcome": "merge-existing-narrower",
+    "flux_capable": true,
+    "n": 1
+   },
+   {
+    "origin": "human_db",
+    "outcome": "new",
+    "flux_capable": false,
+    "n": 53
+   },
+   {
+    "origin": "human_db",
+    "outcome": "new",
+    "flux_capable": true,
+    "n": 22
+   },
+   {
+    "origin": "ptr",
+    "outcome": "new",
+    "flux_capable": true,
+    "n": 2
+   },
+   {
+    "origin": "rhea_transport",
+    "outcome": "vanishes",
+    "flux_capable": null,
+    "n": 10
+   }
+  ],
+  "new_reactions": 77,
+  "new_reactions_flux_capable": 24
+ },
+ "biomass": 168.27195371971717,
+ "energy_cycles": {
+  "passed": true,
+  "status": "evaluated",
+  "tested": 92,
+  "cycles": [],
+  "positive_assays": []
+ },
+ "energy_seconds": 41.6,
+ "leaks": {
+  "produced": 0,
+  "consumed": 0
+ },
+ "leak_ids": {
+  "produced": [],
+  "consumed": []
+ },
+ "leak_seconds": 98.7
+}

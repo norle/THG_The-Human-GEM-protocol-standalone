@@ -1,0 +1,2869 @@
+{
+ "provenance": {
+  "sources": {
+   "reference": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+   "expansion_plan": "runs/v8-reference/artifacts/generate-expansion-plan/attempt-0001/beta2-expansion-plan.jsonl",
+   "beta1": "runs/v8-reference/artifacts/export-beta1/attempt-0001/thg-beta1-candidate.json",
+   "resolution": "runs/v8-reference/artifacts/resolve-compartment-evidence/attempt-0001/beta2-compartment-resolution-evidence.json",
+   "blocked_reference": "runs/v8-rigs/compare/v8.json"
+  },
+  "evidence_sources_in_resolution": {
+   "uniprot": 26725
+  },
+  "go_terms": {
+   "a": "GO:0005886 plasma membrane",
+   "v": "GO:0031982 vesicle"
+  },
+  "a": {
+   "metabolites": 1146,
+   "reactions_touching": 842,
+   "reactions_touching_by_origin": {
+    "copy": 546,
+    "human_db": 292,
+    "ptr": 4
+   },
+   "flux_capable_touching_reference": 82,
+   "flux_capable_touching_by_origin": {
+    "copy": 45,
+    "human_db": 33,
+    "ptr": 4
+   },
+   "reactions_only_in_compartment": 838,
+   "plan_create": 546,
+   "plan_retain_equivalent": 230,
+   "copies_flux_capable_reference": 45,
+   "copies_by_parent_compartment": {
+    "c": 377,
+    "e": 47,
+    "g": 34,
+    "l": 31,
+    "m": 28,
+    "r": 12,
+    "x": 11,
+    "n": 6
+   },
+   "copies_flux_capable_by_parent": {
+    "n": 1,
+    "c": 25,
+    "m": 11,
+    "e": 7,
+    "r": 1
+   },
+   "copies_with_flux_capable_parent": 484,
+   "drivers_source_location_go": [
+    {
+     "source": "uniprot",
+     "location": "Cell membrane",
+     "go": "GO:0005886",
+     "copies": 509
+    },
+    {
+     "source": "uniprot",
+     "location": "Apical cell membrane",
+     "go": "GO:0016324",
+     "copies": 95
+    },
+    {
+     "source": "uniprot",
+     "location": "Membrane, caveola",
+     "go": "GO:0005901",
+     "copies": 53
+    },
+    {
+     "source": "uniprot",
+     "location": "Cell projection, ruffle membrane",
+     "go": "GO:0032587",
+     "copies": 43
+    },
+    {
+     "source": "uniprot",
+     "location": "Basolateral cell membrane",
+     "go": "GO:0016323",
+     "copies": 27
+    },
+    {
+     "source": "uniprot",
+     "location": "Postsynaptic density membrane",
+     "go": "GO:0098839",
+     "copies": 19
+    },
+    {
+     "source": "uniprot",
+     "location": "Cell projection, dendritic spine membrane",
+     "go": "GO:0032591",
+     "copies": 9
+    },
+    {
+     "source": "uniprot",
+     "location": "Cell projection, phagocytic cup",
+     "go": "GO:0001891",
+     "copies": 8
+    },
+    {
+     "source": "uniprot",
+     "location": "Cell membrane, sarcolemma",
+     "go": "GO:0042383",
+     "copies": 5
+    },
+    {
+     "source": "uniprot",
+     "location": "Presynaptic cell membrane",
+     "go": "GO:0042734",
+     "copies": 5
+    },
+    {
+     "source": "uniprot",
+     "location": "Cleavage furrow",
+     "go": "GO:0032154",
+     "copies": 4
+    },
+    {
+     "source": "uniprot",
+     "location": "Photoreceptor outer segment membrane",
+     "go": "GO:0042622",
+     "copies": 4
+    },
+    {
+     "source": "uniprot",
+     "location": "Basal cell membrane",
+     "go": "GO:0009925",
+     "copies": 4
+    },
+    {
+     "source": "uniprot",
+     "location": "Cell projection, cilium membrane",
+     "go": "GO:0060170",
+     "copies": 3
+    },
+    {
+     "source": "uniprot",
+     "location": "Cell projection, lamellipodium membrane",
+     "go": "GO:0031258",
+     "copies": 3
+    },
+    {
+     "source": "uniprot",
+     "location": "Synaptic cell membrane",
+     "go": "GO:0097060",
+     "copies": 2
+    },
+    {
+     "source": "uniprot",
+     "location": "Postsynaptic cell membrane",
+     "go": "GO:0045211",
+     "copies": 2
+    },
+    {
+     "source": "uniprot",
+     "location": "Cell projection, microvillus membrane",
+     "go": "GO:0031528",
+     "copies": 2
+    },
+    {
+     "source": "uniprot",
+     "location": "Cell projection, filopodium membrane",
+     "go": "GO:0031527",
+     "copies": 2
+    }
+   ],
+   "located_genes_driving_copies": 214,
+   "top_genes": [
+    {
+     "gene": "ENSG00000140284",
+     "symbol": "SLC27A2",
+     "copies": 80
+    },
+    {
+     "gene": "ENSG00000197142",
+     "symbol": "ACSL5",
+     "copies": 69
+    },
+    {
+     "gene": "ENSG00000068366",
+     "symbol": "ACSL4",
+     "copies": 68
+    },
+    {
+     "gene": "ENSG00000103740",
+     "symbol": "ACSBG1",
+     "copies": 64
+    },
+    {
+     "gene": "ENSG00000006534",
+     "symbol": "ALDH3B1",
+     "copies": 31
+    },
+    {
+     "gene": "ENSG00000086062",
+     "symbol": "B4GALT1",
+     "copies": 27
+    },
+    {
+     "gene": "ENSG00000159445",
+     "symbol": "THEM4",
+     "copies": 27
+    },
+    {
+     "gene": "ENSG00000131471",
+     "symbol": "AOC3",
+     "copies": 23
+    },
+    {
+     "gene": "ENSG00000002726",
+     "symbol": "AOC1",
+     "copies": 23
+    },
+    {
+     "gene": "ENSG00000131480",
+     "symbol": "AOC2",
+     "copies": 22
+    },
+    {
+     "gene": "ENSG00000164904",
+     "symbol": "ALDH7A1",
+     "copies": 21
+    },
+    {
+     "gene": "ENSG00000093010",
+     "symbol": "COMT",
+     "copies": 20
+    },
+    {
+     "gene": "ENSG00000014257",
+     "symbol": "ACP3",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000100448",
+     "symbol": "CTSG",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000135047",
+     "symbol": "CTSL",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000143387",
+     "symbol": "CTSK",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000164733",
+     "symbol": "CTSB",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000239672",
+     "symbol": "NME1",
+     "copies": 14
+    },
+    {
+     "gene": "ENSG00000117448",
+     "symbol": "AKR1A1",
+     "copies": 12
+    },
+    {
+     "gene": "ENSG00000067113",
+     "symbol": "PLPP1",
+     "copies": 12
+    }
+   ],
+   "located_genes_also_cytosol_or_extracellular": {
+    "extracellular": 72,
+    "Cytosol": 246,
+    "Cytosol+extracellular": 67,
+    "neither": 161
+   },
+   "copies_by_parent_subsystem": {
+    "Fatty acid activation (cytosolic)": 59,
+    "Inositol phosphate metabolism": 31,
+    "Phenylalanine, tyrosine and tryptophan biosynthesis": 29,
+    "Acyl-CoA hydrolysis": 27,
+    "Glycerophospholipid metabolism": 24,
+    "Purine metabolism": 22,
+    "Isolated": 22,
+    "Sphingolipid metabolism": 21,
+    "Arginine and proline metabolism": 21,
+    "Keratan sulfate biosynthesis": 20,
+    "Pyrimidine metabolism": 16,
+    "Miscellaneous": 15,
+    "Protein degradation": 15,
+    "Acylglycerides metabolism": 11,
+    "Leukotriene metabolism": 11
+   },
+   "variants": {
+    "a_to_c": {
+     "by_origin": {
+      "ptr": {
+       "new": 4
+      },
+      "human_db": {
+       "new": 180,
+       "merge-existing": 104,
+       "merge-existing-narrower": 8
+      },
+      "copy": {
+       "merge-existing": 462,
+       "new": 72,
+       "merge-existing-narrower": 12
+      }
+     },
+     "targets": {
+      "c": 842
+     },
+     "copies_merged_into_their_parent": 377,
+     "copies_by_parent_and_outcome": {
+      "c": {
+       "merge-existing": 377
+      },
+      "e": {
+       "merge-existing": 14,
+       "new": 27,
+       "merge-existing-narrower": 6
+      },
+      "g": {
+       "merge-existing": 7,
+       "new": 27
+      },
+      "l": {
+       "merge-existing": 22,
+       "new": 9
+      },
+      "m": {
+       "merge-existing": 19,
+       "merge-existing-narrower": 4,
+       "new": 5
+      },
+      "n": {
+       "merge-existing-narrower": 1,
+       "merge-existing": 5
+      },
+      "r": {
+       "merge-existing": 8,
+       "new": 3,
+       "merge-existing-narrower": 1
+      },
+      "x": {
+       "merge-existing": 10,
+       "new": 1
+      }
+     },
+     "metabolite_maps": {
+      "pairs": 1146,
+      "by_method": {
+       "stem-native": 738,
+       "stem-generated": 30,
+       "new": 227,
+       "chebi": 151
+      },
+      "name_mismatch_on_match": 1,
+      "by_target_and_method": {
+       "c:stem-native": 738,
+       "c:stem-generated": 30,
+       "c:new": 227,
+       "c:chebi": 151
+      }
+     }
+    },
+    "a_to_e": {
+     "by_origin": {
+      "ptr": {
+       "new": 3,
+       "vanishes": 1
+      },
+      "human_db": {
+       "new": 284,
+       "merge-existing": 6,
+       "merge-existing-narrower": 2
+      },
+      "copy": {
+       "merge-existing": 228,
+       "new": 311,
+       "duplicate": 6,
+       "merge-existing-narrower": 1
+      }
+     },
+     "targets": {
+      "e": 842
+     },
+     "copies_merged_into_their_parent": 47,
+     "copies_by_parent_and_outcome": {
+      "c": {
+       "merge-existing": 106,
+       "new": 269,
+       "duplicate": 1,
+       "merge-existing-narrower": 1
+      },
+      "e": {
+       "merge-existing": 47
+      },
+      "g": {
+       "merge-existing": 27,
+       "new": 7
+      },
+      "l": {
+       "merge-existing": 30,
+       "new": 1
+      },
+      "m": {
+       "merge-existing": 8,
+       "new": 16,
+       "duplicate": 4
+      },
+      "n": {
+       "new": 6
+      },
+      "r": {
+       "merge-existing": 4,
+       "new": 7,
+       "duplicate": 1
+      },
+      "x": {
+       "new": 5,
+       "merge-existing": 6
+      }
+     },
+     "metabolite_maps": {
+      "pairs": 1146,
+      "by_method": {
+       "stem-generated": 194,
+       "stem-native": 422,
+       "chebi": 30,
+       "new": 500
+      },
+      "name_mismatch_on_match": 6,
+      "by_target_and_method": {
+       "e:stem-generated": 194,
+       "e:stem-native": 422,
+       "e:chebi": 30,
+       "e:new": 500
+      }
+     }
+    },
+    "a_best": {
+     "by_origin": {
+      "ptr": {
+       "new": 4
+      },
+      "human_db": {
+       "new": 176,
+       "merge-existing": 106,
+       "merge-existing-narrower": 10
+      },
+      "copy": {
+       "merge-existing": 495,
+       "merge-existing-narrower": 6,
+       "new": 45
+      }
+     },
+     "targets": {
+      "c": 774,
+      "e": 68
+     },
+     "copies_merged_into_their_parent": 424,
+     "copies_by_parent_and_outcome": {
+      "c": {
+       "merge-existing": 377
+      },
+      "e": {
+       "merge-existing": 47
+      },
+      "g": {
+       "merge-existing": 7,
+       "new": 27
+      },
+      "l": {
+       "merge-existing": 22,
+       "new": 9
+      },
+      "m": {
+       "merge-existing": 19,
+       "merge-existing-narrower": 4,
+       "new": 5
+      },
+      "n": {
+       "merge-existing-narrower": 1,
+       "merge-existing": 5
+      },
+      "r": {
+       "merge-existing": 8,
+       "new": 3,
+       "merge-existing-narrower": 1
+      },
+      "x": {
+       "merge-existing": 10,
+       "new": 1
+      }
+     },
+     "metabolite_maps": {
+      "pairs": 1230,
+      "by_method": {
+       "stem-native": 835,
+       "stem-generated": 27,
+       "new": 204,
+       "chebi": 164
+      },
+      "name_mismatch_on_match": 0,
+      "by_target_and_method": {
+       "c:stem-native": 716,
+       "c:stem-generated": 25,
+       "c:new": 198,
+       "c:chebi": 150,
+       "e:chebi": 14,
+       "e:stem-native": 119,
+       "e:stem-generated": 2,
+       "e:new": 6
+      }
+     }
+    },
+    "a_parent": {
+     "by_origin": {
+      "ptr": {
+       "new": 4
+      },
+      "human_db": {
+       "new": 176,
+       "merge-existing": 106,
+       "merge-existing-narrower": 10
+      },
+      "copy": {
+       "merge-existing": 546
+      }
+     },
+     "targets": {
+      "c": 652,
+      "e": 68,
+      "l": 31,
+      "g": 34,
+      "n": 6,
+      "m": 28,
+      "r": 12,
+      "x": 11
+     },
+     "copies_merged_into_their_parent": 546,
+     "copies_by_parent_and_outcome": {
+      "c": {
+       "merge-existing": 377
+      },
+      "e": {
+       "merge-existing": 47
+      },
+      "g": {
+       "merge-existing": 34
+      },
+      "l": {
+       "merge-existing": 31
+      },
+      "m": {
+       "merge-existing": 28
+      },
+      "n": {
+       "merge-existing": 6
+      },
+      "r": {
+       "merge-existing": 12
+      },
+      "x": {
+       "merge-existing": 11
+      }
+     },
+     "metabolite_maps": {
+      "pairs": 1379,
+      "by_method": {
+       "stem-native": 1066,
+       "stem-generated": 4,
+       "new": 145,
+       "chebi": 164
+      },
+      "name_mismatch_on_match": 0,
+      "by_target_and_method": {
+       "c:stem-native": 659,
+       "c:stem-generated": 2,
+       "c:new": 139,
+       "c:chebi": 150,
+       "e:chebi": 14,
+       "e:stem-native": 119,
+       "e:stem-generated": 2,
+       "e:new": 6,
+       "l:stem-native": 75,
+       "g:stem-native": 76,
+       "n:stem-native": 17,
+       "m:stem-native": 58,
+       "r:stem-native": 35,
+       "x:stem-native": 27
+      }
+     }
+    }
+   }
+  },
+  "v": {
+   "metabolites": 767,
+   "reactions_touching": 489,
+   "reactions_touching_by_origin": {
+    "copy": 386,
+    "human_db": 91,
+    "rhea_transport": 10,
+    "ptr": 2
+   },
+   "flux_capable_touching_reference": 17,
+   "flux_capable_touching_by_origin": {
+    "copy": 12,
+    "rhea_transport": 3,
+    "ptr": 2
+   },
+   "reactions_only_in_compartment": 477,
+   "plan_create": 386,
+   "plan_retain_equivalent": 126,
+   "copies_flux_capable_reference": 12,
+   "copies_by_parent_compartment": {
+    "c": 268,
+    "l": 80,
+    "e": 21,
+    "r": 8,
+    "n": 3,
+    "g": 3,
+    "m": 2,
+    "x": 1
+   },
+   "copies_flux_capable_by_parent": {
+    "n": 1,
+    "c": 7,
+    "r": 2,
+    "e": 1,
+    "l": 1
+   },
+   "copies_with_flux_capable_parent": 358,
+   "drivers_source_location_go": [
+    {
+     "source": "uniprot",
+     "location": "Melanosome",
+     "go": "GO:0042470",
+     "copies": 116
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle",
+     "go": "GO:0031410",
+     "copies": 74
+    },
+    {
+     "source": "uniprot",
+     "location": "Extracellular vesicle",
+     "go": "GO:1903561",
+     "copies": 59
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle, Cortical granule",
+     "go": "GO:0060473",
+     "copies": 57
+    },
+    {
+     "source": "uniprot",
+     "location": "Early endosome membrane",
+     "go": "GO:0031901",
+     "copies": 55
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, phagosome",
+     "go": "GO:0045335",
+     "copies": 28
+    },
+    {
+     "source": "uniprot",
+     "location": "Endosome",
+     "go": "GO:0005768",
+     "copies": 19
+    },
+    {
+     "source": "uniprot",
+     "location": "Late endosome membrane",
+     "go": "GO:0031902",
+     "copies": 18
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle, acrosome",
+     "go": "GO:0001669",
+     "copies": 18
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle, chromaffin granule",
+     "go": "GO:0042583",
+     "copies": 16
+    },
+    {
+     "source": "uniprot",
+     "location": "Recycling endosome membrane",
+     "go": "GO:0055038",
+     "copies": 14
+    },
+    {
+     "source": "uniprot",
+     "location": "Endosome membrane",
+     "go": "GO:0010008",
+     "copies": 13
+    },
+    {
+     "source": "uniprot",
+     "location": "Recycling endosome",
+     "go": "GO:0055037",
+     "copies": 12
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle membrane",
+     "go": "GO:0030659",
+     "copies": 12
+    },
+    {
+     "source": "uniprot",
+     "location": "Early endosome",
+     "go": "GO:0005769",
+     "copies": 11
+    },
+    {
+     "source": "uniprot",
+     "location": "Melanosome membrane",
+     "go": "GO:0033162",
+     "copies": 10
+    },
+    {
+     "source": "uniprot",
+     "location": "Late endosome",
+     "go": "GO:0005770",
+     "copies": 6
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle, acrosome membrane",
+     "go": "GO:0002080",
+     "copies": 5
+    },
+    {
+     "source": "uniprot",
+     "location": "Endosome, multivesicular body",
+     "go": "GO:0005771",
+     "copies": 5
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, clathrin-coated vesicle",
+     "go": "GO:0030136",
+     "copies": 4
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, phagosome membrane",
+     "go": "GO:0030670",
+     "copies": 4
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle, synaptic vesicle membrane",
+     "go": "GO:0030672",
+     "copies": 3
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, clathrin-coated vesicle membrane",
+     "go": "GO:0030665",
+     "copies": 2
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle lumen",
+     "go": "GO:0060205",
+     "copies": 2
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle, synaptic vesicle",
+     "go": "GO:0008021",
+     "copies": 2
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle membrane",
+     "go": "GO:0030658",
+     "copies": 2
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle",
+     "go": "GO:0030133",
+     "copies": 2
+    },
+    {
+     "source": "uniprot",
+     "location": "Postsynaptic recycling endosome membrane",
+     "go": "GO:0098944",
+     "copies": 1
+    },
+    {
+     "source": "uniprot",
+     "location": "Vesicle",
+     "go": "GO:0031982",
+     "copies": 1
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle, chromaffin granule lumen",
+     "go": "GO:0034466",
+     "copies": 1
+    },
+    {
+     "source": "uniprot",
+     "location": "Cytoplasmic vesicle, secretory vesicle, chromaffin granule membrane",
+     "go": "GO:0042584",
+     "copies": 1
+    }
+   ],
+   "located_genes_driving_copies": 93,
+   "top_genes": [
+    {
+     "gene": "ENSG00000169710",
+     "symbol": "FASN",
+     "copies": 69
+    },
+    {
+     "gene": "ENSG00000103740",
+     "symbol": "ACSBG1",
+     "copies": 64
+    },
+    {
+     "gene": "ENSG00000049860",
+     "symbol": "HEXB",
+     "copies": 56
+    },
+    {
+     "gene": "ENSG00000169660",
+     "symbol": "HEXD",
+     "copies": 56
+    },
+    {
+     "gene": "ENSG00000166340",
+     "symbol": "TPP1",
+     "copies": 18
+    },
+    {
+     "gene": "ENSG00000117984",
+     "symbol": "CTSD",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000135047",
+     "symbol": "CTSL",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000163131",
+     "symbol": "CTSS",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000164733",
+     "symbol": "CTSB",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000196188",
+     "symbol": "CTSE",
+     "copies": 15
+    },
+    {
+     "gene": "ENSG00000141934",
+     "symbol": "PLPP2",
+     "copies": 12
+    },
+    {
+     "gene": "ENSG00000162139",
+     "symbol": "NEU3",
+     "copies": 12
+    },
+    {
+     "gene": "ENSG00000163686",
+     "symbol": "ABHD6",
+     "copies": 10
+    },
+    {
+     "gene": "ENSG00000137563",
+     "symbol": "GGH",
+     "copies": 10
+    },
+    {
+     "gene": "ENSG00000134780",
+     "symbol": "DAGLA",
+     "copies": 9
+    },
+    {
+     "gene": "ENSG00000005381",
+     "symbol": "MPO",
+     "copies": 9
+    },
+    {
+     "gene": "ENSG00000025423",
+     "symbol": "HSD17B6",
+     "copies": 8
+    },
+    {
+     "gene": "ENSG00000077498",
+     "symbol": "TYR",
+     "copies": 8
+    },
+    {
+     "gene": "ENSG00000075651",
+     "symbol": "PLD1",
+     "copies": 5
+    },
+    {
+     "gene": "ENSG00000224586",
+     "symbol": "GPX5",
+     "copies": 5
+    }
+   ],
+   "located_genes_also_cytosol_or_extracellular": {
+    "neither": 109,
+    "Cytosol": 221,
+    "Cytosol+extracellular": 9,
+    "extracellular": 47
+   },
+   "copies_by_parent_subsystem": {
+    "Fatty acid activation (cytosolic)": 59,
+    "Keratan sulfate degradation": 31,
+    "Fatty acid biosynthesis (odd-chain)": 29,
+    "Fatty acid biosynthesis (even-chain)": 28,
+    "Inositol phosphate metabolism": 19,
+    "Chondroitin sulfate degradation": 18,
+    "Acylglycerides metabolism": 17,
+    "Protein degradation": 15,
+    "Glycerophospholipid metabolism": 13,
+    "Sphingolipid metabolism": 12,
+    "Fatty acid biosynthesis": 12,
+    "Isolated": 10,
+    "Tyrosine metabolism": 9,
+    "Folate metabolism": 9,
+    "Retinol metabolism": 8
+   },
+   "variants": {
+    "v_to_c": {
+     "by_origin": {
+      "ptr": {
+       "new": 2
+      },
+      "human_db": {
+       "merge-existing": 15,
+       "new": 75,
+       "merge-existing-narrower": 1
+      },
+      "rhea_transport": {
+       "vanishes": 10
+      },
+      "copy": {
+       "merge-existing": 360,
+       "new": 22,
+       "merge-existing-narrower": 4
+      }
+     },
+     "targets": {
+      "c": 489
+     },
+     "copies_merged_into_their_parent": 268,
+     "copies_by_parent_and_outcome": {
+      "c": {
+       "merge-existing": 268
+      },
+      "e": {
+       "merge-existing": 6,
+       "new": 14,
+       "merge-existing-narrower": 1
+      },
+      "g": {
+       "merge-existing": 2,
+       "new": 1
+      },
+      "l": {
+       "merge-existing": 76,
+       "merge-existing-narrower": 1,
+       "new": 3
+      },
+      "m": {
+       "new": 2
+      },
+      "n": {
+       "merge-existing-narrower": 1,
+       "merge-existing": 2
+      },
+      "r": {
+       "merge-existing": 5,
+       "merge-existing-narrower": 1,
+       "new": 2
+      },
+      "x": {
+       "merge-existing": 1
+      }
+     },
+     "metabolite_maps": {
+      "pairs": 767,
+      "by_method": {
+       "stem-generated": 88,
+       "stem-native": 572,
+       "new": 81,
+       "chebi": 26
+      },
+      "name_mismatch_on_match": 0,
+      "by_target_and_method": {
+       "c:stem-generated": 88,
+       "c:stem-native": 572,
+       "c:new": 81,
+       "c:chebi": 26
+      }
+     }
+    },
+    "v_parent": {
+     "by_origin": {
+      "ptr": {
+       "new": 2
+      },
+      "human_db": {
+       "merge-existing": 15,
+       "new": 75,
+       "merge-existing-narrower": 1
+      },
+      "rhea_transport": {
+       "vanishes": 10
+      },
+      "copy": {
+       "merge-existing": 386
+      }
+     },
+     "targets": {
+      "c": 371,
+      "e": 21,
+      "n": 3,
+      "r": 8,
+      "l": 80,
+      "x": 1,
+      "g": 3,
+      "m": 2
+     },
+     "copies_merged_into_their_parent": 386,
+     "copies_by_parent_and_outcome": {
+      "c": {
+       "merge-existing": 268
+      },
+      "e": {
+       "merge-existing": 21
+      },
+      "g": {
+       "merge-existing": 3
+      },
+      "l": {
+       "merge-existing": 80
+      },
+      "m": {
+       "merge-existing": 2
+      },
+      "n": {
+       "merge-existing": 3
+      },
+      "r": {
+       "merge-existing": 8
+      },
+      "x": {
+       "merge-existing": 1
+      }
+     },
+     "metabolite_maps": {
+      "pairs": 851,
+      "by_method": {
+       "stem-generated": 3,
+       "stem-native": 750,
+       "new": 72,
+       "chebi": 26
+      },
+      "name_mismatch_on_match": 0,
+      "by_target_and_method": {
+       "c:stem-generated": 3,
+       "c:stem-native": 494,
+       "c:new": 72,
+       "c:chebi": 26,
+       "e:stem-native": 45,
+       "n:stem-native": 13,
+       "r:stem-native": 24,
+       "l:stem-native": 149,
+       "x:stem-native": 6,
+       "g:stem-native": 12,
+       "m:stem-native": 7
+      }
+     }
+    }
+   }
+  },
+  "human_database_a": {
+   "reactions_in_a": 292,
+   "records_membrane_a": {
+    "added-new-pool": 374,
+    "present": 215,
+    "ambiguous": 82,
+    "unbalanced": 5,
+    "added": 43,
+    "generic-chemical": 164
+   },
+   "pools_created_in_a": {
+    "new": 300,
+    "copy": 51
+   }
+  },
+  "rhea_transports_cell_membrane_evidence": {
+   "records": 1335,
+   "by_outcome": {
+    "present": 975,
+    "added": 168,
+    "added-new-pool": 103,
+    "ambiguous": 23,
+    "generic-chemical": 56,
+    "undefined-stoichiometry": 10
+   },
+   "placed_reactions_by_sides": {
+    "ec": 271
+   },
+   "rhea_transports_touching_a_in_reference": 0
+  }
+ },
+ "evaluations": {
+  "reference": {
+   "variant": "reference",
+   "reactions": 19514,
+   "metabolites": 16299,
+   "compartments": [
+    "a",
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "v",
+    "x"
+   ],
+   "build_seconds": 16.1,
+   "blocked_seconds": 828.7,
+   "fast_engine_seconds": 10.8,
+   "fast_engine_agrees": true,
+   "fast_engine_diff": [],
+   "blocked": 6238,
+   "flux_capable": 13276,
+   "by_origin": {
+    "copy": {
+     "reactions": 4314,
+     "flux_capable": 1067
+    },
+    "exchange": {
+     "reactions": 1654,
+     "flux_capable": 1498
+    },
+    "human_db": {
+     "reactions": 2123,
+     "flux_capable": 344
+    },
+    "native": {
+     "reactions": 11094,
+     "flux_capable": 10143
+    },
+    "ptr": {
+     "reactions": 57,
+     "flux_capable": 57
+    },
+    "rhea_transport": {
+     "reactions": 272,
+     "flux_capable": 167
+    }
+   },
+   "copies_by_letter": {
+    "a": {
+     "reactions": 546,
+     "flux_capable": 45
+    },
+    "c": {
+     "reactions": 166,
+     "flux_capable": 59
+    },
+    "e": {
+     "reactions": 366,
+     "flux_capable": 132
+    },
+    "g": {
+     "reactions": 180,
+     "flux_capable": 55
+    },
+    "i": {
+     "reactions": 491,
+     "flux_capable": 50
+    },
+    "l": {
+     "reactions": 100,
+     "flux_capable": 14
+    },
+    "m": {
+     "reactions": 572,
+     "flux_capable": 164
+    },
+    "n": {
+     "reactions": 467,
+     "flux_capable": 70
+    },
+    "r": {
+     "reactions": 738,
+     "flux_capable": 306
+    },
+    "v": {
+     "reactions": 386,
+     "flux_capable": 12
+    },
+    "x": {
+     "reactions": 302,
+     "flux_capable": 160
+    }
+   },
+   "biomass": 168.27195371971715,
+   "energy_cycles": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 99,
+    "cycles": [],
+    "positive_assays": []
+   },
+   "energy_seconds": 43.8,
+   "leaks": {
+    "produced": 0,
+    "consumed": 0
+   },
+   "leak_seconds": 105.1
+  },
+  "a_to_c": {
+   "variant": "a_to_c",
+   "reactions": 18928,
+   "metabolites": 15380,
+   "compartments": [
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "v",
+    "x"
+   ],
+   "build_seconds": 33.1,
+   "blocked_seconds": 782.9,
+   "fast_engine_seconds": 10.5,
+   "fast_engine_agrees": true,
+   "fast_engine_diff": [],
+   "blocked": 5612,
+   "flux_capable": 13316,
+   "by_origin": {
+    "copy": {
+     "reactions": 3840,
+     "flux_capable": 1051
+    },
+    "exchange": {
+     "reactions": 1654,
+     "flux_capable": 1500
+    },
+    "human_db": {
+     "reactions": 2011,
+     "flux_capable": 389
+    },
+    "native": {
+     "reactions": 11094,
+     "flux_capable": 10152
+    },
+    "ptr": {
+     "reactions": 57,
+     "flux_capable": 57
+    },
+    "rhea_transport": {
+     "reactions": 272,
+     "flux_capable": 167
+    }
+   },
+   "copies_by_letter": {
+    "a": {
+     "reactions": 72,
+     "flux_capable": 28
+    },
+    "c": {
+     "reactions": 166,
+     "flux_capable": 60
+    },
+    "e": {
+     "reactions": 366,
+     "flux_capable": 132
+    },
+    "g": {
+     "reactions": 180,
+     "flux_capable": 55
+    },
+    "i": {
+     "reactions": 491,
+     "flux_capable": 50
+    },
+    "l": {
+     "reactions": 100,
+     "flux_capable": 14
+    },
+    "m": {
+     "reactions": 572,
+     "flux_capable": 164
+    },
+    "n": {
+     "reactions": 467,
+     "flux_capable": 70
+    },
+    "r": {
+     "reactions": 738,
+     "flux_capable": 306
+    },
+    "v": {
+     "reactions": 386,
+     "flux_capable": 12
+    },
+    "x": {
+     "reactions": 302,
+     "flux_capable": 160
+    }
+   },
+   "moved": {
+    "rows": 842,
+    "functional_after": 529,
+    "by_origin": {
+     "copy": {
+      "rows": 546,
+      "functional_after": 427
+     },
+     "human_db": {
+      "rows": 292,
+      "functional_after": 98
+     },
+     "ptr": {
+      "rows": 4,
+      "functional_after": 4
+     }
+    },
+    "by_origin_outcome_status": [
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 70
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 392
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": false,
+      "n": 5
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 7
+     },
+     {
+      "origin": "copy",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 44
+     },
+     {
+      "origin": "copy",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 28
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 75
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 29
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": false,
+      "n": 2
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 6
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 117
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 63
+     },
+     {
+      "origin": "ptr",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 4
+     }
+    ],
+    "new_reactions": 256,
+    "new_reactions_flux_capable": 95
+   },
+   "biomass": 168.27195371971715,
+   "energy_cycles": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 89,
+    "cycles": [],
+    "positive_assays": []
+   },
+   "energy_seconds": 43.1,
+   "leaks": {
+    "produced": 0,
+    "consumed": 0
+   },
+   "leak_seconds": 100.4,
+   "newly_capable_outside_moved": 27,
+   "newly_blocked_outside_moved": 0,
+   "newly_capable_outside_moved_ids": [
+    "MAR04763",
+    "MAR07745",
+    "MAR09196",
+    "MAR09717",
+    "MAR10268",
+    "MAR10311",
+    "MAR11407",
+    "MAR11584",
+    "MAR20036",
+    "MAR20040",
+    "MAR20041",
+    "THG_RHEA_23748_c",
+    "THG_RHEA_23924_c",
+    "THG_RHEA_35983_c",
+    "THG_RHEA_38323_c",
+    "THG_RHEA_38327_c",
+    "THG_RHEA_38331_c",
+    "THG_RHEA_38611_c",
+    "THG_RHEA_40327_c",
+    "THG_RHEA_41360_c",
+    "THG_RHEA_42064_c",
+    "THG_RHEA_43416_c",
+    "THG_RHEA_63324_c",
+    "THG_RHEA_63328_c",
+    "THG_RHEA_75011_c",
+    "THG_RHEA_75031_c",
+    "THG_mar00003_c_572988fdc026"
+   ],
+   "newly_blocked_outside_moved_ids": []
+  },
+  "a_to_e": {
+   "variant": "a_to_e",
+   "reactions": 19270,
+   "metabolites": 15653,
+   "compartments": [
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "v",
+    "x"
+   ],
+   "build_seconds": 33.3,
+   "blocked_seconds": 819.3,
+   "fast_engine_seconds": 11.7,
+   "fast_engine_agrees": true,
+   "fast_engine_diff": [],
+   "blocked": 5807,
+   "flux_capable": 13463,
+   "by_origin": {
+    "copy": {
+     "reactions": 4079,
+     "flux_capable": 1192
+    },
+    "exchange": {
+     "reactions": 1654,
+     "flux_capable": 1503
+    },
+    "human_db": {
+     "reactions": 2115,
+     "flux_capable": 400
+    },
+    "native": {
+     "reactions": 11094,
+     "flux_capable": 10143
+    },
+    "ptr": {
+     "reactions": 56,
+     "flux_capable": 56
+    },
+    "rhea_transport": {
+     "reactions": 272,
+     "flux_capable": 169
+    }
+   },
+   "copies_by_letter": {
+    "a": {
+     "reactions": 311,
+     "flux_capable": 154
+    },
+    "c": {
+     "reactions": 166,
+     "flux_capable": 59
+    },
+    "e": {
+     "reactions": 366,
+     "flux_capable": 147
+    },
+    "g": {
+     "reactions": 180,
+     "flux_capable": 55
+    },
+    "i": {
+     "reactions": 491,
+     "flux_capable": 50
+    },
+    "l": {
+     "reactions": 100,
+     "flux_capable": 14
+    },
+    "m": {
+     "reactions": 572,
+     "flux_capable": 164
+    },
+    "n": {
+     "reactions": 467,
+     "flux_capable": 70
+    },
+    "r": {
+     "reactions": 738,
+     "flux_capable": 307
+    },
+    "v": {
+     "reactions": 386,
+     "flux_capable": 12
+    },
+    "x": {
+     "reactions": 302,
+     "flux_capable": 160
+    }
+   },
+   "moved": {
+    "rows": 842,
+    "functional_after": 403,
+    "by_origin": {
+     "copy": {
+      "rows": 546,
+      "functional_after": 316
+     },
+     "human_db": {
+      "rows": 292,
+      "functional_after": 84
+     },
+     "ptr": {
+      "rows": 4,
+      "functional_after": 3
+     }
+    },
+    "by_origin_outcome_status": [
+     {
+      "origin": "copy",
+      "outcome": "duplicate",
+      "flux_capable": false,
+      "n": 2
+     },
+     {
+      "origin": "copy",
+      "outcome": "duplicate",
+      "flux_capable": true,
+      "n": 4
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 71
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 157
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 1
+     },
+     {
+      "origin": "copy",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 157
+     },
+     {
+      "origin": "copy",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 154
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 4
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 2
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 2
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 204
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 80
+     },
+     {
+      "origin": "ptr",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 3
+     },
+     {
+      "origin": "ptr",
+      "outcome": "vanishes",
+      "flux_capable": null,
+      "n": 1
+     }
+    ],
+    "new_reactions": 598,
+    "new_reactions_flux_capable": 237
+   },
+   "biomass": 168.27195371971717,
+   "energy_cycles": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 89,
+    "cycles": [],
+    "positive_assays": []
+   },
+   "energy_seconds": 46.9,
+   "leaks": {
+    "produced": 0,
+    "consumed": 0
+   },
+   "leak_seconds": 105.6,
+   "newly_capable_outside_moved": 32,
+   "newly_blocked_outside_moved": 0,
+   "newly_capable_outside_moved_ids": [
+    "MAR00694",
+    "MAR10259",
+    "MAR10268",
+    "MAR10311",
+    "MAR11352",
+    "THG_RHEA_23748_c",
+    "THG_RHEA_23924_c",
+    "THG_RHEA_34935_e",
+    "THG_RHEA_38703_e",
+    "THG_RHEA_38755_e",
+    "THG_RHEA_42064_c",
+    "THG_RHEA_53448_e",
+    "THG_RHEA_53456_e",
+    "THG_RHEA_53472_e",
+    "THG_RHEA_66320_ec",
+    "THG_RHEA_71823_ec",
+    "THG_mar00006_r_87e533653fc7",
+    "THG_mar00643_e_6b3215c5d11b",
+    "THG_mar00709_e_b2eac0df2d06",
+    "THG_mar00733_e_d017b0805407",
+    "THG_mar03015_e_45561b040464",
+    "THG_mar03552_e_0721ac2428d6",
+    "THG_mar03586_e_76c340aefbb1",
+    "THG_mar06550_e_f2f9f9fbd59f",
+    "THG_mar06556_e_7c7615102658",
+    "THG_mar06558_e_35417e1111f7",
+    "THG_mar06583_e_c1b2aaebbe74",
+    "THG_mar06713_e_51ee2f26f8a3",
+    "THG_mar07603_e_69551f6b2a1f",
+    "THG_mar07615_e_1285eeaeed76",
+    "THG_mar07992_e_4a6549b981cf",
+    "THG_mar08783_e_a1d3f91846e9"
+   ],
+   "newly_blocked_outside_moved_ids": []
+  },
+  "a_best": {
+   "variant": "a_best",
+   "reactions": 18897,
+   "metabolites": 15357,
+   "compartments": [
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "v",
+    "x"
+   ],
+   "build_seconds": 32.6,
+   "blocked_seconds": 776.6,
+   "fast_engine_seconds": 10.7,
+   "fast_engine_agrees": true,
+   "fast_engine_diff": [],
+   "blocked": 5594,
+   "flux_capable": 13303,
+   "by_origin": {
+    "copy": {
+     "reactions": 3813,
+     "flux_capable": 1034
+    },
+    "exchange": {
+     "reactions": 1654,
+     "flux_capable": 1501
+    },
+    "human_db": {
+     "reactions": 2007,
+     "flux_capable": 392
+    },
+    "native": {
+     "reactions": 11094,
+     "flux_capable": 10152
+    },
+    "ptr": {
+     "reactions": 57,
+     "flux_capable": 57
+    },
+    "rhea_transport": {
+     "reactions": 272,
+     "flux_capable": 167
+    }
+   },
+   "copies_by_letter": {
+    "a": {
+     "reactions": 45,
+     "flux_capable": 10
+    },
+    "c": {
+     "reactions": 166,
+     "flux_capable": 59
+    },
+    "e": {
+     "reactions": 366,
+     "flux_capable": 134
+    },
+    "g": {
+     "reactions": 180,
+     "flux_capable": 55
+    },
+    "i": {
+     "reactions": 491,
+     "flux_capable": 50
+    },
+    "l": {
+     "reactions": 100,
+     "flux_capable": 14
+    },
+    "m": {
+     "reactions": 572,
+     "flux_capable": 164
+    },
+    "n": {
+     "reactions": 467,
+     "flux_capable": 70
+    },
+    "r": {
+     "reactions": 738,
+     "flux_capable": 306
+    },
+    "v": {
+     "reactions": 386,
+     "flux_capable": 12
+    },
+    "x": {
+     "reactions": 302,
+     "flux_capable": 160
+    }
+   },
+   "moved": {
+    "rows": 842,
+    "functional_after": 547,
+    "by_origin": {
+     "copy": {
+      "rows": 546,
+      "functional_after": 444
+     },
+     "human_db": {
+      "rows": 292,
+      "functional_after": 99
+     },
+     "ptr": {
+      "rows": 4,
+      "functional_after": 4
+     }
+    },
+    "by_origin_outcome_status": [
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 67
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 428
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 6
+     },
+     {
+      "origin": "copy",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 35
+     },
+     {
+      "origin": "copy",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 10
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 77
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 29
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": false,
+      "n": 2
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 8
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 114
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 62
+     },
+     {
+      "origin": "ptr",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 4
+     }
+    ],
+    "new_reactions": 225,
+    "new_reactions_flux_capable": 76
+   },
+   "biomass": 168.2719537197171,
+   "energy_cycles": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 89,
+    "cycles": [],
+    "positive_assays": []
+   },
+   "energy_seconds": 44.7,
+   "leaks": {
+    "produced": 0,
+    "consumed": 0
+   },
+   "leak_seconds": 99.0,
+   "newly_capable_outside_moved": 33,
+   "newly_blocked_outside_moved": 0,
+   "newly_capable_outside_moved_ids": [
+    "MAR00694",
+    "MAR04763",
+    "MAR07745",
+    "MAR09196",
+    "MAR09717",
+    "MAR10268",
+    "MAR10311",
+    "MAR11407",
+    "MAR11584",
+    "MAR20036",
+    "MAR20040",
+    "MAR20041",
+    "THG_RHEA_23748_c",
+    "THG_RHEA_23924_c",
+    "THG_RHEA_35983_c",
+    "THG_RHEA_38323_c",
+    "THG_RHEA_38327_c",
+    "THG_RHEA_38331_c",
+    "THG_RHEA_38611_c",
+    "THG_RHEA_38703_e",
+    "THG_RHEA_38755_e",
+    "THG_RHEA_40327_c",
+    "THG_RHEA_41360_c",
+    "THG_RHEA_42064_c",
+    "THG_RHEA_43416_c",
+    "THG_RHEA_53456_e",
+    "THG_RHEA_53472_e",
+    "THG_RHEA_63324_c",
+    "THG_RHEA_63328_c",
+    "THG_RHEA_75011_c",
+    "THG_RHEA_75031_c",
+    "THG_mar03552_e_0721ac2428d6",
+    "THG_mar03586_e_76c340aefbb1"
+   ],
+   "newly_blocked_outside_moved_ids": []
+  },
+  "a_parent": {
+   "variant": "a_parent",
+   "reactions": 18852,
+   "metabolites": 15298,
+   "compartments": [
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "v",
+    "x"
+   ],
+   "build_seconds": 32.7,
+   "blocked_seconds": 779.9,
+   "fast_engine_seconds": 11.1,
+   "fast_engine_agrees": true,
+   "fast_engine_diff": [],
+   "blocked": 5559,
+   "flux_capable": 13293,
+   "by_origin": {
+    "copy": {
+     "reactions": 3768,
+     "flux_capable": 1024
+    },
+    "exchange": {
+     "reactions": 1654,
+     "flux_capable": 1501
+    },
+    "human_db": {
+     "reactions": 2007,
+     "flux_capable": 392
+    },
+    "native": {
+     "reactions": 11094,
+     "flux_capable": 10152
+    },
+    "ptr": {
+     "reactions": 57,
+     "flux_capable": 57
+    },
+    "rhea_transport": {
+     "reactions": 272,
+     "flux_capable": 167
+    }
+   },
+   "copies_by_letter": {
+    "c": {
+     "reactions": 166,
+     "flux_capable": 59
+    },
+    "e": {
+     "reactions": 366,
+     "flux_capable": 134
+    },
+    "g": {
+     "reactions": 180,
+     "flux_capable": 55
+    },
+    "i": {
+     "reactions": 491,
+     "flux_capable": 50
+    },
+    "l": {
+     "reactions": 100,
+     "flux_capable": 14
+    },
+    "m": {
+     "reactions": 572,
+     "flux_capable": 164
+    },
+    "n": {
+     "reactions": 467,
+     "flux_capable": 70
+    },
+    "r": {
+     "reactions": 738,
+     "flux_capable": 306
+    },
+    "v": {
+     "reactions": 386,
+     "flux_capable": 12
+    },
+    "x": {
+     "reactions": 302,
+     "flux_capable": 160
+    }
+   },
+   "moved": {
+    "rows": 842,
+    "functional_after": 590,
+    "by_origin": {
+     "copy": {
+      "rows": 546,
+      "functional_after": 487
+     },
+     "human_db": {
+      "rows": 292,
+      "functional_after": 99
+     },
+     "ptr": {
+      "rows": 4,
+      "functional_after": 4
+     }
+    },
+    "by_origin_outcome_status": [
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 59
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 487
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 77
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 29
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": false,
+      "n": 2
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 8
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 114
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 62
+     },
+     {
+      "origin": "ptr",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 4
+     }
+    ],
+    "new_reactions": 180,
+    "new_reactions_flux_capable": 66
+   },
+   "biomass": 168.27195371971717,
+   "energy_cycles": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 89,
+    "cycles": [],
+    "positive_assays": []
+   },
+   "energy_seconds": 43.1,
+   "leaks": {
+    "produced": 0,
+    "consumed": 0
+   },
+   "leak_seconds": 101.2,
+   "newly_capable_outside_moved": 33,
+   "newly_blocked_outside_moved": 0,
+   "newly_capable_outside_moved_ids": [
+    "MAR00694",
+    "MAR04763",
+    "MAR07745",
+    "MAR09196",
+    "MAR09717",
+    "MAR10268",
+    "MAR10311",
+    "MAR11407",
+    "MAR11584",
+    "MAR20036",
+    "MAR20040",
+    "MAR20041",
+    "THG_RHEA_23748_c",
+    "THG_RHEA_23924_c",
+    "THG_RHEA_35983_c",
+    "THG_RHEA_38323_c",
+    "THG_RHEA_38327_c",
+    "THG_RHEA_38331_c",
+    "THG_RHEA_38611_c",
+    "THG_RHEA_38703_e",
+    "THG_RHEA_38755_e",
+    "THG_RHEA_40327_c",
+    "THG_RHEA_41360_c",
+    "THG_RHEA_42064_c",
+    "THG_RHEA_43416_c",
+    "THG_RHEA_53456_e",
+    "THG_RHEA_53472_e",
+    "THG_RHEA_63324_c",
+    "THG_RHEA_63328_c",
+    "THG_RHEA_75011_c",
+    "THG_RHEA_75031_c",
+    "THG_mar03552_e_0721ac2428d6",
+    "THG_mar03586_e_76c340aefbb1"
+   ],
+   "newly_blocked_outside_moved_ids": []
+  },
+  "v_to_c": {
+   "variant": "v_to_c",
+   "reactions": 19124,
+   "metabolites": 15613,
+   "compartments": [
+    "a",
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "x"
+   ],
+   "build_seconds": 26.1,
+   "blocked_seconds": 783.8,
+   "fast_engine_seconds": 10.5,
+   "fast_engine_agrees": true,
+   "fast_engine_diff": [],
+   "blocked": 5813,
+   "flux_capable": 13311,
+   "by_origin": {
+    "copy": {
+     "reactions": 3950,
+     "flux_capable": 1071
+    },
+    "exchange": {
+     "reactions": 1654,
+     "flux_capable": 1498
+    },
+    "human_db": {
+     "reactions": 2107,
+     "flux_capable": 374
+    },
+    "native": {
+     "reactions": 11094,
+     "flux_capable": 10147
+    },
+    "ptr": {
+     "reactions": 57,
+     "flux_capable": 57
+    },
+    "rhea_transport": {
+     "reactions": 262,
+     "flux_capable": 164
+    }
+   },
+   "copies_by_letter": {
+    "a": {
+     "reactions": 546,
+     "flux_capable": 45
+    },
+    "c": {
+     "reactions": 166,
+     "flux_capable": 59
+    },
+    "e": {
+     "reactions": 366,
+     "flux_capable": 132
+    },
+    "g": {
+     "reactions": 180,
+     "flux_capable": 55
+    },
+    "i": {
+     "reactions": 491,
+     "flux_capable": 50
+    },
+    "l": {
+     "reactions": 100,
+     "flux_capable": 14
+    },
+    "m": {
+     "reactions": 572,
+     "flux_capable": 164
+    },
+    "n": {
+     "reactions": 467,
+     "flux_capable": 70
+    },
+    "r": {
+     "reactions": 738,
+     "flux_capable": 306
+    },
+    "v": {
+     "reactions": 22,
+     "flux_capable": 16
+    },
+    "x": {
+     "reactions": 302,
+     "flux_capable": 160
+    }
+   },
+   "moved": {
+    "rows": 489,
+    "functional_after": 331,
+    "by_origin": {
+     "copy": {
+      "rows": 386,
+      "functional_after": 295
+     },
+     "human_db": {
+      "rows": 91,
+      "functional_after": 34
+     },
+     "ptr": {
+      "rows": 2,
+      "functional_after": 2
+     },
+     "rhea_transport": {
+      "rows": 10,
+      "functional_after": 0
+     }
+    },
+    "by_origin_outcome_status": [
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 83
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 277
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": false,
+      "n": 2
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 2
+     },
+     {
+      "origin": "copy",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 6
+     },
+     {
+      "origin": "copy",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 16
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 4
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 11
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 1
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 53
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 22
+     },
+     {
+      "origin": "ptr",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 2
+     },
+     {
+      "origin": "rhea_transport",
+      "outcome": "vanishes",
+      "flux_capable": null,
+      "n": 10
+     }
+    ],
+    "new_reactions": 99,
+    "new_reactions_flux_capable": 40
+   },
+   "biomass": 168.27195371971712,
+   "energy_cycles": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 92,
+    "cycles": [],
+    "positive_assays": []
+   },
+   "energy_seconds": 42.0,
+   "leaks": {
+    "produced": 0,
+    "consumed": 0
+   },
+   "leak_seconds": 102.6,
+   "newly_capable_outside_moved": 12,
+   "newly_blocked_outside_moved": 0,
+   "newly_capable_outside_moved_ids": [
+    "MAR04763",
+    "MAR09196",
+    "MAR09717",
+    "MAR11407",
+    "THG_RHEA_16297_c",
+    "THG_RHEA_35983_c",
+    "THG_RHEA_38323_c",
+    "THG_RHEA_38327_c",
+    "THG_RHEA_40327_c",
+    "THG_RHEA_41099_c",
+    "THG_RHEA_43416_c",
+    "THG_RHEA_63324_c"
+   ],
+   "newly_blocked_outside_moved_ids": []
+  },
+  "v_parent": {
+   "variant": "v_parent",
+   "reactions": 19102,
+   "metabolites": 15604,
+   "compartments": [
+    "a",
+    "c",
+    "e",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r",
+    "x"
+   ],
+   "build_seconds": 26.1,
+   "blocked_seconds": 795.3,
+   "fast_engine_seconds": 11.0,
+   "fast_engine_agrees": true,
+   "fast_engine_diff": [],
+   "blocked": 5807,
+   "flux_capable": 13295,
+   "by_origin": {
+    "copy": {
+     "reactions": 3928,
+     "flux_capable": 1055
+    },
+    "exchange": {
+     "reactions": 1654,
+     "flux_capable": 1498
+    },
+    "human_db": {
+     "reactions": 2107,
+     "flux_capable": 374
+    },
+    "native": {
+     "reactions": 11094,
+     "flux_capable": 10147
+    },
+    "ptr": {
+     "reactions": 57,
+     "flux_capable": 57
+    },
+    "rhea_transport": {
+     "reactions": 262,
+     "flux_capable": 164
+    }
+   },
+   "copies_by_letter": {
+    "a": {
+     "reactions": 546,
+     "flux_capable": 45
+    },
+    "c": {
+     "reactions": 166,
+     "flux_capable": 59
+    },
+    "e": {
+     "reactions": 366,
+     "flux_capable": 132
+    },
+    "g": {
+     "reactions": 180,
+     "flux_capable": 55
+    },
+    "i": {
+     "reactions": 491,
+     "flux_capable": 50
+    },
+    "l": {
+     "reactions": 100,
+     "flux_capable": 14
+    },
+    "m": {
+     "reactions": 572,
+     "flux_capable": 164
+    },
+    "n": {
+     "reactions": 467,
+     "flux_capable": 70
+    },
+    "r": {
+     "reactions": 738,
+     "flux_capable": 306
+    },
+    "x": {
+     "reactions": 302,
+     "flux_capable": 160
+    }
+   },
+   "moved": {
+    "rows": 489,
+    "functional_after": 394,
+    "by_origin": {
+     "copy": {
+      "rows": 386,
+      "functional_after": 358
+     },
+     "human_db": {
+      "rows": 91,
+      "functional_after": 34
+     },
+     "ptr": {
+      "rows": 2,
+      "functional_after": 2
+     },
+     "rhea_transport": {
+      "rows": 10,
+      "functional_after": 0
+     }
+    },
+    "by_origin_outcome_status": [
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 28
+     },
+     {
+      "origin": "copy",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 358
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": false,
+      "n": 4
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing",
+      "flux_capable": true,
+      "n": 11
+     },
+     {
+      "origin": "human_db",
+      "outcome": "merge-existing-narrower",
+      "flux_capable": true,
+      "n": 1
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": false,
+      "n": 53
+     },
+     {
+      "origin": "human_db",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 22
+     },
+     {
+      "origin": "ptr",
+      "outcome": "new",
+      "flux_capable": true,
+      "n": 2
+     },
+     {
+      "origin": "rhea_transport",
+      "outcome": "vanishes",
+      "flux_capable": null,
+      "n": 10
+     }
+    ],
+    "new_reactions": 77,
+    "new_reactions_flux_capable": 24
+   },
+   "biomass": 168.27195371971717,
+   "energy_cycles": {
+    "passed": true,
+    "status": "evaluated",
+    "tested": 92,
+    "cycles": [],
+    "positive_assays": []
+   },
+   "energy_seconds": 41.6,
+   "leaks": {
+    "produced": 0,
+    "consumed": 0
+   },
+   "leak_seconds": 98.7,
+   "newly_capable_outside_moved": 12,
+   "newly_blocked_outside_moved": 0,
+   "newly_capable_outside_moved_ids": [
+    "MAR04763",
+    "MAR09196",
+    "MAR09717",
+    "MAR11407",
+    "THG_RHEA_16297_c",
+    "THG_RHEA_35983_c",
+    "THG_RHEA_38323_c",
+    "THG_RHEA_38327_c",
+    "THG_RHEA_40327_c",
+    "THG_RHEA_41099_c",
+    "THG_RHEA_43416_c",
+    "THG_RHEA_63324_c"
+   ],
+   "newly_blocked_outside_moved_ids": []
+  }
+ },
+ "leak_ids": {
+  "reference": {
+   "produced": [],
+   "consumed": []
+  },
+  "a_to_c": {
+   "produced": [],
+   "consumed": []
+  },
+  "a_to_e": {
+   "produced": [],
+   "consumed": []
+  },
+  "a_best": {
+   "produced": [],
+   "consumed": []
+  },
+  "a_parent": {
+   "produced": [],
+   "consumed": []
+  },
+  "v_to_c": {
+   "produced": [],
+   "consumed": []
+  },
+  "v_parent": {
+   "produced": [],
+   "consumed": []
+  }
+ },
+ "variants_table": [
+  {
+   "model": "reference",
+   "reactions": 19514,
+   "metabolites": 16299,
+   "flux_capable": 13276,
+   "blocked": 6238,
+   "delta_flux_capable_vs_reference": 0,
+   "moved_reactions": "",
+   "copies_merge_existing": "",
+   "copies_duplicate": "",
+   "copies_new": "",
+   "all_merge_existing": "",
+   "all_duplicate": "",
+   "all_new": "",
+   "all_vanishes": "",
+   "new_reactions_flux_capable": "",
+   "moved_functional_after": "",
+   "copies_functional_after": "",
+   "newly_capable_outside_moved": "",
+   "newly_blocked_outside_moved": "",
+   "biomass": 168.272,
+   "energy_passed": true,
+   "energy_tested": 99,
+   "energy_cycles": "",
+   "leaks_produced": 0,
+   "leaks_consumed": 0,
+   "fast_engine_agrees": true
+  },
+  {
+   "model": "a_to_c",
+   "reactions": 18928,
+   "metabolites": 15380,
+   "flux_capable": 13316,
+   "blocked": 5612,
+   "delta_flux_capable_vs_reference": 40,
+   "moved_reactions": 842,
+   "copies_merge_existing": 474,
+   "copies_duplicate": 0,
+   "copies_new": 72,
+   "all_merge_existing": 586,
+   "all_duplicate": 0,
+   "all_new": 256,
+   "all_vanishes": 0,
+   "new_reactions_flux_capable": 95,
+   "moved_functional_after": 529,
+   "copies_functional_after": 427,
+   "newly_capable_outside_moved": 27,
+   "newly_blocked_outside_moved": 0,
+   "biomass": 168.272,
+   "energy_passed": true,
+   "energy_tested": 89,
+   "energy_cycles": "",
+   "leaks_produced": 0,
+   "leaks_consumed": 0,
+   "fast_engine_agrees": true
+  },
+  {
+   "model": "a_to_e",
+   "reactions": 19270,
+   "metabolites": 15653,
+   "flux_capable": 13463,
+   "blocked": 5807,
+   "delta_flux_capable_vs_reference": 187,
+   "moved_reactions": 842,
+   "copies_merge_existing": 229,
+   "copies_duplicate": 6,
+   "copies_new": 311,
+   "all_merge_existing": 237,
+   "all_duplicate": 6,
+   "all_new": 598,
+   "all_vanishes": 1,
+   "new_reactions_flux_capable": 237,
+   "moved_functional_after": 403,
+   "copies_functional_after": 316,
+   "newly_capable_outside_moved": 32,
+   "newly_blocked_outside_moved": 0,
+   "biomass": 168.272,
+   "energy_passed": true,
+   "energy_tested": 89,
+   "energy_cycles": "",
+   "leaks_produced": 0,
+   "leaks_consumed": 0,
+   "fast_engine_agrees": true
+  },
+  {
+   "model": "a_best",
+   "reactions": 18897,
+   "metabolites": 15357,
+   "flux_capable": 13303,
+   "blocked": 5594,
+   "delta_flux_capable_vs_reference": 27,
+   "moved_reactions": 842,
+   "copies_merge_existing": 501,
+   "copies_duplicate": 0,
+   "copies_new": 45,
+   "all_merge_existing": 617,
+   "all_duplicate": 0,
+   "all_new": 225,
+   "all_vanishes": 0,
+   "new_reactions_flux_capable": 76,
+   "moved_functional_after": 547,
+   "copies_functional_after": 444,
+   "newly_capable_outside_moved": 33,
+   "newly_blocked_outside_moved": 0,
+   "biomass": 168.272,
+   "energy_passed": true,
+   "energy_tested": 89,
+   "energy_cycles": "",
+   "leaks_produced": 0,
+   "leaks_consumed": 0,
+   "fast_engine_agrees": true
+  },
+  {
+   "model": "a_parent",
+   "reactions": 18852,
+   "metabolites": 15298,
+   "flux_capable": 13293,
+   "blocked": 5559,
+   "delta_flux_capable_vs_reference": 17,
+   "moved_reactions": 842,
+   "copies_merge_existing": 546,
+   "copies_duplicate": 0,
+   "copies_new": 0,
+   "all_merge_existing": 662,
+   "all_duplicate": 0,
+   "all_new": 180,
+   "all_vanishes": 0,
+   "new_reactions_flux_capable": 66,
+   "moved_functional_after": 590,
+   "copies_functional_after": 487,
+   "newly_capable_outside_moved": 33,
+   "newly_blocked_outside_moved": 0,
+   "biomass": 168.272,
+   "energy_passed": true,
+   "energy_tested": 89,
+   "energy_cycles": "",
+   "leaks_produced": 0,
+   "leaks_consumed": 0,
+   "fast_engine_agrees": true
+  },
+  {
+   "model": "v_to_c",
+   "reactions": 19124,
+   "metabolites": 15613,
+   "flux_capable": 13311,
+   "blocked": 5813,
+   "delta_flux_capable_vs_reference": 35,
+   "moved_reactions": 489,
+   "copies_merge_existing": 364,
+   "copies_duplicate": 0,
+   "copies_new": 22,
+   "all_merge_existing": 380,
+   "all_duplicate": 0,
+   "all_new": 99,
+   "all_vanishes": 10,
+   "new_reactions_flux_capable": 40,
+   "moved_functional_after": 331,
+   "copies_functional_after": 295,
+   "newly_capable_outside_moved": 12,
+   "newly_blocked_outside_moved": 0,
+   "biomass": 168.272,
+   "energy_passed": true,
+   "energy_tested": 92,
+   "energy_cycles": "",
+   "leaks_produced": 0,
+   "leaks_consumed": 0,
+   "fast_engine_agrees": true
+  },
+  {
+   "model": "v_parent",
+   "reactions": 19102,
+   "metabolites": 15604,
+   "flux_capable": 13295,
+   "blocked": 5807,
+   "delta_flux_capable_vs_reference": 19,
+   "moved_reactions": 489,
+   "copies_merge_existing": 386,
+   "copies_duplicate": 0,
+   "copies_new": 0,
+   "all_merge_existing": 402,
+   "all_duplicate": 0,
+   "all_new": 77,
+   "all_vanishes": 10,
+   "new_reactions_flux_capable": 24,
+   "moved_functional_after": 394,
+   "copies_functional_after": 358,
+   "newly_capable_outside_moved": 12,
+   "newly_blocked_outside_moved": 0,
+   "biomass": 168.272,
+   "energy_passed": true,
+   "energy_tested": 92,
+   "energy_cycles": "",
+   "leaks_produced": 0,
+   "leaks_consumed": 0,
+   "fast_engine_agrees": true
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+model,reactions,metabolites,flux_capable,blocked,delta_flux_capable_vs_reference,moved_reactions,copies_merge_existing,copies_duplicate,copies_new,all_merge_existing,all_duplicate,all_new,all_vanishes,new_reactions_flux_capable,moved_functional_after,copies_functional_after,newly_capable_outside_moved,newly_blocked_outside_moved,biomass,energy_passed,energy_tested,energy_cycles,leaks_produced,leaks_consumed,fast_engine_agrees
+reference,19514,16299,13276,6238,0,,,,,,,,,,,,,,168.272,True,99,,0,0,True
+a_to_c,18928,15380,13316,5612,40,842,474,0,72,586,0,256,0,95,529,427,27,0,168.272,True,89,,0,0,True
+a_to_e,19270,15653,13463,5807,187,842,229,6,311,237,6,598,1,237,403,316,32,0,168.272,True,89,,0,0,True
+a_best,18897,15357,13303,5594,27,842,501,0,45,617,0,225,0,76,547,444,33,0,168.272,True,89,,0,0,True
+a_parent,18852,15298,13293,5559,17,842,546,0,0,662,0,180,0,66,590,487,33,0,168.272,True,89,,0,0,True
+v_to_c,19124,15613,13311,5813,35,489,364,0,22,380,0,99,10,40,331,295,12,0,168.272,True,92,,0,0,True
+v_parent,19102,15604,13295,5807,19,489,386,0,0,402,0,77,10,24,394,358,12,0,168.272,True,92,,0,0,True

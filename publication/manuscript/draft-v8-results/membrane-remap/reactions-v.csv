@@ -1,0 +1,490 @@
+reaction,origin,flux_capable_reference,name,subsystem,v_to_c_target,v_to_c_outcome,v_to_c_into,v_parent_target,v_parent_outcome,v_parent_into,v_to_c_flux_capable_after,v_parent_flux_capable_after
+GAPFILL_PTR_THG_mam03146_a_392ad657d9d4_THG_mam03146_v_53e9ae81e114,ptr,True,,,c,new,,c,new,,True,True
+GAPFILL_PTR_THG_mam03146_r_8081e63e22d9_THG_mam03146_v_53e9ae81e114,ptr,True,,,c,new,,c,new,,True,True
+THG_RHEA_11260_v,human_db,False,NADPH + O2 + H(+) = H2O2 + NADP(+),Human Database (Rhea),c,merge-existing,MAR07701,c,merge-existing,MAR07701,True,True
+THG_RHEA_11392_v,human_db,False,"1D-myo-inositol 1,3,4,5-tetrakisphosphate + H2O = 1D-myo-inositol 1,3,4-trisphosphate + phosphate",Human Database (Rhea),c,merge-existing,MAR06565,c,merge-existing,MAR06565,True,True
+THG_RHEA_11964_v,human_db,False,"5,6alpha-epoxy-5alpha-cholestan-3beta-ol + H2O = 5alpha-cholestane-3beta,5,6beta-triol",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_12208_v,human_db,False,4-methylumbelliferyl acetate + H2O = 4-methylumbelliferone + acetate + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_13065_v,human_db,False,ATP + H2O = ADP + phosphate + H(+),Human Database (Rhea),c,merge-existing,MAR03964,c,merge-existing,MAR03964,True,True
+THG_RHEA_13609_v,human_db,False,"a 1,2-diacyl-sn-glycero-3-phospho-(1D-myo-inositol-3-phosphate) + ATP = a 1,2-diacyl-sn-glycero-3-phospho-(1D-myo-inositol-3,5-bisphosphate) + ADP + H(+)",Human Database (Rhea),c,merge-existing,MAR08815,c,merge-existing,MAR08815,True,True
+THG_RHEA_15113_v,human_db,False,"5,6beta-epoxy-5beta-cholestan-3beta-ol + H2O = 5alpha-cholestane-3beta,5,6beta-triol",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_18201_v,human_db,False,"(6R)-L-erythro-5,6,7,8-tetrahydrobiopterin + L-tyrosine + O2 = (4aS,6R)-4a-hydroxy-L-erythro-5,6,7,8-tetrahydrobiopterin + L-dopa",Human Database (Rhea),c,merge-existing,THG_RHEA_18201_c,c,merge-existing,THG_RHEA_18201_c,False,False
+THG_RHEA_19117_v,human_db,False,dopamine + 2 L-ascorbate + O2 = (R)-noradrenaline + 2 monodehydro-L-ascorbate radical + H2O,Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_19797_v,human_db,False,"1D-myo-inositol 1,4,5-trisphosphate + H2O = 1D-myo-inositol 1,4-bisphosphate + phosphate",Human Database (Rhea),c,merge-existing,MAR06560,c,merge-existing,MAR06560,True,True
+THG_RHEA_20381_v,human_db,False,"androsterone + NAD(+) = 5alpha-androstan-3,17-dione + NADH + H(+)",Human Database (Rhea),c,merge-existing-narrower,MAR02016,c,merge-existing-narrower,MAR02016,True,True
+THG_RHEA_26132_v,human_db,False,"2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-glycerol + H2O = glycerol + (5Z,8Z,11Z,14Z)-eicosatetraenoate + H(+)",Human Database (Rhea),c,merge-existing,MAR01347,c,merge-existing,MAR01347,True,True
+THG_RHEA_27453_v,human_db,False,iodide + L-tyrosine + NADP(+) = 3-iodo-L-tyrosine + NADPH,Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_28486_vc,rhea_transport,False,Fe(2+)(in) = Fe(2+)(out),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_28703_vc,rhea_transport,False,Cu(2+)(in) = Cu(2+)(out),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_29351_vc,rhea_transport,True,Zn(2+)(in) = Zn(2+)(out),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_29387_v,human_db,False,CTP + H2O = CDP + phosphate + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_29463_vc,rhea_transport,False,K(+)(in) = K(+)(out),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_29671_vc,rhea_transport,True,Ca(2+)(in) = Ca(2+)(out),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_29675_vc,rhea_transport,False,glycerol(in) = glycerol(out),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_32955_v,human_db,False,"a 1,2-diacyl-sn-glycero-3-phospho-(1D-myo-inositol-3,5-bisphosphate) + H2O = a 1,2-diacyl-sn-glycero-3-phospho-(1D-myo-inositol-3-phosphate) + phosphate",Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_34963_vc,rhea_transport,False,Na(+)(in) = Na(+)(out),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_35607_v,human_db,False,acetoin + NADP(+) = diacetyl + NADPH + H(+),Human Database (Rhea),c,merge-existing,THG_RHEA_35607_c,c,merge-existing,THG_RHEA_35607_c,False,False
+THG_RHEA_36139_v,human_db,False,(E)-hexadec-2-enoate + ATP + CoA = (2E)-hexadecenoyl-CoA + AMP + diphosphate,Human Database (Rhea),c,merge-existing,THG_RHEA_36139_c,c,merge-existing,THG_RHEA_36139_c,True,True
+THG_RHEA_38487_v,human_db,False,1-(9Z-octadecenoyl)-glycerol + H2O = glycerol + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_38491_v,human_db,False,2-(9Z-octadecenoyl)-glycerol + H2O = glycerol + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_38507_v,human_db,False,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycerol + H2O = 2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-glycerol + octadecanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_38511_v,human_db,False,"1,2-di-(9Z-octadecenoyl)-sn-glycerol + H2O = 2-(9Z-octadecenoyl)-glycerol + (9Z)-octadecenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_38515_v,human_db,False,"1-(9Z-octadecenoyl)-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycerol + H2O = 2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-glycerol + (9Z)-octadecenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_38519_v,human_db,False,1-(9Z-octadecenoyl)-2-octadecanoyl-sn-glycerol + H2O = 2-octadecanoylglycerol + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_38523_v,human_db,False,"1-(9Z-octadecenoyl)-2-(9Z,12Z-octadecadienoyl)-sn-glycerol + H2O = 2-(9Z,12Z-octadecadienoyl)-glycerol + (9Z)-octadecenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_38527_v,human_db,False,"1-(9Z-octadecenoyl)-2-O-(5Z,8Z,11Z,14Z-eicosatetraenyl)-sn-glycerol + H2O = 2-O-(5Z,8Z,11Z,14Z)-eicosatetraenylglycerol + (9Z)-octadecenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_38575_v,human_db,False,"1,2,3-tri-(9Z-octadecenoyl)-glycerol + H2O = di-(9Z)-octadecenoylglycerol + (9Z)-octadecenoate + H(+)",Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_38779_v,human_db,False,1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine + H2O = 1-hexadecanoyl-sn-glycero-3-phosphocholine + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_39955_v,human_db,False,(9Z-octadecenoyl)-glycerol + H2O = glycerol + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_39963_v,human_db,False,2-hexadecanoylglycerol + H2O = glycerol + hexadecanoate + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40323_v,human_db,False,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycerol + ATP = 1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate + ADP + H(+)",Human Database (Rhea),c,merge-existing,THG_RHEA_40323_c,c,merge-existing,THG_RHEA_40323_c,False,False
+THG_RHEA_40327_v,human_db,False,"1,2-di-(9Z-octadecenoyl)-sn-glycerol + ATP = 1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphate + ADP + H(+)",Human Database (Rhea),c,merge-existing,THG_RHEA_40327_c,c,merge-existing,THG_RHEA_40327_c,True,True
+THG_RHEA_40427_v,human_db,False,"1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine + H2O = 1-hexadecanoyl-sn-glycero-3-phosphocholine + (5Z,8Z,11Z,14Z)-eicosatetraenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40431_v,human_db,False,"1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphoethanolamine + H2O = 1-hexadecanoyl-sn-glycero-3-phosphoethanolamine + (5Z,8Z,11Z,14Z)-eicosatetraenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40435_v,human_db,False,1-hexadecanoyl-sn-glycero-3-phosphocholine + H2O = sn-glycerol 3-phosphocholine + hexadecanoate + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_40463_v,human_db,False,"1',3'-bis[1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phospho]-glycerol + H2O = 1'-[1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phospho]-3'-[1-(9Z-octadecenoyl)-sn-glycero-3-phospho]-glycerol + (9Z)-octadecenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40467_v,human_db,False,"1'-[1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phospho]-3'-[1-(9Z-octadecenoyl)-sn-glycero-3-phospho]-glycerol + H2O = 1',3'-bis-[1-(9Z-octadecenoyl)-sn-glycero-3-phospho]-glycerol + (9Z)-octadecenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40475_v,human_db,False,"1,2,3-tributanoylglycerol + H2O = dibutanoylglycerol + butanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40479_v,human_db,False,1-O-hexadecyl-2-acetyl-sn-glycero-3-phosphocholine + H2O = 1-O-hexadecyl-sn-glycero-3-phosphocholine + acetate + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40519_v,human_db,False,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine + H2O = 1-octadecanoyl-sn-glycero-3-phosphocholine + (5Z,8Z,11Z,14Z)-eicosatetraenoate + H(+)",Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_40571_v,human_db,False,"1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine + H2O = 2-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-sn-glycero-3-phosphocholine + hexadecanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40811_v,human_db,False,"1-hexadecanoyl-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine + H2O = (9Z,12Z)-octadecadienoate + 1-hexadecanoyl-sn-glycero-3-phosphocholine + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_40815_v,human_db,False,"1-hexadecanoyl-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphoethanolamine + H2O = 1-hexadecanoyl-sn-glycero-3-phosphoethanolamine + (9Z,12Z)-octadecadienoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_41163_v,human_db,False,1-O-hexadecyl-2-amino-sn-glycerol + ATP = 1-O-hexadecyl-2-desoxy-2-amino-sn-glycero-3-phosphate + ADP + H(+),Human Database (Rhea),c,merge-existing,THG_RHEA_41163_c,c,merge-existing,THG_RHEA_41163_c,False,False
+THG_RHEA_41215_v,human_db,False,"1-octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phospho-(1D-myo-inositol) + H2O = 1-octadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol) + (5Z,8Z,11Z,14Z)-eicosatetraenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_41223_v,human_db,False,"1,2-dihexadecanoyl-sn-glycero-3-phosphocholine + H2O = 1-hexadecanoyl-sn-glycero-3-phosphocholine + hexadecanoate + H(+)",Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_41752_v,human_db,False,1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phospho-L-serine + H2O = 1-hexadecanoyl-sn-glycero-3-phospho-L-serine + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_41980_v,human_db,False,"3alpha-hydroxy-5alpha-pregnan-20-one + NAD(+) = 5alpha-pregnane-3,20-dione + NADH + H(+)",Human Database (Rhea),c,merge-existing,MAR02004,c,merge-existing,MAR02004,True,True
+THG_RHEA_42004_v,human_db,False,"5alpha-androstane-3alpha,17beta-diol + NAD(+) = 17beta-hydroxy-5alpha-androstan-3-one + NADH + H(+)",Human Database (Rhea),c,merge-existing,THG_RHEA_42004_c,c,merge-existing,THG_RHEA_42004_c,True,True
+THG_RHEA_42184_v,human_db,False,"5alpha-androstane-3beta,17beta-diol + NAD(+) = 17beta-hydroxy-5alpha-androstan-3-one + NADH + H(+)",Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_42188_v,human_db,False,"3beta-hydroxy-5alpha-androstan-17-one + NAD(+) = 5alpha-androstan-3,17-dione + NADH + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_42328_v,human_db,False,"1,2-dioctanoyl-sn-glycero-3-phospho-(1-D-myo-inositol-3-phosphate) + H2O = 1,2-dioctanoyl-sn-glycero-3-phospho-(1D-myo-inositol) + phosphate",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_43236_v,human_db,False,"1,2-dihexadecanoyl-sn-glycero-3-phosphate + H2O = 1,2-dihexadecanoyl-sn-glycerol + phosphate",Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_43244_v,human_db,False,"1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphate + H2O = 1,2-di-(9Z-octadecenoyl)-sn-glycerol + phosphate",Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_43904_v,human_db,False,"all-trans-retinol + 1,2-dihexadecanoyl-sn-glycero-3-phosphocholine = all-trans-retinyl hexadecanoate + 2-hexadecanoyl-sn-glycero-3-phosphocholine",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_44312_v,human_db,False,1-tetradecanoylglycerol + H2O = tetradecanoate + glycerol + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_44316_v,human_db,False,1-dodecanoylglycerol + H2O = dodecanoate + glycerol + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_44320_v,human_db,False,1-decanoylglycerol + H2O = decanoate + glycerol + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_44328_v,human_db,False,1-octanoylglycerol + H2O = octanoate + glycerol + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_44524_v,human_db,False,1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphoglycerol + H2O = 1-hexadecanoyl-sn-glycero-3-phosphoglycerol + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_44728_v,human_db,False,"1-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-glycerol + H2O = glycerol + (5Z,8Z,11Z,14Z)-eicosatetraenoate + H(+)",Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_44732_v,human_db,False,"2-(9Z,12Z-octadecadienoyl)-glycerol + H2O = (9Z,12Z)-octadecadienoate + glycerol + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_44872_v,human_db,False,"1,2-dihexadecanoyl-sn-glycero-3-phosphocholine + H2O = 1,2-dihexadecanoyl-sn-glycero-3-phosphate + choline + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_45172_v,human_db,False,"1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphoethanolamine + 1,2-dihexadecanoyl-sn-glycero-3-phosphocholine = N-hexadecanoyl-1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphoethanolamine + 2-hexadecanoyl-sn-glycero-3-phosphocholine + H(+)",Human Database (Rhea),c,merge-existing,THG_RHEA_45172_c,c,merge-existing,THG_RHEA_45172_c,True,True
+THG_RHEA_45424_v,human_db,False,"N-hexadecanoyl-1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphoethanolamine + H2O = N-hexadecanoyl-1-(9Z-octadecenoyl)-sn-glycero-3-phosphoethanolamine + (9Z)-octadecenoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_45540_v,human_db,False,"N-hexadecanoyl-1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphoethanolamine + H2O = N-hexadecanoylethanolamine + 1,2-di-(9Z-octadecenoyl)-sn-glycero-3-phosphate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_45632_v,human_db,False,"1,2-dioctanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,5-bisphosphate) + H2O = 1,2-dioctanoyl-sn-glycero-3-phospho-(1D-myo-inositol-5-phosphate) + phosphate",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_45636_v,human_db,False,"1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,5-bisphosphate) + H2O = 1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-5-phosphate) + phosphate",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_47864_v,human_db,False,"1,2,3-trioctanoylglycerol + H2O = dioctanoylglycerol + octanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_47868_v,human_db,False,di-(9Z)-octadecenoylglycerol + H2O = (9Z-octadecenoyl)-glycerol + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_47940_v,human_db,False,a ganglioside GM2 (d18:1(4E)) + H2O = a ganglioside GM3 (d18:1(4E)) + N-acetyl-beta-D-galactosamine,Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_48024_v,human_db,False,"1,2,3-tripropanoylglycerol + H2O = dipropanoylglycerol + propanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_48036_v,human_db,False,a globoside Gb4Cer (d18:1(4E)) + H2O = a globoside Gb3Cer (d18:1(4E)) + N-acetyl-beta-D-galactosamine,Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_48428_v,human_db,False,"1-(9Z,12Z-octadecadienoyl)-glycerol + H2O = (9Z,12Z)-octadecadienoate + glycerol + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_48516_v,human_db,False,"1,2-didodecanoyl-3-O-[alpha-D-galactosyl-(1->6)-beta-D-galactosyl]-sn-glycerol + H2O = dodecanoyl-3-O-[alpha-D-galactosyl-(1->6)-beta-D-galactosyl]-sn-glycerol + dodecanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_48536_v,human_db,False,"1-beta-D-galactosyl-2,3-didodecanoyl-sn-glycerol + H2O = 1-beta-D-galactosyl-dodecanoyl-sn-glycerol + dodecanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_48540_v,human_db,False,"1,2-didodecanoyl-3-beta-D-galactosyl-sn-glycerol + H2O = dodecanoyl-3-beta-D-galactosyl-sn-glycerol + dodecanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_48692_v,human_db,False,"1,2-dioctanoyl-3-O-[alpha-D-galactosyl-(1->6)-beta-D-galactosyl]-sn-glycerol + H2O = octanoyl-3-O-[alpha-D-galactosyl-(1->6)-beta-D-galactosyl]-sn-glycerol + octanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_48696_v,human_db,False,"1,2-dioctanoyl-3-O-beta-D-galactosyl-sn-glycerol + H2O = octanoyl-3-(beta-D-galactosyl)-sn-glycerol + octanoate + H(+)",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_50884_v,human_db,False,(9Z)-octadecenoyl-sn-glycero-3-phosphate + H2O = (9Z-octadecenoyl)-glycerol + phosphate,Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_55712_v,human_db,False,3-(9Z-octadecenoyl)-sn-glycero-1-phospho-(3'-(9Z-octadecenoyl)-1'-sn-glycerol) + H2O = 3-(9Z-octadecenoyl)-sn-glycero-1-phospho-(1'-sn-glycerol) + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_62040_v,human_db,False,N-(octanoyl)-sphing-4-enine-1-phosphate + H2O = N-octanoylsphing-4-enine + phosphate,Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_62160_v,human_db,False,N-(9Z-octadecenoyl)-ethanolamine phosphate + H2O = N-(9Z-octadecenoyl) ethanolamine + phosphate,Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_63996_v,human_db,False,1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphate + H2O = 1-hexadecanoyl-sn-glycero-3-phosphate + (9Z)-octadecenoate + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_64372_v,human_db,False,beta-D-GalNAc-(1->4)-alpha-L-IdoA-(1->3)-beta-D-GalNAc-4-sulfate-(1->4)-alpha-L-IdoA-(1->3)-D-GalNAc-4-sulfate + H2O = alpha-L-IdoA-(1->3)-beta-D-GalNAc-4-sulfate-(1->4)-alpha-L-IdoA-(1->3)-D-GalNAc-4-sulfate + N-acetyl-D-galactosamine,Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_64384_v,human_db,False,N-acetyl-beta-D-6-sulfogalactosaminyl-(1->4)-alpha-L-iduronyl-(1->3)-N-acetyl-D-6-sulfogalactosamine + H2O = alpha-L-iduronyl-(1->3)-N-acetyl-D-6-sulfogalactosamine + N-acetyl-D-6-sulfogalactosamine,Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_64900_v,human_db,False,UTP + H2O = UDP + phosphate + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_66016_v,human_db,False,bromide + H2O2 = hypobromite + H2O,Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_68388_v,human_db,False,"2 5,6-dihydroxyindole-2-carboxylate + O2 = 2 indole-5,6-quinone-2-carboxylate + 2 H2O",Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_69420_v,human_db,False,iodide + H2O2 = hypoiodite + H2O,Human Database (Rhea),c,new,,c,new,,False,False
+THG_RHEA_71767_v,human_db,False,2 Fe(2+) + NADP(+) + H(+) = 2 Fe(3+) + NADPH,Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_72627_vc,rhea_transport,False,Zn(2+)(in) + 2 H(+)(out) = Zn(2+)(out) + 2 H(+)(in),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_74375_vc,rhea_transport,False,H2O2(out) = H2O2(in),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_RHEA_78939_v,human_db,False,1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine + H2O = 1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycerol + phosphocholine + H(+),Human Database (Rhea),c,new,,c,new,,True,True
+THG_RHEA_82863_vc,rhea_transport,True,Zn(2+)(in) + Ca(2+)(out) = Zn(2+)(out) + Ca(2+)(in),Transport reactions,c,vanishes,,c,vanishes,,,
+THG_mar00001_v_646f2549e59d,copy,False,lipoprotein lipase (chylomicron),,c,merge-existing,THG_mar00001_c_65d34bbdcaa0,e,merge-existing,MAR00001,False,True
+THG_mar00003_v_64013f9734b0,copy,False,"1,2-diacyl-sn-glycerol acylhydrolase",,c,merge-existing,THG_mar00003_c_572988fdc026,e,merge-existing,MAR00003,False,True
+THG_mar00005_v_e65375a9c8c5,copy,False,1-acylglycerol acylhydrolase,,c,merge-existing,MAR00005,c,merge-existing,MAR00005,True,True
+THG_mar00006_v_92f498243a88,copy,False,lipoprotein lipase (VLDL),,c,merge-existing,THG_mar00006_c_25c7e8700a41,e,merge-existing,MAR00006,False,True
+THG_mar00010_v_6099c57ede7d,copy,False,1-acylglycerol acylhydrolase,,c,merge-existing,MAR00010,c,merge-existing,MAR00010,True,True
+THG_mar00072_v_05bdbdfcbf70,copy,False,"Alpha-Amylase, Extracellular (Glygn2 -> Glygn4)",,c,new,,e,merge-existing,MAR00072,False,True
+THG_mar00141_v_d7bd6dc8053e,copy,True,Diacylglycerol Phosphate Kinase (Homo Sapiens),,c,merge-existing-narrower,MAR00604,n,merge-existing,MAR00141,True,True
+THG_mar00188_v_b6e33b8a61e2,copy,False,long-chain-fatty-acid-CoA ligase (lauric acid),,c,merge-existing,MAR00188,c,merge-existing,MAR00188,True,True
+THG_mar00192_v_c7517554ad03,copy,False,long-chain-fatty-acid-CoA ligase (tridecylic acid),,c,merge-existing,MAR00192,c,merge-existing,MAR00192,True,True
+THG_mar00196_v_81c8d93e6b1b,copy,False,long-chain-fatty-acid-CoA ligase (myristic acid),,c,merge-existing,MAR00196,c,merge-existing,MAR00196,True,True
+THG_mar00200_v_fcfc4d241b2c,copy,False,long-chain-fatty-acid-CoA ligase ((9E)-tetradecenoic acid),,c,merge-existing,MAR00200,c,merge-existing,MAR00200,True,True
+THG_mar00204_v_e5c848b90f2e,copy,False,long-chain-fatty-acid-CoA ligase ((7Z)-tetradecenoic acid),,c,merge-existing,MAR00204,c,merge-existing,MAR00204,True,True
+THG_mar00209_v_9536bdf02cb7,copy,False,long-chain-fatty-acid-CoA ligase (physeteric acid),,c,merge-existing,MAR00209,c,merge-existing,MAR00209,True,True
+THG_mar00213_v_3426284a3ee1,copy,False,long-chain-fatty-acid-CoA ligase (pentadecylic acid),,c,merge-existing,MAR00213,c,merge-existing,MAR00213,True,True
+THG_mar00217_v_efae9a0d53b9,copy,False,Palmitate:CoA ligase (AMP-forming),,c,merge-existing,MAR00217,c,merge-existing,MAR00217,True,True
+THG_mar00226_v_ad8c1b583b77,copy,False,long-chain-fatty-acid-CoA ligase (palmitolate),,c,merge-existing,MAR00226,c,merge-existing,MAR00226,True,True
+THG_mar00233_v_56f9004b1d7b,copy,False,long-chain-fatty-acid-CoA ligase (7-palmitoleic acid),,c,merge-existing,MAR00233,c,merge-existing,MAR00233,True,True
+THG_mar00237_v_3d5ef58b5e25,copy,False,long-chain-fatty-acid-CoA ligase (margaric acid),,c,merge-existing,MAR00237,c,merge-existing,MAR00237,True,True
+THG_mar00241_v_7d760e568530,copy,False,long-chain-fatty-acid-CoA ligase ((10Z)-heptadecenoic acid),,c,merge-existing,MAR00241,c,merge-existing,MAR00241,True,True
+THG_mar00245_v_ef8f285cb55d,copy,False,long-chain-fatty-acid-CoA ligase (9-heptadecylenic acid),,c,merge-existing,MAR00245,c,merge-existing,MAR00245,True,True
+THG_mar00249_v_bb5bfeeaec81,copy,False,long-chain-fatty-acid-CoA ligase (stearate),,c,merge-existing,MAR00249,c,merge-existing,MAR00249,True,True
+THG_mar00255_v_329789611cd4,copy,False,long-chain-fatty-acid-CoA ligase ((13Z)-octadecenoic acid),,c,merge-existing,MAR00255,c,merge-existing,MAR00255,True,True
+THG_mar00259_v_489b16bd460b,copy,False,long-chain-fatty-acid-CoA ligase (cis-vaccenic acid),,c,merge-existing,MAR00259,c,merge-existing,MAR00259,True,True
+THG_mar00263_v_2a25bea261b7,copy,False,long-chain-fatty-acid-CoA ligase (oleate),,c,merge-existing,MAR00263,c,merge-existing,MAR00263,True,True
+THG_mar00267_v_e463519c918b,copy,False,long-chain-fatty-acid-CoA ligase (elaidate),,c,merge-existing,MAR00267,c,merge-existing,MAR00267,True,True
+THG_mar00271_v_3d658bb8d94a,copy,False,long-chain-fatty-acid-CoA ligase ((7Z)-octadecenoic acid),,c,merge-existing,MAR00271,c,merge-existing,MAR00271,True,True
+THG_mar00275_v_1730403a035a,copy,False,"long-chain-fatty-acid-CoA ligase ((6Z,9Z)-octadecadienoic acid)",,c,merge-existing,MAR00275,c,merge-existing,MAR00275,True,True
+THG_mar00279_v_6311d3c7517e,copy,False,long-chain-fatty-acid-CoA ligase (nonadecylic acid),,c,merge-existing,MAR00279,c,merge-existing,MAR00279,True,True
+THG_mar00283_v_32cc04433d84,copy,False,long-chain-fatty-acid-CoA ligase (eicosanoate),,c,merge-existing,MAR00283,c,merge-existing,MAR00283,True,True
+THG_mar00289_v_654e386d4b80,copy,False,long-chain-fatty-acid-CoA ligase ((13Z)-eicosenoic acid),,c,merge-existing,MAR00289,c,merge-existing,MAR00289,True,True
+THG_mar00293_v_5c65ef913735,copy,False,long-chain-fatty-acid-CoA ligase (cis-gondoic acid),,c,merge-existing,MAR00293,c,merge-existing,MAR00293,True,True
+THG_mar00297_v_190cb9d757eb,copy,False,long-chain-fatty-acid-CoA ligase (9-eicosenoic acid),,c,merge-existing,MAR00297,c,merge-existing,MAR00297,True,True
+THG_mar00301_v_60648dd8b114,copy,False,"long-chain-fatty-acid-CoA ligase (8,11-eicosadienoic acid)",,c,merge-existing,MAR00301,c,merge-existing,MAR00301,True,True
+THG_mar00305_v_0b3a667f4544,copy,False,long-chain-fatty-acid-CoA ligase (mead acid),,c,merge-existing,MAR00305,c,merge-existing,MAR00305,True,True
+THG_mar00309_v_37b20d05e76d,copy,False,long-chain-fatty-acid-CoA ligase (heneicosanoic acid),,c,merge-existing,MAR00309,c,merge-existing,MAR00309,True,True
+THG_mar00313_v_6467ea5edd4d,copy,False,long-chain-fatty-acid-CoA ligase (behenic acid),,c,merge-existing,MAR00313,c,merge-existing,MAR00313,True,True
+THG_mar00319_v_2de1e2be0fcd,copy,False,long-chain-fatty-acid-CoA ligase (cis-erucic acid),,c,merge-existing,MAR00319,c,merge-existing,MAR00319,True,True
+THG_mar00323_v_e4a08b9b918d,copy,False,long-chain-fatty-acid-CoA ligase (cis-cetoleic acid),,c,merge-existing,MAR00323,c,merge-existing,MAR00323,True,True
+THG_mar00327_v_fcab771e177b,copy,False,long-chain-fatty-acid-CoA ligase (tricosanoic acid),,c,merge-existing,MAR00327,c,merge-existing,MAR00327,True,True
+THG_mar00331_v_ff059ec3aa12,copy,False,long-chain-fatty-acid-CoA ligase (lignocerate),,c,merge-existing,MAR00331,c,merge-existing,MAR00331,True,True
+THG_mar00337_v_38451b88fada,copy,False,long-chain-fatty-acid-CoA ligase (nervonic acid),,c,merge-existing,MAR00337,c,merge-existing,MAR00337,True,True
+THG_mar00341_v_eeb4d99aa8a2,copy,False,long-chain-fatty-acid-CoA ligase (cerotic acid),,c,merge-existing,MAR00341,c,merge-existing,MAR00341,True,True
+THG_mar00345_v_edaec31b28b2,copy,False,long-chain-fatty-acid-CoA ligase (ximenic acid),,c,merge-existing,MAR00345,c,merge-existing,MAR00345,True,True
+THG_mar00349_v_04fa8d6e7013,copy,False,long-chain-fatty-acid-CoA ligase (linolenate),,c,merge-existing,MAR00349,c,merge-existing,MAR00349,True,True
+THG_mar00353_v_a8f3555303dc,copy,False,long-chain-fatty-acid-CoA ligase (stearidonic acid),,c,merge-existing,MAR00353,c,merge-existing,MAR00353,True,True
+THG_mar00357_v_4885fdae8c74,copy,False,long-chain-fatty-acid-CoA ligase (omega-3-arachidonic acid),,c,merge-existing,MAR00357,c,merge-existing,MAR00357,True,True
+THG_mar00361_v_72bd1e57abe4,copy,False,long-chain-fatty-acid-CoA ligase (EPA),,c,merge-existing,MAR00361,c,merge-existing,MAR00361,True,True
+THG_mar00365_v_96657821ab94,copy,False,long-chain-fatty-acid-CoA ligase (DPA),,c,merge-existing,MAR00365,c,merge-existing,MAR00365,True,True
+THG_mar00369_v_0b584afa5b31,copy,False,"long-chain-fatty-acid-CoA ligase ((9Z,12Z,15Z,18Z,21Z)-TPA)",,c,merge-existing,MAR00369,c,merge-existing,MAR00369,True,True
+THG_mar00373_v_dadd163c16ca,copy,False,"long-chain-fatty-acid-CoA ligase ((6Z,9Z,12Z,15Z,18Z,21Z)-THA)",,c,merge-existing,MAR00373,c,merge-existing,MAR00373,True,True
+THG_mar00377_v_547a3ca4a349,copy,False,long-chain-fatty-acid-CoA ligase (DHA),,c,merge-existing,MAR00377,c,merge-existing,MAR00377,True,True
+THG_mar00381_v_7127d6e27778,copy,False,"long-chain-fatty-acid-CoA ligase ((11Z,14Z,17Z)-eicosatrienoic acid)",,c,merge-existing,MAR00381,c,merge-existing,MAR00381,True,True
+THG_mar00385_v_a625a89dd637,copy,False,"long-chain-fatty-acid-CoA ligase (13,16,19-docosatrienoic acid)",,c,merge-existing,MAR00385,c,merge-existing,MAR00385,True,True
+THG_mar00389_v_b862b8a8387e,copy,False,"long-chain-fatty-acid-CoA ligase (10,13,16,19-docosatetraenoic acid)",,c,merge-existing,MAR00389,c,merge-existing,MAR00389,True,True
+THG_mar00393_v_5cfc01482144,copy,False,"long-chain-fatty-acid-CoA ligase (12,15,18,21-tetracosatetraenoic acid)",,c,merge-existing,MAR00393,c,merge-existing,MAR00393,True,True
+THG_mar00397_v_69f96e98d478,copy,False,long-chain-fatty-acid-CoA ligase (linoleate),,c,merge-existing,MAR00397,c,merge-existing,MAR00397,True,True
+THG_mar00401_v_9e6124ee4d85,copy,False,long-chain-fatty-acid-CoA ligase (gamma-linolenate),,c,merge-existing,MAR00401,c,merge-existing,MAR00401,True,True
+THG_mar00405_v_8b4857a899db,copy,False,long-chain-fatty-acid-CoA ligase (dihomo-gamma-linolenate),,c,merge-existing,MAR00405,c,merge-existing,MAR00405,True,True
+THG_mar00409_v_cbe67207fd12,copy,False,Arachidonate:CoA ligase (AMP-forming),,c,merge-existing,MAR00409,c,merge-existing,MAR00409,True,True
+THG_mar00413_v_a614f1c45c83,copy,False,long-chain-fatty-acid-CoA ligase (adrenic acid),,c,merge-existing,MAR00413,c,merge-existing,MAR00413,True,True
+THG_mar00417_v_8e6dd6db72bf,copy,False,"long-chain-fatty-acid-CoA ligase ((9Z,12Z,15Z,18Z)-TTA)",,c,merge-existing,MAR00417,c,merge-existing,MAR00417,True,True
+THG_mar00421_v_e190ae628eb6,copy,False,"long-chain-fatty-acid-CoA ligase ((6Z,9Z,12Z,15Z,18Z)-TPA)",,c,merge-existing,MAR00421,c,merge-existing,MAR00421,True,True
+THG_mar00425_v_3f3f71bd5db5,copy,False,"long-chain-fatty-acid-CoA ligase ((4Z,7Z,10Z,13Z,16Z)-DPA)",,c,merge-existing,MAR00425,c,merge-existing,MAR00425,True,True
+THG_mar00429_v_95eda85fd6db,copy,False,"long-chain-fatty-acid-CoA ligase ((11Z,14Z)-eicosadienoic acid)",,c,merge-existing,MAR00429,c,merge-existing,MAR00429,True,True
+THG_mar00433_v_71963b491dae,copy,False,"long-chain-fatty-acid-CoA ligase ((13Z,16Z)-docosadienoic acid)",,c,merge-existing,MAR00433,c,merge-existing,MAR00433,True,True
+THG_mar00437_v_cb1fa8eb540e,copy,False,"long-chain-fatty-acid-CoA ligase (10,13,16-docosatriynoic acid)",,c,merge-existing,MAR00437,c,merge-existing,MAR00437,True,True
+THG_mar00443_v_b3062343f2c6,copy,False,"3-Beta-Hydroxysteroid-Delta (8), Delta (7)-Isomerase",,c,merge-existing,MAR01512,r,merge-existing,MAR00443,True,True
+THG_mar00463_v_ac220fa20972,copy,False,phosphatidylcholine 2-acylhydrolase,,c,merge-existing,MAR00630,r,merge-existing,MAR00463,True,True
+THG_mar00596_v_5b53cabf74ee,copy,False,"1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase",,c,merge-existing,MAR00596,c,merge-existing,MAR00596,True,True
+THG_mar00597_v_05f1dc7dabc0,copy,False,"1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase",,c,merge-existing,MAR00597,c,merge-existing,MAR00597,True,True
+THG_mar00598_v_29222aa25a1f,copy,False,"1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase",,c,merge-existing,MAR00598,c,merge-existing,MAR00598,True,True
+THG_mar00599_v_d22fd1802ea2,copy,False,"1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase",,c,merge-existing,MAR00599,c,merge-existing,MAR00599,True,True
+THG_mar00600_v_29a4e954bad1,copy,False,"1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase",,c,merge-existing,MAR00600,c,merge-existing,MAR00600,True,True
+THG_mar00601_v_89e438e14698,copy,False,"1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase",,c,merge-existing,MAR00601,c,merge-existing,MAR00601,True,True
+THG_mar00602_v_0e2a0484abb8,copy,False,"1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase",,c,merge-existing,MAR00602,c,merge-existing,MAR00602,True,True
+THG_mar00604_v_a1dd9aca2e3f,copy,True,"ATP:1,2-diacylglycerol 3-phosphotransferase",,c,merge-existing,MAR00604,c,merge-existing,MAR00604,True,True
+THG_mar00629_v_c8f07361902f,copy,False,phosphatidylcholine phosphatidohydrolase,,c,merge-existing,MAR00629,c,merge-existing,MAR00629,True,True
+THG_mar00642_v_59732b047cdc,copy,False,phosphatidylethanolamine phosphatidohydrolase,,c,merge-existing,MAR00642,c,merge-existing,MAR00642,True,True
+THG_mar00643_v_77e87872547b,copy,False,phosphatidylethanolamine 2-acylhydrolase,,c,merge-existing,MAR00643,c,merge-existing,MAR00643,True,True
+THG_mar00649_v_1be30374e996,copy,False,Phosphoethanolamine phosphohydrolase,,c,merge-existing,MAR00649,c,merge-existing,MAR00649,True,True
+THG_mar00660_v_c03919034359,copy,False,phospholipase D (PS-LD pool),,c,merge-existing,MAR00660,c,merge-existing,MAR00660,True,True
+THG_mar00663_v_625aa490d5dc,copy,False,phosphoinositide phospholipase C (PI pool),,c,merge-existing,MAR00663,c,merge-existing,MAR00663,True,True
+THG_mar00665_v_e022b0526c05,copy,False,triacylglycerol acylhydrolase,,c,merge-existing,MAR00665,c,merge-existing,MAR00665,True,True
+THG_mar00667_v_6b8a9af5eda6,copy,False,"1,2-diacyl-sn-glycerol acylhydrolase",,c,merge-existing,MAR00667,c,merge-existing,MAR00667,True,True
+THG_mar00668_v_b8ac98671a42,copy,False,"1,2-diacyl-sn-glycerol acylhydrolase",,c,merge-existing,MAR00668,c,merge-existing,MAR00668,True,True
+THG_mar00669_v_48e1a51632db,copy,False,"1,2-diacyl-sn-glycerol acylhydrolase",,c,merge-existing,MAR00669,c,merge-existing,MAR00669,True,True
+THG_mar00670_v_9cdaf8efab47,copy,False,"1,2-diacyl-sn-glycerol acylhydrolase",,c,merge-existing,MAR00670,c,merge-existing,MAR00670,True,True
+THG_mar00671_v_3f8dcfba6944,copy,False,"1,2-diacyl-sn-glycerol acylhydrolase",,c,merge-existing,MAR00671,c,merge-existing,MAR00671,True,True
+THG_mar00672_v_7ff219c5499d,copy,False,"1,2-diacyl-sn-glycerol acylhydrolase",,c,merge-existing,MAR00672,c,merge-existing,MAR00672,True,True
+THG_mar00679_v_ea424089353c,copy,False,1-acylglycerol acylhydrolase,,c,merge-existing,MAR00679,c,merge-existing,MAR00679,True,True
+THG_mar00680_v_2534baea82e5,copy,False,1-acylglycerol acylhydrolase,,c,merge-existing,MAR00680,c,merge-existing,MAR00680,True,True
+THG_mar00681_v_988a182795dc,copy,False,1-acylglycerol acylhydrolase,,c,merge-existing,MAR00681,c,merge-existing,MAR00681,True,True
+THG_mar00682_v_14378e575e27,copy,False,1-acylglycerol acylhydrolase,,c,merge-existing,MAR00682,c,merge-existing,MAR00682,True,True
+THG_mar00683_v_3eb3b40c95a9,copy,False,1-acylglycerol acylhydrolase,,c,merge-existing,MAR00683,c,merge-existing,MAR00683,True,True
+THG_mar00684_v_8bde3a3ce9ca,copy,False,1-acylglycerol acylhydrolase,,c,merge-existing,MAR00684,c,merge-existing,MAR00684,True,True
+THG_mar00744_v_ffff96145fb2,copy,False,ATP:sphinganine 1-phosphotransferase,,c,merge-existing,MAR00744,c,merge-existing,MAR00744,True,True
+THG_mar00746_v_2169e068d987,copy,False,3-sn-phosphatidate phosphohydrolase,,c,merge-existing,MAR00746,c,merge-existing,MAR00746,True,True
+THG_mar00765_v_9b7085e64fce,copy,False,glucosylceramide pool to LacCer pool conversion,,c,merge-existing,MAR00926,r,merge-existing,MAR00765,True,True
+THG_mar00767_v_7f8377bba69f,copy,False,3-sn-phosphatidate phosphohydrolase,,c,merge-existing,MAR00767,c,merge-existing,MAR00767,True,True
+THG_mar00773_v_ec9359336269,copy,False,ATP:sphingosine 1-phosphotransferase,,c,merge-existing,MAR00773,c,merge-existing,MAR00773,True,True
+THG_mar00775_v_87b5aa98850c,copy,False,3-sn-phosphatidate phosphohydrolase,,c,merge-existing,MAR00775,c,merge-existing,MAR00775,True,True
+THG_mar00807_v_e080b04d505f,copy,False,beta-N-acetylhexosaminidase (globoside),,c,merge-existing,MAR00807,c,merge-existing,MAR00807,True,True
+THG_mar00821_v_85104498d3e2,copy,False,beta-N-acetylhexosaminidase (GA2),,c,merge-existing,MAR00821,c,merge-existing,MAR00821,True,True
+THG_mar00825_v_3d5aa1810058,copy,False,exo-alpha-sialidase (GM3),,c,merge-existing,MAR00825,c,merge-existing,MAR00825,True,True
+THG_mar00828_v_4d5123dbaf77,copy,False,beta-N-acetylhexosaminidase (GM2),,c,merge-existing,MAR00828,c,merge-existing,MAR00828,True,True
+THG_mar00834_v_39a301c9ea6a,copy,False,Acylneuraminyl hydrolase,,c,merge-existing,THG_mar00834_c_67aa76876ffc,l,merge-existing,MAR00834,False,False
+THG_mar00836_v_5e85700c8582,copy,False,beta-N-acetylhexosaminidase (GM2A-GM2),,c,merge-existing,THG_mar00836_c_f4c87b04f471,l,merge-existing,MAR00836,False,True
+THG_mar00838_v_423a42742ee5,copy,False,exo-alpha-sialidase (GD1a),,c,merge-existing,MAR00838,c,merge-existing,MAR00838,True,True
+THG_mar00845_v_9923740cc833,copy,False,exo-alpha-sialidase (GT1b),,c,merge-existing,MAR00845,c,merge-existing,MAR00845,True,True
+THG_mar00847_v_db66ac8301ac,copy,False,exo-alpha-sialidase (GQ1b),,c,merge-existing,MAR00847,c,merge-existing,MAR00847,True,True
+THG_mar00850_v_26eb2979cfda,copy,False,exo-alpha-sialidase (GM2),,c,merge-existing,MAR00850,c,merge-existing,MAR00850,True,True
+THG_mar00924_v_7d44a8d6fde4,copy,False,D-galactosyl-N-acylsphingosine to digalactosylceramide conversion,,c,merge-existing,MAR00924,c,merge-existing,MAR00924,True,True
+THG_mar00960_v_36ccb6541544,copy,False,Glutathione: 5-HPETE oxidoreductase,,c,merge-existing,MAR00960,c,merge-existing,MAR00960,True,True
+THG_mar00988_v_83594a20ec51,copy,False,Glutathione: 15-HPETE oxidoreductase,,c,merge-existing,MAR00988,c,merge-existing,MAR00988,True,True
+THG_mar01036_v_d44e127b5e0e,copy,False,"fatty acyl-CoA synthase (N-C8:0CoA), lumped reaction",,c,merge-existing,MAR01036,c,merge-existing,MAR01036,True,True
+THG_mar01043_v_67d8186f0653,copy,False,12-HPETE hydroxymutase,,c,merge-existing,MAR01043,c,merge-existing,MAR01043,True,True
+THG_mar01088_v_67e391a258e4,copy,False,N-acetyl-LTE4 to leukotriene E4 conversion,,c,merge-existing,MAR01088,c,merge-existing,MAR01088,True,True
+THG_mar01157_v_225e42530841,copy,False,"long-chain-fatty-acid-CoA ligase (6,7-dihydro-5-oxo-LTB4)",,c,merge-existing,MAR01157,c,merge-existing,MAR01157,True,True
+THG_mar01200_v_3f7bbb968b6a,copy,False,"long-chain-fatty-acid-CoA ligase (6,7-dihydro-5-oxo-12-epi-LTB4)",,c,merge-existing,MAR01200,c,merge-existing,MAR01200,True,True
+THG_mar01248_v_bc13c4129361,copy,False,long-chain-fatty-acid-CoA ligase (20-COOH-LTB4),,c,merge-existing,MAR01248,c,merge-existing,MAR01248,False,False
+THG_mar01263_v_04fc3eb3f0a2,copy,False,"long-chain-fatty-acid-CoA ligase (10,11-dihydro-LTB4)",,c,merge-existing,MAR01263,c,merge-existing,MAR01263,True,True
+THG_mar01290_v_c60eded25be1,copy,False,long-chain-fatty-acid-CoA ligase (20-COOH-LTE4),,c,merge-existing,THG_mar01290_c_7d134532bee8,x,merge-existing,MAR01290,False,True
+THG_mar01352_v_13157b40ff6e,copy,False,phosphatidate phosphatase (1-lyso-2-arachidonoyl-phosphatidate),,c,merge-existing,MAR01352,c,merge-existing,MAR01352,False,False
+THG_mar01501_v_39c89c76dc1b,copy,False,Lecithin Retinol Acyltransferase,,c,merge-existing,MAR01501,c,merge-existing,MAR01501,True,True
+THG_mar01542_v_0bba98d66d54,copy,False,Nicotinamide-Nucleotide Adenylyltransferase,,c,merge-existing,MAR01542,c,merge-existing,MAR01542,True,True
+THG_mar01553_v_66a74068aa20,copy,True,5alpha-Cholest-7-en-3beta-ol delta7-delta8-isomerase,,c,merge-existing,MAR01553,c,merge-existing,MAR01553,True,True
+THG_mar01816_v_b2467420c509,copy,False,Tyrosinase,,c,merge-existing,MAR01816,c,merge-existing,MAR01816,False,False
+THG_mar01973_v_00ee530c8484,copy,False,testosterone:NADP+ 17-oxidoreductase,,c,merge-existing,MAR01973,c,merge-existing,MAR01973,True,True
+THG_mar02036_v_2aa754d1f0b4,copy,True,Estradiol-17beta:NADP+ 17-oxidoreductase,,c,merge-existing,MAR02036,c,merge-existing,MAR02036,True,True
+THG_mar02088_v_98f213ed28ea,copy,False,"peroxidase (17beta-estradiol-3,4-semiquinone)",,c,merge-existing,MAR02088,c,merge-existing,MAR02088,True,True
+THG_mar02150_v_373679c7de0a,copy,False,acetyl-CoA:[acyl-carrier-protein] S-acetyltransferase,,c,merge-existing,MAR02150,c,merge-existing,MAR02150,True,True
+THG_mar02151_v_fb757662b7cd,copy,False,Malonyl-CoA:[acyl-carrier-protein] S-malonyltransferase,,c,merge-existing,MAR02151,c,merge-existing,MAR02151,True,True
+THG_mar02152_v_3c0fe527e3d1,copy,False,fatty-acid synthase system (acetyl-[ACP]),,c,merge-existing,MAR02152,c,merge-existing,MAR02152,True,True
+THG_mar02153_v_5833954aa6d9,copy,False,(3R)-3-hydroxybutanoyl-[acyl-carrier protein]:NADP+ oxidoreductase,,c,merge-existing,MAR02153,c,merge-existing,MAR02153,True,True
+THG_mar02154_v_a1c8bb5e1547,copy,False,(3R)-3-hydroxybutanoyl-[acyl-carrier-protein] hydro-lyase,,c,merge-existing,MAR02154,c,merge-existing,MAR02154,True,True
+THG_mar02155_v_5298c39c9418,copy,False,butyryl-[acp]:NADP+ trans-2-oxidoreductase,,c,merge-existing,MAR02155,c,merge-existing,MAR02155,True,True
+THG_mar02156_v_e97c03515e4b,copy,False,fatty-acid synthase system (butyryl-[ACP]),,c,merge-existing,MAR02156,c,merge-existing,MAR02156,True,True
+THG_mar02157_v_20167a2af1e9,copy,False,(3R)-3-hydroxyhexanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase,,c,merge-existing,MAR02157,c,merge-existing,MAR02157,True,True
+THG_mar02158_v_9bee42b13189,copy,False,(3R)-3-hydroxybutanoyl-[acyl-carrier-protein] hydro-lyase,,c,merge-existing,MAR02158,c,merge-existing,MAR02158,True,True
+THG_mar02159_v_8ffd204bacc6,copy,False,hexanoyl-[acp]:NADP+ trans-2-oxidoreductase,,c,merge-existing,MAR02159,c,merge-existing,MAR02159,True,True
+THG_mar02160_v_c46ecf03f253,copy,False,fatty-acid synthase system (hexanoyl-[ACP]),,c,merge-existing,MAR02160,c,merge-existing,MAR02160,True,True
+THG_mar02161_v_6badac146568,copy,False,(3R)-3-hydroxyoctanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase,,c,merge-existing,MAR02161,c,merge-existing,MAR02161,True,True
+THG_mar02162_v_f781b8c3cffc,copy,False,(3R)-3-hydroxyoctanoyl-[acyl-carrier-protein] hydro-lyase,,c,merge-existing,MAR02162,c,merge-existing,MAR02162,True,True
+THG_mar02163_v_b93aa3dd3436,copy,False,octanoyl-[acp]:NADP+ trans-2-oxidoreductase,,c,merge-existing,MAR02163,c,merge-existing,MAR02163,True,True
+THG_mar02164_v_f5e689c114a7,copy,False,fatty-acid synthase system (malonyl-[ACP]),,c,merge-existing,MAR02164,c,merge-existing,MAR02164,True,True
+THG_mar02165_v_3ed8c4a9ee88,copy,False,(3R)-3-hydroxydecanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase,,c,merge-existing,MAR02165,c,merge-existing,MAR02165,True,True
+THG_mar02166_v_e5910cf3a4fb,copy,False,(3R)-3-hydroxydecanoyl-[acyl-carrier-protein] hydro-lyase,,c,merge-existing,MAR02166,c,merge-existing,MAR02166,True,True
+THG_mar02167_v_49648451f92d,copy,False,decanoyl-[acp]:NADP+ trans-2-oxidoreductase,,c,merge-existing,MAR02167,c,merge-existing,MAR02167,True,True
+THG_mar02168_v_83a10b091ea1,copy,False,fatty-acid synthase system (decanoyl-[ACP]),,c,merge-existing,MAR02168,c,merge-existing,MAR02168,True,True
+THG_mar02169_v_f4a72cfec132,copy,False,(3R)-3-hydroxydodecanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase,,c,merge-existing,MAR02169,c,merge-existing,MAR02169,True,True
+THG_mar02170_v_98208147251a,copy,False,(3R)-3-hydroxydodecanoyl-[acyl-carrier-protein] hydro-lyase,,c,merge-existing,MAR02170,c,merge-existing,MAR02170,True,True
+THG_mar02171_v_cdac50d590d5,copy,False,dodecanoyl-[acp]:NADP+ trans-2-oxidoreductase,,c,merge-existing,MAR02171,c,merge-existing,MAR02171,True,True
+THG_mar02172_v_9e145e59f831,copy,False,dodecanoyl-[acyl-carrier-protein] hydrolase,,c,merge-existing,MAR02172,c,merge-existing,MAR02172,True,True
+THG_mar02173_v_11e12171cf0b,copy,False,fatty-acid synthase system (dodecanoyl-[ACP]),,c,merge-existing,MAR02173,c,merge-existing,MAR02173,True,True
+THG_mar02174_v_adcecd208d16,copy,False,(3R)-3-hydroxytetradecanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase,,c,merge-existing,MAR02174,c,merge-existing,MAR02174,True,True
+THG_mar02175_v_cb799875e0d2,copy,False,(3R)-3-hydroxytetradecanoyl-[acyl-carrier-protein] hydro-lyase,,c,merge-existing,MAR02175,c,merge-existing,MAR02175,True,True
+THG_mar02176_v_18afa2b63e75,copy,False,tetradecanoyl-[acp]:NADP+ trans-2-oxidoreductase,,c,merge-existing,MAR02176,c,merge-existing,MAR02176,True,True
+THG_mar02177_v_aa8e72686bce,copy,False,tetradecanoyl-[acyl-carrier protein] hydrolase,,c,merge-existing,MAR02177,c,merge-existing,MAR02177,True,True
+THG_mar02178_v_30337c0ce2c4,copy,False,fatty-acid synthase system (malonyl-[ACP]),,c,merge-existing,MAR02178,c,merge-existing,MAR02178,True,True
+THG_mar02179_v_5e00f866f605,copy,False,(3R)-3-hydroxypalmitoyl-[acyl-carrier-protein]:NADP+ oxidoreductase,,c,merge-existing,MAR02179,c,merge-existing,MAR02179,True,True
+THG_mar02180_v_3d266b988442,copy,False,(3R)-3-hydroxypalmitoyl-[acyl-carrier-protein] hydro-lyase,,c,merge-existing,MAR02180,c,merge-existing,MAR02180,True,True
+THG_mar02181_v_b1428a8e9bd0,copy,False,hexadecanoyl-[acp]:NADP+ trans-2-oxidoreductase,,c,merge-existing,MAR02181,c,merge-existing,MAR02181,True,True
+THG_mar02182_v_877dbf2a1022,copy,False,hexadecanoyl-[acyl-carrier protein] hydrolase,,c,merge-existing,MAR02182,c,merge-existing,MAR02182,True,True
+THG_mar02227_v_1b370eb96899,copy,False,fatty acid synthase ([ACP]),,c,merge-existing,MAR02227,c,merge-existing,MAR02227,True,True
+THG_mar02228_v_1b65a8b9e19c,copy,False,fatty acid synthase (malonyl-[ACP]),,c,merge-existing,MAR02228,c,merge-existing,MAR02228,True,True
+THG_mar02229_v_1fd47572f5d3,copy,False,fatty acid synthase (3-oxopentanoyl-[ACP]),,c,merge-existing,MAR02229,c,merge-existing,MAR02229,True,True
+THG_mar02230_v_3b30a7fffb3e,copy,False,fatty acid synthase (3-hydroxypentanoyl-[ACP]),,c,merge-existing,MAR02230,c,merge-existing,MAR02230,True,True
+THG_mar02231_v_1b71dba67341,copy,False,fatty acid synthase ((2E)-pentenoyl-[ACP]),,c,merge-existing,MAR02231,c,merge-existing,MAR02231,True,True
+THG_mar02232_v_b2616727c344,copy,False,fatty acid synthase (malonyl-[ACP]),,c,merge-existing,MAR02232,c,merge-existing,MAR02232,True,True
+THG_mar02233_v_371ce0dc6025,copy,False,fatty acid synthase (3-oxoheptanoyl-[ACP]),,c,merge-existing,MAR02233,c,merge-existing,MAR02233,True,True
+THG_mar02234_v_cce07f7a1350,copy,False,fatty acid synthase (3-hydroxyheptanoyl-[ACP]),,c,merge-existing,MAR02234,c,merge-existing,MAR02234,True,True
+THG_mar02235_v_f43615e7b2d4,copy,False,fatty acid synthase ((2E)-heptenoyl-[ACP]),,c,merge-existing,MAR02235,c,merge-existing,MAR02235,True,True
+THG_mar02236_v_e53577f49b19,copy,False,fatty acid synthase (heptanoyl-[ACP]),,c,merge-existing,MAR02236,c,merge-existing,MAR02236,True,True
+THG_mar02237_v_36797d676cb0,copy,False,fatty acid synthase (3-oxononanoyl-[ACP]),,c,merge-existing,MAR02237,c,merge-existing,MAR02237,True,True
+THG_mar02238_v_013d858587bd,copy,False,fatty acid synthase (3-hydroxynonanoyl-[ACP]),,c,merge-existing,MAR02238,c,merge-existing,MAR02238,True,True
+THG_mar02239_v_030a9c1de4fd,copy,False,fatty acid synthase ((2E)-nonenoyl-[ACP]),,c,merge-existing,MAR02239,c,merge-existing,MAR02239,True,True
+THG_mar02240_v_2296544436fe,copy,False,fatty acid synthase (malonyl-[ACP]),,c,merge-existing,MAR02240,c,merge-existing,MAR02240,True,True
+THG_mar02241_v_274388fc887e,copy,False,fatty acid synthase (3-oxoundecanoyl-[ACP]),,c,merge-existing,MAR02241,c,merge-existing,MAR02241,True,True
+THG_mar02242_v_094a76b01fdd,copy,False,fatty acid synthase (3-hydroxyundecanoyl-[ACP]),,c,merge-existing,MAR02242,c,merge-existing,MAR02242,True,True
+THG_mar02243_v_65677e247b21,copy,False,fatty acid synthase ((2E)-undecenoyl-[ACP]),,c,merge-existing,MAR02243,c,merge-existing,MAR02243,True,True
+THG_mar02244_v_24e3b90b63f5,copy,False,fatty acid synthase (malonyl-[ACP]),,c,merge-existing,MAR02244,c,merge-existing,MAR02244,True,True
+THG_mar02245_v_a752c8bc2557,copy,False,fatty acid synthase (3-oxotridecanoyl-[ACP]),,c,merge-existing,MAR02245,c,merge-existing,MAR02245,True,True
+THG_mar02246_v_5c630c947d4e,copy,False,fatty acid synthase (3-hydroxytridecanoyl-[ACP]),,c,merge-existing,MAR02246,c,merge-existing,MAR02246,True,True
+THG_mar02247_v_94f6ed936f74,copy,False,fatty acid synthase ((2E)-tridecenoyl-[ACP]),,c,merge-existing,MAR02247,c,merge-existing,MAR02247,True,True
+THG_mar02248_v_266e452c2a6d,copy,False,oleoyl-[acyl-carrier-protein] hydrolase (tridecanoyl-[ACP]),,c,merge-existing,MAR02248,c,merge-existing,MAR02248,True,True
+THG_mar02249_v_f10654e2f7e7,copy,False,fatty acid synthase (malonyl-[ACP]),,c,merge-existing,MAR02249,c,merge-existing,MAR02249,True,True
+THG_mar02250_v_86f2d85dde0e,copy,False,fatty acid synthase (3-oxopentadecanoyl-[ACP]),,c,merge-existing,MAR02250,c,merge-existing,MAR02250,True,True
+THG_mar02251_v_e5c2667896f6,copy,False,fatty acid synthase (3-hydroxypentadecanoyl-[ACP]),,c,merge-existing,MAR02251,c,merge-existing,MAR02251,True,True
+THG_mar02252_v_00090e30658b,copy,False,fatty acid synthase ((2E)-pentadecenoyl-[ACP]),,c,merge-existing,MAR02252,c,merge-existing,MAR02252,True,True
+THG_mar02253_v_54661cc1a7eb,copy,False,oleoyl-[acyl-carrier-protein] hydrolase (pentadecanoyl-[ACP]),,c,merge-existing,MAR02253,c,merge-existing,MAR02253,True,True
+THG_mar02254_v_6cf84acb56e9,copy,False,fatty acid synthase (malonyl-[ACP]),,c,merge-existing,MAR02254,c,merge-existing,MAR02254,True,True
+THG_mar02255_v_f8047c53357a,copy,False,fatty acid synthase (3-oxoheptadecanoyl-[ACP]),,c,merge-existing,MAR02255,c,merge-existing,MAR02255,True,True
+THG_mar02256_v_b5769ba1c293,copy,False,fatty acid synthase (3-hydroxyheptadecanoyl-[ACP]),,c,merge-existing,MAR02256,c,merge-existing,MAR02256,True,True
+THG_mar02257_v_c3ea57cbfcf1,copy,False,fatty acid synthase ((2E)-heptadecenoyl-[ACP]),,c,merge-existing,MAR02257,c,merge-existing,MAR02257,True,True
+THG_mar02258_v_58cfed9c342f,copy,False,oleoyl-[acyl-carrier-protein] hydrolase (heptadecanoyl-[ACP]),,c,merge-existing,MAR02258,c,merge-existing,MAR02258,True,True
+THG_mar02323_v_96ae2e5c5522,copy,False,Fatty Acid Synthase Polyunsaturated Fatty Acid Biosynthesis,,c,merge-existing,MAR02323,c,merge-existing,MAR02323,True,True
+THG_mar02325_v_2636c1f3a5d2,copy,False,Fatty Acid Synthase Polyunsaturated Fatty Acid Biosynthesis,,c,merge-existing,MAR02325,c,merge-existing,MAR02325,True,True
+THG_mar02327_v_62858a735b87,copy,False,Fatty Acid Synthase Polyunsaturated Fatty Acid Biosynthesis,,c,merge-existing,MAR02327,c,merge-existing,MAR02327,True,True
+THG_mar02339_v_848795fd2c7b,copy,True,5Alpha-Cholest-7-En-3Beta-Ol Delta7-Delta8-Isomerase,,c,merge-existing-narrower,MAR01553,r,merge-existing,MAR02339,True,True
+THG_mar02441_v_d12c3a110058,copy,False,glutathione peroxidase (13(S)-HPODE),,c,merge-existing,MAR02441,c,merge-existing,MAR02441,True,True
+THG_mar02531_v_754bebf0e2ee,copy,False,Dihydrolipoyl Dehydrogenase,,c,merge-existing,MAR06523,l,merge-existing,MAR02531,False,False
+THG_mar02694_v_cfed1e20c602,copy,False,Peroxidase,,c,merge-existing,MAR02645,l,merge-existing,MAR02694,False,False
+THG_mar02958_v_d8f5ac56099c,copy,True,"2',3'-Cyclic-Nucleotide 3'-Phosphodiesterase",,c,merge-existing-narrower,MAR09471,e,merge-existing,MAR02958,False,True
+THG_mar03044_v_a886cf527edc,copy,True,Tripeptidyl-Peptidase I,,c,merge-existing-narrower,MAR09472,l,merge-existing,MAR03044,False,True
+THG_mar03141_v_b81926fd6efd,copy,False,Peroxidase,,c,merge-existing,MAR06535,l,merge-existing,MAR03141,True,True
+THG_mar03148_v_08fcbb532121,copy,False,Peroxidase,,c,merge-existing,MAR06536,l,merge-existing,MAR03148,False,False
+THG_mar03263_v_bdc3472aeee6,copy,False,Peroxidase,,c,merge-existing,MAR06602,n,merge-existing,MAR03263,True,False
+THG_mar03391_v_10f5b66064aa,copy,False,Peroxidase,,c,merge-existing,MAR06808,l,merge-existing,MAR03391,True,False
+THG_mar03613_v_4f604609c18e,copy,False,Tyrosinase,,c,merge-existing,MAR06803,g,merge-existing,MAR03613,False,False
+THG_mar03781_v_ad7d3f8b1e0c,copy,False,Phospholipase D,,c,merge-existing,MAR03779,g,merge-existing,MAR03781,True,False
+THG_mar03877_v_aae45e106b45,copy,False,S-Adenosyl-L-homocysteine hydrolase,,c,merge-existing,MAR03877,c,merge-existing,MAR03877,True,True
+THG_mar03937_v_076adc487906,copy,False,S-Formylglutathione hydrolase,,c,merge-existing,MAR03937,c,merge-existing,MAR03937,True,True
+THG_mar03960_v_4051bc469451,copy,False,superoxide:superoxide oxidoreductase,,c,merge-existing,MAR03960,c,merge-existing,MAR03960,True,True
+THG_mar03988_v_862409a24bf0,copy,False,chitobiose N-acetylglucosaminohydrolase,,c,merge-existing,THG_mar03988_c_02750237e8b3,l,merge-existing,MAR03988,True,True
+THG_mar04000_v_c49ba6b324fc,copy,False,ATP diphosphate-lyase (cyclizing,,c,merge-existing,MAR04000,c,merge-existing,MAR04000,True,True
+THG_mar04022_v_4d179a733947,copy,False,GTP diphosphate-lyase (cyclizing,,c,merge-existing,MAR04022,c,merge-existing,MAR04022,True,True
+THG_mar04059_v_4d75e72b26b6,copy,False,UDP phosphohydrolase,,c,new,,r,merge-existing,MAR04059,True,True
+THG_mar04116_v_c63e783c9f15,copy,False,glutathione:hydrogen-peroxide oxidoreductase,,c,merge-existing,MAR04116,c,merge-existing,MAR04116,True,True
+THG_mar04134_v_cc7fcaa0c600,copy,False,GDP phosphohydrolase,,c,new,,e,merge-existing,MAR04134,True,True
+THG_mar04136_v_314c32f62f71,copy,False,GTP phosphohydrolase,,c,merge-existing,THG_mar04136_c_e397a9671276,e,merge-existing,MAR04136,True,True
+THG_mar04174_v_6dccddb7a7ee,copy,False,L-aspartate 1-carboxy-lyase (beta-alanine-forming),,c,merge-existing,MAR04174,c,merge-existing,MAR04174,True,True
+THG_mar04257_v_5974c19478cf,copy,False,ATP:nicotinamide-nucleotide adenylyltransferase,,c,merge-existing,MAR04257,c,merge-existing,MAR04257,True,True
+THG_mar04342_v_a32abbeba00b,copy,False,IDP phosphohydrolase,,c,new,,e,merge-existing,MAR04342,True,True
+THG_mar04481_v_e690e60d4600,copy,False,Adenosine aminohydrolase,,c,merge-existing,MAR04481,c,merge-existing,MAR04481,True,True
+THG_mar04590_v_bec77af8a5d9,copy,False,Xylitol:NADP+ 4-oxidoreductase (L-xylulose-forming),,c,merge-existing,MAR04590,c,merge-existing,MAR04590,True,True
+THG_mar04628_v_33c282b5982c,copy,False,acetyl-CoA:D-glucosamine-6-phosphate N-acetyltransferase,,c,merge-existing,MAR04628,c,merge-existing,MAR04628,True,True
+THG_mar04690_v_040065adc5ef,copy,False,L-glutamate 1-carboxy-lyase (4-aminobutanoate-forming),,c,merge-existing,MAR04690,c,merge-existing,MAR04690,True,True
+THG_mar04694_v_d3a114dc010d,copy,False,deoxyadenosine aminohydrolase,,c,merge-existing,MAR04694,c,merge-existing,MAR04694,True,True
+THG_mar04714_v_741c02ade465,copy,False,ATP:pantothenate 4'-phosphotransferase,,c,merge-existing,MAR04714,c,merge-existing,MAR04714,True,True
+THG_mar04718_v_a4cd60eb9260,copy,False,ATP:pantothenate 4'-phosphotransferase,,c,merge-existing,MAR04718,c,merge-existing,MAR04718,True,True
+THG_mar04730_v_accbe3f2682f,copy,False,ATP:pantothenate 4'-phosphotransferase,,c,merge-existing,MAR04730,c,merge-existing,MAR04730,True,True
+THG_mar05164_v_96dc1a1d5e00,copy,False,transferrin receptor (glycyl-tRNA(gly)),,c,merge-existing,MAR05164,c,merge-existing,MAR05164,True,True
+THG_mar05165_v_390709beae1b,copy,False,apolipoprotein E (glycyl-tRNA(gly)),,c,merge-existing,MAR05165,c,merge-existing,MAR05165,True,True
+THG_mar05259_v_ca82df3314f7,copy,False,albumin phosphorylation,,c,merge-existing,MAR05258,l,merge-existing,MAR05259,True,True
+THG_mar05261_v_1e4c7d920773,copy,False,antichymotrypsin phosphorylation,,c,merge-existing,MAR05260,l,merge-existing,MAR05261,True,True
+THG_mar05263_v_65c3ee973d1a,copy,False,antitrypsin phosphorylation,,c,merge-existing,MAR05262,l,merge-existing,MAR05263,True,True
+THG_mar05265_v_8d8942b74dae,copy,False,apoB100 phosphorylation,,c,merge-existing,MAR05264,l,merge-existing,MAR05265,True,True
+THG_mar05272_v_ce5b9003b376,copy,False,fibrinogen phosphorylation,,c,merge-existing,MAR05271,l,merge-existing,MAR05272,True,True
+THG_mar05274_v_a3a27208a9eb,copy,False,haptoglobin phosphorylation,,c,merge-existing,MAR05273,l,merge-existing,MAR05274,True,True
+THG_mar05276_v_66cf1f70dd4c,copy,False,plasminogen phosphorylation,,c,merge-existing,MAR05275,l,merge-existing,MAR05276,True,True
+THG_mar05278_v_25067f957255,copy,False,prothrombin phosphorylation,,c,merge-existing,MAR05277,l,merge-existing,MAR05278,True,True
+THG_mar05280_v_830d244263a4,copy,False,[apotransferin] phosphorylation,,c,merge-existing,MAR05279,l,merge-existing,MAR05280,True,True
+THG_mar05282_v_d50b9939e40d,copy,False,apoE phosphorylation,,c,merge-existing,MAR05281,l,merge-existing,MAR05282,True,True
+THG_mar05284_v_0a1f3ba12fc2,copy,False,apoA1 phosphorylation,,c,merge-existing,MAR05283,l,merge-existing,MAR05284,True,True
+THG_mar05285_v_675652b4f70b,copy,False,STAR phosphorylation,,c,merge-existing,THG_mar05285_c_d27c3d7e693e,l,merge-existing,MAR05285,True,True
+THG_mar05286_v_4a0930315c28,copy,False,GM2A phosphorylation,,c,merge-existing,THG_mar05286_c_76f5e63bc757,l,merge-existing,MAR05286,True,True
+THG_mar05287_v_1a100e6cd245,copy,False,apocytochrome-C phosphorylation,,c,merge-existing,THG_mar05287_c_acd5a9f20576,l,merge-existing,MAR05287,True,True
+THG_mar05290_v_30d1508596b4,copy,False,apoB48 phosphorylation,,c,merge-existing,THG_mar05290_c_8d8d70be2e01,l,merge-existing,MAR05290,False,True
+THG_mar05390_v_d2de718953ba,copy,False,L-Methionine:oxygen oxidoreductase (deaminating),,c,merge-existing,MAR05390,c,merge-existing,MAR05390,True,True
+THG_mar05393_v_e8a488fe7e3e,copy,False,tetrahydropteroyl-poly-gamma-glutamate gamma-glutamylhydrolase,,c,merge-existing,MAR05393,c,merge-existing,MAR05393,True,True
+THG_mar06397_v_f511e0aed181,copy,False,dihydrolipoamide dehydrogenase (lipoic acid),,c,merge-existing,MAR06397,c,merge-existing,MAR06397,True,True
+THG_mar06404_v_e0efba79bf55,copy,False,protein N6-(dihydrolipoyl)lysine:NAD+ oxidoreductase,,c,new,,m,merge-existing,MAR06404,False,True
+THG_mar06409_v_3da253e34945,copy,False,Dihydrolipoamide:NAD+ oxidoreductase,,c,new,,m,merge-existing,MAR06409,False,True
+THG_mar06542_v_d9de2a7f506e,copy,False,ATP:1-phosphatidyl-1D-myo-inositol 3-phosphotransferase,,c,merge-existing,MAR06542,c,merge-existing,MAR06542,True,True
+THG_mar06543_v_cd3213e6b15b,copy,False,1-Phosphatidyl-1D-myo-inositol 3-phosphate 3-phosphohydrolase,,c,merge-existing,MAR06543,c,merge-existing,MAR06543,True,True
+THG_mar06544_v_f748fe5b2f9c,copy,False,ATP:1-phosphatidyl-1D-myo-inositol-3-phosphate 5-phosphotransferase,,c,merge-existing,MAR06544,c,merge-existing,MAR06544,True,True
+THG_mar06545_v_6d5cf0e3a897,copy,False,"1-phosphatidyl-myo-inositol-3,5-bisphosphate hydrolysis",,c,merge-existing,MAR06545,c,merge-existing,MAR06545,True,True
+THG_mar06546_v_93baf5f77f83,copy,False,ATP:1-Phosphatidyl-1D-myo-inositol 4-phosphotransferase,,c,merge-existing,MAR06546,c,merge-existing,MAR06546,True,True
+THG_mar06547_v_f00e297713d7,copy,False,ATP:1-Phosphatidyl-1D-myo-inositol 4-phosphotransferase,,c,merge-existing,MAR06547,c,merge-existing,MAR06547,True,True
+THG_mar06549_v_4443bbef8c23,copy,False,"1-phosphatidyl-1D-myo-inositol-3,4-bisphosphate 4-phosphohydrolase",,c,merge-existing,MAR06549,c,merge-existing,MAR06549,True,True
+THG_mar06552_v_4beb50d65d94,copy,False,"Phosphatidyl-myo-inositol-4,5-bisphosphate 4-phosphohydrolase",,c,merge-existing,MAR06552,c,merge-existing,MAR06552,True,True
+THG_mar06553_v_392ba188d561,copy,False,"1-phosphatidyl-1D-myo-inositol-4,5-bisphosphate 4-phosphohydrolase",,c,merge-existing,MAR06553,c,merge-existing,MAR06553,True,True
+THG_mar06557_v_7b27941eb3a4,copy,False,"1-phosphatidyl-1D-myo-inositol-3,4,5-trisphosphate 5-phosphohydrolase",,c,merge-existing,MAR06557,c,merge-existing,MAR06557,True,True
+THG_mar06559_v_e731e98bf0f8,copy,False,"1-Phosphatidyl-1D-myo-inositol-4,5-bisphosphate inositoltrisphosphohydrolase",,c,merge-existing,MAR06559,c,merge-existing,MAR06559,True,True
+THG_mar06570_v_e9a3c92d39a6,copy,False,"D-myo-Inositol-3,4-bisphosphate 4-phosphohydrolase",,c,merge-existing,MAR06570,c,merge-existing,MAR06570,True,True
+THG_mar06587_v_9b56aa930a43,copy,False,phosphatidylinositol 3-kinase (1-phosphatidyl-1D-myo-inositol-5-phosphate),,c,merge-existing,MAR06587,c,merge-existing,MAR06587,True,True
+THG_mar06591_v_e559f4c28c67,copy,False,"phosphatidylinositol-3,5-bisphosphate hydrolysis",,c,merge-existing,MAR06591,c,merge-existing,MAR06591,True,True
+THG_mar06631_v_fb61d6944f49,copy,False,retinol:NAD+ oxidoreductase,,c,merge-existing,MAR06631,c,merge-existing,MAR06631,True,True
+THG_mar06635_v_4729dd010905,copy,False,phosphatidylcholine:retinol O-acyltransferase,,c,merge-existing,MAR06635,c,merge-existing,MAR06635,False,False
+THG_mar06636_v_5a20a479c1bc,copy,False,carboxylesterase (retinyl-ester),,c,merge-existing,MAR06636,c,merge-existing,MAR06636,True,True
+THG_mar06638_v_b04e7e1a4a6e,copy,True,11-cis-retinol:NAD+ oxidoreductase,,c,merge-existing,MAR06638,c,merge-existing,MAR06638,True,True
+THG_mar06639_v_9de1cbf94725,copy,False,phosphatidylcholine:retinol O-acyltransferase,,c,merge-existing,MAR06639,c,merge-existing,MAR06639,False,False
+THG_mar06644_v_4c93f4b79ca9,copy,False,9-cis-retinol:NAD+ oxidoreductase,,c,merge-existing,MAR06644,c,merge-existing,MAR06644,True,True
+THG_mar06671_v_72c2c389ccbf,copy,False,Palmitoyl-CoA:retinol O-acyltransferase,,c,merge-existing,MAR06671,c,merge-existing,MAR06671,True,True
+THG_mar06728_v_62b0c9dc9da3,copy,False,"L-Tyrosine,tetrahydrobiopterin:oxygen oxidoreductase (3-hydroxylating)",,c,merge-existing,MAR06728,c,merge-existing,MAR06728,True,True
+THG_mar06741_v_8024ef5402c3,copy,False,"dopamine,ascorbate:oxygen oxidoreductase (beta-hydroxylating)",,c,merge-existing,MAR06741,c,merge-existing,MAR06741,True,True
+THG_mar06770_v_27b2acf18322,copy,False,L-Tyrosine:oxygen oxidoreductase (deaminating),,c,merge-existing,MAR06770,c,merge-existing,MAR06770,True,True
+THG_mar06813_v_fcf62e1cc8ce,copy,False,peroxidase (dopamine-O-quinone),,c,merge-existing,MAR06813,c,merge-existing,MAR06813,True,True
+THG_mar06826_v_c9195286362b,copy,False,"thyroxine 5'-deiodinase (3,3-diiodo-L-thyronine)",,c,merge-existing,MAR06826,c,merge-existing,MAR06826,True,True
+THG_mar06874_v_91ac435e19b9,copy,False,"L-Tyrosine,L-dopa:oxygen oxidoreductase",,c,merge-existing,MAR06874,c,merge-existing,MAR06874,True,True
+THG_mar06888_v_4994a36904a6,copy,False,L-Dopachrome delta7-delta2-isomerase,,c,merge-existing,MAR06888,c,merge-existing,MAR06888,True,True
+THG_mar06889_v_890e9cae6389,copy,False,"tyrosinase (5,6-dihydroxyindole-2-carboxylate)",,c,merge-existing,MAR06889,c,merge-existing,MAR06889,False,False
+THG_mar06915_v_b638bda18c18,copy,False,Hydrolysis of Glycylsarcosine,,c,merge-existing,MAR06915,c,merge-existing,MAR06915,True,True
+THG_mar07136_v_77103ddc2cbb,copy,False,Se-Adenosylselenohomocysteine hydrolase,,c,merge-existing,MAR07136,c,merge-existing,MAR07136,False,False
+THG_mar07167_v_d4f4eb0fd10c,copy,False,CAAX protease,,c,merge-existing,MAR07167,c,merge-existing,MAR07167,False,False
+THG_mar07287_v_f703de5bcc0f,copy,False,glucosidase II alpha subunit,,c,new,,r,merge-existing,MAR07287,False,True
+THG_mar07382_v_a3e1867bcbc0,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 6)",,c,merge-existing,THG_mar07382_c_a70f7d389da8,l,merge-existing,MAR07382,False,True
+THG_mar07383_v_c9c32b721fa5,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 7)",,c,merge-existing,THG_mar07383_c_60b96402c1b2,l,merge-existing,MAR07383,False,True
+THG_mar07386_v_187671bb27a4,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 10)",,c,merge-existing,THG_mar07386_c_4145e47b45e5,l,merge-existing,MAR07386,False,True
+THG_mar07387_v_7c73d823b27e,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 9)",,c,merge-existing,THG_mar07387_c_8e2b163753d0,l,merge-existing,MAR07387,False,True
+THG_mar07390_v_d2e388aa4c5a,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 13)",,c,merge-existing,THG_mar07390_c_161745c5b172,l,merge-existing,MAR07390,False,True
+THG_mar07391_v_d03ff20ab192,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 12)",,c,merge-existing,THG_mar07391_c_63545175ea7c,l,merge-existing,MAR07391,False,True
+THG_mar07394_v_a3371bb27c42,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 16)",,c,merge-existing,THG_mar07394_c_bc85a1e92939,l,merge-existing,MAR07394,False,True
+THG_mar07395_v_d695f670ddf0,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 15)",,c,merge-existing,THG_mar07395_c_39ffed736de0,l,merge-existing,MAR07395,False,True
+THG_mar07398_v_59b05a662801,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 18)",,c,merge-existing,THG_mar07398_c_c936984c91c2,l,merge-existing,MAR07398,False,True
+THG_mar07399_v_d118c8b55756,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 19)",,c,merge-existing,THG_mar07399_c_6229c46aed0b,l,merge-existing,MAR07399,False,True
+THG_mar07402_v_ba9ed4cc41ef,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 22)",,c,merge-existing,THG_mar07402_c_94db6de92631,l,merge-existing,MAR07402,False,True
+THG_mar07403_v_e00381aa5b27,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 21)",,c,merge-existing,THG_mar07403_c_ce8f43debb40,l,merge-existing,MAR07403,False,True
+THG_mar07406_v_41c6986ed9a7,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 25)",,c,merge-existing,THG_mar07406_c_ec050af5d292,l,merge-existing,MAR07406,False,True
+THG_mar07407_v_88ac30402970,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 24)",,c,merge-existing,THG_mar07407_c_4b9645c81479,l,merge-existing,MAR07407,False,True
+THG_mar07410_v_864bf7746988,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 28)",,c,merge-existing,THG_mar07410_c_ea4f8b1992b8,l,merge-existing,MAR07410,False,True
+THG_mar07411_v_10891fc22cb6,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 27)",,c,merge-existing,THG_mar07411_c_61cb3cf95888,l,merge-existing,MAR07411,False,True
+THG_mar07414_v_8c2c86b09616,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 31)",,c,merge-existing,THG_mar07414_c_ad27845eb2c7,l,merge-existing,MAR07414,False,True
+THG_mar07415_v_9b1d4dd7fcb6,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 30)",,c,merge-existing,THG_mar07415_c_fbe8030e3a30,l,merge-existing,MAR07415,False,True
+THG_mar07418_v_2f5f5c7e6200,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 33)",,c,merge-existing,THG_mar07418_c_2b1170fb995a,l,merge-existing,MAR07418,False,True
+THG_mar07419_v_a89f710b0223,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 34)",,c,merge-existing,THG_mar07419_c_749c1873a575,l,merge-existing,MAR07419,False,True
+THG_mar07422_v_8db731ef600e,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 37)",,c,merge-existing,THG_mar07422_c_c2fe15bf8715,l,merge-existing,MAR07422,False,True
+THG_mar07423_v_75ec1fc5f15e,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 36)",,c,merge-existing,THG_mar07423_c_afc80a5991cd,l,merge-existing,MAR07423,False,True
+THG_mar07425_v_d5b5891b2449,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 39)",,c,merge-existing,THG_mar07425_c_c72e15ad3f10,l,merge-existing,MAR07425,False,True
+THG_mar07427_v_dc09d21cd4ac,copy,False,"beta-N-acetylhexosaminidase (keratan sulfate I, degradation product 41)",,c,merge-existing,THG_mar07427_c_5075044c73d0,l,merge-existing,MAR07427,False,True
+THG_mar07459_v_fb80de88afe4,copy,False,beta-N-acetylhexosaminidase (keratan sulfate II),,c,merge-existing,THG_mar07459_c_94bee9688334,l,merge-existing,MAR07459,False,True
+THG_mar07460_v_2e23acd2c539,copy,False,beta-N-acetylhexosaminidase (keratan sulfate II),,c,merge-existing,THG_mar07460_c_95a5856367b6,l,merge-existing,MAR07460,False,True
+THG_mar07462_v_eb10f9c1a95b,copy,False,beta-N-acetylhexosaminidase (keratan sulfate II),,c,merge-existing,THG_mar07462_c_adba43e30b84,l,merge-existing,MAR07462,False,True
+THG_mar07464_v_d7629172693a,copy,False,beta-N-acetylhexosaminidase (keratan sulfate II),,c,merge-existing,THG_mar07464_c_e1a41b596ad3,l,merge-existing,MAR07464,False,True
+THG_mar07466_v_84ae7d6fab2f,copy,False,beta-N-acetylhexosaminidase (keratan sulfate II),,c,merge-existing,THG_mar07466_c_7b9f7cf93a5e,l,merge-existing,MAR07466,False,True
+THG_mar07488_v_186cb5d94df0,copy,False,beta-N-acetylhexosaminidase (keratan sulfate II),,c,merge-existing,THG_mar07488_c_2aff7d13ba54,l,merge-existing,MAR07488,False,True
+THG_mar07489_v_996f896ca3e1,copy,False,beta-N-acetylhexosaminidase (keratan sulfate II),,c,merge-existing,THG_mar07489_c_f9dece6dedc9,l,merge-existing,MAR07489,False,True
+THG_mar07503_v_689e95d4bbbe,copy,False,"hyaluronoglucosaminidase (chondroitin sulfate A (GalNAc4S-GlcA), free chain)",,c,merge-existing,THG_mar07503_c_1ce2ab76e918,l,merge-existing,MAR07503,False,True
+THG_mar07504_v_319a272cb2ec,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate A),,c,merge-existing,THG_mar07504_c_2ca4cef2b585,l,merge-existing,MAR07504,False,True
+THG_mar07507_v_b7b24eaea736,copy,False,hyaluronoglucosaminidase (chondroitin sulfate A),,c,merge-existing,THG_mar07507_c_3c6473015485,l,merge-existing,MAR07507,False,True
+THG_mar07510_v_82aa44ef5116,copy,False,chondroitin-glucuronate 5-epimerase (chondroitin sulfate B),,c,new,,g,merge-existing,MAR07510,False,True
+THG_mar07515_v_74f311253b78,copy,False,hyaluronoglucosaminidase,,c,merge-existing,THG_mar07515_c_f80bc837eb11,l,merge-existing,MAR07515,False,True
+THG_mar07516_v_cf44a85cb2f3,copy,False,beta-N-acetylhexosaminidase,,c,merge-existing,THG_mar07516_c_125621dc511e,l,merge-existing,MAR07516,False,True
+THG_mar07527_v_e0238b371ae8,copy,False,"beta-N-acetylhexosaminidase (chondroitin sulfate C (GalNAc6S-GlcA), free chain)",,c,merge-existing,THG_mar07527_c_c5657f442fb9,l,merge-existing,MAR07527,False,True
+THG_mar07528_v_7372672776fe,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate C),,c,merge-existing,THG_mar07528_c_76496005aa9d,l,merge-existing,MAR07528,False,True
+THG_mar07531_v_a1b53a21478d,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate C),,c,merge-existing,THG_mar07531_c_5703c45a88a6,l,merge-existing,MAR07531,False,True
+THG_mar07532_v_d32b80ed6227,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate C),,c,merge-existing,THG_mar07532_c_cfcdb51a3b4f,l,merge-existing,MAR07532,False,True
+THG_mar07543_v_1c32c8811616,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate D),,c,merge-existing,THG_mar07543_c_cca3fbd589aa,l,merge-existing,MAR07543,False,True
+THG_mar07544_v_05e99f1b7eda,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate D...),,c,merge-existing,THG_mar07544_c_8f20ec122d54,l,merge-existing,MAR07544,False,True
+THG_mar07548_v_9f64882ab30e,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate D...),,c,merge-existing,THG_mar07548_c_66e305f0ec82,l,merge-existing,MAR07548,False,True
+THG_mar07549_v_8df218dfbbbd,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate D...),,c,merge-existing,THG_mar07549_c_d09bc6e73847,l,merge-existing,MAR07549,False,True
+THG_mar07559_v_46b43db64406,copy,False,"hyaluronoglucosaminidase (chondroitin sulfate E (GalNAc4,6diS-GlcA), free chain)",,c,merge-existing,THG_mar07559_c_83af8ef1cebc,l,merge-existing,MAR07559,False,True
+THG_mar07561_v_09bcb0c229be,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate E...),,c,merge-existing,THG_mar07561_c_98ba09bcbf98,l,merge-existing,MAR07561,False,True
+THG_mar07563_v_e7a600971be0,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate E...),,c,merge-existing,THG_mar07563_c_b3f7d3a8e6da,l,merge-existing,MAR07563,False,True
+THG_mar07565_v_858d3f773df2,copy,False,carboxypeptidase C (chondroitin sulfate E),,c,new,,l,merge-existing,MAR07565,False,True
+THG_mar07566_v_086eaadbd777,copy,False,beta-N-acetylhexosaminidase (chondroitin sulfate E...),,c,merge-existing,THG_mar07566_c_7e2d72653b3c,l,merge-existing,MAR07566,False,True
+THG_mar07572_v_0768ca73d215,copy,False,beta-N-acetylhexosaminidase (hyaluronan degradation product 1),,c,merge-existing,THG_mar07572_c_5856e981987e,l,merge-existing,MAR07572,False,True
+THG_mar07576_v_ce6c69ecd5ff,copy,False,"carboxypeptidase C (de-Fuc, GlcNAc removed PA6 (wo peptide linkage))",,c,merge-existing,MAR01713,l,merge-existing,MAR07576,False,True
+THG_mar07578_v_8ba3600c947f,copy,False,beta-N-acetylhexosaminidase (n2m2mn),,c,merge-existing,THG_mar07578_c_4f585c653c21,l,merge-existing,MAR07578,False,True
+THG_mar07587_v_72ff88f7d771,copy,False,beta-N-acetylhexosaminidase (n2m2nmn),,c,merge-existing,THG_mar07587_c_48768b0b4be2,l,merge-existing,MAR07587,False,True
+THG_mar07598_v_5d116f9cb7d2,copy,False,1-Alkyl-2-acyl-sn-glycero-3-phosphate phosphohydrolase,,c,merge-existing,MAR07598,c,merge-existing,MAR07598,True,True
+THG_mar07603_v_224d209e20d9,copy,False,plasmenylethanolamine 2-acylhydrolase,,c,merge-existing,MAR07603,c,merge-existing,MAR07603,True,True
+THG_mar07605_v_0d07a2c7421c,copy,False,phospholipase D (O-1-alk-1-enyl-2-acyl-sn-glycero-3-phosphoethanolamine),,c,merge-existing,MAR07605,c,merge-existing,MAR07605,False,False
+THG_mar07615_v_572de4d6c859,copy,False,plasmanylcholine 2-acylhydrolase,,c,merge-existing,MAR07615,c,merge-existing,MAR07615,True,True
+THG_mar07622_v_b42d5ad28bcd,copy,False,Protein arginine iminohydrolase,,c,merge-existing,MAR07622,c,merge-existing,MAR07622,True,True
+THG_mar07916_v_d368891ed250,copy,False,gamma-glutamyl hydrolase (10-formyl-THF-glu(5)),,c,new,,l,merge-existing,MAR07916,True,True
+THG_mar07919_v_556f00383e5a,copy,False,gamma-glutamyl hydrolase (10-formyl-THF-glu(6)),,c,new,,l,merge-existing,MAR07919,True,True
+THG_mar07922_v_539e4182e89c,copy,False,gamma-glutamyl hydrolase (10-formyl-THF-glu(7)),,c,new,,e,merge-existing,MAR07922,True,True
+THG_mar07955_v_e198eea29aba,copy,False,testosterone:NAD+ 17-oxidoreductase,,c,merge-existing,THG_RHEA_14929_c,r,merge-existing,MAR07955,True,True
+THG_mar07968_v_458a12ea36d8,copy,True,Estradiol-17beta:NAD+ 17-oxidoreductase,,c,merge-existing,THG_mar07968_c_42b83ab16ae7,r,merge-existing,MAR07968,True,True
+THG_mar08129_v_f103a7b8aaf9,copy,False,gamma-glutamyl hydrolase (pentaglutamyl-folate(DHF)),,c,new,,e,merge-existing,MAR08129,True,True
+THG_mar08132_v_94afea778673,copy,False,tetrahydropteroyl-poly-gamma-glutamate gamma-glutamylhydrolase,,c,new,,e,merge-existing,MAR08132,True,True
+THG_mar08135_v_0030ea15225d,copy,False,gamma-glutamyl hydrolase (hexaglutamyl-folate(DHF)),,c,new,,e,merge-existing,MAR08135,True,True
+THG_mar08137_v_ad5c3fdcb7cd,copy,False,gamma-glutamyl hydrolase (hexaglutamyl-folate(THF)),,c,new,,e,merge-existing,MAR08137,True,True
+THG_mar08139_v_c86f253d02ec,copy,False,gamma-glutamyl hydrolase (heptaglutamyl-folate(DHF)),,c,new,,e,merge-existing,MAR08139,True,True
+THG_mar08141_v_be64efe1b1d0,copy,False,gamma-glutamyl hydrolase (heptaglutamyl-folate(THF)),,c,new,,e,merge-existing,MAR08141,True,True
+THG_mar08424_v_e1da8fce85a2,copy,False,Phosphocholine phosphohydrolase,,c,merge-existing,MAR08424,c,merge-existing,MAR08424,True,True
+THG_mar08474_v_b1e0a8040230,copy,False,ATP diphosphohydrolase (phosphate-forming),,c,new,,e,merge-existing,MAR08474,True,True
+THG_mar08533_v_6f8dad082659,copy,False,"tyrosinase (2-carboxy-2,3-dihydro-5,6-dihydroxyindole)",,c,merge-existing,MAR08533,c,merge-existing,MAR08533,True,True
+THG_mar08537_v_69c4c4390ad2,copy,False,"L-tyrosine,tetrahydrobiopterin:oxygen oxidoreductase(3-hydroxylating)",,c,merge-existing,MAR08537,c,merge-existing,MAR08537,True,True
+THG_mar08541_v_1a7a0b20a7d4,copy,False,"1,2-benzenediol:oxygen oxidoreductase",,c,merge-existing,MAR08541,c,merge-existing,MAR08541,True,True
+THG_mar08542_v_e0d5a4f99c59,copy,False,"3,4-dihydroxy-L-phenylalanine:oxygen oxidoreductase",,c,merge-existing,MAR08542,c,merge-existing,MAR08542,True,True
+THG_mar08709_v_3afdea32f4cf,copy,True,11-cis-retinol: NADP+ oxidoreductase,,c,merge-existing,MAR08709,c,merge-existing,MAR08709,True,True
+THG_mar08752_v_5ccd19b9f813,copy,False,peroxidase (methanol),,c,merge-existing,MAR04201,l,merge-existing,MAR08752,True,True
+THG_mar08802_v_0257643a8d9c,copy,False,"D-myo-Inositol-1,3-bisphosphate 3-phosphohydrolase",,c,merge-existing,MAR08802,c,merge-existing,MAR08802,True,True
+THG_mar08809_v_d2535c2f577f,copy,False,"1-Phosphatidyl-1D-myo-inositol 3,4-bisphosphate 3-phosphohydrolase",,c,merge-existing,MAR06550,n,merge-existing,MAR08809,True,True
+THG_mar08822_v_fad4ca064b25,copy,False,phosphoinositide phospholipase C (1-phosphatidyl-1D-myo-inositol-4-phosphate),,c,merge-existing,MAR08822,c,merge-existing,MAR08822,True,True
+THG_mar08824_v_fbff8cf824f5,copy,False,phosphatidylinositol 3-kinase (1-phosphatidyl-1D-myo-inositol-5-phosphate),,c,merge-existing,MAR08824,c,merge-existing,MAR08824,True,True
+THG_mar09471_v_6755a1fdb105,copy,True,"2',3'-Cyclic UMP 3'-nucleotidohydrolase",,c,merge-existing,MAR09471,c,merge-existing,MAR09471,False,False
+THG_mar09472_v_576ccf0ecb3f,copy,True,tripeptidyl peptidase (neuromedin B),,c,merge-existing,MAR09472,c,merge-existing,MAR09472,False,False
+THG_mar09473_v_a22f6149e634,copy,False,carboxypeptidase A (neuromedin N),,c,merge-existing,MAR09473,c,merge-existing,MAR09473,False,False
+THG_mar09482_v_db3b7efcb968,copy,False,carboxypeptidase A (kinetensin),,c,merge-existing,MAR09482,c,merge-existing,MAR09482,False,False
+THG_mar09490_v_a271e92177b5,copy,False,Ubiquitin-C-terminal-thiolester hydrolase,,c,merge-existing,MAR09490,c,merge-existing,MAR09490,False,False
+THG_mar09492_v_a3baee193a15,copy,False,Peptidylproline cis-trans-isomerase,,c,merge-existing,MAR09492,c,merge-existing,MAR09492,False,False
+THG_mar09537_v_8fa97f36b907,copy,False,1-(sn-glycero-3-phospho)-1D-myo-inositol glycerophosphohydrolase,,c,merge-existing,MAR09537,c,merge-existing,MAR09537,False,False
+THG_mar09542_v_7a759c1fe070,copy,False,"[peptide]-glycine,ascorbate:oxygen oxidoreductase (2-hydroxylating)",,c,merge-existing,MAR09542,c,merge-existing,MAR09542,False,False
+THG_mar09554_v_f127120c5c6b,copy,False,acyloxyacyl hydrolase,,c,merge-existing,MAR09554,c,merge-existing,MAR09554,False,False
+THG_mar09806_v_60c4916cd26f,copy,False,glutathione:insulin oxidoreductase,,c,merge-existing,MAR09806,c,merge-existing,MAR09806,False,False
+THG_mar12004_v_41fea0e5e0fd,copy,False,Tyrosinase: Dopamine Oxidation,,c,merge-existing,MAR12004,c,merge-existing,MAR12004,True,True
+THG_mar12024_v_70f67d4ac844,copy,False,"Tyrosinase: 5, 6-Dihydroxyindole Oxygen Oxidoreductase",,c,merge-existing,MAR12024,c,merge-existing,MAR12024,True,True
+THG_mar12071_v_a5e7f658e41f,copy,False,"Sialidase, Plasma Membrane (Neu3)",,c,merge-existing,MAR12066,e,merge-existing,MAR12071,True,True
+THG_mar12072_v_d135103d2082,copy,False,"Sialidase, Plasma Membrane (Neu3)",,c,merge-existing,MAR12067,e,merge-existing,MAR12072,True,True
+THG_mar12074_v_d66fb133c29a,copy,False,"Sialidase, Plasma Membrane (Neu3)",,c,new,,e,merge-existing,MAR12074,True,True
+THG_mar12076_v_f7134dd92f97,copy,False,"Sialidase, Plasma Membrane (Neu3)",,c,new,,e,merge-existing,MAR12076,True,True
+THG_mar12078_v_204a0d84ec38,copy,False,"Sialidase, Plasma Membrane (Neu3)",,c,new,,e,merge-existing,MAR12078,True,True
+THG_mar12081_v_28f9a181e82d,copy,False,Sphingosine Kinase 1,,c,merge-existing,MAR12081,c,merge-existing,MAR12081,False,False
