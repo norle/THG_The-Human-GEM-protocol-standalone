@@ -1,0 +1,680 @@
+{
+ "sources": {
+  "human_gem": "runs/human211-patched/Human_211_patched.xml",
+  "thg2023": "models/THG-2023-02-25.xml",
+  "build_draft-v4": "runs/draft-v4-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "build_draft-v5": "runs/draft-v5-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "build_draft-v6": "runs/draft-v6-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "build_draft-v7": "runs/draft-v7-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "build_release": "runs/release-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "build_v8": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "reference": "runs/v8-reference/artifacts/export-reference/attempt-0001/thg-reference.json",
+  "beta1": "runs/v8-reference/artifacts/export-beta1/attempt-0001/thg-beta1-candidate.json",
+  "plan": "runs/v8-reference/artifacts/generate-expansion-plan/attempt-0001/beta2-expansion-plan.jsonl",
+  "resolution": "runs/v8-reference/artifacts/resolve-compartment-evidence/attempt-0001/beta2-compartment-resolution-evidence.json",
+  "registry": "runs/v8-reference/artifacts/normalize-compartments/attempt-0001/compartment-registry.json",
+  "blocked": "runs/v8-rigs/compare/v8.json",
+  "ptr_ceiling": "runs/v8-rigs/analyses/ptr-ceiling.json"
+ },
+ "model_counts": {
+  "Human-GEM 2.1.1 patched": {
+   "reactions": 12748,
+   "i_metabolites": 2,
+   "i_metabolite_ids": [
+    "MAM02039i",
+    "MAM02751i"
+   ],
+   "reactions_touching_i": 56,
+   "internal_i": 0,
+   "transport_touching_i": 56,
+   "by_compartments": {
+    "cim": 48,
+    "im": 8
+   },
+   "by_subsystem": {
+    "Transport reactions": 49,
+    "Oxidative phosphorylation": 5,
+    "Vitamin E metabolism": 1,
+    "Miscellaneous": 1
+   }
+  },
+  "THG-2023": {
+   "reactions": 20677,
+   "i_metabolites": 2,
+   "i_metabolite_ids": [
+    "MAM02039i",
+    "MAM02751i"
+   ],
+   "reactions_touching_i": 59,
+   "internal_i": 0,
+   "transport_touching_i": 59,
+   "by_compartments": {
+    "im": 8,
+    "cim": 51
+   },
+   "by_subsystem": {
+    "": 59
+   }
+  },
+  "THG draft-v4": {
+   "reactions": 17184,
+   "i_metabolites": 663,
+   "all_copies": 4381,
+   "native_transport": 56,
+   "i_copies": 491,
+   "other_by_compartments": {},
+   "plan_rows_i": 596,
+   "plan_create_i": 491,
+   "plan_retain_i_equivalent": 105,
+   "plan_create_all": 4395
+  },
+  "THG draft-v5": {
+   "reactions": 17196,
+   "i_metabolites": 663,
+   "all_copies": 4380,
+   "native_transport": 56,
+   "i_copies": 491,
+   "other_by_compartments": {},
+   "plan_rows_i": 596,
+   "plan_create_i": 491,
+   "plan_retain_i_equivalent": 105,
+   "plan_create_all": 4380
+  },
+  "THG draft-v6": {
+   "reactions": 17196,
+   "i_metabolites": 663,
+   "all_copies": 4379,
+   "native_transport": 56,
+   "i_copies": 491,
+   "other_by_compartments": {}
+  },
+  "THG draft-v7": {
+   "reactions": 17454,
+   "i_metabolites": 663,
+   "all_copies": 4379,
+   "native_transport": 56,
+   "i_copies": 491,
+   "other_by_compartments": {},
+   "plan_rows_i": 596,
+   "plan_create_i": 491,
+   "plan_retain_i_equivalent": 105,
+   "plan_create_all": 4379
+  },
+  "THG release": {
+   "reactions": 17393,
+   "i_metabolites": 663,
+   "all_copies": 4314,
+   "native_transport": 56,
+   "i_copies": 491,
+   "other_by_compartments": {},
+   "plan_rows_i": 596,
+   "plan_create_i": 491,
+   "plan_retain_i_equivalent": 105,
+   "plan_create_all": 4314
+  },
+  "THG v8": {
+   "reactions": 19514,
+   "i_metabolites": 727,
+   "all_copies": 4314,
+   "native_transport": 56,
+   "i_copies": 491,
+   "other_internal": 49,
+   "other_by_compartments": {
+    "i": 49
+   },
+   "plan_rows_i": 596,
+   "plan_create_i": 491,
+   "plan_retain_i_equivalent": 105,
+   "plan_create_all": 4314
+  }
+ },
+ "compartment_go_terms": {
+  "a": "GO:0005886",
+  "c": "GO:0005829",
+  "e": "GO:0005615",
+  "g": "GO:0005794",
+  "i": "GO:0005743",
+  "l": "GO:0005764",
+  "m": "GO:0005739",
+  "n": "GO:0005634",
+  "r": "GO:0005783",
+  "v": "GO:0031982",
+  "x": "GO:0005777"
+ },
+ "compartment_go_aliases": {
+  "GO:0005576": "e",
+  "GO:0005737": "c"
+ },
+ "mito_location_resolution": [
+  {
+   "source": "uniprot",
+   "raw_location": "Mitochondrion inner membrane",
+   "go_id": "GO:0005743",
+   "compartment": "i",
+   "records": 1045,
+   "genes": 179
+  },
+  {
+   "source": "uniprot",
+   "raw_location": "Mitochondrion",
+   "go_id": "GO:0005739",
+   "compartment": "m",
+   "records": 1033,
+   "genes": 236
+  },
+  {
+   "source": "uniprot",
+   "raw_location": "Mitochondrion matrix",
+   "go_id": "GO:0005759",
+   "compartment": "m",
+   "records": 594,
+   "genes": 99
+  },
+  {
+   "source": "uniprot",
+   "raw_location": "Mitochondrion outer membrane",
+   "go_id": "GO:0005741",
+   "compartment": "m",
+   "records": 328,
+   "genes": 47
+  },
+  {
+   "source": "uniprot",
+   "raw_location": "Mitochondrion membrane",
+   "go_id": "GO:0031966",
+   "compartment": "m",
+   "records": 200,
+   "genes": 53
+  },
+  {
+   "source": "uniprot",
+   "raw_location": "Mitochondrion intermembrane space",
+   "go_id": "GO:0005758",
+   "compartment": "m",
+   "records": 44,
+   "genes": 14
+  },
+  {
+   "source": "uniprot",
+   "raw_location": "Mitochondrion matrix, mitochondrion nucleoid",
+   "go_id": "GO:0042645",
+   "compartment": "m",
+   "records": 9,
+   "genes": 4
+  }
+ ],
+ "i_drivers": [
+  {
+   "source": "uniprot",
+   "raw_location": "Mitochondrion inner membrane",
+   "go_id": "GO:0005743",
+   "records": 1045
+  }
+ ],
+ "flux": {
+  "s12_rhea_augmented_model": {
+   "total": 491,
+   "flux_capable": 50
+  },
+  "reference_blocked_list_size": 6238
+ },
+ "i_pools": {
+  "i_metabolites_reference": 727,
+  "native_i_metabolites": [
+   "MAM02039i",
+   "MAM02751i"
+  ],
+  "new_i_pools": 725,
+  "pools_linked_to_other_compartment": 2,
+  "new_pools_linked": 0,
+  "reactions_linking_new_i_pools": []
+ },
+ "v8_copies": {
+  "plan_rows_target_i": 596,
+  "plan_create_i": 491,
+  "plan_retain_i_equivalent_to_other_i_copy": 105,
+  "reference_i_copies": 491,
+  "flux_capable_reference": 50,
+  "flux_capable_ids": [
+   "THG_mar01556_i_fcb4bdd8cc4d",
+   "THG_mar01685_i_f8beacf561e8",
+   "THG_mar01736_i_144277cff9e4",
+   "THG_mar01757_i_d1416da4a97c",
+   "THG_mar01773_i_576ae98354e2",
+   "THG_mar02193_i_c521964d3f89",
+   "THG_mar02203_i_dca44dcb17eb",
+   "THG_mar02209_i_44149e4cdcdd",
+   "THG_mar02261_i_5cd1130107e9",
+   "THG_mar02265_i_ac4ba24203cc",
+   "THG_mar02309_i_c6ae2d799432",
+   "THG_mar02319_i_e2a5cf38b8e3",
+   "THG_mar02344_i_6e9b30d0a1df",
+   "THG_mar02668_i_ad42e76f43a6",
+   "THG_mar02674_i_66f5f368c39e",
+   "THG_mar02745_i_f0b0f55ce988",
+   "THG_mar02830_i_09ca65fe61c8",
+   "THG_mar02834_i_e958c80cae60",
+   "THG_mar02882_i_6a582cfab630",
+   "THG_mar02885_i_e85d009ae373",
+   "THG_mar02914_i_85c1e939b5df",
+   "THG_mar02923_i_e7bd604e86f1",
+   "THG_mar02926_i_39c5985004b2",
+   "THG_mar02929_i_c07fbc338a2b",
+   "THG_mar02958_i_b794ba0d2ec2",
+   "THG_mar03108_i_65bde6d2fe55",
+   "THG_mar03112_i_20fdbf4e6824",
+   "THG_mar03116_i_22de81ae85d0",
+   "THG_mar03171_i_32b47da18908",
+   "THG_mar03175_i_9a621ad01848",
+   "THG_mar03219_i_93714276756e",
+   "THG_mar03223_i_47542ca8e1f9",
+   "THG_mar03241_i_5ef3795e24e2",
+   "THG_mar04044_i_6439156d3fed",
+   "THG_mar04332_i_6f7b4ec524d5",
+   "THG_mar04333_i_142086208eb8",
+   "THG_mar04420_i_f9e45c1d730d",
+   "THG_mar04570_i_23407c995696",
+   "THG_mar04572_i_036e5c4e8acd",
+   "THG_mar04584_i_fa1742f0fa2f",
+   "THG_mar04635_i_891611cfd8dc",
+   "THG_mar04654_i_6fed5369240b",
+   "THG_mar04655_i_24af7d223b13",
+   "THG_mar04656_i_cbe99b230c5c",
+   "THG_mar04673_i_11290e8e8636",
+   "THG_mar04675_i_7f32dfa54f8a",
+   "THG_mar04792_i_0975e38607f3",
+   "THG_mar06614_i_e042f5789a78",
+   "THG_mar08427_i_960fbe7eac2b",
+   "THG_mar09471_i_6c48e48bf90f"
+  ],
+  "flux_capable_using_native_i_metabolite": 8,
+  "copies_using_native_i_metabolite": 243,
+  "genes_resolved_to_i": 179,
+  "genes_driving_copies": 54,
+  "genes_only_inner_membrane_vs_other": {
+   "only-inner-membrane": 69,
+   "also-other-locations": 422
+  },
+  "by_parent_compartments": {
+   "m": 279,
+   "c": 188,
+   "r": 21,
+   "x": 1,
+   "l": 1,
+   "e": 1
+  },
+  "matrix_version": {
+   "parent-is-matrix": 279,
+   "matrix-copy-also-planned": 177,
+   "no-matrix-version": 35
+  },
+  "counterfactual_go0005743_to_m": {
+   "absorbed_by_existing_or_planned_m": 456,
+   "would_become_new_m_copy": 35
+  },
+  "by_subsystem": {
+   "Fatty acid oxidation": 55,
+   "Carnitine shuttle (mitochondrial)": 53,
+   "Beta oxidation of even-chain fatty acids (mitochondrial)": 38,
+   "Xenobiotics metabolism": 31,
+   "Bile acid biosynthesis": 29,
+   "Acyl-CoA hydrolysis": 27,
+   "Arachidonic acid metabolism": 25,
+   "Folate metabolism": 18,
+   "Beta oxidation of odd-chain fatty acids (mitochondrial)": 16,
+   "Omega-6 fatty acid metabolism": 11,
+   "Carnitine shuttle (endoplasmic reticular)": 11,
+   "Steroid metabolism": 10,
+   "Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial)": 10,
+   "Leukotriene metabolism": 9,
+   "Pyrimidine metabolism": 9,
+   "Purine metabolism": 9,
+   "Fatty acid biosynthesis (unsaturated)": 8,
+   "Beta oxidation of unsaturated fatty acids (n-7) (mitochondrial)": 8,
+   "Beta oxidation of di-unsaturated fatty acids (n-6) (mitochondrial)": 8,
+   "Omega-3 fatty acid metabolism": 7,
+   "Glycine, serine and threonine metabolism": 7,
+   "Terpenoid backbone biosynthesis": 7,
+   "Glycerolipid metabolism": 6,
+   "Glycerophospholipid metabolism": 5,
+   "Glycosphingolipid biosynthesis-ganglio series": 5,
+   "Porphyrin metabolism": 5,
+   "Fatty acid elongation (even-chain)": 5,
+   "Fatty acid metabolism": 5,
+   "Beta oxidation of poly-unsaturated fatty acids (mitochondrial)": 4,
+   "Ubiquinone synthesis": 3,
+   "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism": 3,
+   "Miscellaneous": 3,
+   "Pyruvate metabolism": 3,
+   "Inositol phosphate metabolism": 3,
+   "Sphingolipid metabolism": 2,
+   "Glucocorticoid biosynthesis": 2,
+   "Estrogen metabolism": 2,
+   "Vitamin D metabolism": 2,
+   "Fatty acid elongation (odd-chain)": 2,
+   "Linoleate metabolism": 2,
+   "Beta oxidation of branched-chain fatty acids (mitochondrial)": 2,
+   "Butanoate metabolism": 2,
+   "Vitamin E metabolism": 2,
+   "Retinol metabolism": 2,
+   "Valine, leucine, and isoleucine metabolism": 2,
+   "Drug metabolism": 2,
+   "Glycosphingolipid metabolism": 1,
+   "Lysine metabolism": 1,
+   "Cholesterol metabolism": 1,
+   "Vitamin A metabolism": 1,
+   "N-glycan metabolism": 1,
+   "Cysteine and methionine metabolism": 1,
+   "Nucleotide metabolism": 1,
+   "Arginine and proline metabolism": 1,
+   "Tryptophan metabolism": 1,
+   "Glycolysis / Gluconeogenesis": 1,
+   "Isolated": 1
+  },
+  "flux_capable_by_subsystem": {
+   "Carnitine shuttle (endoplasmic reticular)": 7,
+   "Folate metabolism": 5,
+   "Fatty acid oxidation": 4,
+   "Purine metabolism": 4,
+   "Pyrimidine metabolism": 4,
+   "Fatty acid elongation (even-chain)": 3,
+   "Fatty acid biosynthesis (unsaturated)": 3,
+   "Carnitine shuttle (mitochondrial)": 3,
+   "Beta oxidation of even-chain fatty acids (mitochondrial)": 3,
+   "Bile acid biosynthesis": 2,
+   "Fatty acid elongation (odd-chain)": 2,
+   "Beta oxidation of odd-chain fatty acids (mitochondrial)": 2,
+   "Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial)": 2,
+   "Glycine, serine and threonine metabolism": 2,
+   "Miscellaneous": 1,
+   "Beta oxidation of unsaturated fatty acids (n-7) (mitochondrial)": 1,
+   "Arginine and proline metabolism": 1,
+   "Isolated": 1
+  },
+  "top_genes": [
+   {
+    "gene": "ENSG00000084754",
+    "symbol": "HADHA",
+    "copies": 105
+   },
+   {
+    "gene": "ENSG00000072778",
+    "symbol": "ACADVL",
+    "copies": 84
+   },
+   {
+    "gene": "ENSG00000157184",
+    "symbol": "CPT2",
+    "copies": 65
+   },
+   {
+    "gene": "ENSG00000095321",
+    "symbol": "CRAT",
+    "copies": 65
+   },
+   {
+    "gene": "ENSG00000140465",
+    "symbol": "CYP1A1",
+    "copies": 58
+   },
+   {
+    "gene": "ENSG00000177646",
+    "symbol": "ACAD9",
+    "copies": 57
+   },
+   {
+    "gene": "ENSG00000138029",
+    "symbol": "HADHB",
+    "copies": 53
+   },
+   {
+    "gene": "ENSG00000130649",
+    "symbol": "CYP2E1",
+    "copies": 50
+   },
+   {
+    "gene": "ENSG00000135929",
+    "symbol": "CYP27A1",
+    "copies": 33
+   },
+   {
+    "gene": "ENSG00000155016",
+    "symbol": "CYP2U1",
+    "copies": 28
+   },
+   {
+    "gene": "ENSG00000159445",
+    "symbol": "THEM4",
+    "copies": 27
+   },
+   {
+    "gene": "ENSG00000146066",
+    "symbol": "HIGD2A",
+    "copies": 27
+   },
+   {
+    "gene": "ENSG00000172113",
+    "symbol": "NME6",
+    "copies": 14
+   },
+   {
+    "gene": "ENSG00000136877",
+    "symbol": "FPGS",
+    "copies": 10
+   },
+   {
+    "gene": "ENSG00000179142",
+    "symbol": "CYP11B2",
+    "copies": 8
+   },
+   {
+    "gene": "ENSG00000204099",
+    "symbol": "NEU4",
+    "copies": 7
+   },
+   {
+    "gene": "ENSG00000111716",
+    "symbol": "LDHB",
+    "copies": 7
+   },
+   {
+    "gene": "ENSG00000006530",
+    "symbol": "AGK",
+    "copies": 6
+   },
+   {
+    "gene": "ENSG00000160882",
+    "symbol": "CYP11B1",
+    "copies": 5
+   },
+   {
+    "gene": "ENSG00000178700",
+    "symbol": "DHFR2",
+    "copies": 5
+   },
+   {
+    "gene": "ENSG00000140459",
+    "symbol": "CYP11A1",
+    "copies": 4
+   },
+   {
+    "gene": "ENSG00000132423",
+    "symbol": "COQ3",
+    "copies": 3
+   },
+   {
+    "gene": "ENSG00000119723",
+    "symbol": "COQ6",
+    "copies": 3
+   },
+   {
+    "gene": "ENSG00000182199",
+    "symbol": "SHMT2",
+    "copies": 3
+   },
+   {
+    "gene": "ENSG00000023330",
+    "symbol": "ALAS1",
+    "copies": 3
+   },
+   {
+    "gene": "ENSG00000163738",
+    "symbol": "MTHFD2L",
+    "copies": 3
+   },
+   {
+    "gene": "ENSG00000165688",
+    "symbol": "PMPCA",
+    "copies": 3
+   },
+   {
+    "gene": "ENSG00000167186",
+    "symbol": "COQ7",
+    "copies": 2
+   },
+   {
+    "gene": "ENSG00000241878",
+    "symbol": "PISD",
+    "copies": 2
+   },
+   {
+    "gene": "ENSG00000063176",
+    "symbol": "SPHK2",
+    "copies": 2
+   }
+  ],
+  "copies_by_gene_group": {
+   "mitochondrial beta-oxidation / carnitine shuttle (HADHA, HADHB, ACADVL, ACAD9, CPT2, CRAT)": 223,
+   "cytochromes P450 (CYP1A1, CYP2E1, CYP2U1, CYP27A1, CYP11A1, CYP11B1, CYP11B2)": 117,
+   "THEM4 (acyl-CoA thioesterase)": 27,
+   "HIGD2A (Human-GEM GPR of HACD dehydratases)": 27,
+   "all of the above": 394
+  }
+ },
+ "native_i_reactions": {
+  "human_gem": 56,
+  "human_gem_ids": [
+   "MAR01046",
+   "MAR01791",
+   "MAR02094",
+   "MAR02116",
+   "MAR03825",
+   "MAR03864",
+   "MAR04271",
+   "MAR04684",
+   "MAR05015",
+   "MAR05043",
+   "MAR05099",
+   "MAR05101",
+   "MAR05102",
+   "MAR05107",
+   "MAR05109",
+   "MAR05115",
+   "MAR05116",
+   "MAR05118",
+   "MAR05125",
+   "MAR05126",
+   "MAR05349",
+   "MAR06299",
+   "MAR06300",
+   "MAR06301",
+   "MAR06302",
+   "MAR06304",
+   "MAR06306",
+   "MAR06307",
+   "MAR06308",
+   "MAR06310",
+   "MAR06312",
+   "MAR06314",
+   "MAR06315",
+   "MAR06316",
+   "MAR06317",
+   "MAR06323",
+   "MAR06325",
+   "MAR06326",
+   "MAR06327",
+   "MAR06500",
+   "MAR06618",
+   "MAR06620",
+   "MAR06914",
+   "MAR06916",
+   "MAR06918",
+   "MAR06921",
+   "MAR07757",
+   "MAR07760",
+   "MAR11737",
+   "MAR11741",
+   "MAR11746",
+   "MAR11753",
+   "MAR13079",
+   "MAR13080",
+   "MAR13081",
+   "MAR20189"
+  ],
+  "reference": 56,
+  "reference_flux_capable": 48,
+  "missing_in_reference": []
+ },
+ "human_database_i_reactions": {
+  "count": 49,
+  "flux_capable": 2,
+  "ids": [
+   "THG_RHEA_13065_i",
+   "THG_RHEA_15009_i",
+   "THG_RHEA_15481_i",
+   "THG_RHEA_17177_i",
+   "THG_RHEA_17709_i",
+   "THG_RHEA_18161_i",
+   "THG_RHEA_19669_i",
+   "THG_RHEA_25033_i",
+   "THG_RHEA_30135_i",
+   "THG_RHEA_30143_i",
+   "THG_RHEA_31087_i",
+   "THG_RHEA_31091_i",
+   "THG_RHEA_31111_i",
+   "THG_RHEA_31159_i",
+   "THG_RHEA_31179_i",
+   "THG_RHEA_31183_i",
+   "THG_RHEA_31195_i",
+   "THG_RHEA_31203_i",
+   "THG_RHEA_37947_i",
+   "THG_RHEA_40059_i",
+   "THG_RHEA_40327_i",
+   "THG_RHEA_41079_i",
+   "THG_RHEA_43308_i",
+   "THG_RHEA_43312_i",
+   "THG_RHEA_43316_i",
+   "THG_RHEA_43672_i",
+   "THG_RHEA_43676_i",
+   "THG_RHEA_43680_i",
+   "THG_RHEA_44828_i",
+   "THG_RHEA_44840_i",
+   "THG_RHEA_44844_i",
+   "THG_RHEA_44848_i",
+   "THG_RHEA_44852_i",
+   "THG_RHEA_44856_i",
+   "THG_RHEA_44972_i",
+   "THG_RHEA_44984_i",
+   "THG_RHEA_44988_i",
+   "THG_RHEA_44992_i",
+   "THG_RHEA_44996_i",
+   "THG_RHEA_45000_i",
+   "THG_RHEA_45004_i",
+   "THG_RHEA_48632_i",
+   "THG_RHEA_48636_i",
+   "THG_RHEA_48716_i",
+   "THG_RHEA_67752_i",
+   "THG_RHEA_75939_i",
+   "THG_RHEA_75943_i",
+   "THG_RHEA_75947_i",
+   "THG_RHEA_81275_i"
+  ]
+ },
+ "loop_test": {
+  "reactions_entirely_in_i": 540,
+  "flux_capable_in_subnetwork": 52,
+  "same_set_as_reference_flux_consistency": true,
+  "loopless_flux_capable": [],
+  "solver": "optlang.gurobi_interface"
+ }
+}

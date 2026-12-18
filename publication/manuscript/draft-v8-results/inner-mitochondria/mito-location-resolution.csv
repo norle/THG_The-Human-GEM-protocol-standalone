@@ -1,0 +1,8 @@
+Source,UniProt location,GO term,Resolved compartment,Status,Evidence records,Genes
+uniprot,Mitochondrion inner membrane,GO:0005743,i,resolved,1045,179
+uniprot,Mitochondrion,GO:0005739,m,resolved,1033,236
+uniprot,Mitochondrion matrix,GO:0005759,m,resolved,594,99
+uniprot,Mitochondrion outer membrane,GO:0005741,m,resolved,328,47
+uniprot,Mitochondrion membrane,GO:0031966,m,resolved,200,53
+uniprot,Mitochondrion intermembrane space,GO:0005758,m,resolved,44,14
+uniprot,"Mitochondrion matrix, mitochondrion nucleoid",GO:0042645,m,resolved,9,4

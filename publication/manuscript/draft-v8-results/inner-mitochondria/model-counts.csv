@@ -1,0 +1,9 @@
+Model,Reactions,i metabolites,Native reactions touching i (all transmembrane),Native reactions entirely in i,i copies (THG_mar..._i_),Other added reactions touching i,All beta2 copies
+Human-GEM 2.1.1 patched,12748,2,56,0,0,0,
+THG-2023,20677,2,59,0,0,0,
+THG draft-v4,17184,663,56,0,491,0,4381
+THG draft-v5,17196,663,56,0,491,0,4380
+THG draft-v6,17196,663,56,0,491,0,4379
+THG draft-v7,17454,663,56,0,491,0,4379
+THG release,17393,663,56,0,491,0,4314
+THG v8,19514,727,56,0,491,49,4314
