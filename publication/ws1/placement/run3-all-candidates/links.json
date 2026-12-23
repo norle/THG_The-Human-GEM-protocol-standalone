@@ -1,0 +1,56 @@
+[
+  {
+    "between": [
+      "c",
+      "i"
+    ],
+    "species": "all",
+    "exclude": [
+      "^H\\+$",
+      "protein|peptide|tRNA|cytochrome|histone|glycan",
+      "ubiquino|dolich",
+      "phosphatidyl",
+      "(yl|lyso)[\\w)(:\\]-]*-sn-glycero(l )?-?3-((di)?phosph|cytidine)",
+      "^acylglycerone-phosphate$",
+      "^(PC|PE|PS|PI|PG|CL|SM|PE-PS|PE-NME|PPE-NME2)(-LD|-CL)? pool$",
+      "^[12]-(\\(1-alkenyl\\)|acyl)-(PE|PC|PS|PI) pool$",
+      "^2-acyl-1-\\(1-alkenyl\\)-sn-glycero-3-phosphate$",
+      "ceramide|cer\\b|sphing|ganglioside|globoside|cholesta-",
+      "^G[ADMTQP]\\d[a-c]?\\b",
+      "glycophosphatidylinositol|^cholesterol$|1,2-di.*-sn-glycerol$",
+      "yl\\)?-2-.*yl\\)?-sn-glycerol$|sulfatide",
+      "\\bpool\\b"
+    ],
+    "reason": "VDAC porins of the outer mitochondrial membrane"
+  },
+  {
+    "between": [
+      "r",
+      "g",
+      "c",
+      "a"
+    ],
+    "species": "residents",
+    "reason": "lipid supply from the ER by vesicle flow and transfer proteins"
+  },
+  {
+    "between": [
+      "r",
+      "g",
+      "c",
+      "d"
+    ],
+    "species": "residents",
+    "reason": "lipid supply from the ER by vesicle flow and transfer proteins"
+  },
+  {
+    "between": [
+      "r",
+      "g",
+      "c",
+      "k"
+    ],
+    "species": "residents",
+    "reason": "lipid supply from the ER by vesicle flow and transfer proteins"
+  }
+]

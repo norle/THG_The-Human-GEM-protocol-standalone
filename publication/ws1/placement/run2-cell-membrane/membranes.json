@@ -1,0 +1,206 @@
+{
+  "Apical cell membrane": [
+    "c",
+    "e"
+  ],
+  "Apicolateral cell membrane": [
+    "c",
+    "e"
+  ],
+  "Autolysosome membrane": [
+    "c",
+    "l"
+  ],
+  "Basal cell membrane": [
+    "c",
+    "e"
+  ],
+  "Basolateral cell membrane": [
+    "c",
+    "e"
+  ],
+  "Cell membrane": [
+    "c",
+    "e"
+  ],
+  "Cell membrane, sarcolemma": [
+    "c",
+    "e"
+  ],
+  "Cell membrane, sarcolemma, T-tubule": [
+    "c",
+    "e"
+  ],
+  "Cell projection, cilium membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, dendritic spine membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, filopodium membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, lamellipodium membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, microvillus membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, phagocytic cup": [
+    "c",
+    "e"
+  ],
+  "Cell projection, pseudopodium membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, ruffle membrane": [
+    "c",
+    "e"
+  ],
+  "Cleavage furrow": [
+    "c",
+    "e"
+  ],
+  "Cytolytic granule membrane": [
+    "c",
+    "l"
+  ],
+  "Cytoplasmic vesicle membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, COPI-coated vesicle membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, COPII-coated vesicle membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, clathrin-coated vesicle membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, phagosome membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, secretory vesicle membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, secretory vesicle, acrosome membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, secretory vesicle, chromaffin granule membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, secretory vesicle, neuronal dense core vesicle membrane": [
+    "c",
+    "v"
+  ],
+  "Cytoplasmic vesicle, secretory vesicle, synaptic vesicle membrane": [
+    "c",
+    "v"
+  ],
+  "Early endosome membrane": [
+    "c",
+    "v"
+  ],
+  "Endoplasmic reticulum membrane": [
+    "c",
+    "r"
+  ],
+  "Endosome membrane": [
+    "c",
+    "v"
+  ],
+  "Endosome, multivesicular body membrane": [
+    "c",
+    "v"
+  ],
+  "Golgi apparatus membrane": [
+    "c",
+    "g"
+  ],
+  "Golgi apparatus, Golgi stack membrane": [
+    "c",
+    "g"
+  ],
+  "Golgi apparatus, cis-Golgi network membrane": [
+    "c",
+    "g"
+  ],
+  "Golgi apparatus, trans-Golgi network membrane": [
+    "c",
+    "g"
+  ],
+  "Late endosome membrane": [
+    "c",
+    "v"
+  ],
+  "Lateral cell membrane": [
+    "c",
+    "e"
+  ],
+  "Lysosome membrane": [
+    "c",
+    "l"
+  ],
+  "Melanosome membrane": [
+    "c",
+    "v"
+  ],
+  "Membrane, caveola": [
+    "c",
+    "e"
+  ],
+  "Peroxisome membrane": [
+    "c",
+    "x"
+  ],
+  "Postsynaptic cell membrane": [
+    "c",
+    "e"
+  ],
+  "Postsynaptic density membrane": [
+    "c",
+    "e"
+  ],
+  "Presynaptic cell membrane": [
+    "c",
+    "e"
+  ],
+  "Recycling endosome membrane": [
+    "c",
+    "v"
+  ],
+  "Sarcoplasmic reticulum membrane": [
+    "c",
+    "r"
+  ],
+  "Smooth endoplasmic reticulum membrane": [
+    "c",
+    "r"
+  ],
+  "Synaptic cell membrane": [
+    "c",
+    "e"
+  ],
+  "Zymogen granule membrane": [
+    "c",
+    "v"
+  ],
+  "Mitochondrion inner membrane": [
+    "c",
+    "m"
+  ]
+}

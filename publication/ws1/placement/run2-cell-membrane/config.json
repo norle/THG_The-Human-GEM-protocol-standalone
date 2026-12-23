@@ -1,0 +1,254 @@
+{
+  "beta1": {
+    "balance_strategy": "proton-water",
+    "input_model": "/home/rmui0001/thg-placement/runs/human211-patched/Human_211_patched.xml",
+    "mode": "apply-all"
+  },
+  "beta2": {
+    "compartment_go_aliases": {
+      "GO:0005737": "c",
+      "GO:0005641": "r"
+    },
+    "compartment_go_terms": {
+      "a": "GO:0005886",
+      "c": "GO:0005829",
+      "d": "GO:0005811",
+      "e": "GO:0005576",
+      "g": "GO:0005794",
+      "i": "GO:0005758",
+      "l": "GO:0005764",
+      "m": "GO:0005739",
+      "n": "GO:0005634",
+      "r": "GO:0005783",
+      "v": "GO:0031982",
+      "x": "GO:0005777"
+    },
+    "compartments": {
+      "a": "cell membrane",
+      "c": "cytosol",
+      "d": "lipid droplet",
+      "e": "extracellular",
+      "g": "golgi apparatus",
+      "i": "inner mitochondria",
+      "l": "lysosome",
+      "m": "mitochondria",
+      "n": "nucleus",
+      "r": "endoplasmic reticulum",
+      "v": "vesicle",
+      "x": "peroxisome"
+    },
+    "evidence_file": "/home/rmui0001/thg-placement/publication/ws1/frozen/beta2-evidence.jsonl",
+    "evidence_mode": "snapshot",
+    "fallback_location": null,
+    "go_ontology_release": "2026-06-19",
+    "go_ontology_url": "https://release.geneontology.org/2026-06-19/ontology/go-basic.obo",
+    "gpr_policy": "model-then-ec",
+    "location_policy": "provided-then-evidence",
+    "location_sources": [
+      "goa",
+      "uniprot"
+    ],
+    "mode": "apply-all",
+    "n_jobs": 1,
+    "reaction_sources": [
+      "rhea",
+      "reactome"
+    ],
+    "source_releases": {
+      "go": {
+        "release": "2026-06-19",
+        "url": "https://release.geneontology.org/2026-06-19/ontology/go-basic.obo"
+      },
+      "goa": {
+        "release": "232"
+      },
+      "reactome": {
+        "release": "97"
+      },
+      "rhea": {
+        "release": "141"
+      },
+      "uniprot": {
+        "release": "2026_02"
+      }
+    },
+    "uncertainty_policy": "reject-conflicts",
+    "energy_assay_compartments": "all",
+    "membrane_sides": "/home/rmui0001/thg-placement/publication/ws1/placement/membrane-sides.json",
+    "compartment_types": {
+      "a": {
+        "type": "surface",
+        "residents": {
+          "lipidmaps": [
+            "LMGP",
+            "LMSP",
+            "LMST01",
+            "LMGL02"
+          ],
+          "names": [
+            "phosphatidyl",
+            "(yl|lyso)[\\w)(:\\]-]*-sn-glycero(l )?-?3-((di)?phosph|cytidine)",
+            "^acylglycerone-phosphate$",
+            "^(PC|PE|PS|PI|PG|CL|SM|PE-PS|PE-NME|PPE-NME2)(-LD|-CL)? pool$",
+            "^[12]-(\\(1-alkenyl\\)|acyl)-(PE|PC|PS|PI) pool$",
+            "^2-acyl-1-\\(1-alkenyl\\)-sn-glycero-3-phosphate$",
+            "ceramide|cer\\b|sphing|ganglioside|globoside|cholesta-",
+            "^G[ADMTQP]\\d[a-c]?\\b",
+            "glycophosphatidylinositol|^cholesterol$|1,2-di.*-sn-glycerol$",
+            "yl\\)?-2-.*yl\\)?-sn-glycerol$|sulfatide"
+          ],
+          "not_names": [
+            "coa\\b",
+            "^sn-glycer",
+            "^glycerophospho",
+            "^fatty acid",
+            "chylomicron|[vhl]dl\\b|bile|blood|plasma|extracellular",
+            "cholesteryl"
+          ]
+        }
+      },
+      "d": {
+        "type": "surface",
+        "residents": {
+          "lipidmaps": [
+            "LMGP",
+            "LMSP",
+            "LMST01",
+            "LMGL02",
+            "LMGL"
+          ],
+          "names": [
+            "phosphatidyl",
+            "(yl|lyso)[\\w)(:\\]-]*-sn-glycero(l )?-?3-((di)?phosph|cytidine)",
+            "^acylglycerone-phosphate$",
+            "^(PC|PE|PS|PI|PG|CL|SM|PE-PS|PE-NME|PPE-NME2)(-LD|-CL)? pool$",
+            "^[12]-(\\(1-alkenyl\\)|acyl)-(PE|PC|PS|PI) pool$",
+            "^2-acyl-1-\\(1-alkenyl\\)-sn-glycero-3-phosphate$",
+            "ceramide|cer\\b|sphing|ganglioside|globoside|cholesta-",
+            "^G[ADMTQP]\\d[a-c]?\\b",
+            "glycophosphatidylinositol|^cholesterol$|1,2-di.*-sn-glycerol$",
+            "yl\\)?-2-.*yl\\)?-sn-glycerol$|sulfatide",
+            "^TAG|triacyl|diacylglycerol|monoacylglycerol|acyl-?glycerol",
+            "cholesterol.?ester|cholesteryl|retinyl|(oyl|cyl)\\)?-?(sn-)?glycerol$"
+          ],
+          "not_names": [
+            "coa\\b",
+            "^sn-glycer",
+            "^glycerophospho",
+            "^fatty acid",
+            "chylomicron|[vhl]dl\\b|bile|blood|plasma|extracellular"
+          ]
+        },
+        "faces": {
+          "cytoplasmic": "GO:0005829"
+        }
+      }
+    }
+  },
+  "gapfill": {
+    "allowed_connections": [
+      [
+        "a",
+        "c"
+      ],
+      [
+        "a",
+        "e"
+      ],
+      [
+        "a",
+        "r"
+      ],
+      [
+        "a",
+        "v"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "c",
+        "g"
+      ],
+      [
+        "c",
+        "i"
+      ],
+      [
+        "c",
+        "l"
+      ],
+      [
+        "c",
+        "m"
+      ],
+      [
+        "c",
+        "n"
+      ],
+      [
+        "c",
+        "r"
+      ],
+      [
+        "c",
+        "v"
+      ],
+      [
+        "c",
+        "x"
+      ],
+      [
+        "d",
+        "r"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "i",
+        "m"
+      ],
+      [
+        "r",
+        "v"
+      ]
+    ],
+    "candidate_types": [
+      "A",
+      "B",
+      "C"
+    ],
+    "coverage_workers": 8,
+    "max_additions": 1000,
+    "method": "sink-milp",
+    "remove_infeasible_loops": false,
+    "require_energy_cycle_gate": true,
+    "task_suite": "/home/rmui0001/thg-placement/files/metabolic_tasks/metabolicTasks_Essential.txt",
+    "tradeoff_lambda": 0.01,
+    "validation_profile": "post-gapfill",
+    "rhea_before_ptr": true,
+    "rhea_catalogue": "/home/rmui0001/thg-placement/publication/ws1/placement/run2-cell-membrane/rhea-transports.json",
+    "transport_mode": "ptr-only",
+    "energy_assay_compartments": "all",
+    "rhea_chebi_additions": "/home/rmui0001/thg-placement/configs/rhea-chebi-additions-v1.json",
+    "rhea_enzyme_catalogue": "/home/rmui0001/thg-placement/publication/ws1/placement/run2-cell-membrane/rhea-enzymes.json"
+  },
+  "reference": {
+    "direction_curation": {
+      "rules": [
+        "oxygenation",
+        "phosphate-hydrolysis"
+      ],
+      "task_suite": "/home/rmui0001/thg-placement/files/metabolic_tasks/metabolicTasks_Essential.txt",
+      "energy_assay": true
+    }
+  },
+  "run": {
+    "name": "run2-cell-membrane",
+    "output_dir": "/home/rmui0001/thg-placement/runs/run2-cell-membrane"
+  },
+  "workflow": "reference"
+}

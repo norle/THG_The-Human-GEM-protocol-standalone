@@ -1,0 +1,147 @@
+{
+  "beta1": {
+    "balance_strategy": "proton-water",
+    "input_model": "/home/rmui0001/thg-placement/runs/human211-patched/Human_211_patched.xml",
+    "mode": "apply-all"
+  },
+  "beta2": {
+    "compartment_go_aliases": {
+      "GO:0005737": "c",
+      "GO:0005641": "r"
+    },
+    "compartment_go_terms": {
+      "c": "GO:0005829",
+      "e": "GO:0005576",
+      "g": "GO:0005794",
+      "i": "GO:0005758",
+      "l": "GO:0005764",
+      "m": "GO:0005739",
+      "n": "GO:0005634",
+      "r": "GO:0005783",
+      "x": "GO:0005777"
+    },
+    "compartments": {
+      "c": "cytosol",
+      "e": "extracellular",
+      "g": "golgi apparatus",
+      "i": "inner mitochondria",
+      "l": "lysosome",
+      "m": "mitochondria",
+      "n": "nucleus",
+      "r": "endoplasmic reticulum",
+      "x": "peroxisome"
+    },
+    "evidence_file": "/home/rmui0001/thg-placement/publication/ws1/frozen/beta2-evidence.jsonl",
+    "evidence_mode": "snapshot",
+    "fallback_location": null,
+    "go_ontology_release": "2026-06-19",
+    "go_ontology_url": "https://release.geneontology.org/2026-06-19/ontology/go-basic.obo",
+    "gpr_policy": "model-then-ec",
+    "location_policy": "provided-then-evidence",
+    "location_sources": [
+      "goa",
+      "uniprot"
+    ],
+    "mode": "apply-all",
+    "n_jobs": 1,
+    "reaction_sources": [
+      "rhea",
+      "reactome"
+    ],
+    "source_releases": {
+      "go": {
+        "release": "2026-06-19",
+        "url": "https://release.geneontology.org/2026-06-19/ontology/go-basic.obo"
+      },
+      "goa": {
+        "release": "232"
+      },
+      "reactome": {
+        "release": "97"
+      },
+      "rhea": {
+        "release": "141"
+      },
+      "uniprot": {
+        "release": "2026_02"
+      }
+    },
+    "uncertainty_policy": "reject-conflicts",
+    "energy_assay_compartments": "all",
+    "membrane_sides": "/home/rmui0001/thg-placement/publication/ws1/placement/membrane-sides.json"
+  },
+  "gapfill": {
+    "allowed_connections": [
+      [
+        "c",
+        "g"
+      ],
+      [
+        "c",
+        "i"
+      ],
+      [
+        "c",
+        "l"
+      ],
+      [
+        "c",
+        "m"
+      ],
+      [
+        "c",
+        "n"
+      ],
+      [
+        "c",
+        "r"
+      ],
+      [
+        "c",
+        "x"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "i",
+        "m"
+      ]
+    ],
+    "candidate_types": [
+      "A",
+      "B",
+      "C"
+    ],
+    "coverage_workers": 8,
+    "max_additions": 1000,
+    "method": "sink-milp",
+    "remove_infeasible_loops": false,
+    "require_energy_cycle_gate": true,
+    "task_suite": "/home/rmui0001/thg-placement/files/metabolic_tasks/metabolicTasks_Essential.txt",
+    "tradeoff_lambda": 0.01,
+    "validation_profile": "post-gapfill",
+    "rhea_before_ptr": true,
+    "rhea_catalogue": "/home/rmui0001/thg-placement/publication/ws1/placement/run0-baseline/rhea-transports.json",
+    "transport_mode": "ptr-only",
+    "energy_assay_compartments": "all",
+    "rhea_chebi_additions": "/home/rmui0001/thg-placement/configs/rhea-chebi-additions-v1.json",
+    "rhea_enzyme_catalogue": "/home/rmui0001/thg-placement/publication/ws1/placement/run0-baseline/rhea-enzymes.json"
+  },
+  "reference": {
+    "direction_curation": {
+      "rules": [
+        "oxygenation",
+        "phosphate-hydrolysis"
+      ],
+      "task_suite": "/home/rmui0001/thg-placement/files/metabolic_tasks/metabolicTasks_Essential.txt",
+      "energy_assay": true
+    }
+  },
+  "run": {
+    "name": "run0-baseline",
+    "output_dir": "/home/rmui0001/thg-placement/runs/run0-baseline"
+  },
+  "workflow": "reference"
+}

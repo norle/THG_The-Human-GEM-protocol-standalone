@@ -1,0 +1,138 @@
+{
+  "Apical cell membrane": [
+    "c",
+    "e"
+  ],
+  "Apicolateral cell membrane": [
+    "c",
+    "e"
+  ],
+  "Autolysosome membrane": [
+    "c",
+    "l"
+  ],
+  "Basal cell membrane": [
+    "c",
+    "e"
+  ],
+  "Basolateral cell membrane": [
+    "c",
+    "e"
+  ],
+  "Cell membrane": [
+    "c",
+    "e"
+  ],
+  "Cell membrane, sarcolemma": [
+    "c",
+    "e"
+  ],
+  "Cell membrane, sarcolemma, T-tubule": [
+    "c",
+    "e"
+  ],
+  "Cell projection, cilium membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, dendritic spine membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, filopodium membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, lamellipodium membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, microvillus membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, phagocytic cup": [
+    "c",
+    "e"
+  ],
+  "Cell projection, pseudopodium membrane": [
+    "c",
+    "e"
+  ],
+  "Cell projection, ruffle membrane": [
+    "c",
+    "e"
+  ],
+  "Cleavage furrow": [
+    "c",
+    "e"
+  ],
+  "Cytolytic granule membrane": [
+    "c",
+    "l"
+  ],
+  "Endoplasmic reticulum membrane": [
+    "c",
+    "r"
+  ],
+  "Golgi apparatus membrane": [
+    "c",
+    "g"
+  ],
+  "Golgi apparatus, Golgi stack membrane": [
+    "c",
+    "g"
+  ],
+  "Golgi apparatus, cis-Golgi network membrane": [
+    "c",
+    "g"
+  ],
+  "Golgi apparatus, trans-Golgi network membrane": [
+    "c",
+    "g"
+  ],
+  "Lateral cell membrane": [
+    "c",
+    "e"
+  ],
+  "Lysosome membrane": [
+    "c",
+    "l"
+  ],
+  "Membrane, caveola": [
+    "c",
+    "e"
+  ],
+  "Peroxisome membrane": [
+    "c",
+    "x"
+  ],
+  "Postsynaptic cell membrane": [
+    "c",
+    "e"
+  ],
+  "Postsynaptic density membrane": [
+    "c",
+    "e"
+  ],
+  "Presynaptic cell membrane": [
+    "c",
+    "e"
+  ],
+  "Sarcoplasmic reticulum membrane": [
+    "c",
+    "r"
+  ],
+  "Smooth endoplasmic reticulum membrane": [
+    "c",
+    "r"
+  ],
+  "Synaptic cell membrane": [
+    "c",
+    "e"
+  ],
+  "Mitochondrion inner membrane": [
+    "c",
+    "m"
+  ]
+}
