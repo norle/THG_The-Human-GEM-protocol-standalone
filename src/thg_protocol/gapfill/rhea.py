@@ -259,11 +259,19 @@ def _pools(model, aliases, chemicals=None):
     return pools
 
 
-def _grouped(records):
-    """One entry per Rhea reaction and membrane; proteins are merged."""
+def _grouped(records, *, by_membrane=False):
+    """One entry per Rhea reaction and membrane; proteins are merged.
+
+    ``by_membrane`` keys on the record's own placement label, which tells the
+    two faces of one surface apart.
+    """
     groups = {}
     for record in records:
-        sides = sorted({term[1] for term in record["terms"]} - {"c"}) or ["c"]
+        sides = (
+            [record["membrane"]]
+            if by_membrane
+            else sorted({term[1] for term in record["terms"]} - {"c"}) or ["c"]
+        )
         key = (record["rhea"], sides[0])
         terms = [tuple(term) for term in record["terms"]]
         group = groups.get(key)
@@ -414,7 +422,60 @@ ENZYME_SUBSYSTEM = "Human Database (Rhea)"
 ENZYME_SBO = "SBO:0000176"
 
 
-def place_rhea_reactions(model, catalogue, *, energy_compartments="all"):
+def _on_surfaces(model, catalogue, by_chemical, types):
+    """Enzyme records with the residents of their surface moved onto it.
+
+    A chemical is resident if one of the model's metabolites for it is (by its
+    LIPID MAPS class or name), or if its catalogue name says so. A record
+    whose surface holds none of its chemicals is an ordinary volume record.
+    """
+    from thg_protocol.curation.placement import compartment_types, is_resident
+
+    specs = compartment_types(types)
+    chemicals = catalogue.get("chemicals", {})
+    known = {}
+
+    def resident(surface, chemical):
+        if (surface, chemical) not in known:
+            found = [
+                model.metabolites.get_by_id(mid)
+                for mid in by_chemical.get(chemical, ())
+            ]
+            name = (chemicals.get(chemical) or {}).get("name") or ""
+            known[surface, chemical] = is_resident(specs[surface], name) or any(
+                is_resident(specs[surface], met.name or "", met.annotation)
+                for met in found
+            )
+        return known[surface, chemical]
+
+    records = []
+    for record in catalogue["records"]:
+        surface = record.get("surface")
+        if surface is None:
+            records.append(record)
+            continue
+        if specs.get(surface, {}).get("type") != "surface":
+            raise ValueError(f"catalogue surface '{surface}' is not configured as one")
+        terms = [
+            [chemical, surface if resident(surface, chemical) else volume, coefficient]
+            for chemical, volume, coefficient in record["terms"]
+        ]
+        moved = any(term[1] == surface for term in terms)
+        records.append(
+            {
+                **record,
+                "terms": terms,
+                "membrane": f"{surface}{record['membrane']}"
+                if moved
+                else record["membrane"],
+            }
+        )
+    return records
+
+
+def place_rhea_reactions(
+    model, catalogue, *, energy_compartments="all", compartment_types=None
+):
     """Add Human Database enzyme reactions (``kind`` ``"enzyme"``) to ``model``.
 
     Each Rhea reaction and compartment becomes one reaction
@@ -438,7 +499,11 @@ def place_rhea_reactions(model, catalogue, *, energy_compartments="all"):
     ):
         raise ValueError("expected human Rhea enzyme catalogue (schema 3)")
     return _place_rhea(
-        model, catalogue, kind="enzyme", energy_compartments=energy_compartments
+        model,
+        catalogue,
+        kind="enzyme",
+        energy_compartments=energy_compartments,
+        types=compartment_types,
     )
 
 
@@ -497,7 +562,7 @@ def place_rhea_transports(model, catalogue, *, energy_compartments="all"):
     )
 
 
-def _place_rhea(model, catalogue, *, kind, energy_compartments):
+def _place_rhea(model, catalogue, *, kind, energy_compartments, types=None):
     """Shared engine of ``place_rhea_transports`` and ``place_rhea_reactions``."""
     from thg_protocol.workflow.ids import DeterministicIdRegistry
 
@@ -530,7 +595,12 @@ def _place_rhea(model, catalogue, *, kind, energy_compartments):
     reversible_added = set()
     default_cytosol = set()
     catalogue_genes = defaultdict(lambda: {"uniprot": set(), "symbol": set()})
-    for group in _grouped(catalogue["records"]):
+    records = (
+        _on_surfaces(model, catalogue, by_chemical, types)
+        if enzyme
+        else catalogue["records"]
+    )
+    for group in _grouped(records, by_membrane=enzyme):
         rid = group["rhea"]
         suffix = group["outside"] if enzyme else f"{group['outside']}c"
         reaction_id = f"THG_RHEA_{rid.split(':')[1]}_{suffix}"

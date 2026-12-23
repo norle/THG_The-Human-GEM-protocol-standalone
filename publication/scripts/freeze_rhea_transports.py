@@ -36,6 +36,9 @@ if __name__ == "__main__":
     parser.add_argument("--schema", type=int, choices=(2, 3), default=2)
     parser.add_argument("--chem-xref", type=Path)
     parser.add_argument("--chem-prop", type=Path)
+    parser.add_argument(
+        "--membranes", type=Path, help='JSON {"<UniProt membrane>": ["in", "out"]}'
+    )
     args = parser.parse_args()
     metanetx = None
     if args.schema == 3:
@@ -50,6 +53,8 @@ if __name__ == "__main__":
                 shutil.copyfileobj(source, target)
             mapping = plain
         kwargs = {"schema": 3, "metanetx": metanetx} if args.schema == 3 else {}
+        if args.membranes:
+            kwargs["membranes"] = json.loads(args.membranes.read_text())
         snapshot = freeze(args.archive, args.proteins, args.ensembl, mapping, **kwargs)
     snapshot["ph_mapping_source"] = "Rhea release 143 tsv/chebi_pH7_3_mapping.tsv"
     snapshot["inputs_retrieved"] = "2026-12-04"

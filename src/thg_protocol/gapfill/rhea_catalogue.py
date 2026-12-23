@@ -32,6 +32,7 @@ import re
 import tarfile
 import xml.etree.ElementTree as ET
 from collections import defaultdict
+from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import Any
 
@@ -284,6 +285,7 @@ def freeze(
     release: str = "141",
     schema: int = 2,
     metanetx: tuple[Path, Path] | None = None,
+    membranes: Mapping[str, Sequence[str]] | None = None,
 ) -> dict[str, Any]:
     """Build the schema 2 or 3 catalogue from a Rhea release and UniProt JSON.
 
@@ -293,7 +295,10 @@ def freeze(
     if schema not in (2, 3):
         raise ValueError(f"unsupported catalogue schema {schema}")
     v3 = schema == 3
-    membranes = MEMBRANES_V3 if v3 else MEMBRANES
+    if membranes is None:
+        membranes = MEMBRANES_V3 if v3 else MEMBRANES
+    elif any(len(set(pair)) != 2 for pair in membranes.values()):
+        raise ValueError("a membrane must separate two different compartments")
     entries = json.loads(_payload(proteins))["results"]
     with tarfile.open(archive) as tar:
         transports = _transports(tar, release)

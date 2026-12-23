@@ -98,6 +98,8 @@ WORKFLOW_SECTION_KEYS = {
         "go_graph",
         "compartment_go_terms",
         "compartment_go_aliases",
+        "compartment_types",
+        "membrane_sides",
         "location_sources",
         "reaction_sources",
         "go_ontology_file",
@@ -1124,6 +1126,39 @@ def _parse_workflow(
                             "'beta2.compartment_go_aliases' must not repeat a "
                             "compartment_go_terms target"
                         )
+                types = value.get("compartment_types")
+                if types is not None:
+                    from thg_protocol.curation.placement import (
+                        PlacementError,
+                        compartment_types,
+                    )
+
+                    if not isinstance(types, dict) or not set(types) <= set(
+                        go_targets or {}
+                    ):
+                        raise ConfigError(
+                            "'beta2.compartment_types' keys must exist in "
+                            "compartment_go_terms"
+                        )
+                    try:
+                        compartment_types(types)
+                    except (PlacementError, TypeError, ValueError) as error:
+                        raise ConfigError(
+                            f"'beta2.compartment_types': {error}"
+                        ) from error
+                    if "membrane_sides" not in value:
+                        raise ConfigError(
+                            "'beta2.compartment_types' requires beta2.membrane_sides"
+                        )
+                if "membrane_sides" in value:
+                    value = dict(value)
+                    value["membrane_sides"] = str(
+                        _input_path(
+                            _required_string(value, "membrane_sides", "beta2"),
+                            input_base,
+                            "beta2.membrane_sides",
+                        )
+                    )
                 if value.get("uncertainty_policy", "reject-conflicts") not in {
                     "reject-conflicts",
                     "allow-conflicts",

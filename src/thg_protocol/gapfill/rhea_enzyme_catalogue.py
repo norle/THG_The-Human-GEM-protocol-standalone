@@ -12,7 +12,11 @@ The compartment comes from the protein's UniProt subcellular locations: each
 goes through β2's resolver (``curation.go.resolve_go_compartment``) with the
 build's ``compartment_go_terms`` and ``compartment_go_aliases``. Every
 resolved compartment gets one record; a protein with no location that maps
-goes to ``c`` and is flagged ``"default-cytosol"``.
+goes to ``c`` and is flagged ``"default-cytosol"``. With membrane-side evidence
+(``sides``) the same rules as β2's apply (``curation.placement``): a membrane
+enzyme goes to the volume it faces, and a record on a surface names it in
+``"surface"`` while its terms name the volume; ``gapfill.rhea`` moves the
+surface's resident species when it places the record.
 
 A record is one-way (``"forward"``, terms written in that direction) only
 when UniProt gives exactly one physiological direction with experimental
@@ -36,6 +40,7 @@ from pathlib import Path
 from typing import Any
 
 from thg_protocol.curation.go import parse_obo, resolve_go_compartment
+from thg_protocol.curation.placement import Placer
 
 from .rhea_catalogue import RDF, RH, _ensembl_genes, _experimental, _metanetx, _payload
 
@@ -148,9 +153,11 @@ def _compartments(
     graph: Mapping[str, Any],
     compartment_go_terms: Mapping[str, str],
     compartment_go_aliases: Mapping[str, str],
-) -> set[str]:
-    """Every compartment the protein's UniProt locations resolve to."""
+    placer: Placer | None = None,
+) -> tuple[set[str], bool]:
+    """Placements of the protein's UniProt locations, and if a face is unknown."""
     found: set[str] = set()
+    unknown = False
     for comment in entry.get("comments", []):
         if comment.get("commentType") != "SUBCELLULAR LOCATION":
             continue
@@ -158,6 +165,16 @@ def _compartments(
             location = item.get("location", {})
             name = str(location.get("value", ""))
             for go_id in sl_to_go.get(str(location.get("id", "")), []) or [None]:
+                if placer is not None:
+                    placed = placer.resolve(
+                        name,
+                        go_id,
+                        accession=str(entry["primaryAccession"]),
+                        sl_id=str(location.get("id", "")),
+                    )
+                    found.update(placed.get("placements", ()))  # type: ignore[arg-type]
+                    unknown |= placed.get("reason") == "side-unknown"
+                    continue
                 resolved = resolve_go_compartment(
                     name,
                     go_id,
@@ -167,7 +184,7 @@ def _compartments(
                 )
                 if resolved.get("status") == "resolved":
                     found.update(resolved["target_compartment_ids"])  # type: ignore[arg-type]
-    return found
+    return found, unknown
 
 
 def _sha256(path: Path | None) -> str | None:
@@ -185,6 +202,8 @@ def freeze_enzymes(
     metanetx: tuple[Path, Path] | None,
     *,
     release: str = "141",
+    sides: Path | None = None,
+    compartment_types: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Build the enzyme catalogue (``schema_version`` 3, ``kind`` ``"enzyme"``)."""
     entries = json.loads(_payload(proteins))["results"]
@@ -192,6 +211,17 @@ def freeze_enzymes(
         enzymatic, transport, non_chebi = _classify(tar, release)
         equations = _enzyme_equations(tar, release, enzymatic - non_chebi)
     graph = parse_obo(Path(go_obo).read_text(encoding="utf-8"))
+    placer = (
+        Placer(
+            graph,
+            compartment_go_terms,
+            aliases=compartment_go_aliases,
+            types=compartment_types,
+            sides=json.loads(_payload(sides)),
+        )
+        if sides
+        else None
+    )
     locations = _sl_to_go(sl_to_go)
     genes = _ensembl_genes(proteins)
     funnel: dict[str, Any] = {
@@ -237,6 +267,7 @@ def freeze_enzymes(
                 if references:
                     group["directions"] |= directions
         compartments: set[str] | None = None
+        side_unknown = False
         for rid, group in sorted(grouped.items()):
             funnel["activities"] += 1
             if not group["references"]:
@@ -264,17 +295,22 @@ def freeze_enzymes(
                 direction = "both"
             terms = sorted(terms, key=lambda term: term[1] > 0)
             if compartments is None:
-                compartments = _compartments(
+                compartments, side_unknown = _compartments(
                     entry,
                     locations,
                     graph,
                     compartment_go_terms,
                     compartment_go_aliases,
+                    placer,
                 )
             placed = sorted(compartments) or [None]
             for compartment in placed:
-                letter = compartment or "c"
+                surface, _, letter = (compartment or "c").rpartition("/")
                 extra = {"symbol": symbol} if symbol else {}
+                if surface:
+                    extra["surface"] = surface
+                if compartment is None and side_unknown:
+                    extra["side"] = "unknown"
                 records.append(
                     {
                         **extra,
@@ -306,6 +342,11 @@ def freeze_enzymes(
                     aliases[source] = target
     funnel["experimental_rhea_reactions"] = len(experimental_rhea)
     funnel["default_cytosol"] = sum(r["location"] == "default-cytosol" for r in records)
+    if placer is not None:
+        funnel["default_cytosol_side_unknown"] = sum("side" in r for r in records)
+        funnel["records_per_surface"] = dict(
+            sorted(Counter(r["surface"] for r in records if "surface" in r).items())
+        )
     funnel["records"] = len(records)
     funnel["records_per_compartment"] = dict(
         sorted(Counter(r["membrane"] for r in records).items())
@@ -325,6 +366,14 @@ def freeze_enzymes(
         "ph_mapping_sha256": _sha256(ph_mapping),
         "compartment_go_terms": dict(sorted(compartment_go_terms.items())),
         "compartment_go_aliases": dict(sorted(compartment_go_aliases.items())),
+        **(
+            {
+                "membrane_sides_sha256": _sha256(sides),
+                "surfaces": sorted(placer.surfaces),
+            }
+            if placer is not None
+            else {}
+        ),
         "aliases": dict(sorted(aliases.items())),
         "chemicals": {},
         "records": records,

@@ -38,6 +38,9 @@ if __name__ == "__main__":
     parser.add_argument("--chem-xref", type=Path, required=True)
     parser.add_argument("--chem-prop", type=Path, required=True)
     parser.add_argument("--release", default="141")
+    parser.add_argument(
+        "--sides", type=Path, help="membrane-side snapshot (freeze_membrane_sides.py)"
+    )
     args = parser.parse_args()
     beta2 = json.loads(args.config.read_text())["beta2"]
     mapping = args.ph_mapping
@@ -57,6 +60,8 @@ if __name__ == "__main__":
             mapping,
             (args.chem_xref, args.chem_prop),
             release=args.release,
+            sides=args.sides,
+            compartment_types=beta2.get("compartment_types"),
         )
     snapshot["ph_mapping_source"] = "Rhea release 143 tsv/chebi_pH7_3_mapping.tsv"
     snapshot["inputs_retrieved"] = "2026-12-11"

@@ -33,6 +33,11 @@ def _section(config: Any) -> Mapping[str, Any]:
     return value if isinstance(value, Mapping) else {}
 
 
+def _compartment_types(config: Any) -> Any:
+    beta2 = getattr(config, "sections", {}).get("beta2", {})
+    return beta2.get("compartment_types") if isinstance(beta2, Mapping) else None
+
+
 def _file_sha256(value: object) -> str | None:
     return (
         sha256_file(Path(value))
@@ -61,6 +66,11 @@ class HumanDatabaseRheaStage:
                 "energy_assay_compartments", "all"
             ),
             "solver": section.get("solver"),
+            **(
+                {"compartment_types": types}
+                if (types := _compartment_types(context.config))
+                else {}
+            ),
             "dependencies": dependency_hashes(
                 context, (*self.dependencies, SOURCE_STAGE)
             ),
@@ -94,6 +104,7 @@ class HumanDatabaseRheaStage:
                 model,
                 catalogue,
                 energy_compartments=section.get("energy_assay_compartments", "all"),
+                compartment_types=_compartment_types(context.config),
             )
         if chebi_added is not None:
             report["chebi_additions"] = {

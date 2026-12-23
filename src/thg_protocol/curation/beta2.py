@@ -333,6 +333,19 @@ def ast_names(node: ast.AST) -> set[str]:
     return {item.id for item in ast.walk(node) if isinstance(item, ast.Name)}
 
 
+def _any_of(rules: list[str]) -> str:
+    return " or ".join(f"({rule})" if " and " in rule else rule for rule in rules)
+
+
+def _extend_gpr(reaction: Any, gpr: str) -> bool:
+    """Add ``gpr`` as an alternative unless the rule already has its genes."""
+    current = str(reaction.gene_reaction_rule or "")
+    if current and ast_names(_parse(gpr)) <= ast_names(_parse(current)):
+        return False
+    reaction.gene_reaction_rule = _any_of([current, gpr]) if current else gpr
+    return True
+
+
 def reaction_policy(reaction: Any) -> dict[str, object]:
     """Classify every reaction and return the β2 generic-expansion policy."""
     kind = classify_reaction(reaction)
@@ -426,8 +439,15 @@ def generate_expansion_plan(
     compartments: Mapping[str, str] | None = None,
     subunit_stoichiometry: Mapping[str, object] | None = None,
     reuse_pools: bool = True,
+    compartment_types: Mapping[str, object] | None = None,
+    merge_equivalent_gprs: bool = False,
 ) -> list[dict[str, object]]:
     """Generate stable proposals without modifying ``model``.
+
+    A location ``"<surface> / <volume>"`` places resident species of the
+    surface there and every other participant in the volume; without a resident
+    participant it is the volume alone. ``merge_equivalent_gprs`` records, for
+    a copy that already exists, the reactions whose gene rule gains its genes.
 
     With ``reuse_pools`` a copy uses the model's existing metabolite for each
     participant that already has a chemically identical pool in the target
@@ -436,9 +456,47 @@ def generate_expansion_plan(
     shared by every copy placed there. Without ``reuse_pools`` each copy's
     participants stay in pools of their own.
     """
+    from thg_protocol.curation.placement import (
+        SEPARATOR,
+        is_resident,
+    )
+    from thg_protocol.curation.placement import (
+        compartment_types as normalized_types,
+    )
+
     registry = registry or DeterministicIdRegistry()
     compartment_registry = normalize_compartment_registry(compartments)
     names = {name: key for key, name in compartment_registry.items()}
+    types = normalized_types(compartment_types)
+
+    def residents_of(reaction: Any, surface: str) -> set[str]:
+        return {
+            str(item.id)
+            for item in reaction.metabolites
+            if is_resident(types[surface], str(item.name or ""), item.annotation)
+        }
+
+    def split(location: str) -> tuple[str | None, str]:
+        surface, _, volume = location.rpartition(SEPARATOR)
+        if surface and types.get(names.get(surface, ""), {}).get("type") == "surface":
+            return names[surface], volume
+        return None, location
+
+    def collapsed(reaction: Any, rules: Mapping[str, str]) -> dict[str, str]:
+        """Rules with surfaces that hold none of the participants dropped."""
+        result: dict[str, list[str]] = {}
+        for location, gpr in sorted(rules.items()):
+            surface, volume = split(location)
+            if surface and not residents_of(reaction, surface):
+                location = volume
+            found = result.setdefault(location, [])
+            if gpr not in found:
+                found.append(gpr)
+        return {
+            location: found[0] if len(found) == 1 else _any_of(found)
+            for location, found in result.items()
+        }
+
     plans: list[dict[str, object]] = []
     ordered_reactions = sorted(model.reactions, key=lambda item: str(item.id))
     bases = metabolite_base_ids(
@@ -590,6 +648,8 @@ def generate_expansion_plan(
         eligible = bool(policy["eligible"])
         reaction_class = str(policy["reaction_class"])
         rules = location_rules.get(str(reaction.id), {})
+        if types:
+            rules = collapsed(reaction, rules)
         if not rules:
             plans.append(
                 {
@@ -609,7 +669,8 @@ def generate_expansion_plan(
             )
             continue
         for location, gpr in sorted(rules.items()):
-            target = names.get(normalize_location(location))
+            surface, volume = split(location)
+            target = names.get(normalize_location(volume))
             if target is None:
                 plans.append(
                     {
@@ -647,9 +708,14 @@ def generate_expansion_plan(
                     }
                 )
                 continue
-            if not eligible or target in {
-                str(getattr(item, "compartment", "")) for item in reaction.metabolites
-            }:
+            if not eligible or (
+                surface is None
+                and target
+                in {
+                    str(getattr(item, "compartment", ""))
+                    for item in reaction.metabolites
+                }
+            ):
                 plans.append(
                     {
                         "proposal_id": proposal_id(
@@ -667,49 +733,74 @@ def generate_expansion_plan(
                     }
                 )
                 continue
+            residents = residents_of(reaction, surface) if surface else set()
+            placed_in = {
+                str(item.id): str(surface) if str(item.id) in residents else target
+                for item in reaction.metabolites
+            }
+            placement = f"{surface}/{target}" if surface else target
             new_id = registry.generate(
                 object_type="reaction",
                 source_id=str(reaction.id),
-                compartment=target,
+                compartment=f"{surface}{target}" if surface else target,
                 prefix="THG",
             )
-            reused: dict[str, str] = {}
+
+            def own_pool(metabolite: Any, placed: Mapping[str, str] = placed_in) -> str:
+                """A pool of this copy's own, or the parent's where it stays put."""
+                compartment = placed[str(metabolite.id)]
+                if compartment == str(metabolite.compartment):
+                    return str(metabolite.id)
+                return registry.generate(
+                    object_type="metabolite",
+                    source_id=str(metabolite.id),
+                    compartment=compartment,
+                    prefix="THG",
+                )
+
+            # Participants a surface copy leaves where the parent has them.
+            staying = {
+                identifier: identifier
+                for identifier, compartment in placed_in.items()
+                if surface and compartment == str(native_index[identifier].compartment)
+            }
+            reused: dict[str, str] = dict(staying)
             if reuse_pools:
                 reused = {
                     str(metabolite.id): native
                     for metabolite in reaction.metabolites
-                    if (native := native_pool(metabolite, target, native_index))
+                    if (
+                        native := str(metabolite.id)
+                        if placed_in[str(metabolite.id)] == str(metabolite.compartment)
+                        else native_pool(
+                            metabolite, placed_in[str(metabolite.id)], native_index
+                        )
+                    )
                 }
                 if len(set(reused.values())) != len(reused):
                     # Two participants cannot share one species in a copy.
-                    reused = {}
+                    reused = dict(staying)
             metabolite_ids = {
                 str(metabolite.id): reused.get(str(metabolite.id))
-                or (shared_pool(metabolite, target) if reuse_pools else None)
-                or registry.generate(
-                    object_type="metabolite",
-                    source_id=str(metabolite.id),
-                    compartment=target,
-                    prefix="THG",
+                or (
+                    shared_pool(metabolite, placed_in[str(metabolite.id)])
+                    if reuse_pools
+                    else None
                 )
+                or own_pool(metabolite)
                 for metabolite in reaction.metabolites
             }
             if len(set(metabolite_ids.values())) != len(metabolite_ids):
                 # Two participants cannot share one species in a copy.
-                reused = {}
+                reused = dict(staying)
                 metabolite_ids = {
-                    str(metabolite.id): registry.generate(
-                        object_type="metabolite",
-                        source_id=str(metabolite.id),
-                        compartment=target,
-                        prefix="THG",
-                    )
+                    str(metabolite.id): own_pool(metabolite)
                     for metabolite in reaction.metabolites
                 }
             equivalent = [
                 identifier
                 for identifier in equivalent_index.get(
-                    chemistry_key(reaction, target), ()
+                    chemistry_key(reaction, placement), ()
                 )
                 if identifier != str(reaction.id)
             ]
@@ -723,7 +814,10 @@ def generate_expansion_plan(
                 # Reuse can make the copy identical to an existing reaction or
                 # to an earlier copy; it must not be added twice.
                 equivalent = sorted({*equivalent, signatures[mapped]})
-            else:
+            # Same chemistry, place and bounds; the ones added below only share
+            # chemistry with a reaction whose direction is restricted.
+            same = list(equivalent)
+            if mapped not in signatures:
                 keyed = _stoich_key(mapped_stoich)
                 if keyed is not None and keyed[0] in existing_by_stoich:
                     skey, first = keyed
@@ -741,7 +835,7 @@ def generate_expansion_plan(
                                 ),
                             }
                         )
-                ckeyed = chemistry_stoich_key(reaction, target)
+                ckeyed = chemistry_stoich_key(reaction, placement)
                 if ckeyed is not None and ckeyed[0] in chem_by_stoich:
                     ckey, cfirst = ckeyed
                     opened = _allowed_directions(bounds[0], bounds[1], cfirst)
@@ -778,6 +872,19 @@ def generate_expansion_plan(
                     "new_reaction_id": new_id,
                     "location": location,
                     "target_compartment": target,
+                    **(
+                        {
+                            "surface_compartment": surface,
+                            "metabolite_compartments": placed_in,
+                        }
+                        if surface
+                        else {}
+                    ),
+                    **(
+                        {"merge_gpr_into": sorted(same)}
+                        if merge_equivalent_gprs and same
+                        else {}
+                    ),
                     "gpr": gpr,
                     "s_gpr": subunits,
                     "metabolite_ids": metabolite_ids,
@@ -835,6 +942,29 @@ def apply_expansion_plan(
             and decision != "reject"
             and (mode == "apply-all" or pid in approved or decision == "approve")
         )
+        if (
+            not apply
+            and plan.get("merge_gpr_into")
+            and mode == "apply-all"
+            and decision != "reject"
+        ):
+            changed = [
+                identifier
+                for identifier in plan["merge_gpr_into"]  # type: ignore[attr-defined]
+                if identifier in result.reactions
+                and _extend_gpr(
+                    result.reactions.get_by_id(identifier), str(plan["gpr"])
+                )
+            ]
+            ledger.append(
+                {
+                    "proposal_id": pid,
+                    "status": "gpr-extended" if changed else "not-applied",
+                    "reason": plan.get("reason", "decision-policy"),
+                    "extended_reactions": changed,
+                }
+            )
+            continue
         if not apply:
             ledger.append(
                 {
@@ -864,7 +994,11 @@ def apply_expansion_plan(
                     name=original.name,
                     formula=original.formula,
                     charge=original.charge,
-                    compartment=str(plan["target_compartment"]),
+                    compartment=str(
+                        dict(plan.get("metabolite_compartments", {})).get(
+                            source, plan["target_compartment"]
+                        )
+                    ),
                 )
                 target.annotation = dict(original.annotation or {})
                 target.annotation["thg_source_metabolite"] = source
@@ -1009,8 +1143,16 @@ def validate_beta2(
                 getattr(metabolite, "annotation", {}).get("thg_source_metabolite", "")
             ):
                 missing_metabolite_source.append(str(metabolite.id))
-            expected = str(
-                plan_by_new.get(reaction_id, {}).get("target_compartment", "")
+            plan = plan_by_new.get(reaction_id, {})
+            placed = dict(plan.get("metabolite_compartments", {}))
+            ids = dict(plan.get("metabolite_ids", {}))
+            expected = next(
+                (
+                    str(placed[source])
+                    for source, new_id in ids.items()
+                    if new_id == str(metabolite.id) and source in placed
+                ),
+                str(plan.get("target_compartment", "")),
             )
             if expected and str(getattr(metabolite, "compartment", "")) != expected:
                 wrong_compartment.append(reaction_id)

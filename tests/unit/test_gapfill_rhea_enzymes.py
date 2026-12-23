@@ -173,3 +173,46 @@ def test_transport_catalogue_rejected_by_enzyme_placement():
     del transport_catalogue["kind"]
     with pytest.raises(ValueError):
         place_rhea_reactions(model, transport_catalogue)
+
+
+def test_surface_record_moves_only_residents_and_keeps_the_faces_apart():
+    model = toy()
+    model.metabolites.m1_c.annotation["lipidmaps"] = "LMGP01"
+    types = {"a": {"type": "surface", "residents": {"lipidmaps": ["LMGP"]}}}
+
+    def on_surface(volume, **changes):
+        return record(
+            "RHEA:900",
+            [("CHEBI:1", volume, -1), ("CHEBI:2", volume, 1)],
+            surface="a",
+            direction="forward",
+            **changes,
+        )
+
+    records = catalogue(
+        on_surface("c"),
+        on_surface("m", genes=["ENSG_OTHER"], uniprot="P2"),
+        # Holds no resident: an ordinary reaction in the volume it faces.
+        record(
+            "RHEA:901",
+            [("CHEBI:4167", "c", -1), ("CHEBI:4170", "c", 1)],
+            surface="a",
+        ),
+    )
+    report = place_rhea_reactions(
+        model, records, energy_compartments=None, compartment_types=types
+    )
+    assert report["added"] == ["THG_RHEA_900_ac", "THG_RHEA_900_am"]
+    cytosolic = model.reactions.THG_RHEA_900_ac
+    assert cytosolic.compartments == {"a", "c"}
+    assert "m2_c" in {met.id for met in cytosolic.metabolites}
+    assert cytosolic.gene_reaction_rule == "ENSG_NEW" and cytosolic.bounds == (0, 1000)
+    assert model.reactions.THG_RHEA_900_am.gene_reaction_rule == "ENSG_OTHER"
+    assert report["unbalanced"] == ["RHEA:901"]  # reached the volume, not the surface
+    assert {row["membrane"] for row in report["per_record"]} == {"ac", "am", "c"}
+
+
+def test_surface_record_needs_the_surface_configured():
+    records = catalogue(record("RHEA:900", ISOMERASE, surface="a"))
+    with pytest.raises(ValueError, match="surface 'a'"):
+        place_rhea_reactions(toy(), records, energy_compartments=None)

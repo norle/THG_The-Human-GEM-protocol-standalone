@@ -255,6 +255,11 @@ class Beta2Stage:
             if isinstance(section.get("evidence_file"), str)
             and Path(section["evidence_file"]).is_file()
             else None,
+            **(
+                {"membrane_sides_sha256": sha256_file(section["membrane_sides"])}
+                if isinstance(section.get("membrane_sides"), str)
+                else {}
+            ),
             "dependencies": {
                 item: [
                     str(output.get("sha256"))
@@ -1427,6 +1432,21 @@ class Beta2Stage:
                     {"file": source_file, "sha256": sha256_file(source_file)}
                 )
                 source_releases[source_name] = current
+            if go_terms and go_graph:
+                from thg_protocol.curation.placement import (
+                    PlacementError,
+                    check_compartments,
+                )
+
+                try:
+                    check_compartments(
+                        go_graph, go_terms, section.get("compartment_types")
+                    )
+                except PlacementError as error:
+                    # Configurations from before membrane faces still run.
+                    if section.get("membrane_sides"):
+                        raise
+                    LOGGER.warning("%s", error)
             payload = {
                 "schema_version": 1,
                 "ontology_version": str(
@@ -1643,9 +1663,39 @@ class Beta2Stage:
                         graph = item["cco_graph"]
                         break
 
-            def resolve_location(item: Mapping[str, object]) -> dict[str, object]:
+            placer = None
+            if section.get("membrane_sides"):
+                from thg_protocol.curation.placement import SEPARATOR, Placer
+
+                placer = Placer(
+                    go_graph,
+                    go_terms,
+                    aliases=go_aliases,
+                    types=section.get("compartment_types"),
+                    sides=json.loads(
+                        Path(str(section["membrane_sides"])).read_text(encoding="utf-8")
+                    ),
+                )
+
+            def resolve_location(
+                item: Mapping[str, object], gene: str = ""
+            ) -> dict[str, object]:
                 raw_location = str(item.get("raw_location", item.get("location", "")))
                 go_id = str(item.get("go_id", "")) or None
+                if placer is not None:
+                    result = placer.resolve(
+                        raw_location,
+                        go_id,
+                        accession=str(item.get("protein_id", "")),
+                        gene=gene,
+                        sl_id=str(item.get("sl_id", "")),
+                    )
+                    if result.get("status") == "resolved":
+                        result["target_compartment_names"] = [
+                            SEPARATOR.join(registry[key] for key in place.split("/"))
+                            for place in result["placements"]  # type: ignore[attr-defined]
+                        ]
+                    return result
                 if (
                     isinstance(go_terms, Mapping)
                     and (go_terms or go_id)
@@ -1682,7 +1732,11 @@ class Beta2Stage:
                 location_payload.get("gene_locations", {}).items()
             ):
                 targets = []
-                recorded = snapshot_resolution.get(str(gene), [])
+                # Faces are resolved from the raw locations, not from a
+                # snapshot's earlier resolution.
+                recorded = (
+                    [] if placer is not None else snapshot_resolution.get(str(gene), [])
+                )
                 if recorded:
                     targets = sorted(
                         {
@@ -1712,7 +1766,7 @@ class Beta2Stage:
                     item = (
                         value if isinstance(value, Mapping) else {"raw_location": value}
                     )
-                    resolved = resolve_location(item)
+                    resolved = resolve_location(item, str(gene))
                     resolved.update(
                         {
                             "gene_id": gene,
@@ -1976,6 +2030,8 @@ class Beta2Stage:
                 if isinstance(section.get("subunit_stoichiometry"), Mapping)
                 else None,
                 reuse_pools=bool(section.get("reuse_pools", True)),
+                compartment_types=section.get("compartment_types"),
+                merge_equivalent_gprs=bool(section.get("membrane_sides")),
             )
             output = work_dir / "beta2-expansion-plan.jsonl"
             output.write_text(
