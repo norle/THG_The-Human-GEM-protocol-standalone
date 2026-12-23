@@ -342,5 +342,5 @@ accessions and the workflow records the catalogue checksum. Protein accessions
 are candidate gene evidence. Assigning a Boolean gene rule requires separate
 curation of isoforms and complex membership.
 
-The [catalogue, validation and Build B comparison](../../publication/ws1/rhea/README.md)
+The catalogue, validation and Build B comparison in `publication/ws1/rhea/README.md`
 describe the human proteins, membrane placements and limitations of this release.

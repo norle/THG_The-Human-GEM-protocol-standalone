@@ -193,9 +193,10 @@ def test_config_accepts_rhea_enzyme_catalogue(tmp_path):
 
     payload = json.loads((ROOT / "configs/reference.json").read_text())
     payload["run"]["output_dir"] = str(tmp_path / "run")
-    payload["beta1"]["input_model"] = str(
-        ROOT / "runs/human211-patched/Human_211_patched.xml"
-    )
+    # Only has to exist: the real input model is not in the repository.
+    model = tmp_path / "model.xml"
+    model.touch()
+    payload["beta1"]["input_model"] = str(model)
     payload["gapfill"]["rhea_transport_file"] = str(
         ROOT / "configs/rhea-transports.json"
     )
@@ -235,9 +236,10 @@ def test_config_rejects_missing_enzyme_catalogue(tmp_path):
 
     payload = json.loads((ROOT / "configs/reference.json").read_text())
     payload["run"]["output_dir"] = str(tmp_path / "run")
-    payload["beta1"]["input_model"] = str(
-        ROOT / "runs/human211-patched/Human_211_patched.xml"
-    )
+    # Only has to exist: the real input model is not in the repository.
+    model = tmp_path / "model.xml"
+    model.touch()
+    payload["beta1"]["input_model"] = str(model)
     payload["gapfill"]["rhea_transport_file"] = str(
         ROOT / "configs/rhea-transports.json"
     )
